@@ -139,7 +139,16 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
     await cocher(page, i === 0 ? [0] : bonnes[i]);
     await page.getByRole('button', { name: 'Valider' }).click();
     await expect(page.getByText('Explication')).toBeVisible();
-    if (i === 0) await expect(page.getByText(/Réponses justes : A/)).toBeVisible();
+    if (i === 0) {
+      // Verdict court seulement : le détail est dans l'explication,
+      // pas répété dans le bandeau.
+      await expect(page.locator('.verdict')).toHaveText(/Pas tout à fait\./);
+      await expect(page.locator('.verdict')).not.toContainText('Réponses justes');
+      await expect(page.locator('.verdict')).not.toContainText('5 815 127');
+      await page.waitForTimeout(450);
+      await page.locator('.verdict').scrollIntoViewIfNeeded();
+      await page.screenshot({ path: 'captures/verdict-court.png' });
+    }
     await page.getByRole('button', { name: i === 27 ? 'Voir le bilan' : 'Question suivante' }).click();
   }
   await expect(page.getByText('96 %')).toBeVisible();

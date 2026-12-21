@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
-import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste } from '../domain/types';
+import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQcm } from '../domain/types';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
   construireSession, construireSessionCartes, dateJour, editionSemaine,
@@ -1412,7 +1412,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
           <>
             <div className={`verdict ${bonne ? 'ok' : 'ko'}`}>
               <span className="v-ic"><Icon name={bonne ? 'check' : 'x'} /></span>
-              {bonne ? 'Bonne réponse.' : `Pas tout à fait. Réponses justes : ${libelleBonneReponse(q)}.`}
+              {verdictQcm(selected, q)}
             </div>
             <div className="expl">
               <h3>Explication</h3>

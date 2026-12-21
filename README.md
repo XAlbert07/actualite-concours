@@ -156,6 +156,13 @@ Règle d'Albert, valable pour chaque semaine et chaque mois :
   on réécrit les propositions. L'explication nomme les lettres
   justes et réfute les fausses. Combinaisons équilibrées, pas de
   schéma devinable, aucun QCM inventé hors des fiches et sources.
+- **Verdict court, explication unique** (correction d'Albert le
+  21/12/2026) : après validation, le bandeau dit seulement
+  « Bonne réponse. », « Pas tout à fait. » (réponse incomplète) ou
+  « Ce n'est pas la bonne réponse. ». Il ne recopie jamais les
+  propositions justes : elles sont déjà coloriées et le bloc
+  « Explication » juste en dessous donne le détail une seule fois.
+  Le libellé complet des réponses justes reste réservé au bilan.
 
 ### Ton des fiches : Nebila, sans diluer (validé par Albert le 21/12/2026)
 

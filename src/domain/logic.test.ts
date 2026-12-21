@@ -5,7 +5,7 @@ import {
   editionSemaine, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
   planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
-import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, type Edition } from './types';
+import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, verdictQcm, type Edition } from './types';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from './coach';
 
 function edition(id: string, debut: string, nq: number): Edition {
@@ -132,6 +132,25 @@ describe('réponses multiples : 0, 1, 2, 3 ou 4 justes', () => {
     expect(libelleBonneReponse(ed.qcm[2])).toContain('toutes les propositions sont justes');
     expect(lettresJustes(ed.qcm[1])).toBe('A et C');
     expect(lettresJustes(ed.qcm[2])).toBe('A, B, C et D');
+  });
+  it('le verdict reste court, sans recopier les propositions', () => {
+    const ed = edition('e4', '2026-11-01', 3);
+    ed.qcm[0].bonnesReponses = [];
+    ed.qcm[1].bonnesReponses = [0, 1, 2];
+    ed.qcm[2].bonnesReponses = [1];
+    // Juste, y compris « aucune ».
+    expect(verdictQcm([AUCUNE_INDEX], ed.qcm[0]))
+      .toBe('Bonne réponse : aucune proposition ne convenait.');
+    expect(verdictQcm([0, 1, 2], ed.qcm[1])).toBe('Bonne réponse.');
+    // Incomplet : que des propositions justes, mais pas toutes.
+    expect(verdictQcm([2], ed.qcm[1])).toBe('Pas tout à fait.');
+    expect(verdictQcm([0, 2], ed.qcm[1])).toBe('Pas tout à fait.');
+    // Faux : proposition fausse choisie, seule ou mélangée, ou « aucune » à tort.
+    expect(verdictQcm([3], ed.qcm[1])).toBe('Ce n’est pas la bonne réponse.');
+    expect(verdictQcm([1, 3], ed.qcm[1])).toBe('Ce n’est pas la bonne réponse.');
+    expect(verdictQcm([0], ed.qcm[0])).toBe('Ce n’est pas la bonne réponse.');
+    expect(verdictQcm([AUCUNE_INDEX], ed.qcm[2]))
+      .toBe('Ce n’est pas la bonne réponse.');
   });
 });
 

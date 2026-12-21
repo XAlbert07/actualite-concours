@@ -50,7 +50,9 @@ export function lettresJustes(q: Qcm): string {
   return `${lettres.slice(0, -1).join(', ')} et ${lettres[lettres.length - 1]}`;
 }
 
-/** Libellé complet des bonnes réponses, bilan et verdict compris. */
+/** Libellé complet des bonnes réponses, pour le bilan seulement :
+    après une question, le verdict reste court et l'explication
+    juste en dessous donne le détail, sans le répéter. */
 export function libelleBonneReponse(q: Qcm): string {
   if (q.bonnesReponses.length === 0) return AUCUNE_LABEL;
   if (q.bonnesReponses.length === 4) return 'A, B, C et D : toutes les propositions sont justes';
@@ -66,6 +68,23 @@ export function selectionJuste(selection: number[] | undefined, q: Qcm): boolean
   const triee = [...selection].sort((a, b) => a - b);
   return triee.length === q.bonnesReponses.length
     && triee.every((v, i) => v === q.bonnesReponses[i]);
+}
+
+/** Verdict court affiché après validation. Il dit seulement si la
+    réponse est juste, incomplète ou fausse : les propositions sont
+    déjà coloriées et l'explication juste en dessous donne le détail.
+    Ne jamais y recopier les propositions justes. */
+export function verdictQcm(selection: number[] | undefined, q: Qcm): string {
+  if (selectionJuste(selection, q)) {
+    return q.bonnesReponses.length === 0
+      ? 'Bonne réponse : aucune proposition ne convenait.'
+      : 'Bonne réponse.';
+  }
+  const choisies = selection ?? [];
+  const incomplet = choisies.length > 0
+    && !choisies.includes(AUCUNE_INDEX)
+    && choisies.every((i) => q.bonnesReponses.includes(i));
+  return incomplet ? 'Pas tout à fait.' : 'Ce n’est pas la bonne réponse.';
 }
 
 export interface CarteRevision { recto: string; verso: string }
