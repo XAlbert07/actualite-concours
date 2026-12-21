@@ -1,0 +1,999 @@
+{
+  "id": "2025-11",
+  "type": "mois",
+  "titre": "Novembre 2025",
+  "debut": "2025-11-01",
+  "fin": "2025-11-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "SN-CITEC nationalisée le 20 novembre, SN-BRAFASO rouverte le 25 : l'État reprend la main sur deux fleurons industriels.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Accord nucléaire avec la Russie : l'ALT autorise la ratification le 21 novembre, à l'unanimité des 71 votants.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Radio confédérale AES « Daandè Liptako » : protocole signé le 26 novembre, siège à Ouagadougou.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Guinée-Bissau : coup d'État le 26 novembre, suspension par la CEDEAO le 27, par l'Union africaine le 28.",
+      "probabilite": 5
+    },
+    {
+      "texte": "COP30 à Belém et premier G20 en Afrique à Johannesburg : deux sommets mondiaux fin novembre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Tour du Faso : Paul Daumont remporte la 36e édition le 2 novembre, son 2e maillot jaune.",
+      "probabilite": 4
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-11-f01",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Tour du Faso 2025 : Paul Daumont remporte la 36e édition",
+      "date": "2025-11-02",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord le vainqueur : **Paul Daumont** gagne la dernière étape Saponé–Ouagadougou et le classement général de la **36e édition**, avec **41 secondes** d'avance sur le Marocain Driss El Alouani, deuxième, et 59 secondes sur le Belge Yaxano Smet, troisième. C'est son **2e maillot jaune** après 2023, avec aussi le maillot vert. Le Burkina Faso totalise **5 victoires d'étapes** et le classement par équipes.",
+      "pourquoi": "Le Tour du Faso est un classique des questions de sport : édition, vainqueur, écart et maillots se prêtent bien aux QCM.",
+      "aRetenir": "2 novembre 2025 · 36e édition · Paul Daumont, 2e maillot jaune après 2023 · 41 secondes d'avance · 5 victoires d'étapes burkinabè.",
+      "piege": "Ne confonds pas avec la 37e édition de novembre 2026. Et Mohcine El Kouraji, vainqueur en 2024, n'est pas le vainqueur de 2025.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/11/02/36e-tour-du-faso-paul-daumont-double-couronne-historique/",
+        "mention": "Source nationale, recoupée par LeFaso.net et Burkina24."
+      }
+    },
+    {
+      "id": "2025-11-f02",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Lancement réalisé, campagne annoncée",
+      "titre": "Campagne nationale de solidarité « Dɛmɛ Sira » lancée",
+      "date": "2025-11-14",
+      "lieu": "Ouagadougou",
+      "quoi": "« Dɛmɛ Sira » veut dire **la voie de la solidarité**. La première édition de cette campagne est lancée sous le haut patronage du Président du Faso, représenté par le Premier ministre, avec une caravane dans les **13 régions** pour collecter des fonds au profit des personnes vulnérables. La campagne court du **14 novembre 2025 au 31 janvier 2026**.",
+      "pourquoi": "C'est le fait social du mois : un nom en langue nationale, une date de lancement et une période précise, tout ce qu'un examinateur peut questionner.",
+      "aRetenir": "Annoncée le 13 novembre, lancée le 14 novembre 2025 · campagne jusqu'au 31 janvier 2026 · caravane dans les 13 régions.",
+      "piege": "Distingue bien les trois dates : annonce le 13, lancement le 14, fin de campagne le 31 janvier 2026. Les bilans financiers de 2026 n'étaient pas connus en novembre.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=133479",
+        "mention": "Agence d'information du Burkina, recoupée par Burkina24."
+      }
+    },
+    {
+      "id": "2025-11-f03",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Nationalisation de la SN-CITEC",
+      "date": "2025-11-20",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends la logique : l'actionnaire majoritaire de la SN-CITEC, **GEOCOTON avec environ 53 %** (la Sofitex détenait environ 34 % et des investisseurs nationaux environ 13 %), voulait se retirer ; le rachat de ses parts a échoué, alors l'État reprend le contrôle total de l'entreprise pour cause d'utilité publique. La SN-CITEC, privatisée en **1995**, est la première industrie burkinabè des **oléagineux** : huile alimentaire et aliments de bétail à base de graine de coton.",
+      "pourquoi": "Souveraineté économique et reprise d'entreprises par l'État : un thème très questionnable, avec un pourcentage et une année à retenir.",
+      "aRetenir": "20 novembre 2025, Conseil des ministres · GEOCOTON environ 53 % · privatisée en 1995 · oléagineux, huile et aliments de bétail.",
+      "piege": "Nationalisation ne veut pas dire rachat amiable : le rachat a échoué avant. Et ne confonds pas avec la SN-BRAFASO, inaugurée cinq jours plus tard.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-20-novembre-2025/",
+        "mention": "Compte rendu officiel du Conseil des ministres, recoupé par l'AIB."
+      }
+    },
+    {
+      "id": "2025-11-f04",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 5,
+      "statut": "Autorisation adoptée, projet annoncé",
+      "titre": "Accord nucléaire Burkina–Russie : l'ALT autorise la ratification",
+      "date": "2025-11-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Attention au mot exact : l'Assemblée législative de transition **autorise la ratification** de l'accord de coopération nucléaire pacifique avec la Russie, à l'unanimité des **71 votants**. L'accord avait été signé le **19 juin 2025 à Saint-Pétersbourg**. Une centrale nucléaire reste un projet : l'étude de faisabilité, le site et la capacité sont encore à venir.",
+      "pourquoi": "Énergie et souveraineté : la date de signature, le lieu et le nombre de votants sont des cibles de QCM parfaites.",
+      "aRetenir": "Vote le 21 novembre 2025 · unanimité des 71 votants · accord signé le 19 juin 2025 à Saint-Pétersbourg · usage pacifique.",
+      "piege": "Ne dis pas que la centrale se construit ni que l'accord est en vigueur : en novembre, seule l'autorisation de ratification est votée.",
+      "source": {
+        "nom": "Burkina24 (source ALT)",
+        "url": "https://burkina24.com/2025/11/21/lalt-autorise-laccord-de-cooperation-nucleaire-entre-le-burkina-faso-et-la-russie/",
+        "mention": "Recoupé par Sidwaya et APA News."
+      }
+    },
+    {
+      "id": "2025-11-f05",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "RAMU : les prestations annoncées pour le 1er février 2026",
+      "date": "2025-11-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Régime d'assurance maladie universelle, le **RAMU**, doit commencer ses prestations le **1er février 2026**, d'abord en phase pilote pour les fonctionnaires immatriculés du **Kadiogo** et du **Guiriko**, après au moins trois mois de cotisation. Retiens les taux : **5 %** du salaire brut pour les salariés, moitié employeur, moitié travailleur ; **4 000 FCFA par mois** pour l'informel ; **15 000 FCFA par mois** pour les indépendants du formel.",
+      "pourquoi": "La couverture maladie universelle est un sujet social majeur : dates, régions pilotes et taux de cotisation sont très questionnables.",
+      "aRetenir": "Annonce le 21 novembre 2025 · prestations le 1er février 2026 · pilote Kadiogo et Guiriko · salariés 5 %, informel 4 000 FCFA/mois.",
+      "piege": "Les soins ne commencent pas en novembre 2025, et pas partout : pilote fonctionnaires de deux régions d'abord. RAMU, c'est le régime ; la CNAMU, c'est la caisse qui le gère.",
+      "source": {
+        "nom": "Minute.bf (DCRP du ministère)",
+        "url": "https://www.minute.bf/regime-dassurance-maladie-universelle-le-ministre-mathias-traore-annonce-le-demarrage-des-prestations-le-1er-fevrier-2026/",
+        "mention": "Recoupé par LeFaso.net et NetAfrique ; prestations futures au moment de l'annonce."
+      }
+    },
+    {
+      "id": "2025-11-f06",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Karité : 1 800 tonnes d'amandes saisies mises en vente",
+      "date": "2025-11-24",
+      "lieu": "Ouagadougou et Bobo-Dioulasso",
+      "quoi": "Plus de **1 800 tonnes** d'amandes de karité, saisies lors de tentatives d'exportation frauduleuse, sont confisquées et leur vente est annoncée pour le **24 novembre** aux seules entreprises locales agréées de transformation : **310 FCFA le kilo** à Ouagadougou, **300 FCFA** à Bobo-Dioulasso. Les recettes doivent aller au **Fonds de soutien patriotique**. La période d'exportation prévue à partir du 1er décembre est reportée sine die.",
+      "pourquoi": "Le karité est un produit stratégique du Burkina : tonnage, prix par ville et destination des recettes forment un beau trio de QCM.",
+      "aRetenir": "Annonce le 21 novembre, vente annoncée le 24 novembre 2025 · 1 800 tonnes · 310 FCFA/kg à Ouagadougou, 300 à Bobo-Dioulasso · recettes annoncées au Fonds de soutien patriotique.",
+      "piege": "Ce n'est pas une vente libre : seuls les transformateurs locaux agréés peuvent acheter. Et l'exportation n'a pas repris le 1er décembre, elle est reportée. Retiens aussi que le 21 est l'annonce, le 24 la vente annoncée.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/11/23/tentative-dexportation-frauduleuse-1-800-tonnes-damandes-de-karite-saisies-en-vente-aujourdhui/",
+        "mention": "Recoupé par La Tribune du Faso et Wakat Séra."
+      }
+    },
+    {
+      "id": "2025-11-f07",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Inauguration réalisée, emplois annoncés",
+      "titre": "SN-BRAFASO : la brasserie de Komsilga rouvre",
+      "date": "2025-11-25",
+      "lieu": "Komsilga",
+      "quoi": "Une usine à l'arrêt depuis **2008** redémarre : la SN-BRAFASO de Komsilga est inaugurée après une réhabilitation de **plus de 17 milliards de FCFA**. L'État détient **70 %** du capital de **6 milliards**, la capacité annoncée est de **600 000 hectolitres par an**, avec des matières premières locales comme le maïs, le sorgho et le riz, et **200 emplois permanents** annoncés.",
+      "pourquoi": "Relance industrielle et souveraineté : lieu, année d'arrêt, part de l'État et capacité sont des chiffres à retenir.",
+      "aRetenir": "25 novembre 2025, Komsilga · arrêt depuis 2008 · État 70 % du capital · 600 000 hectolitres/an · plus de 17 milliards de réhabilitation.",
+      "piege": "Ne confonds pas avec la SN-CITEC nationalisée le 20 novembre : ici, c'est une brasserie qui rouvre. Les emplois indirects sont des projections annoncées, pas un bilan.",
+      "source": {
+        "nom": "Burkina24 (Présidence du Faso)",
+        "url": "https://burkina24.com/2025/11/25/le-capitaine-ibrahim-traore-relance-la-sn-brafaso-un-fleuron-industriel-renait-a-komsilga/",
+        "mention": "Recoupé par Sidwaya et Actualité.bf ; emplois indirects = estimation officielle."
+      }
+    },
+    {
+      "id": "2025-11-f08",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "18e Foire internationale du livre de Ouagadougou (FILO)",
+      "date": "2025-11-25",
+      "lieu": "Ouagadougou",
+      "quoi": "La **18e édition** de la FILO s'ouvre à la Bibliothèque nationale, pour le **25e anniversaire** de cette biennale, sur le thème « Livre, identités culturelles et souveraineté nationale ». Le pays invité d'honneur est la **République islamique d'Iran**, et le parrain est Idrissa Nassa. La foire court du **25 au 30 novembre**.",
+      "pourquoi": "Culture et souveraineté : numéro d'édition, thème et invité d'honneur sont les trois éléments questionnables.",
+      "aRetenir": "25 au 30 novembre 2025 · 18e édition, 25e anniversaire · invité d'honneur : l'Iran · thème : livre, identités culturelles et souveraineté nationale.",
+      "piege": "C'est une biennale : pas d'édition en 2026, la suivante est attendue en 2027. Ne confonds pas l'invité d'honneur avec celui d'autres foires.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/filo-2025-celebrer-le-livre-pour-renforcer-lidentite-et-la-souverainete/",
+        "mention": "Source officielle, recoupée par Burkina24 et Minute.bf."
+      }
+    },
+    {
+      "id": "2025-11-f09",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 5,
+      "statut": "Protocole signé, lancement annoncé",
+      "titre": "Radio confédérale AES « Daandè Liptako » : protocole signé",
+      "date": "2025-11-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Les ministres des Affaires étrangères du Burkina Faso, du Mali et du Niger signent le protocole créant la radio de la Confédération AES, « **Daandè Liptako** », la voix du Liptako en fulfuldé. Le siège sera à **Ouagadougou**, avec des antennes-relais à Bamako et Niamey, pour diffuser notamment en langues nationales et contrer la désinformation.",
+      "pourquoi": "Un média confédéral avec un nom en langue nationale et un siège à Ouagadougou : très questionnable.",
+      "aRetenir": "26 novembre 2025, Ouagadougou · Daandè Liptako = la voix du Liptako · siège à Ouagadougou, relais à Bamako et Niamey.",
+      "piege": "Signature du protocole ne veut pas dire début des émissions : le lancement officiel était annoncé pour le sommet AES de décembre. Ne confonds pas avec la télévision confédérale, dont le siège est à Bamako.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/confederation-de-lalliance-des-etats-du-sahel-aes-un-protocole-daccord-pour-acter-la-radio-de-laes/",
+        "mention": "Recoupé par LeFaso.net et l'ANP du Niger."
+      }
+    },
+    {
+      "id": "2025-11-f10",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Projet adopté en Conseil des ministres",
+      "titre": "Projet de nouveau Code du travail adopté en Conseil des ministres",
+      "date": "2025-11-27",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte le projet de loi portant Code du travail. Retiens trois chiffres : le CDD renouvelable au maximum **2 fois**, le calcul des dommages et intérêts en cas de licenciement porté de 18 à **24 mois**, et le seuil d'appel après jugement relevé de 200 000 à **1 million de FCFA**. S'y ajoute l'égalité de rémunération entre travailleur temporaire et salarié de l'entreprise utilisatrice, à qualification égale.",
+      "pourquoi": "Droit du travail et protection des travailleurs : les trois chiffres du projet sont faits pour les QCM.",
+      "aRetenir": "27 novembre 2025 · CDD : 2 renouvellements maximum · dommages et intérêts : base de 24 mois · seuil d'appel : 1 million de FCFA.",
+      "piege": "Adopté en Conseil des ministres ne veut pas dire loi promulguée : c'est encore un projet en novembre. Et 2 renouvellements ne veut pas dire 2 contrats au total.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-27-novembre-2025/",
+        "mention": "Compte rendu officiel, recoupé par l'AIB et Burkina24."
+      }
+    },
+    {
+      "id": "2025-11-f11",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Côte d'Ivoire : Ouattara définitivement proclamé élu",
+      "date": "2025-11-04",
+      "lieu": "Abidjan",
+      "quoi": "Le Conseil constitutionnel proclame les résultats définitifs de la présidentielle du **25 octobre** : Alassane Ouattara est élu dès le premier tour avec **89,77 %** des suffrages exprimés, pour une participation de **50,10 %**. Aucune réclamation n'a été enregistrée.",
+      "pourquoi": "Le voisin ivoirien et un score très élevé : date du scrutin, date de proclamation et pourcentage forment le trio à retenir.",
+      "aRetenir": "Scrutin le 25 octobre 2025 · proclamation définitive le 4 novembre · Ouattara 89,77 % · participation 50,10 %.",
+      "piege": "Ne mélange pas les trois dates : scrutin le 25 octobre, résultats provisoires le 27, proclamation définitive le 4 novembre. Et 89,77 % porte sur les suffrages exprimés, pas sur les inscrits.",
+      "source": {
+        "nom": "Conseil constitutionnel de Côte d'Ivoire",
+        "url": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2025-ep-007_du_04.11.2025.pdf",
+        "mention": "Décision officielle, recoupée par le portail du gouvernement ivoirien."
+      }
+    },
+    {
+      "id": "2025-11-f12",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Réunion réalisée, force en cours de mise en place",
+      "titre": "AES : les ministres de la Défense évaluent la Force unifiée à Niamey",
+      "date": "2025-11-07",
+      "lieu": "Niamey",
+      "quoi": "Les trois ministres de la Défense de l'AES, Sadio Camara pour le Mali, Célestin Simporé pour le Burkina Faso et Salifou Mody pour le Niger, évaluent à Niamey la feuille de route de l'état-major intégré de la **Force unifiée**. Ils visitent le poste de commandement installé à la **Base 101 de Niamey** et entérinent les recommandations des chefs d'état-major. La prochaine réunion ministérielle est annoncée à Bamako, sans date fixée.",
+      "pourquoi": "C'est l'étape militaire de la Confédération : lieu, base et noms des trois ministres sont questionnables.",
+      "aRetenir": "7 novembre 2025, Niamey · poste de commandement à la Base 101 · Camara, Simporé, Mody.",
+      "piege": "La Force unifiée n'est pas encore pleinement opérationnelle en novembre : c'est une étape d'opérationnalisation. Ne confonds pas avec les décisions du sommet de Bamako de décembre.",
+      "source": {
+        "nom": "Gouvernement du Mali",
+        "url": "https://gouvernement.ml/force-unifiee-de-laes-les-ministres-de-la-defense-se-concertent-au-niger/",
+        "mention": "Source officielle malienne ; effets opérationnels non détaillés."
+      }
+    },
+    {
+      "id": "2025-11-f13",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Sommet réalisé, objectifs annoncés",
+      "titre": "7e sommet Union africaine–Union européenne à Luanda",
+      "date": "2025-11-24",
+      "lieu": "Luanda",
+      "quoi": "Les dirigeants de l'Union africaine et de l'Union européenne tiennent leur **7e sommet** à Luanda, pour les **25 ans** du partenariat depuis le premier sommet du Caire en **2000**. La déclaration vise notamment une électricité propre pour au moins **100 millions de personnes** en Afrique d'ici **2030**.",
+      "pourquoi": "Partenariat Afrique-Europe : numéro du sommet, ville, anniversaire et objectif chiffré sont les points à retenir.",
+      "aRetenir": "24-25 novembre 2025, Luanda · 7e sommet · 25 ans depuis Le Caire 2000 · objectif électricité propre : 100 millions de personnes d'ici 2030.",
+      "piege": "Les 100 millions sont un objectif pour 2030, pas un résultat de novembre 2025. Et le 6e sommet avait eu lieu à Bruxelles en 2022.",
+      "source": {
+        "nom": "Commission européenne / UA-UE",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/de/statement_25_2799/STATEMENT_25_2799_EN.pdf",
+        "mention": "Déclaration conjointe officielle, recoupée par le Service européen pour l'action extérieure."
+      }
+    },
+    {
+      "id": "2025-11-f14",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "UEMOA : Kossi Tenou nommé président de l'AMF-UMOA",
+      "date": "2025-11-25",
+      "lieu": "Visioconférence, communiqué à Ouagadougou",
+      "quoi": "Le Conseil des ministres de l'UEMOA, présidé par le ministre burkinabè Aboubakar Nacanabo, nomme à l'unanimité **Kossi Tenou** président de l'Autorité des marchés financiers de l'UMOA. Il succède à Badanam Patoki, démissionnaire après sa nomination au gouvernement togolais, pour la durée restante du mandat, jusqu'au **30 avril 2027**.",
+      "pourquoi": "Une nomination régionale présidée par un ministre burkinabè : nom, fonction et date de fin de mandat sont questionnables.",
+      "aRetenir": "25 novembre 2025 · Kossi Tenou, président de l'AMF-UMOA · mandat jusqu'au 30 avril 2027 · présidence du Conseil : Aboubakar Nacanabo.",
+      "piege": "La réunion s'est tenue par visioconférence : Ouagadougou est le lieu du communiqué, pas le lieu physique unique. Ne confonds pas UEMOA et UMOA, ni l'AMF-UMOA avec la BCEAO.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/communique-presse/communique-de-presse-de-la-session-extraordinaire-du-conseil-des-ministres-de-2",
+        "mention": "Communiqué officiel BCEAO/UEMOA."
+      }
+    },
+    {
+      "id": "2025-11-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Coup d'État en Guinée-Bissau, suspensions par la CEDEAO et l'UA",
+      "date": "2025-11-26",
+      "lieu": "Bissau",
+      "quoi": "Retiens la chronologie, c'est elle qu'on questionnera : élections le **23 novembre**, coup d'État militaire le **26 novembre** avant la publication des résultats, avec l'arrestation du président Umaro Sissoco Embaló ; suspension par la **CEDEAO le 27 novembre** ; suspension par l'**Union africaine le 28 novembre**, lors de la 1315e réunion d'urgence de son Conseil de paix et de sécurité.",
+      "pourquoi": "Un coup d'État dans la région avec une réaction institutionnelle en trois temps : la chronologie 23-26-27-28 est le cœur du fait.",
+      "aRetenir": "Élections 23 novembre · coup d'État 26 novembre · suspension CEDEAO 27 novembre · suspension UA 28 novembre 2025.",
+      "piege": "La CEDEAO suspend le pays de ses instances décisionnelles, l'UA de toutes ses activités et organes : ce n'est pas exactement la même portée. Et les résultats des élections n'avaient pas été publiés avant le coup.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_FRE_251128_090420.pdf",
+        "mention": "Communiqué final officiel de la CEDEAO, recoupé par l'Union africaine."
+      }
+    },
+    {
+      "id": "2025-11-f16",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Élection gagnée, prise de fonction annoncée",
+      "titre": "Zohran Mamdani élu maire de New York",
+      "date": "2025-11-04",
+      "lieu": "New York",
+      "quoi": "Le démocrate **Zohran Mamdani**, 34 ans, remporte l'élection municipale de New York avec environ **50,4 %** des voix selon les résultats provisoires, devant l'ancien gouverneur Andrew Cuomo, candidat indépendant. Il doit succéder à Eric Adams le **1er janvier 2026** et devenir le premier maire musulman de la plus grande ville des États-Unis.",
+      "pourquoi": "Un fait politique mondial très médiatisé : âge, score et première historique sont les éléments questionnables.",
+      "aRetenir": "4 novembre 2025 · Zohran Mamdani, 34 ans · environ 50,4 % en provisoire · prise de fonction le 1er janvier 2026.",
+      "piege": "En novembre, Mamdani est maire élu, pas encore maire en fonction. Et Andrew Cuomo n'était pas le candidat républicain : il se présentait comme indépendant.",
+      "source": {
+        "nom": "AFP",
+        "url": "https://www.blick.ch/fr/monde/us-zohran-mamdani-elu-nouveau-maire-de-new-york/b4n02c3",
+        "mention": "Recoupé par les résultats officiels de la commission électorale de New York ; score provisoire de novembre."
+      }
+    },
+    {
+      "id": "2025-11-f17",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Résolution adoptée, mise en œuvre annoncée",
+      "titre": "Gaza : le Conseil de sécurité adopte la résolution 2803",
+      "date": "2025-11-17",
+      "lieu": "New York",
+      "quoi": "Le Conseil de sécurité adopte la résolution **2803** par **13 voix pour, 0 contre et 2 abstentions**, celles de la Chine et de la Russie. Le texte reprend le plan en **20 points** pour mettre fin au conflit à Gaza, salue la création d'un **Conseil de paix** transitoire et autorise une **Force internationale de stabilisation**, avec un mandat jusqu'à fin **2027** sauf renouvellement.",
+      "pourquoi": "Numéro de résolution, score du vote et abstentions : un classique des questions d'institutions internationales.",
+      "aRetenir": "17 novembre 2025 · résolution 2803 · vote 13-0-2 · abstentions : Chine et Russie · plan en 20 points.",
+      "piege": "Abstention ne veut pas dire veto : la Chine et la Russie n'ont pas voté contre. Et le vote n'était pas unanime, c'est 13-0-2, pas 15-0.",
+      "source": {
+        "nom": "Nations unies",
+        "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-FR.pdf",
+        "mention": "Texte officiel de la résolution, recoupé par l'AFP."
+      }
+    },
+    {
+      "id": "2025-11-f18",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 5,
+      "statut": "Accord adopté, engagements annoncés",
+      "titre": "COP30 de Belém : financement renforcé, sans feuille de route fossile",
+      "date": "2025-11-22",
+      "lieu": "Belém, Brésil",
+      "quoi": "La **COP30**, première organisée en Amazonie, se prolonge jusqu'au **22 novembre**. Le texte final appelle à mobiliser au moins **1 300 milliards de dollars par an d'ici 2035** pour l'action climatique et à **tripler le financement de l'adaptation d'ici 2035**. En revanche, il ne contient pas de feuille de route contraignante de sortie des combustibles fossiles.",
+      "pourquoi": "Climat et chiffres : ville, numéro de COP, montant et horizon 2035 sont les cibles de QCM.",
+      "aRetenir": "10-22 novembre 2025, Belém · COP30 · 1 300 milliards de dollars/an visés d'ici 2035 · adaptation triplée d'ici 2035.",
+      "piege": "Les 1 300 milliards sont un objectif de mobilisation pour 2035, pas une somme versée en 2025. Et la COP30 n'a pas adopté de sortie obligatoire du pétrole, du gaz et du charbon.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2025/11/1157939",
+        "mention": "Source ONU, recoupée par l'AFP."
+      }
+    },
+    {
+      "id": "2025-11-f19",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "G20 : premier sommet organisé en Afrique, à Johannesburg",
+      "date": "2025-11-22",
+      "lieu": "Johannesburg",
+      "quoi": "Les dirigeants du G20 se réunissent à Johannesburg sous la présidence sud-africaine de **Cyril Ramaphosa** : c'est le **premier sommet du G20 organisé en Afrique**. La déclaration met en avant trois priorités, **solidarité, égalité et durabilité**, et elle est adoptée malgré le boycott des États-Unis.",
+      "pourquoi": "Un sommet mondial sur le continent africain : première historique, ville, président et trois priorités sont à retenir.",
+      "aRetenir": "22-23 novembre 2025, Johannesburg · premier G20 en Afrique · présidence Cyril Ramaphosa · solidarité, égalité, durabilité.",
+      "piege": "Pas d'unanimité complète : les États-Unis ont boycotté le sommet. Et Johannesburg n'est pas la capitale administrative de l'Afrique du Sud, c'est Pretoria.",
+      "source": {
+        "nom": "Déclaration des dirigeants du G20",
+        "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/2025-11-23-south-africa-afrique-sud.aspx?lang=fra",
+        "mention": "Texte officiel de la déclaration, recoupé par Reuters."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "2 novembre 2025 ?",
+          "verso": "Paul Daumont remporte la 36e édition du Tour du Faso."
+        },
+        {
+          "recto": "4 novembre 2025, deux élections ?",
+          "verso": "Ouattara définitivement proclamé élu en Côte d'Ivoire ; Mamdani élu maire de New York."
+        },
+        {
+          "recto": "7 novembre 2025, à Niamey ?",
+          "verso": "Les ministres de la Défense de l'AES évaluent la feuille de route de la Force unifiée."
+        },
+        {
+          "recto": "13 puis 14 novembre 2025 ?",
+          "verso": "Annonce puis lancement de la campagne de solidarité Dɛmɛ Sira."
+        },
+        {
+          "recto": "17 novembre 2025, à l'ONU ?",
+          "verso": "Résolution 2803 du Conseil de sécurité sur Gaza, adoptée par 13 voix et 2 abstentions."
+        },
+        {
+          "recto": "20 novembre 2025 ?",
+          "verso": "Nationalisation de la SN-CITEC en Conseil des ministres."
+        },
+        {
+          "recto": "21 novembre 2025, deux faits ?",
+          "verso": "L'ALT autorise la ratification de l'accord nucléaire ; annonce du démarrage du RAMU."
+        },
+        {
+          "recto": "22-23 novembre 2025 ?",
+          "verso": "Premier sommet du G20 organisé en Afrique, à Johannesburg ; fin de la COP30 le 22 à Belém."
+        },
+        {
+          "recto": "24-25 novembre 2025 ?",
+          "verso": "7e sommet Union africaine–Union européenne à Luanda."
+        },
+        {
+          "recto": "25 novembre 2025, deux faits ?",
+          "verso": "Réouverture de la SN-BRAFASO à Komsilga et ouverture de la 18e FILO."
+        },
+        {
+          "recto": "26, 27, 28 novembre 2025 en Guinée-Bissau ?",
+          "verso": "Coup d'État le 26, suspension CEDEAO le 27, suspension UA le 28."
+        },
+        {
+          "recto": "26 novembre 2025, à Ouagadougou ?",
+          "verso": "Signature du protocole de la radio confédérale AES Daandè Liptako."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Paul Daumont ?",
+          "verso": "Vainqueur du Tour du Faso 2025, 2e maillot jaune après 2023."
+        },
+        {
+          "recto": "Kossi Tenou ?",
+          "verso": "Président de l'AMF-UMOA nommé le 25 novembre 2025, jusqu'au 30 avril 2027."
+        },
+        {
+          "recto": "Aboubakar Nacanabo ?",
+          "verso": "Ministre burkinabè de l'Économie, président en exercice du Conseil des ministres de l'UEMOA."
+        },
+        {
+          "recto": "Camara, Simporé, Mody ?",
+          "verso": "Ministres de la Défense du Mali, du Burkina Faso et du Niger, réunis à Niamey le 7 novembre."
+        },
+        {
+          "recto": "Zohran Mamdani ?",
+          "verso": "Maire élu de New York le 4 novembre 2025, prise de fonction le 1er janvier 2026."
+        },
+        {
+          "recto": "Cyril Ramaphosa ?",
+          "verso": "Président sud-africain, président du premier G20 organisé en Afrique."
+        },
+        {
+          "recto": "Umaro Sissoco Embaló ?",
+          "verso": "Président de Guinée-Bissau arrêté lors du coup d'État du 26 novembre 2025."
+        },
+        {
+          "recto": "Daandè Liptako ?",
+          "verso": "« La voix du Liptako », radio confédérale de l'AES, siège à Ouagadougou."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "89,77 % et 50,10 % en Côte d'Ivoire ?",
+          "verso": "Score d'Ouattara et taux de participation à la présidentielle."
+        },
+        {
+          "recto": "71 votants, unanimité ?",
+          "verso": "Vote de l'ALT autorisant la ratification de l'accord nucléaire avec la Russie."
+        },
+        {
+          "recto": "53 % ?",
+          "verso": "Part de GEOCOTON dans la SN-CITEC avant nationalisation."
+        },
+        {
+          "recto": "5 %, 4 000 et 15 000 FCFA ?",
+          "verso": "Cotisations RAMU : salariés, informel, indépendants du formel."
+        },
+        {
+          "recto": "1 800 tonnes, 310 et 300 FCFA ?",
+          "verso": "Karité saisi vendu aux transformateurs locaux, prix à Ouagadougou et Bobo-Dioulasso."
+        },
+        {
+          "recto": "70 % et 600 000 hectolitres ?",
+          "verso": "Part de l'État dans la SN-BRAFASO et capacité annuelle annoncée."
+        },
+        {
+          "recto": "13-0-2 ?",
+          "verso": "Vote de la résolution 2803 sur Gaza : 13 pour, 0 contre, 2 abstentions."
+        },
+        {
+          "recto": "1 300 milliards de dollars par an d'ici 2035 ?",
+          "verso": "Objectif de mobilisation climatique de la COP30 de Belém."
+        },
+        {
+          "recto": "2, 24 mois, 1 million ?",
+          "verso": "Projet de Code du travail : renouvellements du CDD, base des dommages et intérêts, seuil d'appel."
+        },
+        {
+          "recto": "100 millions de personnes d'ici 2030 ?",
+          "verso": "Objectif d'électricité propre du sommet UA-UE de Luanda."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "36e ou 37e Tour du Faso en 2025 ?",
+          "verso": "36e en 2025 ; la 37e édition date de novembre 2026."
+        },
+        {
+          "recto": "SN-CITEC ou SN-BRAFASO nationalisée ?",
+          "verso": "La SN-CITEC, le 20 novembre ; la SN-BRAFASO est une brasserie rouverte le 25."
+        },
+        {
+          "recto": "Centrale nucléaire construite ou accord autorisé ?",
+          "verso": "Seule l'autorisation de ratification est votée ; la centrale reste un projet."
+        },
+        {
+          "recto": "RAMU en novembre 2025 ou février 2026 ?",
+          "verso": "Annonce en novembre 2025, prestations annoncées pour le 1er février 2026 en pilote."
+        },
+        {
+          "recto": "Abstention ou veto à l'ONU ?",
+          "verso": "La Chine et la Russie s'abstiennent sur la résolution 2803, sans veto."
+        },
+        {
+          "recto": "Maire élu ou maire en fonction ?",
+          "verso": "Mamdani est élu en novembre 2025, en fonction à partir du 1er janvier 2026."
+        },
+        {
+          "recto": "Projet de loi ou loi promulguée ?",
+          "verso": "Le Code du travail est un projet adopté en Conseil des ministres en novembre 2025."
+        },
+        {
+          "recto": "Johannesburg, capitale de l'Afrique du Sud ?",
+          "verso": "Non : la capitale administrative est Pretoria, Johannesburg accueille le G20."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-11-q01",
+      "zone": "burkina",
+      "question": "Qui remporte le classement général du Tour du Faso 2025, le 2 novembre ?",
+      "propositions": [
+        "Mohcine El Kouraji",
+        "Driss El Alouani",
+        "Yaxano Smet",
+        "Paul Daumont"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Paul Daumont gagne la 36e édition. A est fausse, El Kouraji avait gagné en 2024. B est fausse, El Alouani termine deuxième à 41 secondes. C est fausse, Smet est troisième."
+    },
+    {
+      "id": "2025-11-q02",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le Tour du Faso 2025 sont justes ?",
+      "propositions": [
+        "Il s'agit de la 37e édition",
+        "Paul Daumont remporte son 2e maillot jaune après 2023",
+        "Mohcine El Kouraji remporte l'édition 2025",
+        "Le Burkina Faso totalise 5 victoires d'étapes"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : 2e maillot jaune de Daumont après 2023, et 5 victoires d'étapes burkinabè. A est fausse, c'est la 36e édition, la 37e date de 2026. C est fausse, El Kouraji est le vainqueur de 2024."
+    },
+    {
+      "id": "2025-11-q03",
+      "zone": "burkina",
+      "question": "À quelle date la campagne nationale de solidarité « Dɛmɛ Sira » est-elle lancée ?",
+      "propositions": [
+        "Le 31 janvier 2026",
+        "Le 13 novembre 2025",
+        "Le 1er novembre 2025",
+        "Le 14 décembre 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le lancement a lieu le 14 novembre 2025. B est la date de l'annonce, A la date de fin de campagne, C et D ne correspondent à rien dans ce fait."
+    },
+    {
+      "id": "2025-11-q04",
+      "zone": "burkina",
+      "question": "Quel actionnaire majoritaire détenait environ 53 % de la SN-CITEC avant sa nationalisation ?",
+      "propositions": [
+        "GEOCOTON",
+        "L'État burkinabè",
+        "Sofitex",
+        "Des investisseurs locaux"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : GEOCOTON détenait environ 53 %. C et D sont fausses, la Sofitex (environ 34 %) et les investisseurs nationaux (environ 13 %) étaient des actionnaires minoritaires. B est fausse, l'État reprend le contrôle total par la nationalisation du 20 novembre."
+    },
+    {
+      "id": "2025-11-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations distinguent correctement SN-CITEC et SN-BRAFASO ?",
+      "propositions": [
+        "La SN-CITEC est une industrie des oléagineux nationalisée le 20 novembre 2025",
+        "La SN-CITEC est la brasserie de Komsilga",
+        "La SN-BRAFASO a été nationalisée le 20 novembre 2025",
+        "La SN-BRAFASO est une brasserie de Komsilga inaugurée le 25 novembre 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : oléagineux et nationalisation le 20 pour la CITEC, brasserie de Komsilga inaugurée le 25 pour la BRAFASO. B et C inversent les deux entreprises et leurs dates."
+    },
+    {
+      "id": "2025-11-q06",
+      "zone": "burkina",
+      "question": "Que décide l'ALT le 21 novembre 2025 au sujet de l'accord nucléaire avec la Russie ?",
+      "propositions": [
+        "Elle rejette l'accord",
+        "Elle signe l'accord à Ouagadougou",
+        "Elle autorise la ratification de l'accord, à l'unanimité des 71 votants",
+        "Elle lance la construction de la centrale nucléaire"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : autorisation de ratification, unanimité des 71 votants. D est fausse, la centrale reste un projet. B est fausse, l'accord a été signé le 19 juin 2025 à Saint-Pétersbourg. A est fausse, le vote est unanime en faveur."
+    },
+    {
+      "id": "2025-11-q07",
+      "zone": "burkina",
+      "question": "Quelle affirmation sur l'accord nucléaire Burkina–Russie est juste en novembre 2025 ?",
+      "propositions": [
+        "La centrale nucléaire est en construction",
+        "Le vote de l'ALT a recueilli 35 voix",
+        "L'accord est déjà entré en vigueur",
+        "L'accord a été signé à Ouagadougou le 21 novembre 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : l'ALT a seulement autorisé la ratification, à l'unanimité des 71 votants, d'un accord signé le 19 juin 2025 à Saint-Pétersbourg. La centrale reste un projet et l'accord n'est pas encore en vigueur."
+    },
+    {
+      "id": "2025-11-q08",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le RAMU annoncé en novembre 2025 sont justes ?",
+      "propositions": [
+        "Les soins commencent dès novembre 2025 dans tout le pays",
+        "Les prestations doivent commencer le 1er février 2026 en phase pilote",
+        "La cotisation des salariés est de 5 % du salaire brut",
+        "Les travailleurs de l'informel cotisent 15 000 FCFA par mois"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : démarrage annoncé le 1er février 2026 en pilote Kadiogo-Guiriko, cotisation salariée de 5 %. A est fausse, rien ne commence en novembre ni partout. D est fausse, l'informel cotise 4 000 FCFA, les 15 000 concernent les indépendants du formel."
+    },
+    {
+      "id": "2025-11-q09",
+      "zone": "burkina",
+      "question": "Combien les travailleurs de l'informel doivent-ils cotiser par mois au RAMU ?",
+      "propositions": [
+        "15 000 FCFA",
+        "4 000 FCFA",
+        "2 000 FCFA",
+        "10 000 FCFA"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 4 000 FCFA par mois pour l'informel. A est fausse, 15 000 FCFA concerne les indépendants du formel. C et D ne correspondent à aucun taux annoncé."
+    },
+    {
+      "id": "2025-11-q10",
+      "zone": "burkina",
+      "question": "À qui la vente annoncée des 1 800 tonnes d'amandes de karité saisies est-elle réservée en novembre 2025 ?",
+      "propositions": [
+        "Aux exportateurs étrangers",
+        "Au plus offrant en vente publique",
+        "Aux commerçants des marchés de Ouagadougou",
+        "Aux seules entreprises locales agréées de transformation"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : vente réservée aux transformateurs locaux agréés. A, B et C sont fausses, ce n'est ni une exportation ni une vente libre au plus offrant."
+    },
+    {
+      "id": "2025-11-q11",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la vente annoncée du karité saisi sont justes ?",
+      "propositions": [
+        "L'exportation du karité reprend librement le 1er décembre 2025",
+        "Le prix annoncé est de 310 FCFA le kilo à Ouagadougou",
+        "Le prix annoncé est de 300 FCFA le kilo à Bobo-Dioulasso",
+        "Les recettes doivent être reversées au Fonds de soutien patriotique"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : 310 FCFA annoncés à Ouagadougou, 300 à Bobo-Dioulasso, recettes annoncées au Fonds de soutien patriotique. A est fausse, la période d'exportation prévue le 1er décembre est reportée sine die."
+    },
+    {
+      "id": "2025-11-q12",
+      "zone": "burkina",
+      "question": "Depuis quelle année la SN-BRAFASO de Komsilga était-elle à l'arrêt avant sa réouverture ?",
+      "propositions": [
+        "1995",
+        "2008",
+        "2015",
+        "2020"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : arrêt depuis 2008. A est fausse, 1995 est l'année de privatisation de la SN-CITEC. C et D ne correspondent pas à la fermeture de la brasserie."
+    },
+    {
+      "id": "2025-11-q13",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la SN-BRAFASO rouverte sont justes ?",
+      "propositions": [
+        "La capacité annoncée est de 600 000 hectolitres par an",
+        "La réhabilitation a coûté 17 millions de FCFA",
+        "L'État détient 70 % du capital",
+        "Les emplois indirects sont déjà comptés dans un bilan définitif"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : 600 000 hectolitres par an annoncés, 70 % pour l'État. B est fausse, la réhabilitation dépasse 17 milliards, pas 17 millions. D est fausse, les emplois indirects sont des projections annoncées, pas un bilan ; les 200 emplois annoncés sont les emplois permanents."
+    },
+    {
+      "id": "2025-11-q14",
+      "zone": "burkina",
+      "question": "Quel pays est l'invité d'honneur de la 18e FILO en novembre 2025 ?",
+      "propositions": [
+        "La République islamique d'Iran",
+        "Le Ghana",
+        "Le Maroc",
+        "La Russie"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : l'Iran est le pays invité d'honneur de la 18e FILO. B, C et D sont fausses, aucun de ces pays n'est l'invité d'honneur de cette édition."
+    },
+    {
+      "id": "2025-11-q15",
+      "zone": "burkina",
+      "question": "Quelle affirmation sur la FILO de novembre 2025 est juste ?",
+      "propositions": [
+        "Le pays invité d'honneur est le Ghana",
+        "Il s'agit de la 17e édition",
+        "Elle se tient à Bobo-Dioulasso",
+        "La prochaine édition a lieu en 2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : c'est la 18e édition, à Ouagadougou, avec l'Iran comme invité d'honneur, et c'est une biennale dont la prochaine édition est attendue en 2027."
+    },
+    {
+      "id": "2025-11-q16",
+      "zone": "burkina",
+      "question": "Où sera le siège de la radio confédérale AES « Daandè Liptako » ?",
+      "propositions": [
+        "À Bamako",
+        "À Ouagadougou",
+        "À Niamey",
+        "À Gao"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : siège à Ouagadougou, relais à Bamako et Niamey. A est fausse, Bamako est le siège annoncé de la télévision confédérale. C et D sont fausses."
+    },
+    {
+      "id": "2025-11-q17",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le projet de Code du travail adopté en Conseil des ministres le 27 novembre 2025 sont justes ?",
+      "propositions": [
+        "CDD renouvelable au maximum 2 fois",
+        "Seuil d'appel relevé à 1 million de FCFA",
+        "Loi déjà promulguée et en vigueur en novembre 2025",
+        "Base de calcul des dommages et intérêts portée à 24 mois"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : ce sont trois mesures du projet. C est fausse, en novembre c'est un projet adopté en Conseil des ministres, pas une loi promulguée."
+    },
+    {
+      "id": "2025-11-q18",
+      "zone": "region",
+      "question": "Avec quel pourcentage Alassane Ouattara est-il définitivement proclamé élu en Côte d'Ivoire ?",
+      "propositions": [
+        "50,10 %",
+        "75,50 %",
+        "89,77 %",
+        "97,89 %"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 89,77 % des suffrages exprimés. A est fausse, 50,10 % est le taux de participation. B et D ne correspondent à aucun chiffre officiel du scrutin."
+    },
+    {
+      "id": "2025-11-q19",
+      "zone": "region",
+      "question": "Quelles dates de la présidentielle ivoirienne de 2025 sont justes ?",
+      "propositions": [
+        "Les résultats provisoires sont proclamés le 4 novembre 2025",
+        "La participation atteint 89,77 %",
+        "Le scrutin a lieu le 25 octobre 2025",
+        "La proclamation définitive a lieu le 4 novembre 2025"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : scrutin le 25 octobre, proclamation définitive le 4 novembre. A est fausse, les résultats provisoires datent du 27 octobre. B est fausse, 89,77 % est le score d'Ouattara, la participation est de 50,10 %."
+    },
+    {
+      "id": "2025-11-q20",
+      "zone": "region",
+      "question": "Où se trouve le poste de commandement de la Force unifiée de l'AES visité le 7 novembre 2025 ?",
+      "propositions": [
+        "À Bamako",
+        "À Ouagadougou",
+        "À Gao",
+        "À la Base 101 de Niamey"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : poste de commandement à la Base 101 de Niamey. A, B et C sont fausses, la réunion des ministres de la Défense se tient à Niamey."
+    },
+    {
+      "id": "2025-11-q21",
+      "zone": "region",
+      "question": "Quelle affirmation sur la Force unifiée de l'AES est juste le 7 novembre 2025 ?",
+      "propositions": [
+        "Les ministres de la Défense se réunissent à Bamako",
+        "Elle est déjà pleinement opérationnelle",
+        "La date de la prochaine réunion ministérielle est fixée",
+        "Seuls deux ministres participent à la réunion"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : les trois ministres se réunissent à Niamey pour évaluer la feuille de route, la force est encore en cours de mise en place et la prochaine réunion est annoncée à Bamako sans date fixée."
+    },
+    {
+      "id": "2025-11-q22",
+      "zone": "region",
+      "question": "Quelles affirmations sur le sommet UA-UE de novembre 2025 sont justes ?",
+      "propositions": [
+        "C'est le 7e sommet, tenu à Luanda",
+        "Il marque les 25 ans du partenariat depuis Le Caire en 2000",
+        "L'objectif de 100 millions de personnes à l'électricité propre est déjà atteint",
+        "Le 6e sommet avait eu lieu à Luanda en 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 7e sommet à Luanda, 25 ans depuis Le Caire 2000. C est fausse, les 100 millions sont un objectif pour 2030. D est fausse, le 6e sommet a eu lieu à Bruxelles en 2022."
+    },
+    {
+      "id": "2025-11-q23",
+      "zone": "region",
+      "question": "Qui est nommé président de l'AMF-UMOA le 25 novembre 2025, et jusqu'à quand ?",
+      "propositions": [
+        "Kossi Tenou, jusqu'au 30 avril 2027",
+        "Badanam Patoki, jusqu'au 30 avril 2027",
+        "Aboubakar Nacanabo, jusqu'au 30 avril 2027",
+        "Kossi Tenou, jusqu'au 30 avril 2030"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Kossi Tenou, jusqu'au 30 avril 2027. B est fausse, Patoki est le prédécesseur démissionnaire. C est fausse, Nacanabo préside le Conseil des ministres qui nomme. D donne une mauvaise année."
+    },
+    {
+      "id": "2025-11-q24",
+      "zone": "region",
+      "question": "Quelles dates de la crise en Guinée-Bissau en novembre 2025 sont justes ?",
+      "propositions": [
+        "Coup d'État le 26 novembre",
+        "Publication des résultats officiels avant le coup d'État",
+        "Suspension par la CEDEAO le 27 novembre",
+        "Suspension par l'Union africaine le 28 novembre"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : coup le 26, CEDEAO le 27, UA le 28. B est fausse, le coup d'État a lieu avant la publication des résultats officiels des élections du 23 novembre."
+    },
+    {
+      "id": "2025-11-q25",
+      "zone": "international",
+      "question": "Quelle affirmation sur Zohran Mamdani en novembre 2025 est juste ?",
+      "propositions": [
+        "Il est déjà maire de New York en fonction",
+        "Andrew Cuomo était le candidat républicain",
+        "Il est maire élu et doit prendre fonction le 1er janvier 2026",
+        "Il a remporté l'élection avec 89,77 % des voix"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : maire élu le 4 novembre, prise de fonction le 1er janvier 2026. A est fausse pour novembre. B est fausse, Cuomo était indépendant. D est fausse, 89,77 % est le score d'Ouattara en Côte d'Ivoire."
+    },
+    {
+      "id": "2025-11-q26",
+      "zone": "international",
+      "question": "Quelles affirmations sur la résolution 2803 du Conseil de sécurité sont justes ?",
+      "propositions": [
+        "La Chine et la Russie opposent leur veto",
+        "Elle est adoptée par 13 voix pour, 0 contre et 2 abstentions",
+        "Elle est adoptée à l'unanimité des 15 membres",
+        "La Chine et la Russie s'abstiennent"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : vote 13-0-2, abstentions chinoise et russe. A est fausse, abstention ne veut pas dire veto. C est fausse, le vote n'est pas unanime."
+    },
+    {
+      "id": "2025-11-q27",
+      "zone": "international",
+      "question": "Quelle affirmation sur la COP30 de Belém est juste ?",
+      "propositions": [
+        "Les 1 300 milliards de dollars sont versés dès 2025",
+        "Elle adopte une sortie obligatoire des combustibles fossiles",
+        "Elle triple tous les financements climatiques dès 2025",
+        "Elle se termine le 21 novembre comme prévu"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : pas de feuille de route fossile contraignante, les 1 300 milliards par an sont un objectif pour 2035, la COP se prolonge jusqu'au 22 novembre et le triplement vise le financement de l'adaptation d'ici 2035."
+    },
+    {
+      "id": "2025-11-q28",
+      "zone": "international",
+      "question": "Quelles affirmations sur le sommet du G20 de novembre 2025 sont justes ?",
+      "propositions": [
+        "Il est présidé par Cyril Ramaphosa",
+        "C'est le premier sommet du G20 organisé en Afrique",
+        "Ses trois priorités sont solidarité, égalité et durabilité",
+        "Il se tient à Johannesburg les 22 et 23 novembre 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : premier G20 en Afrique, à Johannesburg les 22-23 novembre, sous la présidence de Cyril Ramaphosa, avec solidarité, égalité et durabilité comme priorités."
+    }
+  ]
+}

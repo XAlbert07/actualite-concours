@@ -1,0 +1,1102 @@
+{
+  "id": "2025-10",
+  "type": "mois",
+  "titre": "Octobre 2025",
+  "debut": "2025-10-01",
+  "fin": "2025-10-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Étalons : victoires 1-0 contre la Sierra Leone (à Monrovia) et 3-1 contre l'Éthiopie, mais élimination, cinquièmes des meilleurs deuxièmes.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Premier Forum « Investir au Burkina Faso » les 9 et 10 octobre : plus de 1 200 participants, Chine invitée d'honneur.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Projet de budget 2026 : 3 431,5 milliards de recettes, 3 918,3 milliards de dépenses, déficit de 486,8 milliards.",
+      "probabilite": 5
+    },
+    {
+      "texte": "UEMOA : le Burkinabè Aboubakar Nacanabo préside le Conseil des ministres pour deux ans dès le 7 octobre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Madagascar : Rajoelina destitué le 14 octobre, le colonel Randrianirina prend le pouvoir, transition de deux ans maximum.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Gaza : cessez-le-feu le 10 octobre, les 20 derniers otages vivants libérés le 13, sommet de Charm el-Cheikh.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-10-f01",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Rentrée scolaire 2025-2026 : reprise le 1er octobre, lancement officiel à Dédougou",
+      "date": "2025-10-06",
+      "lieu": "Dédougou",
+      "quoi": "Retiens deux dates, pas une. Les écoles et universités ont rouvert le **1er octobre 2025** sur tout le territoire. La cérémonie officielle de lancement, elle, a eu lieu le **6 octobre à Dédougou**, sous le patronage du président de l'Assemblée législative de transition, le **Dr Ousmane Bougouma**. Le ministre **Jacques Sosthène Dingara** y a dressé le bilan de l'année écoulée : **89,68 %** de réussite au CEP, **48,23 %** au BEPC et **56,61 %** au baccalauréat. Dédougou, dans la région du Bankui, prenait le relais du Nazinon en 2024, dans une logique de rotation entre régions.",
+      "pourquoi": "C'est le genre de fait simple que les concours aiment : une date de reprise, une ville de lancement, trois taux d'examens. Il montre aussi que l'école tient malgré le contexte sécuritaire, c'est le mot « résilience » que le ministre a mis en avant.",
+      "aRetenir": "1er octobre 2025 reprise partout · 6 octobre lancement officiel à Dédougou · CEP 89,68 % · BEPC 48,23 % · bac 56,61 %.",
+      "piege": "Ne confonds pas la reprise du 1er octobre avec la cérémonie du 6 octobre à Dédougou. Et les taux cités sont ceux de l'année écoulée, pas de l'année qui commence.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/?page=impression&id_article=141329",
+        "mention": "Compte rendu du lancement officiel ; taux d'examens cités par le ministre, recoupés par la presse nationale."
+      }
+    },
+    {
+      "id": "2025-10-f02",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Premier Forum international « Investir au Burkina Faso » : plus de 1 200 participants",
+      "date": "2025-10-09",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends l'idée : le pays invite les investisseurs à venir voir sur place, au lieu d'écouter les discours pessimistes de loin. La **première édition** du Forum international « Investir au Burkina Faso » s'est tenue les **9 et 10 octobre 2025** à Ouagadougou, sur le thème des investissements structurants pour un Burkina souverain. Selon le bilan rapporté par la presse, plus de **1 200 participants**, dont **400 investisseurs de 48 nationalités**, y ont pris part. La **Chine** était le pays invité d'honneur ; le Mali, le Niger et le Ghana étaient invités spéciaux. Le Président du Faso a reçu une délégation d'investisseurs au palais de Koulouba le 10 octobre.",
+      "pourquoi": "C'est un fait d'économie très questionnable : première édition, dates, nombre de participants, pays invité d'honneur. Il dit aussi la stratégie du moment : attirer l'investissement pour industrialiser, pas seulement vendre des matières premières.",
+      "aRetenir": "9-10 octobre 2025 · Ouagadougou · 1re édition · plus de 1 200 participants, 400 investisseurs, 48 nationalités · Chine invitée d'honneur.",
+      "piege": "Ne confonds pas participants et investisseurs dans le bilan de presse : plus de 1 200 participants au total, dont 400 investisseurs. Le bilan officiel présenté en Conseil des ministres le 23 octobre parle, lui, de plus de 1 200 investisseurs et d'investisseurs venus de 48 pays : les deux formulations coexistent. Et c'est la première édition, pas une édition annuelle déjà ancienne.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/capitaine-ibrahim-traore-le-burkina-faso-est-une-opportunite-dinvestissements/",
+        "mention": "Source officielle ; bilan de presse (plus de 1 200 participants, 400 investisseurs, 48 nationalités) distingué du bilan officiel en Conseil des ministres du 23 octobre (plus de 1 200 investisseurs, 48 pays)."
+      }
+    },
+    {
+      "id": "2025-10-f03",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Étalons : deux victoires en octobre, mais pas de Coupe du monde 2026",
+      "date": "2025-10-12",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le paradoxe, c'est lui qu'on te demandera. Le **8 octobre**, les Étalons battent la **Sierra Leone 1-0** à Monrovia, but de **Mohamed Zoungrana**. Le **12 octobre**, au stade du 4-Août, ils battent l'**Éthiopie 3-1**, avec un triplé de **Pierre Landry Kaboré**. Deux victoires, une deuxième place du groupe A derrière l'Égypte… et pourtant pas de Mondial : au classement des meilleurs deuxièmes, le Burkina Faso termine **cinquième**, alors que seuls les quatre premiers allaient en barrages. Le sélectionneur s'appelait **Brama Traoré**.",
+      "pourquoi": "C'est le piège sportif du mois : gagner ses deux derniers matches ne suffisait pas. Les concours aiment ce genre de fait où le résultat du terrain et le résultat final ne disent pas la même chose.",
+      "aRetenir": "8 octobre Sierra Leone 0-1 Burkina · 12 octobre Burkina 3-1 Éthiopie, triplé de Pierre Landry Kaboré · 2e du groupe A, 5e des meilleurs deuxièmes, pas de barrages.",
+      "piege": "Ne dis pas que les Étalons sont qualifiés : ils ont gagné leurs matches d'octobre mais fini cinquièmes des meilleurs deuxièmes, hors des barrages.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/?page=impression&id_article=141543",
+        "mention": "Élimination confirmée après la dernière journée du 14 octobre 2025, cinquième place des meilleurs deuxièmes ; scores des 8 et 12 octobre recoupés par la presse sportive."
+      }
+    },
+    {
+      "id": "2025-10-f04",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "38e commémoration de Thomas Sankara : un cérémonial militaire chaque premier jeudi du mois",
+      "date": "2025-10-15",
+      "lieu": "Ouagadougou",
+      "quoi": "Trente-huit ans après le **15 octobre 1987**, le Burkina Faso a commémoré l'assassinat du capitaine **Thomas Sankara** et de ses **douze compagnons**, au Mémorial Thomas Sankara à Ouagadougou. Le Président du Faso était représenté par le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo**. **21 coups de canon**, dépôt de gerbe, défilé militaire : et surtout une annonce nouvelle, un **cérémonial militaire chaque premier jeudi du mois à 16 heures** sur le site du Mémorial, conçu par l'architecte **Francis Kéré**.",
+      "pourquoi": "C'est un fait de mémoire nationale, donc de concours : la date, le nombre d'années, les douze compagnons, et la nouveauté de 2025, le cérémonial mensuel. Retiens la nouveauté, c'est elle qui distingue cette édition des précédentes.",
+      "aRetenir": "15 octobre 2025 · 38e anniversaire · Sankara et ses 12 compagnons · 21 coups de canon · cérémonial chaque premier jeudi du mois à 16 h.",
+      "piege": "Ne confonds pas le 38e anniversaire de 2025 avec le 39e de 2026. Et le cérémonial mensuel est une annonce de cette commémoration, pas une tradition ancienne.",
+      "source": {
+        "nom": "Assemblée législative de transition",
+        "url": "https://www.an.bf/407",
+        "mention": "Source officielle de l'Assemblée ; recoupée par Sidwaya et Burkina24."
+      }
+    },
+    {
+      "id": "2025-10-f05",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Mois du Consommer local, 6e édition : produits du pays au SIAO",
+      "date": "2025-10-15",
+      "lieu": "Ouagadougou",
+      "quoi": "L'idée est simple et elle vient de loin : produire ce que nous consommons, consommer ce que nous produisons. La **6e édition** du « Mois d'octobre, Mois du Consommer local » a été lancée le **15 octobre 2025** au **SIAO**, à Ouagadougou, par le ministre chargé du Commerce, **Serge Gnaniodem Poda**. Le thème parlait des chaînes de valeur régionales compétitives de l'**UEMOA**, car le mois du consommer local se célèbre dans les **huit pays** de l'Union. La foire au SIAO a duré jusqu'au dimanche **19 octobre**.",
+      "pourquoi": "C'est un fait qui relie agriculture, économie et souveraineté alimentaire, trois mots que les concours adorent. Retiens le numéro d'édition, le lieu et le fait que c'est une initiative de toute l'UEMOA, pas du Burkina seul.",
+      "aRetenir": "15 octobre 2025 · SIAO · 6e édition, lancement par le ministre du Commerce Serge Gnaniodem Poda · célébré dans les 8 pays de l'UEMOA · foire jusqu'au 19 octobre.",
+      "piege": "Ne confonds pas le SIAO, lieu de la foire, avec le salon de l'artisanat lui-même : en octobre, c'est la foire du consommer local qui occupe le site.",
+      "source": {
+        "nom": "Minute.bf",
+        "url": "https://www.minute.bf/ouagadougou-la-foire-consommons-local-ouvre-ses-portes-au-siao/",
+        "mention": "Compte rendu de terrain ; thème et édition recoupés par les ministères concernés."
+      }
+    },
+    {
+      "id": "2025-10-f06",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Projet adopté en Conseil des ministres, transmis à l'Assemblée",
+      "titre": "Projet de budget 2026 : 3 431,5 milliards de recettes, 3 918,3 milliards de dépenses",
+      "date": "2025-10-16",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends d'abord ce qu'est un budget : ce que l'État prévoit de recevoir, et ce qu'il prévoit de dépenser. Le **16 octobre 2025**, le Conseil des ministres a adopté le projet de loi de finances **2026** : **3 431,5 milliards de FCFA** de recettes et **3 918,3 milliards** de dépenses. La différence, **486,8 milliards**, c'est le déficit, soit **2,6 % du PIB**, sous la norme communautaire de l'UEMOA fixée à 3 %. Le projet partait ensuite à l'Assemblée législative de transition pour examen et adoption.",
+      "pourquoi": "Les chiffres du budget tombent souvent au concours. Retiens le trio recettes, dépenses, déficit, et le fait qu'en octobre ce n'était encore qu'un projet, pas la loi votée.",
+      "aRetenir": "16 octobre 2025 · recettes 3 431,5 milliards FCFA · dépenses 3 918,3 milliards · déficit 486,8 milliards, 2,6 % du PIB.",
+      "piege": "Ne confonds pas recettes et dépenses : les dépenses sont le chiffre le plus grand. Et en octobre, c'est un projet transmis à l'Assemblée, pas encore le budget adopté.",
+      "source": {
+        "nom": "LeFaso.net, compte rendu du Conseil des ministres",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-16-octobre-2025",
+        "mention": "Compte rendu officiel du Conseil des ministres du 16 octobre 2025, relayé par la presse nationale."
+      }
+    },
+    {
+      "id": "2025-10-f07",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Projet de décret adopté en Conseil des ministres",
+      "titre": "Comptes des ONG : obligation de passer par la Banque des dépôts du Trésor",
+      "date": "2025-10-16",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le mécanisme : pour suivre l'argent, l'État veut un seul tuyau. Le **16 octobre 2025**, le Conseil des ministres a adopté un **projet de décret** qui oblige les **ONG et associations agréées** à ouvrir et domicilier tous leurs comptes de disponibilités exclusivement auprès de la **Banque des dépôts du Trésor (BDT)**. Toutes les recettes et dépenses, dons et subventions compris, doivent passer par ces comptes. L'objectif affiché : la traçabilité des fonds et la prévention du blanchiment et des détournements.",
+      "pourquoi": "C'est un fait d'institutions et de finances publiques : qui est concerné, quelle banque, pourquoi. Il montre la volonté de contrôle de l'État sur les flux des organisations, sujet très actuel.",
+      "aRetenir": "16 octobre 2025 · ONG et associations agréées · comptes exclusivement à la BDT · objectif : traçabilité des fonds.",
+      "piege": "Ce sont les comptes de disponibilités des ONG agréées qui sont visés, pas les comptes personnels des Burkinabè. Et la BDT est une banque publique du Trésor, pas une banque commerciale ordinaire.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=131009",
+        "mention": "Agence d'information du Burkina, d'après le compte rendu du Conseil des ministres ; recoupé par LeFaso.net."
+      }
+    },
+    {
+      "id": "2025-10-f08",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Lancement annoncé, plateforme accessible",
+      "titre": "Faso Andubè : une plateforme pour repérer les talents scientifiques et techniques",
+      "date": "2025-10-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **17 octobre 2025**, le Président du Faso a annoncé le lancement de **Faso Andubè**, une plateforme numérique où tout Burkinabè ayant un talent ou un diplôme scientifique, technique ou technologique peut s'inscrire et présenter son projet, qu'il réside au Burkina Faso ou dans la **diaspora**. L'idée derrière : orienter ces talents vers un **incubateur** en construction, pour que le Burkina fabrique ses propres machines au lieu de tout importer. La plateforme est accessible à l'adresse **fasoandube.bf**.",
+      "pourquoi": "C'est le fait science et technologie du mois. Retiens le nom, la date d'annonce et l'objectif : recenser les talents, y compris de la diaspora, pour fabriquer localement.",
+      "aRetenir": "17 octobre 2025 · Faso Andubè, plateforme fasoandube.bf · talents scientifiques et techniques, au pays et dans la diaspora · objectif : les guider vers un incubateur en construction pour fabriquer des machines au Burkina.",
+      "piege": "Ne confonds pas la plateforme, qui recense les talents, avec l'incubateur, qui doit accompagner la fabrication : en octobre, l'incubateur était encore en construction.",
+      "source": {
+        "nom": "WeAreTech Africa",
+        "url": "https://www.wearetech.africa/fr/fils/actualites/tech/faso-andube-une-initiative-presidentielle-pour-booster-l-innovation-au-burkina-faso",
+        "mention": "Annonce présidentielle rapportée par la presse spécialisée ; plateforme accessible en ligne."
+      }
+    },
+    {
+      "id": "2025-10-f09",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Campagne réalisée, cible annoncée",
+      "titre": "Paludisme : passage d'octobre de la chimio-prévention pour près de 4,9 millions d'enfants",
+      "date": "2025-10-17",
+      "lieu": "Dédougou",
+      "quoi": "Le principe est simple : pendant la saison des pluies, on donne aux petits enfants des médicaments qui empêchent le paludisme, avant qu'ils tombent malades. Le passage d'octobre de la **chimio-prévention du paludisme saisonnier (CPS+)** a été lancé le **17 octobre 2025** à Dédougou, pour une campagne du **16 au 19 octobre** dans les **70 districts sanitaires** du pays. Près de **4,9 millions d'enfants de 3 à 59 mois** étaient concernés, avec en plus le dépistage de la malnutrition aiguë chez les 6 à 59 mois.",
+      "pourquoi": "C'est le grand fait santé du mois : une campagne nationale, un âge cible, un nombre d'enfants. Retiens que 4,9 millions, c'est la cible annoncée au lancement.",
+      "aRetenir": "16-19 octobre 2025 · lancement à Dédougou le 17 · enfants de 3 à 59 mois · près de 4,9 millions concernés · 70 districts.",
+      "piege": "Ne confonds pas la CPS+, médicaments préventifs, avec le vaccin contre le paludisme : ce sont deux armes différentes contre la même maladie.",
+      "source": {
+        "nom": "Minute.bf",
+        "url": "https://www.minute.bf/burkina-le-4e-passage-de-la-campagne-de-chimio-prevention-du-paludisme-saisonnier-lance-a-dedougou/",
+        "mention": "Compte rendu du lancement ; chiffres du ministère de la Santé cités, cible et non résultat final."
+      }
+    },
+    {
+      "id": "2025-10-f10",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Événement commencé en octobre, terminé le 2 novembre",
+      "titre": "36e Tour du Faso : départ le 24 octobre, première étape fictive",
+      "date": "2025-10-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **36e Tour cycliste international du Faso** a pris le départ le **24 octobre 2025**, avec **12 équipes engagées**, dont 11 au départ de la première étape. Mais retiens le détail qui fait le piège : la première étape, **Ouagadougou-Koudougou**, a été déclarée **fictive** parce que l'équipe du Cameroun n'était pas encore arrivée ; elle a été remportée par le Marocain **Driss El Alouani** sans compter pour le classement. La course s'est terminée le **2 novembre**, donc le vainqueur final appartient au mois de novembre, pas à celui d'octobre.",
+      "pourquoi": "C'est le rendez-vous cycliste du pays, et l'étape fictive est exactement le genre de détail qu'un examinateur peut demander. Retiens l'édition, la date de départ et la raison de l'étape fictive.",
+      "aRetenir": "24 octobre 2025 · 36e édition · 12 équipes engagées, 11 au départ · 1re étape Ouagadougou-Koudougou fictive, Cameroun absent · arrivée le 2 novembre.",
+      "piege": "Ne mets pas le vainqueur final dans octobre : la course s'est achevée le 2 novembre. Et l'étape fictive ne comptait pas pour le classement général.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Tour-du-Faso-2025-C-est-parti-pour-la-premiere-etape",
+        "mention": "Départ et étape fictive du 24 octobre 2025 ; arrivée de la course le 2 novembre, vainqueur final hors du mois d'octobre."
+      }
+    },
+    {
+      "id": "2025-10-f11",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Première Semaine nationale de lutte contre la cybercriminalité",
+      "date": "2025-10-27",
+      "lieu": "Ouagadougou",
+      "quoi": "Les arnaques en ligne coûtent cher : plus de **6,7 milliards de FCFA** de préjudice financier entre **2020 et 2024**, selon la Brigade centrale de lutte contre la cybercriminalité, la **BCLCC**. Pour y répondre, la **première Semaine nationale de lutte contre la cybercriminalité** s'est tenue du **27 au 31 octobre 2025** à Ouagadougou, sous le patronage du ministre de la Sécurité, **Mahamadou Sana**. Panels, formations, caravanes de sensibilisation : l'objectif affiché est la résilience face aux menaces numériques.",
+      "pourquoi": "C'est un fait nouveau, donc questionnable : première édition, dates, sigle BCLCC, chiffre du préjudice. Il relie sécurité, justice et numérique, trois thèmes de concours.",
+      "aRetenir": "27-31 octobre 2025 · 1re édition · BCLCC · plus de 6,7 milliards FCFA de préjudice entre 2020 et 2024.",
+      "piege": "Le chiffre de 6,7 milliards couvre cinq années, de 2020 à 2024, pas la seule année 2025. Et c'est la première édition de cette semaine nationale.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/10/22/premiere-semaine-nationale-de-lutte-contre-la-cybercriminalite-le-burkina-faso-sattaque-aux-menaces-numeriques/",
+        "mention": "Annonce de la BCLCC le 22 octobre 2025 rapportée par Burkina24 ; tenue du 27 au 31 octobre confirmée par le compte rendu de clôture de LeFaso.net."
+      }
+    },
+    {
+      "id": "2025-10-f12",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "UEMOA : le Burkinabè Aboubakar Nacanabo président du Conseil des ministres pour deux ans",
+      "date": "2025-10-06",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Retiens le nom et la durée. Le **6 octobre 2025**, à Dakar, au siège de la **BCEAO**, le Conseil des ministres de l'**UEMOA** a désigné le ministre burkinabè de l'Économie et des Finances, **Aboubakar Nacanabo**, pour assurer sa présidence pendant **deux ans**, à compter du **7 octobre 2025**. Il succède à l'Ivoirien **Adama Coulibaly**, car la présidence tourne entre États membres.",
+      "pourquoi": "Un Burkinabè à la tête d'un organe de l'UEMOA, c'est exactement le genre de fait que les concours burkinabè retiennent. Retiens la personne, le lieu et la durée du mandat.",
+      "aRetenir": "6 octobre 2025 · Dakar, siège de la BCEAO · Aboubakar Nacanabo président du Conseil des ministres de l'UEMOA · mandat de deux ans dès le 7 octobre.",
+      "piege": "Ne confonds pas le Conseil des ministres de l'UEMOA avec la BCEAO : la réunion se tient au siège de la banque centrale, mais Nacanabo préside le Conseil des ministres, pas la BCEAO.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/communique-presse/session-ordinaire-du-conseil-des-ministres-de-lunion-du-6-octobre-2025",
+        "mention": "Communiqué officiel de la BCEAO ; recoupé par le ministère burkinabè des Finances et Sidwaya. Croissance 2025 de l'Union non retenue : 6,7 % dans le rapport de surveillance cité par le communiqué, 6,3 % dans l'allocution du président sortant."
+      }
+    },
+    {
+      "id": "2025-10-f13",
+      "zone": "region",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Ghana : cinquième Coupe du monde, qualification le 12 octobre",
+      "date": "2025-10-12",
+      "lieu": "Accra, Ghana",
+      "quoi": "Le même soir où les Étalons gagnaient sans se qualifier, le voisin ghanéen, lui, validait son billet. Le **12 octobre 2025**, à Accra, le **Ghana** a battu les **Comores 1-0**, but de **Mohammed Kudus** à la 47e minute. Les Black Stars terminent premiers du **groupe I** avec **25 points** et disputeront leur **cinquième Coupe du monde**, après 2006, 2010, 2014 et 2022. C'était alors la cinquième équipe africaine qualifiée pour le Mondial 2026.",
+      "pourquoi": "C'est le contraste sportif du mois dans la région : le Ghana qualifié, le Burkina éliminé malgré ses victoires. Retiens le score, le buteur et le nombre de participations.",
+      "aRetenir": "12 octobre 2025 · Ghana 1-0 Comores · but de Mohammed Kudus · 25 points, 1er du groupe I · 5e Coupe du monde du Ghana.",
+      "piege": "Ne confonds pas les groupes : le Ghana était dans le groupe I, le Burkina Faso dans le groupe A. Et cinquième participation ne veut pas dire cinq Coupes du monde gagnées.",
+      "source": {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/fr/coupe-du-monde-de-la-fifa/news/mondial-2026-le-ghana-verra-lamerique/",
+        "mention": "Compte rendu officiel de la CAF ; points et classement recoupés par la presse sportive."
+      }
+    },
+    {
+      "id": "2025-10-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Confirmé, transition annoncée",
+      "titre": "Madagascar : l'armée prend le pouvoir, Randrianirina chef de l'État",
+      "date": "2025-10-14",
+      "lieu": "Antananarivo, Madagascar",
+      "quoi": "Tout part de la rue : depuis fin septembre, des jeunes manifestent contre les coupures d'eau et d'électricité. Le **14 octobre 2025**, l'Assemblée nationale vote la destitution du président **Andry Rajoelina**, qui a quitté le pays et venait de tenter de dissoudre l'Assemblée par décret. Le même jour, le colonel **Michael Randrianirina**, chef de l'unité **CAPSAT**, annonce la prise de pouvoir par l'armée : Constitution **suspendue**, Sénat et Haute Cour constitutionnelle **suspendus**, Assemblée nationale maintenue. Une transition de **deux ans maximum** est annoncée, avec référendum puis élections. Randrianirina est investi le **17 octobre**.",
+      "pourquoi": "C'est le grand basculement politique africain du mois : un président destitué, un colonel au pouvoir, une transition annoncée. Retiens les deux noms, la date et la durée maximale de transition.",
+      "aRetenir": "14 octobre 2025 · destitution d'Andry Rajoelina · prise de pouvoir du colonel Michael Randrianirina, CAPSAT · transition de deux ans maximum · investiture le 17 octobre.",
+      "piege": "Ne confonds pas destitution et démission : Rajoelina a été destitué par l'Assemblée après avoir quitté le pays, il n'a pas démissionné. Et les institutions sont suspendues, pas dissoutes ; l'Assemblée nationale, elle, est maintenue malgré le décret de dissolution de Rajoelina.",
+      "source": {
+        "nom": "Swissinfo, dépêche ATS-AFP",
+        "url": "https://www.swissinfo.ch/fre/madagascar:-les-militaires-prennent-le-pouvoir/90166638",
+        "mention": "Dépêche d'agence du 14 octobre ; investiture du 17 octobre recoupée par la presse internationale."
+      }
+    },
+    {
+      "id": "2025-10-f15",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "AES : les chefs d'état-major à Niamey pour la Force unifiée",
+      "date": "2025-10-20",
+      "lieu": "Niamey, Niger",
+      "quoi": "La Force unifiée de l'AES passe des discours à l'organisation. Le **20 octobre 2025**, à Niamey, les chefs d'état-major des armées du **Mali, du Burkina Faso et du Niger** se sont réunis pour l'opérationnaliser. Décisions annoncées : désignation du **commandant de la force unifiée** et de son adjoint, formation à la planification pour l'État-major intégré, visites de terrain pour vérifier la préparation des bataillons avant déploiement. L'objectif affiché : installer le commandant avant la fin de l'année et commencer la planification des opérations conjointes.",
+      "pourquoi": "C'est le fait AES du mois : trois pays, une force commune, une réunion datée. Retiens le lieu, les trois pays et ce qui a été décidé, sans confondre décision et déploiement déjà fait.",
+      "aRetenir": "20 octobre 2025 · Niamey · chefs d'état-major du Mali, du Burkina Faso et du Niger · commandant de la Force unifiée désigné, déploiement en préparation.",
+      "piege": "La réunion décide et prépare : en octobre, la force n'est pas encore déployée en opérations conjointes. Ne confonds pas désignation du commandant et début des opérations.",
+      "source": {
+        "nom": "Wakat Séra",
+        "url": "https://www.wakatsera.com/aes-les-chefs-detat-major-a-niamey-pour-operationnaliser-la-force-unifiee/",
+        "mention": "Compte rendu de la réunion ; noms des chefs d'état-major recoupés par la presse régionale."
+      }
+    },
+    {
+      "id": "2025-10-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Résultats officiels proclamés, contestés par l'opposant",
+      "titre": "Cameroun : Paul Biya réélu avec 53,66 % pour un huitième mandat",
+      "date": "2025-10-27",
+      "lieu": "Yaoundé, Cameroun",
+      "quoi": "Le scrutin a eu lieu le **12 octobre 2025**, les résultats officiels ont été proclamés le **27 octobre** par le Conseil constitutionnel : **Paul Biya**, au pouvoir depuis **1982** et âgé de 92 ans, est réélu avec **53,66 %** des voix pour un **huitième mandat**. Son principal adversaire, **Issa Tchiroma Bakary**, obtient **35,19 %** selon les résultats officiels, mais il revendique la victoire avec ses propres chiffres. La participation s'établit à **57,76 %**.",
+      "pourquoi": "C'est une élection africaine majeure du mois : un président en place depuis 1982, un score officiel, un adversaire qui conteste. Retiens les deux pourcentages officiels et la date de proclamation.",
+      "aRetenir": "Scrutin 12 octobre 2025 · proclamation 27 octobre · Paul Biya 53,66 %, huitième mandat · Issa Tchiroma 35,19 % · participation 57,76 %.",
+      "piege": "Ne confonds pas les chiffres officiels du Conseil constitutionnel avec ceux revendiqués par Issa Tchiroma : seuls les premiers sont la proclamation officielle.",
+      "source": {
+        "nom": "Xinhua",
+        "url": "http://www.french.xinhuanet.com/20251028/614517834c034a5da64247f7576fde6d/c.html",
+        "mention": "Résultats du Conseil constitutionnel rapportés par Xinhua et Reuters ; contestation de l'opposant signalée."
+      }
+    },
+    {
+      "id": "2025-10-f17",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Résultats provisoires proclamés en octobre, définitifs en novembre",
+      "titre": "Côte d'Ivoire : Alassane Ouattara réélu avec 89,77 % au premier tour",
+      "date": "2025-10-25",
+      "lieu": "Abidjan, Côte d'Ivoire",
+      "quoi": "Le **25 octobre 2025**, les Ivoiriens ont voté pour la présidentielle. Les résultats provisoires proclamés le **27 octobre** par la Commission électorale indépendante donnent **Alassane Ouattara** réélu dès le premier tour avec **89,77 %** des suffrages, pour un **quatrième mandat**. Loin derrière, **Jean-Louis Billon** obtient **3,09 %** et **Simone Ehivet Gbagbo 2,42 %**. La participation est de **50,10 %**. Retiens le statut : en octobre, ce sont des résultats provisoires ; la proclamation définitive du Conseil constitutionnel viendra le 4 novembre.",
+      "pourquoi": "Une réélection avec près de 90 % des voix chez le voisin ivoirien, c'est un fait politique régional majeur. Retiens le score, le rang du mandat et la participation.",
+      "aRetenir": "Scrutin 25 octobre 2025 · Ouattara 89,77 %, quatrième mandat · Billon 3,09 % · participation 50,10 % · résultats provisoires le 27 octobre.",
+      "piege": "Ne date pas la proclamation définitive en octobre : elle est du 4 novembre. En octobre, on parle de résultats provisoires de la CEI.",
+      "source": {
+        "nom": "Xinhua",
+        "url": "https://english.news.cn/20251028/f852068c31374ef5a66b29aa93b994ab/c.html",
+        "mention": "Résultats provisoires de la CEI rapportés par Xinhua et la presse internationale ; proclamation définitive du 4 novembre distinguée."
+      }
+    },
+    {
+      "id": "2025-10-f18",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Mali : le blocus du carburant ferme écoles et universités",
+      "date": "2025-10-26",
+      "lieu": "Bamako, Mali",
+      "quoi": "Depuis septembre, le groupe armé **JNIM**, affilié à Al-Qaïda, attaque les camions-citernes qui approvisionnent le Mali, pays enclavé qui importe presque tout son carburant par la route. En octobre, la pénurie paralyse Bamako : files d'attente aux stations, transports à l'arrêt. Le **26 octobre 2025**, les autorités annoncent la fermeture des **écoles et universités** dans tout le pays, du **27 octobre au 9 novembre**, faute de carburant pour les déplacements, avec une reprise annoncée le 10 novembre. Le **28 octobre**, l'ambassade des États-Unis demande à ses ressortissants de quitter immédiatement le pays.",
+      "pourquoi": "C'est la crise sécuritaire régionale du mois, et elle touche directement l'AES : un blocus économique comme arme de guerre. Retiens le groupe, la mesure de fermeture et ses dates.",
+      "aRetenir": "Blocus du carburant par le JNIM · fermeture des écoles et universités annoncée le 26 octobre 2025, du 27 octobre au 9 novembre, reprise le 10 · appel américain au départ le 28 octobre.",
+      "piege": "Le blocus a commencé en septembre ; octobre, c'est le moment où il force la fermeture des écoles. Ne confonds pas pénurie mondiale et blocus ciblé des citernes.",
+      "source": {
+        "nom": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/10/29/fuel-crisis-in-mali-spirals-as-armed-group-chokes-off-supplies-to-capital",
+        "mention": "Reportage du 29 octobre ; fermeture des écoles et appel américain recoupés par plusieurs médias."
+      }
+    },
+    {
+      "id": "2025-10-f19",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Gaza : cessez-le-feu le 10 octobre, les 20 derniers otages vivants libérés le 13",
+      "date": "2025-10-10",
+      "lieu": "Gaza",
+      "quoi": "Après deux ans de guerre commencée le 7 octobre 2023, un accord de cessez-le-feu entre Israël et le Hamas entre en vigueur le **10 octobre 2025** à midi. Le **13 octobre**, les **20 derniers otages israéliens encore vivants** sont remis à la Croix-Rouge et libérés. En échange, Israël libère **1 968 détenus palestiniens**. Le même jour, un sommet de la paix se tient à **Charm el-Cheikh**, en Égypte, coprésidé par Donald Trump et Abdel Fattah al-Sissi, avec les médiateurs américain, égyptien, qatari et turc.",
+      "pourquoi": "C'est le fait international majeur du mois : dates, nombre d'otages, nombre de détenus libérés, lieu du sommet. Retiens que cessez-le-feu ne veut pas dire paix définitive réglée.",
+      "aRetenir": "Cessez-le-feu 10 octobre 2025 · 20 otages vivants libérés le 13 · 1 968 détenus palestiniens libérés · sommet de Charm el-Cheikh le 13 octobre.",
+      "piege": "Ne confonds pas la date du cessez-le-feu, le 10 octobre, avec celle des libérations, le 13. Et les dépouilles d'otages décédés restaient à restituer après le 13.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2025/10/1157664",
+        "mention": "Source des Nations Unies ; chiffres des libérations recoupés par l'OCHA et la Croix-Rouge."
+      }
+    },
+    {
+      "id": "2025-10-f20",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Prix Nobel de la paix 2025 : Maria Corina Machado, opposante vénézuélienne",
+      "date": "2025-10-10",
+      "lieu": "Oslo, Norvège",
+      "quoi": "Le **10 octobre 2025**, à Oslo, le comité Nobel norvégien décerne le prix Nobel de la paix à **Maria Corina Machado**, cheffe de file de l'opposition vénézuélienne. Le comité salue son travail pour les droits démocratiques des Vénézuéliens et une transition juste et pacifique de la dictature à la démocratie. Interdite de se présenter à la présidentielle de 2024 face à **Nicolás Maduro**, elle vivait dans la clandestinité. C'est la **première Vénézuélienne** à recevoir ce prix ; la cérémonie de remise est fixée au **10 décembre** à Oslo.",
+      "pourquoi": "Le Nobel de la paix tombe chaque année en octobre : lauréate, pays, motif. Retiens aussi le piège de date entre annonce en octobre et remise en décembre.",
+      "aRetenir": "10 octobre 2025 · Oslo · Maria Corina Machado, Venezuela · première Vénézuélienne lauréate · remise le 10 décembre.",
+      "piege": "Ne confonds pas l'annonce du 10 octobre avec la cérémonie du 10 décembre. Et le prix récompense un combat démocratique, pas un accord de paix signé.",
+      "source": {
+        "nom": "Comité Nobel norvégien",
+        "url": "https://www.nobelpeaceprize.org/articles/nobels-fredspris-2025-1",
+        "mention": "Annonce officielle du comité Nobel ; recoupée par l'ONU et Human Rights Watch."
+      }
+    },
+    {
+      "id": "2025-10-f21",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Prévisions publiées, pas des résultats",
+      "titre": "FMI : croissance mondiale prévue à 3,2 % en 2025 et 3,1 % en 2026",
+      "date": "2025-10-14",
+      "lieu": "Washington, États-Unis",
+      "quoi": "Le **14 octobre 2025**, le **Fonds monétaire international** publie ses Perspectives de l'économie mondiale. Sa prévision : la croissance mondiale ralentit, de **3,3 % en 2024** à **3,2 % en 2025**, puis **3,1 % en 2026**. C'est un peu mieux que les **2,8 %** prévus en avril pour 2025, malgré les droits de douane américains, mais le FMI parle de perspectives toujours sombres. L'économiste en chef du FMI s'appelle **Pierre-Olivier Gourinchas**.",
+      "pourquoi": "C'est le chiffre économique mondial du mois. Retiens les trois pourcentages dans l'ordre des années, et surtout que ce sont des prévisions, pas des résultats constatés.",
+      "aRetenir": "14 octobre 2025 · FMI · croissance mondiale 3,3 % en 2024, 3,2 % prévue en 2025, 3,1 % prévue en 2026.",
+      "piege": "Ne présente pas 3,2 % comme un résultat : en octobre 2025, c'est une prévision pour l'année en cours, révisable ensuite.",
+      "source": {
+        "nom": "FMI",
+        "url": "https://www.imf.org/fr/publications/weo/issues/2025/10/14/world-economic-outlook-october-2025",
+        "mention": "Publication officielle du FMI ; chiffres recoupés par la presse économique."
+      }
+    },
+    {
+      "id": "2025-10-f22",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Vol au musée du Louvre : huit bijoux de la Couronne dérobés en plein jour",
+      "date": "2025-10-19",
+      "lieu": "Paris, France",
+      "quoi": "Le dimanche **19 octobre 2025**, peu après l'ouverture, des malfaiteurs s'introduisent dans la **galerie d'Apollon** du musée du Louvre, à Paris, et dérobent **huit objets** des bijoux de la Couronne : diadèmes, colliers, boucles d'oreilles des parures de Marie-Amélie, Marie-Louise et de l'impératrice Eugénie. Dans leur fuite, ils abandonnent la **couronne de l'impératrice Eugénie**, retrouvée sur place. Aucun blessé. Une enquête pour vol en bande organisée est ouverte.",
+      "pourquoi": "C'est le fait culturel mondial du mois, et il se retient par trois chiffres : la date, huit objets, aucun blessé. Retiens aussi la couronne abandonnée, c'est le détail piège.",
+      "aRetenir": "19 octobre 2025 · Louvre, galerie d'Apollon · 8 objets dérobés · couronne de l'impératrice Eugénie abandonnée dans la fuite · aucun blessé.",
+      "piege": "Ne dis pas que la couronne de l'impératrice Eugénie fait partie du butin emporté : elle a été abandonnée par les malfaiteurs. Huit objets sont partis, pas neuf.",
+      "source": {
+        "nom": "Ministère français de la Culture",
+        "url": "https://www.culture.gouv.fr/presse/communiques-de-presse/informations-relatives-au-vol-par-effraction-survenu-ce-dimanche-19-octobre-au-musee-du-louvre",
+        "mention": "Communiqué officiel du ministère de la Culture ; liste des objets dérobés."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er octobre 2025 ?",
+          "verso": "Rentrée scolaire et universitaire au Burkina Faso ; lancement officiel le 6 octobre à Dédougou."
+        },
+        {
+          "recto": "6 octobre 2025, à Dakar ?",
+          "verso": "Aboubakar Nacanabo désigné président du Conseil des ministres de l'UEMOA pour deux ans."
+        },
+        {
+          "recto": "9 et 10 octobre 2025 ?",
+          "verso": "Premier Forum international « Investir au Burkina Faso », plus de 1 200 participants."
+        },
+        {
+          "recto": "10 octobre 2025, deux événements ?",
+          "verso": "Cessez-le-feu à Gaza et annonce du Nobel de la paix à Maria Corina Machado."
+        },
+        {
+          "recto": "12 octobre 2025, football ?",
+          "verso": "Burkina 3-1 Éthiopie et Ghana 1-0 Comores, qualifié pour le Mondial."
+        },
+        {
+          "recto": "14 octobre 2025, à Madagascar ?",
+          "verso": "Destitution de Rajoelina et prise de pouvoir du colonel Randrianirina."
+        },
+        {
+          "recto": "15 octobre 2025 ?",
+          "verso": "38e commémoration de Thomas Sankara et lancement du Mois du Consommer local."
+        },
+        {
+          "recto": "16 octobre 2025, en Conseil des ministres ?",
+          "verso": "Projet de budget 2026 et décret sur les comptes des ONG à la BDT."
+        },
+        {
+          "recto": "19 octobre 2025, à Paris ?",
+          "verso": "Vol de huit bijoux de la Couronne au musée du Louvre."
+        },
+        {
+          "recto": "24 octobre 2025 ?",
+          "verso": "Départ du 36e Tour du Faso, première étape fictive."
+        },
+        {
+          "recto": "25 puis 27 octobre 2025 ?",
+          "verso": "Présidentielle ivoirienne le 25, résultats provisoires le 27 ; proclamation camerounaise le 27."
+        },
+        {
+          "recto": "27 au 31 octobre 2025 ?",
+          "verso": "Première Semaine nationale de lutte contre la cybercriminalité à Ouagadougou."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Pierre Landry Kaboré ?",
+          "verso": "Auteur du triplé des Étalons contre l'Éthiopie le 12 octobre 2025."
+        },
+        {
+          "recto": "Brama Traoré ?",
+          "verso": "Sélectionneur des Étalons lors des éliminatoires du Mondial 2026."
+        },
+        {
+          "recto": "Aboubakar Nacanabo ?",
+          "verso": "Ministre burkinabè des Finances, président du Conseil des ministres de l'UEMOA pour deux ans."
+        },
+        {
+          "recto": "Michael Randrianirina ?",
+          "verso": "Colonel malgache, chef du CAPSAT, au pouvoir depuis le 14 octobre 2025."
+        },
+        {
+          "recto": "Andry Rajoelina ?",
+          "verso": "Président malgache destitué le 14 octobre 2025 après avoir quitté le pays."
+        },
+        {
+          "recto": "Issa Tchiroma Bakary ?",
+          "verso": "Principal adversaire de Paul Biya, 35,19 % aux résultats officiels camerounais."
+        },
+        {
+          "recto": "Maria Corina Machado ?",
+          "verso": "Opposante vénézuélienne, prix Nobel de la paix 2025."
+        },
+        {
+          "recto": "Mohammed Kudus ?",
+          "verso": "Buteur du Ghana contre les Comores, but de la qualification au Mondial."
+        },
+        {
+          "recto": "Mahamadou Sana ?",
+          "verso": "Ministre burkinabè de la Sécurité, sous le patronage duquel s'est tenue la semaine anti-cybercriminalité."
+        },
+        {
+          "recto": "Pierre-Olivier Gourinchas ?",
+          "verso": "Économiste en chef du FMI lors des Perspectives d'octobre 2025."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "Budget 2026, recettes et dépenses ?",
+          "verso": "3 431,5 milliards de FCFA de recettes, 3 918,3 milliards de dépenses."
+        },
+        {
+          "recto": "Déficit du projet de budget 2026 ?",
+          "verso": "486,8 milliards de FCFA, soit 2,6 % du PIB."
+        },
+        {
+          "recto": "Forum Investir au Burkina, participants ?",
+          "verso": "Plus de 1 200 participants, dont 400 investisseurs de 48 nationalités (bilan de presse ; bilan officiel : plus de 1 200 investisseurs)."
+        },
+        {
+          "recto": "Enfants visés par la CPS+ d'octobre ?",
+          "verso": "Près de 4,9 millions d'enfants de 3 à 59 mois, 70 districts."
+        },
+        {
+          "recto": "Préjudice de la cybercriminalité 2020-2024 ?",
+          "verso": "Plus de 6,7 milliards de FCFA selon la BCLCC."
+        },
+        {
+          "recto": "Scores des présidentielles d'octobre ?",
+          "verso": "Biya 53,66 % au Cameroun, Ouattara 89,77 % en Côte d'Ivoire."
+        },
+        {
+          "recto": "Otages et détenus libérés à Gaza le 13 octobre ?",
+          "verso": "20 otages israéliens vivants et 1 968 détenus palestiniens."
+        },
+        {
+          "recto": "Croissance mondiale selon le FMI ?",
+          "verso": "3,3 % en 2024, 3,2 % prévue en 2025, 3,1 % prévue en 2026."
+        },
+        {
+          "recto": "Objets dérobés au Louvre ?",
+          "verso": "Huit objets ; la couronne de l'impératrice Eugénie abandonnée dans la fuite."
+        },
+        {
+          "recto": "Points du Ghana en éliminatoires ?",
+          "verso": "25 points, premier du groupe I, cinquième Coupe du monde."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Étalons qualifiés au Mondial 2026 ?",
+          "verso": "Non : deux victoires en octobre mais cinquièmes des meilleurs deuxièmes, hors barrages."
+        },
+        {
+          "recto": "Rentrée le 6 octobre ?",
+          "verso": "Non : reprise le 1er octobre, cérémonie officielle le 6 à Dédougou."
+        },
+        {
+          "recto": "Budget 2026 voté le 16 octobre ?",
+          "verso": "Non : projet adopté en Conseil des ministres et transmis à l'Assemblée."
+        },
+        {
+          "recto": "Nacanabo président de la BCEAO ?",
+          "verso": "Non : président du Conseil des ministres de l'UEMOA, réunion au siège de la BCEAO."
+        },
+        {
+          "recto": "Rajoelina a démissionné ?",
+          "verso": "Non : destitué par l'Assemblée après avoir quitté le pays."
+        },
+        {
+          "recto": "Résultats ivoiriens définitifs en octobre ?",
+          "verso": "Non : provisoires le 27 octobre, définitifs le 4 novembre."
+        },
+        {
+          "recto": "Cessez-le-feu à Gaza le 13 octobre ?",
+          "verso": "Non : le 10 octobre ; le 13, ce sont les libérations et le sommet."
+        },
+        {
+          "recto": "Nobel remis le 10 octobre ?",
+          "verso": "Non : annoncé le 10 octobre, remis le 10 décembre à Oslo."
+        },
+        {
+          "recto": "Vainqueur du Tour du Faso connu en octobre ?",
+          "verso": "Non : départ le 24 octobre, arrivée le 2 novembre."
+        },
+        {
+          "recto": "Neuf objets emportés du Louvre ?",
+          "verso": "Non : huit emportés, la couronne abandonnée dans la fuite."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-10-q01",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la rentrée scolaire 2025-2026 au Burkina Faso sont vraies ?",
+      "propositions": [
+        "Les écoles ont rouvert le 1er octobre 2025",
+        "Le lancement officiel a eu lieu le 6 octobre à Dédougou",
+        "Le lancement officiel a eu lieu le 1er octobre à Ouagadougou",
+        "Le taux de réussite au CEP cité au lancement était de 89,68 %"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : reprise le 1er octobre, cérémonie officielle le 6 octobre à Dédougou, CEP à 89,68 %. C est fausse : le 1er octobre est la date de reprise, pas celle de la cérémonie, et celle-ci s'est tenue à Dédougou."
+    },
+    {
+      "id": "2025-10-q02",
+      "zone": "burkina",
+      "question": "Quel pays était l'invité d'honneur du premier Forum international « Investir au Burkina Faso », les 9 et 10 octobre 2025 ?",
+      "propositions": [
+        "Le Ghana",
+        "Le Mali",
+        "La Chine",
+        "Le Niger"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : la Chine était le pays invité d'honneur. A, B et D sont fausses : le Ghana, le Mali et le Niger étaient des pays invités spéciaux, pas l'invité d'honneur."
+    },
+    {
+      "id": "2025-10-q03",
+      "zone": "burkina",
+      "question": "Quels chiffres du Forum « Investir au Burkina Faso » sont exacts, selon le bilan rapporté par la presse ?",
+      "propositions": [
+        "Plus de 1 200 participants au total",
+        "400 investisseurs de 48 nationalités",
+        "Plus de 1 200 investisseurs étrangers",
+        "48 investisseurs au total"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : plus de 1 200 participants, dont 400 investisseurs de 48 nationalités. C est fausse : les 1 200 sont les participants, pas seulement les investisseurs. D est fausse : 48, c'est le nombre de nationalités, pas d'investisseurs."
+    },
+    {
+      "id": "2025-10-q04",
+      "zone": "burkina",
+      "question": "Pourquoi les Étalons ne joueront-ils pas la Coupe du monde 2026 malgré leurs victoires d'octobre 2025 ?",
+      "propositions": [
+        "Ils ont perdu contre l'Éthiopie",
+        "Ils ont fini troisièmes de leur groupe",
+        "Leur victoire contre la Sierra Leone a été annulée",
+        "Ils ont fini cinquièmes des meilleurs deuxièmes, hors des quatre places de barrages"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : deuxièmes du groupe A, les Étalons terminent cinquièmes des meilleurs deuxièmes, alors que seuls les quatre premiers allaient en barrages. A est fausse : ils ont battu l'Éthiopie 3-1. B est fausse : ils sont deuxièmes du groupe. C est fausse : aucune annulation, la victoire 1-0 contre la Sierra Leone, à Monrovia, compte."
+    },
+    {
+      "id": "2025-10-q05",
+      "zone": "burkina",
+      "question": "Qui a inscrit un triplé lors du match Burkina Faso-Éthiopie du 12 octobre 2025 ?",
+      "propositions": [
+        "Pierre Landry Kaboré",
+        "Bertrand Traoré",
+        "Mohamed Zoungrana",
+        "Brama Traoré"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Pierre Landry Kaboré a marqué les trois buts burkinabè. B est fausse : Bertrand Traoré n'est pas l'auteur du triplé. C est fausse : Mohamed Zoungrana avait marqué le but de la victoire contre la Sierra Leone. D est fausse : Brama Traoré est le sélectionneur, pas un buteur du match."
+    },
+    {
+      "id": "2025-10-q06",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la commémoration du 15 octobre 2025 sont vraies ?",
+      "propositions": [
+        "C'était le 39e anniversaire de l'assassinat de Thomas Sankara",
+        "Sankara a été assassiné avec dix compagnons",
+        "Un cérémonial militaire a été annoncé chaque jeudi du mois",
+        "La cérémonie a eu lieu à Koudougou"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte. A est fausse : c'était le 38e anniversaire, le 39e tombe en 2026. B est fausse : Sankara a été assassiné avec douze compagnons. C est fausse : le cérémonial est prévu chaque premier jeudi du mois, pas chaque jeudi. D est fausse : la cérémonie s'est tenue au Mémorial Thomas Sankara, à Ouagadougou."
+    },
+    {
+      "id": "2025-10-q07",
+      "zone": "burkina",
+      "question": "La 6e édition du Mois du Consommer local, lancée le 15 octobre 2025, se célèbre dans combien de pays de l'UEMOA ?",
+      "propositions": [
+        "Un seul, le Burkina Faso",
+        "Trois, ceux de l'AES",
+        "Huit, tous les pays de l'UEMOA",
+        "Cinq"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le mois du consommer local est célébré dans les huit pays de l'UEMOA. A est fausse : ce n'est pas une initiative burkinabè isolée. B est fausse : l'AES compte trois pays, mais l'événement est communautaire UEMOA. D est fausse : l'UEMOA compte huit États membres."
+    },
+    {
+      "id": "2025-10-q08",
+      "zone": "burkina",
+      "question": "Quels montants du projet de budget 2026, adopté en Conseil des ministres le 16 octobre 2025, sont exacts ?",
+      "propositions": [
+        "Recettes : 3 918,3 milliards de FCFA",
+        "Dépenses : 3 431,5 milliards de FCFA",
+        "Déficit : 486,8 milliards de FCFA",
+        "Déficit : 2,6 % du PIB"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : déficit de 486,8 milliards de FCFA, soit 2,6 % du PIB. A et B sont fausses car inversées : les recettes sont de 3 431,5 milliards et les dépenses de 3 918,3 milliards."
+    },
+    {
+      "id": "2025-10-q09",
+      "zone": "burkina",
+      "question": "Que doivent désormais faire les ONG et associations agréées au Burkina Faso, selon le projet de décret adopté en Conseil des ministres le 16 octobre 2025 ?",
+      "propositions": [
+        "Ouvrir leurs comptes exclusivement à la Banque des dépôts du Trésor",
+        "Fermer toutes leurs activités",
+        "Déposer leurs fonds à la BCEAO",
+        "Payer leurs employés en espèces"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : tous leurs comptes de disponibilités doivent être domiciliés exclusivement à la Banque des dépôts du Trésor. B est fausse : le décret ne dissout pas les ONG. C est fausse : la banque visée est la BDT, pas la BCEAO. D est fausse : au contraire, tout doit passer par les comptes, pour la traçabilité."
+    },
+    {
+      "id": "2025-10-q10",
+      "zone": "burkina",
+      "question": "Quel est l'objectif affiché de Faso Andubè, plateforme annoncée le 17 octobre 2025 ?",
+      "propositions": [
+        "Vendre des machines importées aux entreprises burkinabè",
+        "Former uniquement des fonctionnaires aux métiers du numérique",
+        "Remplacer les universités et les écoles d'ingénieurs du pays",
+        "Guider les talents scientifiques et techniques vers un incubateur pour fabriquer des machines au Burkina"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : la plateforme recense les talents scientifiques et techniques, au Burkina et dans la diaspora, pour les guider vers un incubateur en construction et fabriquer des machines au Burkina. A est fausse : l'objectif est de fabriquer localement, pas d'importer. B est fausse : elle s'adresse à tout Burkinabè talentueux, pas aux seuls fonctionnaires. C est fausse : elle ne remplace pas les universités."
+    },
+    {
+      "id": "2025-10-q11",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la plateforme Faso Andubè sont vraies ?",
+      "propositions": [
+        "Elle recense les talents scientifiques et techniques burkinabè",
+        "Elle remplace les universités du pays",
+        "Elle doit orienter les talents vers un incubateur en construction",
+        "Elle est réservée aux fonctionnaires"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : inscription des talents et orientation vers un incubateur en construction pour fabriquer des machines au Burkina. B est fausse : elle ne remplace pas les universités. D est fausse : elle s'adresse à tout Burkinabè talentueux, y compris de la diaspora."
+    },
+    {
+      "id": "2025-10-q12",
+      "zone": "burkina",
+      "question": "Combien d'enfants le passage d'octobre 2025 de la chimio-prévention du paludisme saisonnier devait-il concerner ?",
+      "propositions": [
+        "Près de 490 000 enfants",
+        "Près de 49 millions d'enfants",
+        "Uniquement les enfants de Dédougou",
+        "Près de 4,9 millions d'enfants de 3 à 59 mois"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : près de 4,9 millions d'enfants de 3 à 59 mois, dans les 70 districts sanitaires. A et B sont fausses : ce sont des erreurs d'échelle. C est fausse : Dédougou est le lieu du lancement, la campagne couvre tout le pays."
+    },
+    {
+      "id": "2025-10-q13",
+      "zone": "burkina",
+      "question": "Pourquoi la première étape du 36e Tour du Faso, le 24 octobre 2025, a-t-elle été déclarée fictive ?",
+      "propositions": [
+        "À cause de la pluie",
+        "Parce que l'équipe du Cameroun n'était pas encore arrivée",
+        "Parce que le vainqueur était burkinabè",
+        "Parce que la route était coupée"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'absence de l'équipe camerounaise, encore en route, a rendu l'étape Ouagadougou-Koudougou fictive. A et D sont fausses : ni pluie ni route coupée n'ont été invoquées. C est fausse : l'étape a été remportée par le Marocain Driss El Alouani, et son caractère fictif ne tient pas au vainqueur."
+    },
+    {
+      "id": "2025-10-q14",
+      "zone": "burkina",
+      "question": "Quel préjudice financier la cybercriminalité a-t-elle causé au Burkina Faso entre 2020 et 2024, selon la BCLCC ?",
+      "propositions": [
+        "Plus de 6,7 milliards de FCFA",
+        "Plus de 670 millions de FCFA",
+        "Plus de 67 milliards de FCFA",
+        "Aucun préjudice mesuré"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : plus de 6,7 milliards de FCFA entre 2020 et 2024. B et C sont fausses : erreurs d'échelle. D est fausse : le préjudice a justement été mesuré et cité au lancement de la semaine nationale."
+    },
+    {
+      "id": "2025-10-q15",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le mois d'octobre 2025 au Burkina Faso sont vraies ?",
+      "propositions": [
+        "Le Tour du Faso s'est terminé le 24 octobre",
+        "Les Étalons se sont qualifiés pour la Coupe du monde 2026",
+        "La rentrée scolaire a eu lieu le 15 octobre",
+        "Le budget 2026 a été voté par l'Assemblée le 16 octobre"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte. A est fausse : le Tour du Faso a commencé le 24 octobre et s'est terminé le 2 novembre. B est fausse : les Étalons sont éliminés malgré leurs victoires. C est fausse : la rentrée date du 1er octobre. D est fausse : le 16 octobre, le projet de budget a été adopté en Conseil des ministres et transmis à l'Assemblée, pas voté."
+    },
+    {
+      "id": "2025-10-q16",
+      "zone": "region",
+      "question": "Qui préside le Conseil des ministres de l'UEMOA depuis le 7 octobre 2025, et pour combien de temps ?",
+      "propositions": [
+        "Adama Coulibaly, pour un an",
+        "Aboubakar Nacanabo, pour deux ans",
+        "Jean-Claude Kassi Brou, pour cinq ans",
+        "Abdoulaye Diop, pour deux ans"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le Burkinabè Aboubakar Nacanabo, pour deux ans à compter du 7 octobre 2025. A est fausse : Adama Coulibaly est le président sortant. C et D sont fausses : ni Jean-Claude Kassi Brou ni Abdoulaye Diop n'ont été désignés à cette présidence."
+    },
+    {
+      "id": "2025-10-q17",
+      "zone": "region",
+      "question": "Quelles affirmations sur la qualification du Ghana pour le Mondial 2026 sont vraies ?",
+      "propositions": [
+        "Le Ghana a perdu 0-1 contre les Comores le 12 octobre 2025",
+        "Le but ghanéen a été marqué par Pierre Landry Kaboré",
+        "C'est la première Coupe du monde du Ghana",
+        "Le Ghana termine deuxième du groupe A"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte. A est fausse : le Ghana a gagné 1-0. B est fausse : le but est de Mohammed Kudus ; Pierre Landry Kaboré est le buteur burkinabè contre l'Éthiopie. C est fausse : c'est la cinquième Coupe du monde du Ghana. D est fausse : le Ghana termine premier du groupe I avec 25 points ; le groupe A est celui du Burkina Faso."
+    },
+    {
+      "id": "2025-10-q18",
+      "zone": "region",
+      "question": "Que s'est-il passé à Madagascar le 14 octobre 2025 ?",
+      "propositions": [
+        "Andry Rajoelina a démissionné",
+        "L'Assemblée nationale a voté la destitution d'Andry Rajoelina",
+        "Le colonel Michael Randrianirina a annoncé la prise de pouvoir par l'armée",
+        "Le colonel Randrianirina a été investi chef de l'État le 14 octobre"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : destitution votée et prise de pouvoir annoncée par le colonel Randrianirina. A est fausse : Rajoelina n'a pas démissionné, il a quitté le pays puis été destitué. D est fausse : la prise de pouvoir est annoncée le 14 octobre, mais l'investiture de Randrianirina a lieu le 17 octobre."
+    },
+    {
+      "id": "2025-10-q19",
+      "zone": "region",
+      "question": "Quelles décisions ont été annoncées à l'issue de la réunion des chefs d'état-major de l'AES, le 20 octobre 2025 à Niamey ?",
+      "propositions": [
+        "La dissolution de la Force unifiée",
+        "La désignation du commandant de la Force unifiée et de son adjoint",
+        "Le retrait du Niger de l'AES",
+        "Des visites de terrain pour évaluer la préparation des bataillons"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : commandement désigné et visites de terrain avant déploiement. A est fausse : la réunion sert à opérationnaliser la force, pas à la dissoudre. C est fausse : aucun retrait n'a été annoncé, la réunion se tient justement à Niamey."
+    },
+    {
+      "id": "2025-10-q20",
+      "zone": "region",
+      "question": "Quels résultats officiels de la présidentielle camerounaise ont été proclamés le 27 octobre 2025 ?",
+      "propositions": [
+        "Paul Biya : 53,66 % des voix",
+        "Issa Tchiroma : 53,66 % des voix",
+        "Paul Biya : huitième mandat",
+        "Participation : 57,76 %"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : Biya réélu avec 53,66 % pour un huitième mandat, participation de 57,76 %. B est fausse : Issa Tchiroma obtient 35,19 % selon les résultats officiels, même s'il revendique la victoire avec d'autres chiffres."
+    },
+    {
+      "id": "2025-10-q21",
+      "zone": "region",
+      "question": "Quel score Alassane Ouattara a-t-il obtenu à la présidentielle ivoirienne du 25 octobre 2025, selon les résultats provisoires ?",
+      "propositions": [
+        "53,66 %",
+        "89,77 %",
+        "50,10 %",
+        "3,09 %"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 89,77 % des suffrages, dès le premier tour. A est fausse : 53,66 %, c'est le score de Paul Biya au Cameroun. C est fausse : 50,10 %, c'est le taux de participation. D est fausse : 3,09 %, c'est le score de Jean-Louis Billon."
+    },
+    {
+      "id": "2025-10-q22",
+      "zone": "region",
+      "question": "Pourquoi la fermeture des écoles et universités du Mali a-t-elle été annoncée le 26 octobre 2025 ?",
+      "propositions": [
+        "À cause d'une épidémie",
+        "À cause de la pénurie de carburant due au blocus des camions-citernes",
+        "Pour les vacances scolaires",
+        "À cause d'une grève des enseignants"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le blocus du carburant par le JNIM a paralysé les déplacements, d'où la fermeture jusqu'au 9 novembre. A, C et D sont fausses : ni épidémie, ni vacances, ni grève n'ont motivé cette fermeture nationale."
+    },
+    {
+      "id": "2025-10-q23",
+      "zone": "region",
+      "question": "Quelles affirmations sur l'Afrique en octobre 2025 sont vraies ?",
+      "propositions": [
+        "Le Burkina Faso s'est qualifié pour la Coupe du monde 2026",
+        "Andry Rajoelina a démissionné de lui-même",
+        "Paul Biya a perdu la présidentielle camerounaise",
+        "Alassane Ouattara a été battu au premier tour"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte. A est fausse : les Étalons sont éliminés. B est fausse : Rajoelina a été destitué après avoir quitté le pays. C est fausse : Biya est réélu avec 53,66 %. D est fausse : Ouattara est réélu avec 89,77 % dès le premier tour."
+    },
+    {
+      "id": "2025-10-q24",
+      "zone": "international",
+      "question": "Quelles affirmations sur Gaza en octobre 2025 sont vraies ?",
+      "propositions": [
+        "Le cessez-le-feu est entré en vigueur le 10 octobre",
+        "Les 20 derniers otages israéliens vivants ont été libérés le 13 octobre",
+        "Israël a libéré 1 968 détenus palestiniens",
+        "Le sommet de la paix s'est tenu à Charm el-Cheikh"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Toutes sont justes : cessez-le-feu le 10 octobre, libération des 20 otages vivants le 13, libération de 1 968 détenus palestiniens et sommet de Charm el-Cheikh le même jour."
+    },
+    {
+      "id": "2025-10-q25",
+      "zone": "international",
+      "question": "Qui a reçu le prix Nobel de la paix 2025, annoncé le 10 octobre à Oslo ?",
+      "propositions": [
+        "Donald Trump",
+        "Nicolás Maduro",
+        "António Guterres",
+        "Maria Corina Machado"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Maria Corina Machado, opposante vénézuélienne. A est fausse : Donald Trump n'a pas reçu le prix. B est fausse : Nicolás Maduro est le président que Machado combat. C est fausse : António Guterres n'est pas le lauréat 2025."
+    },
+    {
+      "id": "2025-10-q26",
+      "zone": "international",
+      "question": "Quelles affirmations sur le prix Nobel de la paix 2025 sont vraies ?",
+      "propositions": [
+        "Maria Corina Machado est la première Vénézuélienne lauréate",
+        "La cérémonie de remise a eu lieu le 10 octobre",
+        "Elle était interdite de se présenter à la présidentielle de 2024",
+        "Le prix récompense un accord de paix signé au Venezuela"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : première Vénézuélienne lauréate, interdite de candidature en 2024. B est fausse : le 10 octobre est l'annonce, la remise est le 10 décembre. D est fausse : le prix récompense son combat démocratique, pas un accord signé."
+    },
+    {
+      "id": "2025-10-q27",
+      "zone": "international",
+      "question": "Quelle croissance mondiale le FMI prévoyait-il pour 2025 dans ses Perspectives d'octobre 2025 ?",
+      "propositions": [
+        "2,8 %",
+        "3,1 %",
+        "3,2 %",
+        "3,3 %"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 3,2 % pour 2025. A est fausse : 2,8 % était la prévision d'avril. B est fausse : 3,1 % est la prévision pour 2026. D est fausse : 3,3 % est la croissance de 2024."
+    },
+    {
+      "id": "2025-10-q28",
+      "zone": "international",
+      "question": "Quelles affirmations sur le vol au musée du Louvre du 19 octobre 2025 sont vraies ?",
+      "propositions": [
+        "Huit objets ont été dérobés dans la galerie d'Apollon",
+        "La couronne de l'impératrice Eugénie a été emportée par les malfaiteurs",
+        "Le vol a eu lieu de nuit, musée fermé",
+        "Il n'y a eu aucun blessé"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : huit objets dérobés, aucun blessé. B est fausse : la couronne de l'impératrice Eugénie a été abandonnée dans la fuite. C est fausse : le vol a eu lieu en plein jour, peu après l'ouverture du musée."
+    },
+    {
+      "id": "2025-10-q29",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur octobre 2025 sont vraies ?",
+      "propositions": [
+        "Le premier Forum « Investir au Burkina Faso » a réuni plus de 1 200 participants",
+        "Faso Andubè est une plateforme de talents scientifiques et techniques",
+        "La semaine de lutte contre la cybercriminalité était la première édition",
+        "Le Mois du Consommer local en était à sa première édition"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : forum de plus de 1 200 participants, plateforme Faso Andubè, première semaine anti-cybercriminalité. D est fausse : le Mois du Consommer local en était à sa sixième édition."
+    },
+    {
+      "id": "2025-10-q30",
+      "zone": "international",
+      "question": "Quelles affirmations sur le monde en octobre 2025 sont vraies ?",
+      "propositions": [
+        "Le cessez-le-feu à Gaza a commencé le 13 octobre",
+        "Le Nobel de la paix a été remis à Oslo le 10 octobre",
+        "Le FMI prévoyait 3,2 % de croissance mondiale en 2026",
+        "Neuf objets ont été emportés du Louvre"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte. A est fausse : le cessez-le-feu date du 10 octobre, le 13 est le jour des libérations. B est fausse : annonce le 10 octobre, remise le 10 décembre. C est fausse : 3,2 % concerne 2025, 2026 est prévu à 3,1 %. D est fausse : huit objets ont été emportés, le neuvième, la couronne, a été abandonné."
+    }
+  ]
+}

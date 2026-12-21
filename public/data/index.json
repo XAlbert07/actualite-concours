@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T11:50:05.443Z",
+  "maj": "2026-12-21T11:59:15.316Z",
   "editions": [
     {
       "id": "2026-12-14_20",
@@ -132,11 +132,59 @@
       "faits": 19,
       "qcm": 28,
       "fichier": "/data/editions/2026-02.json"
+    },
+    {
+      "id": "2026-01",
+      "type": "mois",
+      "titre": "Janvier 2026",
+      "debut": "2026-01-01",
+      "fin": "2026-01-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 20,
+      "qcm": 28,
+      "fichier": "/data/editions/2026-01.json"
+    },
+    {
+      "id": "2025-12",
+      "type": "mois",
+      "titre": "Décembre 2025",
+      "debut": "2025-12-01",
+      "fin": "2025-12-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 19,
+      "qcm": 28,
+      "fichier": "/data/editions/2025-12.json"
+    },
+    {
+      "id": "2025-11",
+      "type": "mois",
+      "titre": "Novembre 2025",
+      "debut": "2025-11-01",
+      "fin": "2025-11-30",
+      "numero": null,
+      "prototype": false,
+      "faits": 19,
+      "qcm": 28,
+      "fichier": "/data/editions/2025-11.json"
+    },
+    {
+      "id": "2025-10",
+      "type": "mois",
+      "titre": "Octobre 2025",
+      "debut": "2025-10-01",
+      "fin": "2025-10-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 22,
+      "qcm": 30,
+      "fichier": "/data/editions/2025-10.json"
     }
   ],
   "totaux": {
-    "editions": 11,
-    "faits": 199,
-    "qcm": 286
+    "editions": 15,
+    "faits": 279,
+    "qcm": 400
   }
 }

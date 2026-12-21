@@ -1,0 +1,1020 @@
+{
+ "id": "2026-01",
+ "type": "mois",
+ "titre": "Janvier 2026",
+ "debut": "2026-01-01",
+ "fin": "2026-01-31",
+ "numero": null,
+ "essentiel": [
+  {
+   "texte": "29 janvier : dissolution des partis politiques par décret, patrimoine dévolu à l'État.",
+   "probabilite": 5
+  },
+  {
+   "texte": "29 janvier : adoption du Plan RELANCE 2026-2030, environ 36 000 milliards FCFA.",
+   "probabilite": 5
+  },
+  {
+   "texte": "12 janvier : gouvernement Rimtalba II, 22 membres, Premier ministre reconduit.",
+   "probabilite": 5
+  },
+  {
+   "texte": "18 janvier à Rabat : le Sénégal bat le Maroc 1-0 après prolongation en finale de la CAN 2025.",
+   "probabilite": 5
+  },
+  {
+   "texte": "11 janvier au Bénin : les 109 sièges de l'Assemblée vont à la mouvance présidentielle.",
+   "probabilite": 5
+  },
+  {
+   "texte": "3 janvier : les États-Unis capturent Nicolás Maduro au Venezuela, Delcy Rodríguez assure l'intérim.",
+   "probabilite": 5
+  }
+ ],
+ "faits": [
+  {
+   "id": "2026-01-f01",
+   "zone": "burkina",
+   "categorie": "Politique et institutions",
+   "probabilite": 5,
+   "statut": "Réalisé",
+   "titre": "Dissolution des partis : un décret, le patrimoine à l'État",
+   "date": "2026-01-29",
+   "lieu": "Ouagadougou",
+   "quoi": "Retiens la date : le **29 janvier 2026**, le Conseil des ministres présidé par le capitaine **Ibrahim Traoré** adopte un **décret portant dissolution des partis et formations politiques**. Le patrimoine des partis dissous est **dévolu à l'État**. Le ministre d'État **Émile Zerbo** explique la mesure par un diagnostic du système partisan et la refondation de l'État. Le même jour, un **projet de loi** abrogeant les textes sur les partis est adopté, à transmettre à l'Assemblée législative de transition.",
+   "pourquoi": "C'est le fait politique majeur du mois : la vie politique burkinabè tourne une page. Au concours, la date, le décret et le sort du patrimoine sont les repères.",
+   "aRetenir": "29 janvier 2026 · décret de dissolution des partis · patrimoine dévolu à l'État · Émile Zerbo · projet de loi d'abrogation transmis à l'ALT.",
+   "piege": "Ne dis pas que les lois sont déjà abrogées le 29 janvier : le décret dissout, l'abrogation suit le parcours législatif en février.",
+   "source": {
+    "nom": "Présidence du Faso",
+    "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+    "mention": "Compte rendu officiel du Conseil des ministres du 29 janvier 2026 ; recoupé par leFaso.net, BBC et Reuters via Boursorama. Nombre exact de partis dissous non donné par le communiqué, non questionné."
+   }
+  },
+  {
+   "id": "2026-01-f02",
+   "zone": "burkina",
+   "categorie": "Économie et finances",
+   "probabilite": 5,
+   "statut": "Annonce officielle",
+   "titre": "Plan RELANCE 2026-2030 : le nouveau référentiel de développement",
+   "date": "2026-01-29",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **29 janvier 2026**, le Conseil des ministres adopte le **Plan RELANCE**, nouveau référentiel national de développement pour **2026-2030**, présenté par le ministre de l'Économie et des Finances **Aboubakar Nacanabo**. Son coût est évalué à environ **36 000 milliards FCFA**, dont près des **deux tiers** doivent venir des ressources souveraines. Quatre piliers : sécurité et cohésion sociale ; refondation de l'État et gouvernance ; capital humain ; infrastructures et transformation structurante de l'économie.",
+   "pourquoi": "Un plan national de cinq ans, c'est une question classique : période, montant, piliers et objectifs chiffrés se demandent facilement.",
+   "aRetenir": "Plan RELANCE 2026-2030 · environ 36 000 milliards FCFA · deux tiers de ressources souveraines · quatre piliers · pauvreté visée de 42 % à 35 %.",
+   "piege": "Les 36 000 milliards sont une évaluation du plan, pas une somme déjà mobilisée ni dépensée.",
+   "source": {
+    "nom": "Présidence du Faso",
+    "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-29-janvier-2026-2/",
+    "mention": "Compte rendu officiel du Conseil des ministres du 29 janvier 2026 ; recoupé par C'Finance. Montant arrondi officiel, le document du plan donne 36 190,7 milliards FCFA."
+   }
+  },
+  {
+   "id": "2026-01-f03",
+   "zone": "burkina",
+   "categorie": "Politique et institutions",
+   "probabilite": 5,
+   "statut": "Réalisé",
+   "titre": "Remaniement : le gouvernement Rimtalba II compte 22 membres",
+   "date": "2026-01-12",
+   "lieu": "Ouagadougou",
+   "quoi": "Par décret n°**2026-0006** du **12 janvier 2026**, le président du Faso remanie le gouvernement. Le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** reste en place, avec une équipe de **22 membres**. Trois ministres d'État : le général de division **Célestin Simporé** à la Guerre et à la Défense patriotique, le commandant **Ismaël Sombié** à l'Agriculture, à l'Eau, aux Ressources animales et halieutiques, **Émile Zerbo** à l'Administration territoriale et à la Mobilité. **Annick Lydie Djouma Pikbougoum/Zingué Ouattara** arrive aux Sports, à la Jeunesse et à l'Emploi, à la place de **Roland Somda**.",
+   "pourquoi": "Les noms des ministres et les nouvelles appellations des départements tombent souvent en culture générale et en actualité.",
+   "aRetenir": "12 janvier 2026 · décret 2026-0006 · Rimtalba Ouédraogo reste Premier ministre · 22 membres · trois ministres d'État.",
+   "piege": "Ce n'est ni un nouveau Premier ministre ni une équipe entièrement nouvelle : la majorité des ministres est reconduite.",
+   "source": {
+    "nom": "Burkina24",
+    "url": "https://burkina24.com/2026/01/12/le-burkina-faso-dispose-dun-nouveau-gouvernement/",
+    "mention": "Décret n°2026-0006 du 12 janvier 2026 ; recoupé par Minute.bf et Burkina Demain. Seuls les noms et changements concordants entre reprises sont retenus."
+   }
+  },
+  {
+   "id": "2026-01-f04",
+   "zone": "burkina",
+   "categorie": "Sport",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "CAN 2025 : les Étalons éliminés 3-0 par la Côte d'Ivoire",
+   "date": "2026-01-06",
+   "lieu": "Marrakech (Maroc)",
+   "quoi": "Le **6 janvier 2026**, au Grand stade de **Marrakech**, les Étalons perdent **3-0** contre la **Côte d'Ivoire**, tenante du titre, en **huitième de finale** de la CAN 2025. Buts d'**Amad Diallo**, **Yan Diomandé** et **Bazoumana Touré**. Le Burkina avait terminé deuxième de son groupe avec six points, derrière l'Algérie. Comme lors de la CAN 2023, l'aventure s'arrête en huitième.",
+   "pourquoi": "Le parcours des Étalons est une question sportive presque sûre : adversaire, score, stade et étape de l'élimination.",
+   "aRetenir": "6 janvier 2026 · Marrakech · Côte d'Ivoire 3-0 Burkina Faso · élimination en huitième de finale · sélectionneur Brama Traoré.",
+   "piege": "La compétition s'appelle CAN 2025 même si le match se joue en janvier 2026 : ne te laisse pas piéger par l'année.",
+   "source": {
+    "nom": "Sidwaya",
+    "url": "https://www.sidwaya.info/sport/2026/01/07/can-2025-le-reve-brise/",
+    "mention": "Match du 6 janvier 2026 à Marrakech ; recoupé par la FIFA et beIN Sports. Minutes des 2e et 3e buts divergentes selon les sources, non questionnées."
+   }
+  },
+  {
+   "id": "2026-01-f05",
+   "zone": "burkina",
+   "categorie": "Sécurité et défense",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "La Brigade des VDP consacrée au rang d'armée",
+   "date": "2026-01-08",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **8 janvier 2026**, le Conseil des ministres adopte la relecture du décret du **28 avril 2023** qui avait créé la **Brigade des volontaires pour la défense de la Patrie**. L'innovation principale : la Brigade est consacrée au **rang d'armée**, avec des missions et une devise précisées. Le même Conseil adopte une ordonnance permettant, à titre exceptionnel, de nommer certains sous-officiers de carrière au grade de **sous-lieutenant** comme officiers du rang.",
+   "pourquoi": "La place des VDP dans le dispositif de défense est un sujet central de l'actualité sécuritaire burkinabè.",
+   "aRetenir": "8 janvier 2026 · Brigade des VDP au rang d'armée · décret d'origine du 28 avril 2023 · officiers du rang à titre exceptionnel.",
+   "piege": "Ne confonds pas la Brigade des VDP, structure de commandement, avec l'ensemble des volontaires eux-mêmes.",
+   "source": {
+    "nom": "Présidence du Faso",
+    "url": "https://www.presidencedufaso.bf/wp-content/uploads/2026/01/CONSEIL-DES-MINISTRES-N%C2%B0001-DU-08-JANVIER-2026.pdf",
+    "mention": "Compte rendu officiel du Conseil des ministres du 8 janvier 2026 ; recoupé par leFaso.net."
+   }
+  },
+  {
+   "id": "2026-01-f06",
+   "zone": "burkina",
+   "categorie": "Médias, droit et justice",
+   "probabilite": 3,
+   "statut": "Réalisé",
+   "titre": "Remises de peines : 963 détenus concernés",
+   "date": "2026-01-08",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **8 janvier 2026**, le Conseil des ministres adopte un décret de **remise de peines** à l'occasion du 1er janvier. Au total **963 détenus** sont concernés : **372** bénéficient d'une remise totale du reliquat de leur peine, **590** d'une remise partielle de **3 à 12 mois**, et **1 condamné à vie** voit sa peine commuée. Le droit de grâce du chef de l'État est prévu par l'article 54 de la Constitution.",
+   "pourquoi": "C'est un fait de justice précis et chiffré : total, répartition et base constitutionnelle peuvent être demandés.",
+   "aRetenir": "963 bénéficiaires · 372 remises totales · 590 remises partielles de 3 à 12 mois · 1 commutation · article 54 de la Constitution.",
+   "piege": "Ce ne sont pas 963 libérations immédiates : une remise partielle raccourcit la peine sans forcément libérer.",
+   "source": {
+    "nom": "Présidence du Faso",
+    "url": "https://www.presidencedufaso.bf/wp-content/uploads/2026/01/CONSEIL-DES-MINISTRES-N%C2%B0001-DU-08-JANVIER-2026.pdf",
+    "mention": "Compte rendu officiel du Conseil des ministres du 8 janvier 2026 ; recoupé par leFaso.net."
+   }
+  },
+  {
+   "id": "2026-01-f07",
+   "zone": "burkina",
+   "categorie": "Santé",
+   "probabilite": 4,
+   "statut": "Annonce officielle",
+   "titre": "Assurance maladie universelle : les conventions sont signées",
+   "date": "2026-01-13",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **13 janvier 2026**, la Caisse nationale d'assurance maladie universelle (**CNAMU**) signe des conventions avec des prestataires publics de soins. Au 5 janvier, **344 893 assurés** du public et du privé étaient déjà immatriculés. La phase pilote vise **31 441 agents publics cotisants** du Kadiogo et du Guiriko, avec leurs ayants droit. Les prestations sont annoncées à compter du **1er février 2026**.",
+   "pourquoi": "Le régime d'assurance maladie universelle, le RAMU, est une réforme sociale majeure : chiffres d'assurés et calendrier comptent.",
+   "aRetenir": "13 janvier 2026 · conventions CNAMU signées · 344 893 immatriculés · pilote de 31 441 agents · prestations annoncées le 1er février.",
+   "piege": "En janvier, on signe les conventions : les soins ne sont pas encore pris en charge, le démarrage est annoncé pour février.",
+   "source": {
+    "nom": "Ministère de la Fonction publique",
+    "url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2629&cHash=9a2eebd48b256f2331a26a882e8fee38",
+    "mention": "Cérémonie de signature du 13 janvier 2026 à Ouagadougou ; recoupé par Sidwaya. Prestations annoncées pour le 1er février, pas encore réalisées en janvier."
+   }
+  },
+  {
+   "id": "2026-01-f08",
+   "zone": "burkina",
+   "categorie": "Éducation",
+   "probabilite": 4,
+   "statut": "Annonce officielle",
+   "titre": "Plus de 110 milliards FCFA d'investissements présidentiels pour 2026",
+   "date": "2026-01-22",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **22 janvier 2026**, le Conseil des ministres adopte un programme d'investissements structurants de plus de **110 milliards FCFA** sur fonds propres, précisément **110 515 957 258 FCFA**. Côté éducation : achèvement de la première phase de **12 amphithéâtres** de 500 et 1 000 places dans dix villes, dont Ouagadougou et Bobo-Dioulasso, construction de **6 autres amphithéâtres** (dont un de 1 000 places à Koudougou), et **4 lycées techniques professionnels** à Bagré, Samandéni, Yako et Kaya. Santé et agriculture ont aussi leur volet, avec 5 services d'anesthésie-réanimation et 100 tracteurs annoncés.",
+   "pourquoi": "Le montant, les amphithéâtres et les lycées techniques sont des repères concrets pour une question sur les priorités de 2026.",
+   "aRetenir": "22 janvier 2026 · plus de 110 milliards FCFA · 12 amphithéâtres · 4 lycées techniques · fonds propres.",
+   "piege": "Au 22 janvier, ce sont des travaux programmés ou à achever en 2026, pas des inaugurations déjà faites. Et Koudougou n'est pas dans les 12 amphithéâtres à achever : son amphithéâtre de 1 000 places est un chantier de construction séparé.",
+   "source": {
+    "nom": "Sidwaya",
+    "url": "https://www.sidwaya.info/2026/01/22/burkina-faso-plus-de-110-milliards-fcfa-dinvestissements-structurants-pour-accelerer-le-developpement-economique-et-social/",
+    "mention": "Conseil des ministres du 22 janvier 2026, montant précis du compte rendu officiel ; programme 2026, pas des inaugurations."
+   }
+  },
+  {
+   "id": "2026-01-f09",
+   "zone": "burkina",
+   "categorie": "Agriculture et élevage",
+   "probabilite": 3,
+   "statut": "Annonce officielle",
+   "titre": "Collecte bord champ : objectif de 530 000 tonnes pour la SONAGESS",
+   "date": "2026-01-08",
+   "lieu": "Ouagadougou",
+   "quoi": "Au Conseil des ministres du **8 janvier 2026**, le gouvernement présente l'objectif de collecte bord champ de la **SONAGESS** pour la campagne 2025-2026 : **530 000 tonnes** au total, dont **300 000 tonnes de riz paddy**, 150 000 de maïs, 30 000 de sorgho, 15 000 de mil et 35 000 de niébé. Le coût de la collecte est évalué à près de **96 milliards FCFA**, hors transport et manutention.",
+   "pourquoi": "La souveraineté alimentaire passe par ces chiffres : objectif total et part du riz sont les deux repères à garder.",
+   "aRetenir": "Objectif 530 000 tonnes · 300 000 tonnes de riz paddy · collecte par la SONAGESS · campagne 2025-2026.",
+   "piege": "530 000 tonnes, c'est l'objectif annoncé, pas la quantité déjà collectée au 8 janvier.",
+   "source": {
+    "nom": "Présidence du Faso",
+    "url": "https://www.presidencedufaso.bf/wp-content/uploads/2026/01/CONSEIL-DES-MINISTRES-N%C2%B0001-DU-08-JANVIER-2026.pdf",
+    "mention": "Compte rendu officiel du Conseil des ministres du 8 janvier 2026 ; recoupé par leFaso.net. Objectif de collecte, pas quantité déjà collectée."
+   }
+  },
+  {
+   "id": "2026-01-f10",
+   "zone": "burkina",
+   "categorie": "Science et technologie",
+   "probabilite": 3,
+   "statut": "Annonce officielle",
+   "titre": "Un satellite de télécommunications pour l'AES en discussion",
+   "date": "2026-01-21",
+   "lieu": "Ouagadougou",
+   "quoi": "Le **21 janvier 2026**, le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** reçoit l'ambassadeur de Russie **Igor Martynov**, accompagné du cosmonaute **Alexandre Gorbounov**. Ils discutent d'exploration spatiale et de la **possibilité** d'un accord pour mettre en orbite un **satellite de télécommunications** au bénéfice des pays de l'AES. Selon l'ambassadeur, c'est la première visite officielle d'un cosmonaute en Afrique de l'Ouest.",
+   "pourquoi": "C'est le fait science du mois, lié à la coopération avec la Russie : noms, date et nature exacte de l'annonce comptent.",
+   "aRetenir": "21 janvier 2026 · cosmonaute Alexandre Gorbounov à Ouagadougou · satellite AES en discussion · aucun lancement.",
+   "piege": "Aucun satellite n'est lancé en janvier : on discute d'un possible accord, rien de plus.",
+   "source": {
+    "nom": "Primature du Burkina Faso",
+    "url": "https://primature.gov.bf/cooperation-scientifique-le-premier-ministre-echange-avec-un-cosmonaute/",
+    "mention": "Audience du 21 janvier 2026 à la Primature ; recoupé par Space in Africa. Discussion d'un possible accord, aucun lancement."
+   }
+  },
+  {
+   "id": "2026-01-f11",
+   "zone": "region",
+   "categorie": "Politique et institutions",
+   "probabilite": 5,
+   "statut": "Réalisé",
+   "titre": "Bénin : les législatives donnent les 109 sièges à la mouvance présidentielle",
+   "date": "2026-01-11",
+   "lieu": "Bénin",
+   "quoi": "Le **11 janvier 2026**, le Bénin élit les **109 députés** de son Assemblée nationale. L'**Union progressiste le Renouveau** obtient **60 sièges** et le **Bloc républicain 49** : les deux partis proches du président **Patrice Talon** prennent donc tous les sièges. La participation définitive est de **36,74 %**. Les Démocrates, principal parti d'opposition, recueillent environ 16 % des voix mais **aucun siège**, car le code électoral exige **20 % dans chacune des 24 circonscriptions** pour accéder à la répartition des sièges, et ils n'ont pas conclu l'accord de coalition qui aurait abaissé le seuil.",
+   "pourquoi": "Un voisin, un scrutin, un seuil électoral qui exclut l'opposition : c'est exactement le genre de fait régional demandé au concours.",
+   "aRetenir": "11 janvier 2026 · 109 sièges · UP-R 60, BR 49 · participation définitive 36,74 % · seuil de 20 % par circonscription.",
+   "piege": "Les Démocrates ne sont pas absents du vote : ils ont des voix, mais le seuil de 20 % par circonscription leur ferme l'Assemblée.",
+   "source": {
+    "nom": "Union interparlementaire (IPU Parline)",
+    "url": "https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20260111/",
+    "mention": "Résultats définitifs proclamés par la Cour constitutionnelle le 19 janvier 2026 ; sièges et participation définitive retenus, pourcentages provisoires écartés."
+   }
+  },
+  {
+   "id": "2026-01-f12",
+   "zone": "region",
+   "categorie": "Politique et institutions",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "Guinée : Mamadi Doumbouya investi président pour sept ans",
+   "date": "2026-01-17",
+   "lieu": "Conakry (Guinée)",
+   "quoi": "Le **17 janvier 2026**, **Mamadi Doumbouya** est investi président de la Guinée au stade Général Lansana Conté de Nongo, à Conakry. Il avait remporté l'élection présidentielle du **28 décembre 2025** dès le premier tour avec **86,72 %** des voix, face à huit autres candidats. Son mandat est de **sept ans**, selon la nouvelle Constitution.",
+   "pourquoi": "La Guinée sort de la transition militaire par les urnes : date d'investiture, score et durée du mandat sont les repères.",
+   "aRetenir": "17 janvier 2026 · investiture à Conakry · 86,72 % au premier tour · mandat de sept ans.",
+   "piege": "Le vote date du 28 décembre 2025 : janvier contient la validation et l'investiture, pas l'élection. Et la Guinée n'est pas membre de l'AES.",
+   "source": {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/1/18/military-leader-doumbouya-sworn-in-as-guineas-president",
+    "mention": "Investiture du 17 janvier 2026 à Conakry ; recoupé par Xinhua. Élection le 28 décembre 2025."
+   }
+  },
+  {
+   "id": "2026-01-f13",
+   "zone": "region",
+   "categorie": "Diplomatie",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "Guinée : l'Union africaine puis la CEDEAO lèvent leurs sanctions",
+   "date": "2026-01-28",
+   "lieu": "Addis-Abeba et Abuja",
+   "quoi": "Fin janvier 2026, la Guinée tourne la page des sanctions. Le Conseil de paix et de sécurité de l'**Union africaine** lève ses mesures le **22 janvier**, puis la **CEDEAO** décide le **28 janvier** de lever toutes ses sanctions résiduelles, avec effet immédiat. La Guinée réintègre pleinement les organes de décision de la CEDEAO, présidée alors par **Julius Maada Bio**, président de la Sierra Leone.",
+   "pourquoi": "C'est le pendant diplomatique de l'investiture : deux organisations, deux dates, une réintégration complète.",
+   "aRetenir": "UA le 22 janvier · CEDEAO le 28 janvier · levée totale des sanctions · réintégration complète de la Guinée.",
+   "piege": "Ne confonds pas le cas guinéen avec celui des pays de l'AES, qui suivent une autre trajectoire vis-à-vis de la CEDEAO. Les communiqués sont publiés le lendemain des décisions : retiens l'ordre UA puis CEDEAO, fin janvier.",
+   "source": {
+    "nom": "China Daily",
+    "url": "https://global.chinadaily.com.cn/a/202601/29/WS697b3c32a310d6866eb3678e.html",
+    "mention": "Décisions de fin janvier 2026, communiqués publiés le lendemain ; recoupé par les reprises du communiqué de la CEDEAO."
+   }
+  },
+  {
+   "id": "2026-01-f14",
+   "zone": "region",
+   "categorie": "Politique et institutions",
+   "probabilite": 3,
+   "statut": "Réalisé",
+   "titre": "Côte d'Ivoire : Robert Beugré Mambé reconduit Premier ministre",
+   "date": "2026-01-21",
+   "lieu": "Abidjan (Côte d'Ivoire)",
+   "quoi": "Après les législatives du 27 décembre 2025, remportées par le RHDP avec **197 sièges sur 255**, le gouvernement ivoirien démissionne le **7 janvier 2026**. Le **21 janvier**, le président **Alassane Ouattara** renomme **Robert Beugré Mambé** Premier ministre par décret, et le nouveau gouvernement est annoncé le **23 janvier**. **Téné Birahima Ouattara**, ministre de la Défense, devient aussi vice-Premier ministre.",
+   "pourquoi": "La recomposition du gouvernement du voisin ivoirien est un repère régional utile : dates et noms clés suffisent.",
+   "aRetenir": "7 janvier démission du gouvernement · 21 janvier Mambé reconduit · 23 janvier nouveau gouvernement · RHDP 197 sièges sur 255.",
+   "piege": "Mambé ne devient pas Premier ministre pour la première fois : il occupe le poste depuis octobre 2023, il est reconduit.",
+   "source": {
+    "nom": "Xinhua",
+    "url": "https://english.news.cn/africa/20260121/d1dd7180092e4b289c587684c0da5c13/c.html",
+    "mention": "Séquence des 7, 21 et 23 janvier 2026 ; recoupé par Ecofin Agency. Taille du gouvernement divergente selon les reprises, non questionnée."
+   }
+  },
+  {
+   "id": "2026-01-f15",
+   "zone": "region",
+   "categorie": "Sport",
+   "probabilite": 5,
+   "statut": "Réalisé",
+   "titre": "CAN 2025 : le Sénégal bat le Maroc en finale, 1-0 après prolongation",
+   "date": "2026-01-18",
+   "lieu": "Rabat (Maroc)",
+   "quoi": "Le **18 janvier 2026**, au stade Prince Moulay Abdallah de **Rabat**, le **Sénégal** bat le **Maroc**, pays hôte, **1-0 après prolongation** en finale de la CAN 2025. **Pape Gueye** marque l'unique but à la **94e minute**, juste après un penalty manqué par le Marocain **Brahim Díaz** dans le temps additionnel. C'est le **deuxième titre** continental du Sénégal ; le Maroc attend toujours un deuxième sacre depuis 1976.",
+   "pourquoi": "Une finale de CAN chez le pays hôte, décidée en prolongation : vainqueur, score, buteur et lieu sont à connaître.",
+   "aRetenir": "18 janvier 2026 · Rabat · Sénégal 1-0 Maroc après prolongation · but de Pape Gueye à la 94e · deuxième titre sénégalais.",
+   "piege": "L'édition s'appelle CAN 2025 mais la finale se joue en janvier 2026. Le contentieux juridique qui suit ne change pas le résultat sur le terrain ce soir-là.",
+   "source": {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/01/19/can-2025-dans-la-confusion-et-le-desordre-le-senegal-prive-le-maroc-d-un-titre-a-domicile-et-decroche-un-second-trophee-continental_6663146_3212.html",
+    "mention": "Finale du 18 janvier 2026 à Rabat ; recoupée par Le Temps et 20 Minutes. Résultat sur le terrain retenu, contentieux juridique ultérieur non questionné ici."
+   }
+  },
+  {
+   "id": "2026-01-f16",
+   "zone": "region",
+   "categorie": "Sécurité et défense",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "Niger : attaque contre l'aéroport de Niamey, revendiquée par l'État islamique",
+   "date": "2026-01-29",
+   "lieu": "Niamey (Niger)",
+   "quoi": "Dans la nuit du **28 au 29 janvier 2026**, des assaillants attaquent l'**aéroport international Diori Hamani** et la base aérienne 101 de **Niamey**. Selon le bilan officiel nigérien, **20 assaillants** sont tués, 11 capturés et **4 soldats** nigériens blessés. Le **30 janvier**, l'**État islamique au Sahel** revendique l'attaque. Le président **Abdourahamane Tiani** remercie les partenaires russes et accuse plusieurs chefs d'État voisins, accusations rejetées notamment par le Bénin.",
+   "pourquoi": "Un aéroport de capitale de l'AES attaqué : date, lieu, revendication et bilan officiel présenté comme tel sont les repères sûrs.",
+   "aRetenir": "Nuit du 28 au 29 janvier 2026 · aéroport Diori Hamani, Niamey · revendication de l'État islamique le 30 janvier.",
+   "piege": "Les accusations du président Tiani contre des voisins ne sont pas des faits établis : distingue bilan officiel, revendication et accusations politiques.",
+   "source": {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/1/30/isil-claims-deadly-attack-on-air-base-near-niger",
+    "mention": "Nuit du 28 au 29 janvier 2026, revendication du 30 janvier ; recoupé par Crisis Group et Channels. Bilan présenté comme officiel, accusations distinguées des faits."
+   }
+  },
+  {
+   "id": "2026-01-f17",
+   "zone": "international",
+   "categorie": "Sécurité et défense",
+   "probabilite": 5,
+   "statut": "Réalisé",
+   "titre": "Venezuela : les États-Unis capturent Nicolás Maduro",
+   "date": "2026-01-03",
+   "lieu": "Caracas (Venezuela)",
+   "quoi": "Dans la nuit du **3 janvier 2026**, les forces américaines mènent l'opération **Absolute Resolve** à Caracas et capturent le président vénézuélien **Nicolás Maduro** et son épouse **Cilia Flores**, emmenés à New York pour répondre d'accusations de narcoterrorisme. La vice-présidente **Delcy Rodríguez** est investie présidente par intérim le **5 janvier**. Le 5 janvier aussi, Maduro comparaît devant un tribunal de New York et plaide non coupable.",
+   "pourquoi": "C'est le choc international du début d'année : date, nom de l'opération, capturés et succession par intérim se demandent.",
+   "aRetenir": "3 janvier 2026 · opération Absolute Resolve · Maduro et Cilia Flores capturés · Delcy Rodríguez présidente par intérim le 5 janvier.",
+   "piege": "Delcy Rodríguez n'est pas élue présidente : elle assure l'intérim après la capture. Les bilans humains du raid varient selon les sources, ne les récite pas comme certains.",
+   "source": {
+    "nom": "Le Temps",
+    "url": "https://www.letemps.ch/monde/en-direct-crise-au-venezuela-nicolas-maduro-renverse-par-les-americains-les-etats-unis-disent-controler-le-pays",
+    "mention": "Nuit du 3 janvier 2026 à Caracas, intérim le 5 janvier ; recoupé par la RTS. Bilan humain divergent, non questionné."
+   }
+  },
+  {
+   "id": "2026-01-f18",
+   "zone": "international",
+   "categorie": "Politique et institutions",
+   "probabilite": 4,
+   "statut": "Réalisé",
+   "titre": "Iran : manifestations réprimées, internet coupé dans tout le pays",
+   "date": "2026-01-08",
+   "lieu": "Téhéran (Iran)",
+   "quoi": "Parties le **28 décembre 2025** du Grand Bazar de Téhéran sur fond de vie chère et de chute de la monnaie, les manifestations s'étendent à tout l'Iran. Le **8 janvier 2026**, les autorités coupent **internet dans tout le pays** et la répression des nuits des 8 et 9 janvier fait des milliers de morts selon les organisations de défense des droits humains. Les bilans divergent fortement : les autorités iraniennes annoncent **3 117 morts**, des ONG de plusieurs milliers de manifestants tués.",
+   "pourquoi": "C'est la crise qui précède les frappes de février : origine économique, coupure d'internet et divergence des bilans sont l'essentiel.",
+   "aRetenir": "Début le 28 décembre 2025 au Grand Bazar · internet coupé le 8 janvier 2026 · répression des 8 et 9 janvier · bilans divergents.",
+   "piege": "Aucun bilan unique n'est établi : retiens la divergence entre sources officielles et ONG, pas un chiffre comme s'il était certain.",
+   "source": {
+    "nom": "RTS",
+    "url": "https://www.rts.ch/info/monde/2026/minute-par-minute/29115555.html",
+    "mention": "Manifestations depuis le 28 décembre 2025, coupure d'internet le 8 janvier 2026 ; recoupé par Iran Human Rights, HRANA et le rapport officiel iranien transmis à l'ONU. Bilans divergents, la divergence est le fait retenu."
+   }
+  },
+  {
+   "id": "2026-01-f19",
+   "zone": "international",
+   "categorie": "Diplomatie",
+   "probabilite": 4,
+   "statut": "Annonce officielle",
+   "titre": "Groenland : à Davos, Trump renonce à la force et aux surtaxes",
+   "date": "2026-01-21",
+   "lieu": "Davos (Suisse)",
+   "quoi": "Le **21 janvier 2026**, au Forum économique mondial de **Davos**, le président américain **Donald Trump** déclare qu'il n'utilisera pas la force pour prendre le **Groenland**, territoire semi-autonome danois. Après une rencontre avec le secrétaire général de l'OTAN, **Mark Rutte**, il annonce le **cadre d'un futur accord** sur la sécurité arctique et retire sa menace de surtaxes douanières contre huit pays européens, prévue pour le 1er février.",
+   "pourquoi": "Groenland, OTAN, droits de douane : un fait de diplomatie et d'économie qui peut tomber en question d'actualité mondiale.",
+   "aRetenir": "21 janvier 2026 · Davos · pas de recours à la force · cadre d'accord avec l'OTAN · surtaxes retirées.",
+   "piege": "Le Groenland ne devient pas américain : il reste danois, et l'annonce porte sur un cadre d'accord de sécurité, pas sur une cession.",
+   "source": {
+    "nom": "Boursorama, dépêche Reuters",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/trump-retire-sa-menace-de-taxes-douanieres-liees-au-groenland-cite-une-entente-avec-l-otan-79fc9ee7f63c3a71d43efa4004c1c67e",
+    "mention": "Davos, 21 janvier 2026 ; recoupé par la RTS et AP. Cadre d'un futur accord annoncé, pas une cession du Groenland."
+   }
+  },
+  {
+   "id": "2026-01-f20",
+   "zone": "international",
+   "categorie": "Sport",
+   "probabilite": 3,
+   "statut": "Réalisé",
+   "titre": "Open d'Australie : Elena Rybakina remporte la finale dames",
+   "date": "2026-01-31",
+   "lieu": "Melbourne (Australie)",
+   "quoi": "Le **31 janvier 2026**, à Melbourne, la Kazakhe **Elena Rybakina** remporte l'Open d'Australie en battant la numéro un mondiale **Aryna Sabalenka** en trois sets : **6-4, 4-6, 6-4**. Menée 3-0 dans la manche décisive, elle renverse le match et conclut sur un ace. C'est son **deuxième titre du Grand Chelem** et sa revanche de la finale de 2023, perdue contre la même adversaire.",
+   "pourquoi": "Premier tournoi du Grand Chelem de l'année : vainqueure, finaliste et score sont les repères sportifs du mois.",
+   "aRetenir": "31 janvier 2026 · Rybakina bat Sabalenka 6-4, 4-6, 6-4 · deuxième titre du Grand Chelem.",
+   "piege": "La finale messieurs, gagnée par Carlos Alcaraz contre Novak Djokovic, se joue le 1er février : elle appartient au mois suivant.",
+   "source": {
+    "nom": "Tennis Australia",
+    "url": "https://www.tennis.com.au/content/dam/tennisaustralia/documents/reports/ao-by-the-numbers/AO26-By-the-Numbers.pdf",
+    "mention": "Finale dames du 31 janvier 2026 à Melbourne ; recoupée par Al Jazeera. Finale messieurs le 1er février, mois suivant."
+   }
+  }
+ ],
+ "revision": [
+  {
+   "type": "Dates à retenir",
+   "cartes": [
+    {
+     "recto": "3 janv. 2026",
+     "verso": "Capture de Nicolás Maduro par les forces américaines à Caracas, opération Absolute Resolve."
+    },
+    {
+     "recto": "6 janv. 2026",
+     "verso": "Étalons éliminés 3-0 par la Côte d'Ivoire en huitième de finale de la CAN 2025, à Marrakech."
+    },
+    {
+     "recto": "8 janv. 2026",
+     "verso": "Brigade des VDP au rang d'armée ; remises de peines pour 963 détenus ; internet coupé en Iran."
+    },
+    {
+     "recto": "11 janv. 2026",
+     "verso": "Législatives au Bénin : UP-R 60 sièges, Bloc républicain 49, opposition sans siège."
+    },
+    {
+     "recto": "12 janv. 2026",
+     "verso": "Remaniement au Burkina Faso : gouvernement Rimtalba II de 22 membres."
+    },
+    {
+     "recto": "17 janv. 2026",
+     "verso": "Investiture de Mamadi Doumbouya, président de la Guinée pour sept ans."
+    },
+    {
+     "recto": "18 janv. 2026",
+     "verso": "Finale de la CAN 2025 à Rabat : Sénégal 1-0 Maroc après prolongation."
+    },
+    {
+     "recto": "21 janv. 2026",
+     "verso": "À Davos, Trump renonce à la force pour le Groenland ; à Ouagadougou, un cosmonaute russe est reçu."
+    },
+    {
+     "recto": "22 janv. 2026",
+     "verso": "Plus de 110 milliards FCFA d'investissements présidentiels adoptés ; l'UA lève ses sanctions contre la Guinée."
+    },
+    {
+     "recto": "29 janv. 2026",
+     "verso": "Dissolution des partis et Plan RELANCE au Burkina Faso ; attaque de l'aéroport de Niamey dans la nuit du 28 au 29."
+    }
+   ]
+  },
+  {
+   "type": "Noms et fonctions",
+   "cartes": [
+    {
+     "recto": "Émile Zerbo",
+     "verso": "Ministre d'État à l'Administration territoriale et à la Mobilité : il annonce la dissolution des partis le 29 janvier 2026."
+    },
+    {
+     "recto": "Aboubakar Nacanabo",
+     "verso": "Ministre de l'Économie et des Finances : il présente le Plan RELANCE 2026-2030."
+    },
+    {
+     "recto": "Célestin Simporé",
+     "verso": "Général de division, ministre d'État à la Guerre et à la Défense patriotique depuis le remaniement du 12 janvier."
+    },
+    {
+     "recto": "Annick Pikbougoum",
+     "verso": "Ministre des Sports, de la Jeunesse et de l'Emploi depuis le 12 janvier 2026."
+    },
+    {
+     "recto": "Mamadi Doumbouya",
+     "verso": "Président de la Guinée, investi le 17 janvier 2026 pour un mandat de sept ans."
+    },
+    {
+     "recto": "Robert Beugré Mambé",
+     "verso": "Premier ministre de Côte d'Ivoire, reconduit le 21 janvier 2026."
+    },
+    {
+     "recto": "Pape Gueye",
+     "verso": "Milieu sénégalais, buteur de la finale de la CAN 2025 à la 94e minute."
+    },
+    {
+     "recto": "Delcy Rodríguez",
+     "verso": "Présidente par intérim du Venezuela après la capture de Nicolás Maduro."
+    },
+    {
+     "recto": "Mark Rutte",
+     "verso": "Secrétaire général de l'OTAN, interlocuteur de Trump sur le Groenland à Davos."
+    },
+    {
+     "recto": "Elena Rybakina",
+     "verso": "Joueuse kazakhe, vainqueure de l'Open d'Australie le 31 janvier 2026."
+    }
+   ]
+  },
+  {
+   "type": "Chiffres à retenir",
+   "cartes": [
+    {
+     "recto": "36 000 milliards FCFA",
+     "verso": "Coût évalué du Plan RELANCE 2026-2030, dont près des deux tiers de ressources souveraines."
+    },
+    {
+     "recto": "22 membres",
+     "verso": "Effectif du gouvernement Rimtalba II issu du remaniement du 12 janvier 2026."
+    },
+    {
+     "recto": "963 détenus",
+     "verso": "Bénéficiaires des remises de peines du 8 janvier : 372 totales, 590 partielles, 1 commutation."
+    },
+    {
+     "recto": "344 893 assurés",
+     "verso": "Immatriculés à l'assurance maladie universelle au 5 janvier 2026."
+    },
+    {
+     "recto": "110 milliards FCFA",
+     "verso": "Investissements présidentiels 2026 adoptés le 22 janvier, dont 12 amphithéâtres."
+    },
+    {
+     "recto": "530 000 tonnes",
+     "verso": "Objectif de collecte bord champ de la SONAGESS, dont 300 000 tonnes de riz paddy."
+    },
+    {
+     "recto": "60 et 49 sièges",
+     "verso": "UP-R et Bloc républicain aux législatives béninoises : les 109 sièges à la mouvance présidentielle."
+    },
+    {
+     "recto": "86,72 %",
+     "verso": "Score de Mamadi Doumbouya au premier tour de la présidentielle guinéenne du 28 décembre 2025."
+    },
+    {
+     "recto": "36,74 %",
+     "verso": "Participation aux législatives béninoises du 11 janvier 2026."
+    },
+    {
+     "recto": "1-0 après prolongation",
+     "verso": "Score de la finale de la CAN 2025, Sénégal contre Maroc, but à la 94e minute."
+    }
+   ]
+  },
+  {
+   "type": "Pièges et confusions",
+   "cartes": [
+    {
+     "recto": "Dissolution ou abrogation ?",
+     "verso": "29 janvier : décret de dissolution des partis. L'abrogation des lois par l'Assemblée vient en février."
+    },
+    {
+     "recto": "CAN 2025 ou CAN 2026 ?",
+     "verso": "CAN 2025 : l'édition commence en décembre 2025, la finale se joue le 18 janvier 2026."
+    },
+    {
+     "recto": "Élection ou investiture en Guinée ?",
+     "verso": "Élection le 28 décembre 2025, investiture de Doumbouya le 17 janvier 2026."
+    },
+    {
+     "recto": "RAMU : janvier ou février ?",
+     "verso": "Conventions signées le 13 janvier, prestations annoncées à compter du 1er février 2026."
+    },
+    {
+     "recto": "530 000 ou 300 000 tonnes ?",
+     "verso": "530 000 tonnes d'objectif total de collecte, dont 300 000 tonnes de riz paddy."
+    },
+    {
+     "recto": "Satellite AES : lancé ou discuté ?",
+     "verso": "Discuté le 21 janvier 2026 à Ouagadougou : aucun lancement, aucun accord définitif."
+    },
+    {
+     "recto": "Groenland : cédé ou protégé ?",
+     "verso": "Pas cédé : cadre d'accord de sécurité arctique, le Groenland reste danois."
+    },
+    {
+     "recto": "Finales de l'Open d'Australie ?",
+     "verso": "Dames le 31 janvier 2026, Rybakina ; messieurs le 1er février, Alcaraz. Deux mois différents."
+    }
+   ]
+  }
+ ],
+ "qcm": [
+  {
+   "id": "2026-01-q01",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur la dissolution des partis du 29 janvier 2026 sont vraies ?",
+   "propositions": [
+    "Elle est prononcée par décret adopté en Conseil des ministres",
+    "Le patrimoine des partis dissous est dévolu à l'État",
+    "Elle est annoncée par le ministre de la Justice",
+    "Elle crée un parti unique d'État"
+   ],
+   "bonnesReponses": [
+    0,
+    1
+   ],
+   "explication": "A et B sont justes : décret du 29 janvier 2026 et patrimoine dévolu à l'État. C est fausse : c'est Émile Zerbo, ministre d'État à l'Administration territoriale, qui l'explique. D est fausse : aucun parti unique n'est créé."
+  },
+  {
+   "id": "2026-01-q02",
+   "zone": "burkina",
+   "question": "Le 29 janvier 2026, qu'advient-il des lois qui encadraient les partis politiques ?",
+   "propositions": [
+    "Elles sont abrogées le jour même par l'Assemblée législative de transition",
+    "Un projet de loi d'abrogation est adopté, à transmettre à l'Assemblée législative de transition",
+    "Elles sont suspendues pour six mois",
+    "Elles sont remplacées par une nouvelle charte des partis"
+   ],
+   "bonnesReponses": [
+    1
+   ],
+   "explication": "B est juste : le 29 janvier, le Conseil des ministres adopte le décret de dissolution et un projet de loi d'abrogation à transmettre à l'ALT. A va trop vite, l'abrogation par l'Assemblée vient en février. C et D ne correspondent à aucune décision du jour."
+  },
+  {
+   "id": "2026-01-q03",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur le Plan RELANCE sont vraies ?",
+   "propositions": [
+    "Il couvre la période 2025-2029",
+    "Il est évalué à environ 20 000 milliards FCFA",
+    "Près des deux tiers doivent venir de prêts extérieurs",
+    "Il est présenté par le ministre Aboubakar Nacanabo"
+   ],
+   "bonnesReponses": [
+    3
+   ],
+   "explication": "D est juste : le Plan RELANCE est présenté par Aboubakar Nacanabo. A est fausse, la période est 2026-2030. B est fausse, l'évaluation est d'environ 36 000 milliards FCFA. C est fausse : près des deux tiers doivent venir des ressources souveraines."
+  },
+  {
+   "id": "2026-01-q04",
+   "zone": "burkina",
+   "question": "Combien de piliers compte le Plan RELANCE 2026-2030 ?",
+   "propositions": [
+    "Deux piliers",
+    "Trois piliers",
+    "Cinq piliers",
+    "Six piliers"
+   ],
+   "bonnesReponses": [],
+   "explication": "Aucune de ces réponses n'est correcte. Le Plan RELANCE compte quatre piliers : sécurité et cohésion sociale, refondation de l'État et gouvernance, capital humain, infrastructures et transformation structurante de l'économie."
+  },
+  {
+   "id": "2026-01-q05",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur le remaniement du 12 janvier 2026 sont vraies ?",
+   "propositions": [
+    "Rimtalba Jean Emmanuel Ouédraogo reste Premier ministre",
+    "Le gouvernement compte 22 membres",
+    "Célestin Simporé est ministre d'État à la Guerre et à la Défense patriotique",
+    "Émile Zerbo quitte le gouvernement"
+   ],
+   "bonnesReponses": [
+    0,
+    1,
+    2
+   ],
+   "explication": "A, B et C sont justes : Premier ministre reconduit, 22 membres, Simporé à la Guerre et à la Défense patriotique. D est fausse : Émile Zerbo reste ministre d'État, chargé de l'Administration territoriale et de la Mobilité."
+  },
+  {
+   "id": "2026-01-q06",
+   "zone": "burkina",
+   "question": "Qui devient ministre des Sports, de la Jeunesse et de l'Emploi le 12 janvier 2026 ?",
+   "propositions": [
+    "Roland Somda",
+    "Moumouni Zoungrana",
+    "Aminata Zerbo",
+    "Annick Pikbougoum"
+   ],
+   "bonnesReponses": [
+    3
+   ],
+   "explication": "D est juste : Annick Pikbougoum succède à Roland Somda aux Sports, donc A est l'ancien titulaire. B et C occupent d'autres portefeuilles du gouvernement Rimtalba II, pas les Sports."
+  },
+  {
+   "id": "2026-01-q07",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur le match Côte d'Ivoire-Burkina Faso du 6 janvier 2026 sont vraies ?",
+   "propositions": [
+    "La Côte d'Ivoire gagne 3-0",
+    "Il se joue au stade Prince Moulay Abdallah de Rabat",
+    "C'est un quart de finale de la CAN 2025",
+    "Bertrand Traoré marque le but burkinabè"
+   ],
+   "bonnesReponses": [
+    0
+   ],
+   "explication": "A est juste : victoire ivoirienne 3-0. B est fausse, le match se joue au Grand stade de Marrakech. C est fausse, c'est un huitième de finale. D est fausse : le Burkina ne marque aucun but."
+  },
+  {
+   "id": "2026-01-q08",
+   "zone": "burkina",
+   "question": "Qu'est-ce qui change pour la Brigade des VDP le 8 janvier 2026 ?",
+   "propositions": [
+    "Elle est dissoute",
+    "Elle est consacrée au rang de bataillon",
+    "Elle fusionne avec la police nationale",
+    "Elle passe sous le commandement de l'AES"
+   ],
+   "bonnesReponses": [],
+   "explication": "Aucune de ces réponses n'est correcte. Le 8 janvier 2026, la Brigade des VDP est consacrée au rang d'armée, par relecture du décret du 28 avril 2023 qui l'avait créée."
+  },
+  {
+   "id": "2026-01-q09",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur les remises de peines du 8 janvier 2026 sont vraies ?",
+   "propositions": [
+    "590 détenus sont libérés immédiatement",
+    "963 détenus sont concernés au total",
+    "372 bénéficient d'une remise totale du reliquat de leur peine",
+    "Tous les 963 détenus sont libérés le jour même"
+   ],
+   "bonnesReponses": [
+    1,
+    2
+   ],
+   "explication": "B et C sont justes : 963 bénéficiaires, dont 372 remises totales. A et D sont fausses : 590 détenus ont une remise partielle de 3 à 12 mois, qui ne libère pas forcément, plus une commutation pour un condamné à vie."
+  },
+  {
+   "id": "2026-01-q10",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur l'assurance maladie universelle en janvier 2026 sont vraies ?",
+   "propositions": [
+    "La CNAMU signe des conventions avec des prestataires publics le 13 janvier",
+    "100 000 assurés étaient immatriculés au 5 janvier",
+    "La phase pilote concerne tout le pays dès janvier",
+    "Les soins sont pris en charge dès le 13 janvier"
+   ],
+   "bonnesReponses": [
+    0
+   ],
+   "explication": "A est juste : conventions signées le 13 janvier 2026. B est fausse : 344 893 assurés étaient immatriculés au 5 janvier. C est fausse : le pilote vise 31 441 agents du Kadiogo et du Guiriko. D est fausse : les prestations sont annoncées pour le 1er février."
+  },
+  {
+   "id": "2026-01-q11",
+   "zone": "burkina",
+   "question": "Que prévoit le programme d'investissements adopté le 22 janvier 2026 ?",
+   "propositions": [
+    "L'inauguration de 12 amphithéâtres déjà achevés",
+    "La construction de 10 lycées techniques professionnels",
+    "Un montant de plus de 110 milliards FCFA sur fonds propres",
+    "La gratuité de l'enseignement supérieur dès février 2026"
+   ],
+   "bonnesReponses": [
+    2
+   ],
+   "explication": "C est juste : plus de 110 milliards FCFA sur fonds propres. A est fausse : il s'agit d'achever les 12 amphithéâtres en 2026, pas de les inaugurer le 22 janvier. B est fausse : 4 lycées techniques sont prévus, à Bagré, Samandéni, Yako et Kaya. D n'est annoncée nulle part."
+  },
+  {
+   "id": "2026-01-q12",
+   "zone": "burkina",
+   "question": "Quel est l'objectif de collecte bord champ de la SONAGESS pour la campagne 2025-2026 ?",
+   "propositions": [
+    "300 000 tonnes",
+    "400 000 tonnes",
+    "600 000 tonnes",
+    "750 000 tonnes"
+   ],
+   "bonnesReponses": [],
+   "explication": "Aucune de ces réponses n'est correcte. L'objectif est de 530 000 tonnes, dont 300 000 tonnes de riz paddy : 300 000 est le piège, c'est la part du riz, pas le total."
+  },
+  {
+   "id": "2026-01-q13",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur la visite du 21 janvier 2026 à la Primature sont vraies ?",
+   "propositions": [
+    "Le satellite AES est mis en orbite le jour même",
+    "Un accord définitif de lancement est signé le jour même",
+    "Le cosmonaute Alexandre Gorbounov est reçu à Ouagadougou",
+    "Un satellite de télécommunications pour l'AES est en discussion"
+   ],
+   "bonnesReponses": [
+    2,
+    3
+   ],
+   "explication": "C et D sont justes : Alexandre Gorbounov est reçu le 21 janvier et un satellite pour l'AES est discuté. A et B sont fausses : aucun lancement, aucun accord définitif ce jour-là."
+  },
+  {
+   "id": "2026-01-q14",
+   "zone": "burkina",
+   "question": "Quelles affirmations sur le gouvernement Rimtalba II sont vraies ?",
+   "propositions": [
+    "Il compte cinq ministres d'État",
+    "Ismaël Sombié est ministre des Finances",
+    "Le ministère de la Défense devient ministère de la Guerre et de la Défense patriotique",
+    "Le Premier ministre est remplacé par Célestin Simporé"
+   ],
+   "bonnesReponses": [
+    2
+   ],
+   "explication": "C est juste : la Défense devient Guerre et Défense patriotique. A est fausse : trois ministres d'État. B est fausse : Sombié est à l'Agriculture et à l'Eau, les Finances restent à Aboubakar Nacanabo. D est fausse : Rimtalba Ouédraogo reste Premier ministre."
+  },
+  {
+   "id": "2026-01-q15",
+   "zone": "region",
+   "question": "Quelles affirmations sur les législatives béninoises du 11 janvier 2026 sont vraies ?",
+   "propositions": [
+    "Le Bloc républicain obtient 49 sièges",
+    "L'Union progressiste le Renouveau obtient 49 sièges",
+    "Les Démocrates n'obtiennent aucun siège",
+    "La participation dépasse 60 %"
+   ],
+   "bonnesReponses": [
+    0,
+    2
+   ],
+   "explication": "A et C sont justes : 49 sièges pour le Bloc républicain, aucun pour Les Démocrates. B est fausse : l'Union progressiste le Renouveau en obtient 60. D est fausse : la participation définitive est de 36,74 %."
+  },
+  {
+   "id": "2026-01-q16",
+   "zone": "region",
+   "question": "Pourquoi Les Démocrates n'ont-ils aucun député au Bénin malgré environ 16 % des voix ?",
+   "propositions": [
+    "Ils ont boycotté le scrutin",
+    "Le code électoral exige 20 % des voix dans chacune des 24 circonscriptions",
+    "Leurs listes ont été invalidées",
+    "Ils ont retiré leurs candidats avant le vote"
+   ],
+   "bonnesReponses": [
+    1
+   ],
+   "explication": "B est juste : le seuil de 20 % dans chacune des 24 circonscriptions ferme l'Assemblée aux Démocrates malgré leurs voix. A, C et D ne se sont pas produits."
+  },
+  {
+   "id": "2026-01-q17",
+   "zone": "region",
+   "question": "Quelles affirmations sur Mamadi Doumbouya en janvier 2026 sont vraies ?",
+   "propositions": [
+    "Il est investi président le 17 janvier 2026 à Conakry",
+    "Il a remporté la présidentielle avec 51 % des voix au second tour",
+    "Son mandat est de cinq ans",
+    "Il est élu président le 17 janvier 2026"
+   ],
+   "bonnesReponses": [
+    0
+   ],
+   "explication": "A est juste : investiture le 17 janvier 2026 à Conakry. B est fausse : 86,72 % dès le premier tour. C est fausse : mandat de sept ans. D est fausse : l'élection date du 28 décembre 2025."
+  },
+  {
+   "id": "2026-01-q18",
+   "zone": "region",
+   "question": "Quelles organisations lèvent leurs sanctions contre la Guinée fin janvier 2026 ?",
+   "propositions": [
+    "L'Organisation des Nations unies",
+    "L'Union africaine",
+    "La Confédération des États du Sahel",
+    "La CEDEAO"
+   ],
+   "bonnesReponses": [
+    1,
+    3
+   ],
+   "explication": "B et D sont justes : l'Union africaine puis la CEDEAO lèvent leurs sanctions contre la Guinée fin janvier 2026. A et C ne lèvent aucune sanction contre la Guinée ce mois-là, et la Guinée n'est pas membre de l'AES."
+  },
+  {
+   "id": "2026-01-q19",
+   "zone": "region",
+   "question": "Quelles affirmations sur la Côte d'Ivoire en janvier 2026 sont vraies ?",
+   "propositions": [
+    "Alassane Ouattara démissionne de la présidence",
+    "Le gouvernement démissionne le 7 janvier 2026",
+    "Robert Beugré Mambé est renommé Premier ministre le 21 janvier",
+    "Le RHDP avait remporté 197 sièges sur 255 aux législatives de décembre 2025"
+   ],
+   "bonnesReponses": [
+    1,
+    2,
+    3
+   ],
+   "explication": "B, C et D sont justes : démission du gouvernement le 7 janvier, Mambé reconduit le 21, RHDP à 197 sièges sur 255. A est fausse : le président Ouattara reste en fonction, c'est lui qui renomme le Premier ministre."
+  },
+  {
+   "id": "2026-01-q20",
+   "zone": "region",
+   "question": "Quelles affirmations sur la finale de la CAN 2025 sont vraies ?",
+   "propositions": [
+    "Elle se joue le 25 janvier 2026 à Rabat",
+    "Le Maroc bat le Sénégal 1-0 après prolongation",
+    "Pape Gueye marque le but de la victoire à la 94e minute",
+    "Brahim Díaz transforme le penalty marocain dans le temps additionnel"
+   ],
+   "bonnesReponses": [
+    2
+   ],
+   "explication": "C est juste : but de Pape Gueye à la 94e minute. A est fausse : la finale a lieu le 18 janvier 2026. B est fausse : c'est le Sénégal qui gagne 1-0. D est fausse : Brahim Díaz manque son penalty."
+  },
+  {
+   "id": "2026-01-q21",
+   "zone": "region",
+   "question": "Combien de titres continentaux le Sénégal compte-t-il après la finale du 18 janvier 2026 ?",
+   "propositions": [
+    "Un titre",
+    "Trois titres",
+    "Quatre titres",
+    "Cinq titres"
+   ],
+   "bonnesReponses": [],
+   "explication": "Aucune de ces réponses n'est correcte. Le Sénégal compte deux titres continentaux après sa victoire de Rabat. Le Maroc, lui, attend toujours un deuxième sacre depuis 1976."
+  },
+  {
+   "id": "2026-01-q22",
+   "zone": "region",
+   "question": "Quelles affirmations sur l'attaque de l'aéroport de Niamey sont vraies ?",
+   "propositions": [
+    "Elle a lieu dans la nuit du 28 au 29 janvier 2026",
+    "Elle vise l'aéroport international Diori Hamani",
+    "L'État islamique au Sahel la revendique le 29 janvier au matin",
+    "Elle est revendiquée par le JNIM le 30 janvier"
+   ],
+   "bonnesReponses": [
+    0,
+    1
+   ],
+   "explication": "A et B sont justes : nuit du 28 au 29 janvier, aéroport Diori Hamani de Niamey. C est fausse sur la date : la revendication de l'État islamique au Sahel vient le 30 janvier. D est fausse : ce n'est pas le JNIM."
+  },
+  {
+   "id": "2026-01-q23",
+   "zone": "international",
+   "question": "Quelles affirmations sur le Venezuela début janvier 2026 sont vraies ?",
+   "propositions": [
+    "Nicolás Maduro est capturé le 3 janvier 2026",
+    "Nicolás Maduro démissionne et s'exile en Espagne",
+    "L'opération américaine s'appelle Absolute Resolve",
+    "Delcy Rodríguez devient présidente par intérim"
+   ],
+   "bonnesReponses": [
+    0,
+    2,
+    3
+   ],
+   "explication": "A, C et D sont justes : capture le 3 janvier lors de l'opération Absolute Resolve, Delcy Rodríguez présidente par intérim le 5 janvier. B est fausse : Maduro est emmené à New York, il ne démissionne pas."
+  },
+  {
+   "id": "2026-01-q24",
+   "zone": "international",
+   "question": "Quel nom les États-Unis donnent-ils à l'opération de capture de Nicolás Maduro ?",
+   "propositions": [
+    "Fureur épique",
+    "Lion rugissant",
+    "Tempête du désert",
+    "Marteau de minuit"
+   ],
+   "bonnesReponses": [],
+   "explication": "Aucune de ces réponses n'est correcte. L'opération du 3 janvier 2026 s'appelle Absolute Resolve."
+  },
+  {
+   "id": "2026-01-q25",
+   "zone": "international",
+   "question": "Quelles affirmations sur les manifestations en Iran sont vraies ?",
+   "propositions": [
+    "Elles commencent le 8 janvier 2026 au Grand Bazar de Téhéran",
+    "Internet est coupé dans tout le pays le 8 janvier 2026",
+    "Les bilans humains sont identiques dans toutes les sources",
+    "Le Guide suprême démissionne en janvier 2026"
+   ],
+   "bonnesReponses": [
+    1
+   ],
+   "explication": "B est juste : coupure d'internet dans tout l'Iran le 8 janvier 2026. A est fausse : les manifestations commencent le 28 décembre 2025. C est fausse : les bilans divergent fortement entre autorités et ONG. D est fausse : le Guide suprême reste en fonction."
+  },
+  {
+   "id": "2026-01-q26",
+   "zone": "international",
+   "question": "Quelles affirmations sur le Groenland à Davos le 21 janvier 2026 sont vraies ?",
+   "propositions": [
+    "Donald Trump déclare qu'il n'utilisera pas la force",
+    "Les surtaxes contre huit pays européens entrent en vigueur le 1er février",
+    "Le Danemark cède le Groenland aux États-Unis",
+    "Il annonce le cadre d'un futur accord après sa rencontre avec Mark Rutte"
+   ],
+   "bonnesReponses": [
+    0,
+    3
+   ],
+   "explication": "A et D sont justes : renoncement à la force et cadre d'accord de sécurité arctique annoncé à Davos. B est fausse : Trump retire au contraire sa menace de surtaxes. C est fausse : le Groenland reste danois."
+  },
+  {
+   "id": "2026-01-q27",
+   "zone": "international",
+   "question": "Quelles affirmations sur la finale dames de l'Open d'Australie 2026 sont vraies ?",
+   "propositions": [
+    "Elena Rybakina bat Aryna Sabalenka en trois sets",
+    "Elle se joue le 31 janvier 2026 à Melbourne",
+    "Aryna Sabalenka remporte la finale",
+    "C'est le deuxième titre du Grand Chelem de Rybakina"
+   ],
+   "bonnesReponses": [
+    0,
+    1,
+    3
+   ],
+   "explication": "A, B et D sont justes : Rybakina gagne 6-4, 4-6, 6-4 le 31 janvier à Melbourne, son deuxième titre du Grand Chelem. C est fausse : Sabalenka, numéro un mondiale, perd cette finale."
+  },
+  {
+   "id": "2026-01-q28",
+   "zone": "international",
+   "question": "Quelles affirmations sur le mois de janvier 2026 dans le monde sont vraies ?",
+   "propositions": [
+    "Nicolás Maduro est capturé par les forces américaines le 3 janvier",
+    "Internet est coupé dans tout l'Iran le 8 janvier",
+    "Donald Trump renonce à la force pour le Groenland le 21 janvier",
+    "Elena Rybakina remporte l'Open d'Australie le 31 janvier"
+   ],
+   "bonnesReponses": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explication": "Toutes les réponses sont justes : capture de Maduro le 3 janvier, coupure d'internet en Iran le 8, renoncement à la force sur le Groenland le 21 à Davos, titre de Rybakina le 31 à Melbourne. Quatre dates, quatre continents : c'est le mois en résumé."
+  }
+ ]
+}
