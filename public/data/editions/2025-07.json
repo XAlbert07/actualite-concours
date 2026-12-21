@@ -1,0 +1,1065 @@
+{
+  "id": "2025-07",
+  "type": "mois",
+  "titre": "Juillet 2025",
+  "debut": "2025-07-01",
+  "fin": "2025-07-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Le Burkina passe de 13 à 17 régions et de 45 à 47 provinces le 2 juillet : Soum-Djibo, Sirba-Bogandé, Tapoa-Diapaga, Sourou-Tougan, noms endogènes et transition de six mois.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Concours directs 2025 : 2 401 977 candidatures pour 397 083 candidats et 7 056 postes, dont 502 réservés aux VDP ; épreuves en ligne fin juillet à l'ENAM.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Projet de loi de dissolution de la CENI adopté en Conseil des ministres le 16 juillet et transmis à l'Assemblée : les élections passeraient à l'Administration territoriale.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mali : mandat de cinq ans renouvelable pour Assimi Goïta, adopté le 3 juillet et promulgué le 8, avec éligibilité à la future présidentielle.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO-AES : la période de transition de six mois arrive à son terme le 29 juillet, sans retour du Burkina, du Mali et du Niger.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mort d'Alino Faso en détention en Côte d'Ivoire : Ouagadougou rejette la thèse du suicide et exige le rapatriement du corps le 28 juillet.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-07-f01",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Adopté en Conseil des ministres, transition de six mois",
+      "titre": "Le Burkina passe de 13 à 17 régions",
+      "date": "2025-07-02",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'idée simple : on redessine la carte du pays pour rapprocher l'administration des populations et mieux tenir le territoire. Le Conseil des ministres, présidé par le **capitaine Ibrahim Traoré**, adopte un nouveau découpage : le Burkina passe de **13 à 17 régions** et de **45 à 47 provinces**. Les quatre nouvelles régions sont le **Soum** (chef-lieu **Djibo**), la **Sirba** (**Bogandé**), la **Tapoa** (**Diapaga**) et le **Sourou** (**Tougan**). Les deux nouvelles provinces sont **Dyamongou** (**Kantchari**) et **Karo-Peli** (**Arbinda**). Les 17 régions reçoivent des noms endogènes, comme **Bankui**, **Guiriko**, **Kadiogo**, **Nakambé** ou **Yaadga**. Une période transitoire de **six mois** est prévue pour mettre le découpage en place. Le ministre **Émile Zerbo** explique le critère de défense stratégique : les anciennes régions de la Boucle du Mouhoun, de l'Est et du Sahel couvraient à elles seules **43 % du territoire**.",
+      "pourquoi": "C'est le fait burkinabè le plus questionnable du mois : les chiffres 13 vers 17 et 45 vers 47, les quatre nouvelles régions avec leurs chefs-lieux et les noms endogènes se prêtent très bien aux QCM.",
+      "aRetenir": "2 juillet 2025 · 13 vers 17 régions, 45 vers 47 provinces · Soum-Djibo, Sirba-Bogandé, Tapoa-Diapaga, Sourou-Tougan · transition de six mois.",
+      "piege": "Ne confonds pas régions et provinces : on ajoute 4 régions mais seulement 2 provinces. Et les noms endogènes remplacent les anciens noms, ils ne s'y ajoutent pas.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-2-juillet-2025/",
+        "mention": "Compte rendu officiel du Conseil des ministres du 2 juillet 2025."
+      }
+    },
+    {
+      "id": "2025-07-f02",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Une loi pour contrôler les engrais avant leur vente",
+      "date": "2025-07-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Imagine un agriculteur qui achète un engrais sans savoir ce qu'il contient vraiment : c'est ce flou que la loi veut corriger. L'Assemblée législative de Transition adopte **à l'unanimité** la loi sur le contrôle des engrais : **51 articles**, **7 chapitres**, après **123 amendements**. Le texte couvre aussi les **fertilisants liquides** et les **biofertilisants**, pas seulement les engrais classiques. Il prévoit un **monopole de droit d'importation** pour la structure nationale compétente et un **contrôle qualité avant la mise sur le marché**. Les inspecteurs chargés du contrôle ont la qualité d'**officiers de police judiciaire**, ce qui leur donne de vrais pouvoirs de constatation.",
+      "pourquoi": "Une loi adoptée à l'unanimité avec des chiffres précis, c'est un classique des questions d'agriculture et d'institutions : date, articles, amendements et nouveautés du texte.",
+      "aRetenir": "4 juillet 2025 · ALT, unanimité · 51 articles, 7 chapitres, 123 amendements · contrôle qualité avant mise sur le marché.",
+      "piege": "Le contrôle se fait avant la mise sur le marché, pas après la vente. Et la loi ne parle pas que des engrais solides : liquides et biofertilisants sont aussi concernés.",
+      "source": {
+        "nom": "Assemblée législative de Transition",
+        "url": "https://www.an.bf/284",
+        "mention": "Source officielle de l'Assemblée sur l'adoption de la loi."
+      }
+    },
+    {
+      "id": "2025-07-f03",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 3,
+      "statut": "Campagne réalisée, cible annoncée",
+      "titre": "Journée nationale de l'arbre : 600 000 plants visés au Bankui et au Sourou",
+      "date": "2025-07-12",
+      "lieu": "Régions du Bankui et du Sourou",
+      "quoi": "La **7e édition** de la Journée nationale de l'arbre a pour thème les **plantes médicinales**, présentées comme une source de résilience sanitaire et climatique pour les communautés. Le lancement national avait eu lieu le **21 juin à Manga**, dans le Nazinon, avec une « heure patriotique pour reverdir le Faso » pendant laquelle **409 512 plants** auraient été mis en terre entre 8 h et 9 h selon les chiffres cités. Pour leur célébration régionale, le **Bankui** et le **Sourou** se fixent un objectif d'au moins **600 000 arbres**, dans un objectif national annoncé de **20 millions de plants**. Le ministre de l'Environnement est **Roger Baro**.",
+      "pourquoi": "Thème, édition, objectif régional et objectif national : la fiche environnement du mois, avec un piège classique entre objectif annoncé et résultat.",
+      "aRetenir": "12 juillet 2025 · 7e édition · thème des plantes médicinales · objectif Bankui-Sourou : 600 000 arbres · objectif national annoncé : 20 millions de plants.",
+      "piege": "600 000 et 20 millions sont des objectifs annoncés, pas des résultats constatés. Et le lancement national, c'était le 21 juin à Manga, pas le 12 juillet.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/JNA-2025-Le-Bankui-et-le-Sourou-se-fixent-pour-objectif-de-planter-au-moins-600",
+        "mention": "Reportage sur la célébration régionale ; objectifs présentés comme tels."
+      }
+    },
+    {
+      "id": "2025-07-f04",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Résultats publiés en juillet, bilan d'août différent",
+      "titre": "Bac 2025 : 56,45 % de réussite au niveau national",
+      "date": "2025-07-13",
+      "lieu": "Burkina Faso",
+      "quoi": "Les statistiques du ministère de l'Enseignement secondaire donnent un taux national de réussite au baccalauréat de **56,45 %** pour la session 2025. La région du **Sahel** arrive en tête avec **65,76 %**, malgré le contexte sécuritaire difficile. À l'autre bout, les **Hauts-Bassins**, dont le chef-lieu est Bobo-Dioulasso, ferment la marche avec **50,72 %**. Le point à retenir : **aucune région n'est sous les 50 %**. Ces chiffres sont ceux des résultats publiés en juillet, sur la base des **13 régions** d'alors.",
+      "pourquoi": "Un taux national, une région première et une région dernière : c'est exactement le genre de trio chiffré qu'un QCM d'éducation aime demander.",
+      "aRetenir": "Juillet 2025 · taux national 56,45 % · Sahel premier avec 65,76 % · Hauts-Bassins derniers avec 50,72 % · aucune région sous 50 %.",
+      "piege": "56,45 %, c'est le taux des résultats de juillet. Le bilan présenté plus tard, en août, donne 56,61 % : ne mélange pas les deux chiffres ni les deux dates.",
+      "source": {
+        "nom": "Laborpresse, reprenant le ministère de l'Enseignement secondaire",
+        "url": "https://www.laborpresse.net/burkina-faso-un-taux-national-de-reussite-au-bac-2025-de-5645/",
+        "mention": "Statistiques ministérielles reprises par la presse ; bilan ultérieur d'août à 56,61 % recoupé par Faso7."
+      }
+    },
+    {
+      "id": "2025-07-f05",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Projet adopté en Conseil des ministres, transmis à l'Assemblée",
+      "titre": "Vers la dissolution de la CENI",
+      "date": "2025-07-16",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte un **projet de loi** portant dissolution de la **Commission électorale nationale indépendante**, la CENI. Si le texte est adopté, les attributions électorales passeront au **ministère de l'Administration territoriale**, dirigé par **Émile Zerbo**. Les arguments officiels : rationaliser les dépenses, car la subvention de la CENI approche **un demi-milliard de FCFA par an**, affirmer la souveraineté et limiter les influences étrangères sur les élections. Attention au statut exact : en juillet, c'est un projet transmis à l'Assemblée législative de Transition, pas encore une loi adoptée.",
+      "pourquoi": "CENI, dissolution, ministère qui récupère les élections et argument budgétaire : un sujet d'institutions très direct à questionner.",
+      "aRetenir": "16 juillet 2025 · projet de loi de dissolution de la CENI · attributions vers le ministère de l'Administration territoriale · subvention proche d'un demi-milliard de FCFA par an.",
+      "piege": "En juillet 2025, la CENI n'est pas encore dissoute : il y a un projet de loi adopté en Conseil des ministres et transmis à l'Assemblée. L'adoption par l'Assemblée viendra plus tard.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-16-juillet-2025/",
+        "mention": "Compte rendu officiel ; recoupé par Burkina24 le 16 juillet 2025."
+      }
+    },
+    {
+      "id": "2025-07-f06",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Concours directs 2025 : 397 083 candidats pour 7 056 postes",
+      "date": "2025-07-18",
+      "lieu": "Ouagadougou",
+      "quoi": "Le secrétaire général du ministère de la Fonction publique, **Rodrigue Oboulbiga**, dresse le bilan à mi-parcours des concours. **252 concours directs** ont été ouverts sur 253 autorisés. On compte **2 401 977 candidatures** pour **397 083 candidats réels** : en moyenne, chacun postule à environ **six concours**. Il y a **7 056 postes** à pourvoir par concours directs, dont un quota de **502 postes réservés aux Volontaires pour la défense de la patrie**. Au total, avec les concours professionnels, le recrutement autorisé est de **11 404 agents**. Les épreuves en ligne se tiennent du **21 au 28 juillet à l'ENAM**, celles sur table du **1er au 10 août** dans les chefs-lieux de région. L'organisation coûte plus de **4 milliards de FCFA**.",
+      "pourquoi": "C'est ton sujet direct : candidatures contre candidats, postes, quota VDP et calendrier des épreuves sont exactement ce qu'un concours peut te demander sur les concours.",
+      "aRetenir": "18 juillet 2025 · 252 concours directs ouverts · 2 401 977 candidatures, 397 083 candidats · 7 056 postes directs, quota de 502 pour les VDP · total autorisé 11 404 agents.",
+      "piege": "Ne confonds pas candidatures et candidats : 2,4 millions de candidatures, mais 397 083 personnes, car chacun postule en moyenne à six concours. Et 7 056, ce sont les postes directs ; 11 404, c'est le total avec les professionnels.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Concours-directs-2025-397-083-candidats-2-401-977-candidatures-pour",
+        "mention": "Compte rendu de la conférence du ministère ; chiffres recoupés par BurkinaInfo."
+      }
+    },
+    {
+      "id": "2025-07-f07",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Campagne réalisée, chiffres annoncés au lancement",
+      "titre": "Fin de la campagne de moustiquaires contre le paludisme",
+      "date": "2025-07-22",
+      "lieu": "Burkina Faso",
+      "quoi": "La **6e campagne nationale** de distribution universelle et gratuite de moustiquaires imprégnées à longue durée d'action, les **MILDA**, se termine. Elle s'est déroulée du **18 juin au 22 juillet** et couvre les **70 districts sanitaires** du pays. Au lancement, plus de **15 millions de moustiquaires** étaient annoncées, avec environ **33 000 volontaires** et **7 000 agents de santé** mobilisés, pour un coût d'environ **33 milliards de FCFA**. Le paludisme reste la première cause de consultation au Burkina Faso : c'est pour cela que la distribution vise tous les ménages, pas seulement les zones les plus touchées.",
+      "pourquoi": "Santé publique burkinabè : numéro de campagne, districts couverts et ordres de grandeur annoncés au lancement.",
+      "aRetenir": "22 juillet 2025, fin de campagne · 6e campagne MILDA · 70 districts sanitaires · plus de 15 millions de moustiquaires annoncées au lancement.",
+      "piege": "Les 15 millions sont le chiffre annoncé au lancement, pas un bilan final de distribution. Retiens la campagne comme un fait de juin-juillet 2025, pas comme un résultat déjà mesuré en juillet.",
+      "source": {
+        "nom": "Agence d'information du Burkina (AIB)",
+        "url": "https://www.aib.media/?p=140898",
+        "mention": "Agence officielle ; article de bilan de février 2026 confirmant la période 18 juin-22 juillet 2025, chiffres annoncés au lancement repris sans le bilan de couverture."
+      }
+    },
+    {
+      "id": "2025-07-f08",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Tiébélé : un an après l'inscription à l'UNESCO",
+      "date": "2025-07-26",
+      "lieu": "Ouagadougou",
+      "quoi": "La communauté **Kassena-Nakana** célèbre au CENASA le premier anniversaire de l'inscription de la **Cour royale de Tiébélé** au patrimoine mondial de l'**UNESCO**. L'inscription avait eu lieu le **26 juillet 2024 à Delhi**, en Inde. La célébration rend hommage aux **femmes gardiennes de l'art mural**, ces peintures géométriques sur les murs en terre qui font la renommée de Tiébélé. La communauté en profite pour demander le **bitumage de la voie Pô-Tiébelé**, pour mieux accueillir les visiteurs.",
+      "pourquoi": "Patrimoine mondial burkinabè : lieu, communauté, art mural des femmes et date d'inscription sont des repères culturels solides.",
+      "aRetenir": "26 juillet 2025, célébration à Ouagadougou · inscription UNESCO le 26 juillet 2024 à Delhi · communauté Kassena-Nakana · art mural des femmes.",
+      "piege": "L'inscription date de 2024, la célébration du premier anniversaire de 2025. Ne place pas l'inscription en juillet 2025.",
+      "source": {
+        "nom": "Infos Culture du Faso",
+        "url": "https://www.infosculturedufaso.net/un-an-apres-son-inscription-a-lunesco-la-cour-royale-de-tiebele-celebree-sous-le-signe-de-la-reconnaissance/",
+        "mention": "Média culturel burkinabè ; date d'inscription de 2024 rappelée dans l'article."
+      }
+    },
+    {
+      "id": "2025-07-f09",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Warikalan et TaoTao Money : la finance digitale passe à l'IA",
+      "date": "2025-07-28",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Cadre de concertation sur la finance digitale se réunit sur le thème de l'**intelligence artificielle** et de la finance digitale, ses opportunités et ses risques. Deux plateformes sont lancées officiellement par l'Agence nationale de promotion de la finance inclusive. **Warikalan** est une plateforme d'**éducation financière** en ligne, pour apprendre à gérer son argent, son épargne et son crédit, surtout pour les jeunes et les femmes. **TaoTao Money** est une plateforme mutualisée de **mobile banking** pour les institutions de microfinance, portée par leur association professionnelle. L'objectif de fond : porter à au moins **75 %** la proportion d'adultes burkinabè inclus financièrement.",
+      "pourquoi": "Numérique et inclusion financière : deux noms de plateformes, deux fonctions différentes, un thème IA, c'est une fiche technologie bien délimitée.",
+      "aRetenir": "28 juillet 2025 · Ouagadougou · Warikalan, éducation financière · TaoTao Money, mobile banking pour la microfinance · thème : IA et finance digitale.",
+      "piege": "Ne mélange pas les deux plateformes : Warikalan éduque, TaoTao Money sert aux opérations des institutions de microfinance.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/07/28/lia-au-coeur-de-linclusion-financiere-au-burkina-faso-lancement-de-warikalan-et-taotao-money/",
+        "mention": "Reportage recoupé par NetAfrique le même jour."
+      }
+    },
+    {
+      "id": "2025-07-f10",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé, versions opposées",
+      "titre": "Mort d'Alino Faso : le Burkina exige la vérité et le corps",
+      "date": "2025-07-28",
+      "lieu": "Ouagadougou",
+      "quoi": "**Alain Christophe Traoré**, dit **Alino Faso**, influenceur burkinabè interpellé en Côte d'Ivoire le **10 janvier 2025**, est mort en détention. Le procureur ivoirien annonce un décès survenu le **24 juillet** à l'École de gendarmerie d'Abidjan et avance la thèse du **suicide**. Le gouvernement burkinabè répond fermement : il dit n'avoir reçu **aucune notification officielle**, convoque la chargée d'affaires ivoirienne, **rejette la thèse du suicide**, dénonce une détention de plus de six mois sans procès et exige le **rapatriement du corps**. Sa formule marque les esprits : « La mort de Alino Faso ne restera pas impunie. » Retiens la méthode : les circonstances sont **contestées**, aucune cause n'est établie des deux côtés.",
+      "pourquoi": "C'est le fait diplomatique burkinabè du mois : dates, versions opposées et réaction officielle doivent être distinguées proprement.",
+      "aRetenir": "Interpellé le 10 janvier 2025 · décès annoncé le 24 juillet à Abidjan · réaction du gouvernement burkinabè le 28 juillet · rapatriement du corps exigé.",
+      "piege": "Ne présente jamais une cause de décès comme établie : la thèse ivoirienne du suicide est rejetée par Ouagadougou. Ce qui est sûr, ce sont les dates et les positions officielles des deux côtés.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/07/28/la-mort-de-alino-faso-ne-restera-pas-impunie-porte-parole-du-gouvernement-du-burkina/",
+        "mention": "Déclaration du porte-parole du gouvernement ; recoupée par LeFaso.net."
+      }
+    },
+    {
+      "id": "2025-07-f11",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Projet adopté en Conseil des ministres, transmis à l'Assemblée",
+      "titre": "Un projet de Code de la presse pour remplacer les lois de 2015",
+      "date": "2025-07-30",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres examine un **projet de loi portant Code de la presse et de la communication audiovisuelle**. L'idée : fondre en un **code unique** les lois adoptées en **2015** sur la presse écrite, la presse en ligne et la radiodiffusion sonore et télévisuelle, qui avaient elles-mêmes remplacé l'ancien Code de l'information. Le Conseil marque son accord pour transmettre le projet à l'**Assemblée législative de Transition**. Le même Conseil crée aussi l'**Institut DEEN KANU**, « amour de l'enfant » en dioula, pour l'accueil, la scolarisation, la formation et la réinsertion des enfants et jeunes en difficulté, et un **Groupe opérationnel d'experts en prospective** chargé de préparer la vision nationale post-2025.",
+      "pourquoi": "Médias et droit : projet de code, lois de 2015 fondues en un texte, transmission à l'Assemblée, plus deux créations du même Conseil des ministres.",
+      "aRetenir": "30 juillet 2025 · projet de Code de la presse et de la communication audiovisuelle · lois de 2015 fondues en un code unique · transmis à l'ALT · Institut DEEN KANU créé le même jour.",
+      "piege": "En juillet 2025, c'est un projet transmis à l'Assemblée, pas un code déjà adopté. Ne le confonds pas avec les textes médias adoptés plus tard.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres du 30 juillet 2025",
+        "url": "https://www.burkinademain.com/2025/07/30/compte-rendu-du-conseil-des-ministres-du-30-juillet-2025/",
+        "mention": "Compte rendu complet recoupé par Sidwaya."
+      }
+    },
+    {
+      "id": "2025-07-f12",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Mali : cinq ans renouvelables pour le président de la Transition",
+      "date": "2025-07-03",
+      "lieu": "Bamako",
+      "quoi": "Le Conseil national de Transition adopte la révision de la Charte de la Transition, à l'**unanimité des 131 votants**. Le texte donne au président de la Transition, le général **Assimi Goïta**, un mandat de **cinq ans renouvelable autant de fois que nécessaire**, jusqu'à la pacification du pays. La loi est promulguée le **8 juillet 2025**. Deux précisions comptent : le mandat peut être **écourté** si une élection transparente et apaisée devient possible, et le président de la Transition reste **éligible** à la future élection présidentielle comme aux élections générales de fin de transition.",
+      "pourquoi": "C'est un fait majeur de la région AES : durée du mandat, renouvellement, éligibilité et condition d'écourtement sont quatre angles de question possibles.",
+      "aRetenir": "3 juillet 2025, CNT, unanimité de 131 votants · loi promulguée le 8 juillet · mandat de 5 ans renouvelable pour Assimi Goïta · éligible à la future présidentielle.",
+      "piege": "Ce n'est pas un mandat de cinq ans non renouvelable : il est renouvelable autant de fois que nécessaire, mais il peut aussi être écourté si une élection apaisée devient possible.",
+      "source": {
+        "nom": "L'Essor",
+        "url": "https://lessor.ml/posts/mandat-de-05-ans-pour-le-president-de-la-transition-le-texte-promulgue-par-le-chef-de-letat-68700d597b57b",
+        "mention": "Presse malienne de référence ; adoption le 3 juillet, promulgation le 8 juillet 2025."
+      }
+    },
+    {
+      "id": "2025-07-f13",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Cameroun : Paul Biya candidat à un huitième mandat",
+      "date": "2025-07-13",
+      "lieu": "Yaoundé, Cameroun",
+      "quoi": "À **92 ans** et au pouvoir depuis **1982**, soit près de 43 ans, le président camerounais **Paul Biya** annonce sa candidature à l'élection présidentielle du **12 octobre 2025**. Sa phrase est simple : « Je suis candidat à l'élection présidentielle du 12 octobre 2025. » S'il gagne, ce sera son **huitième mandat**, un nouveau septennat. L'annonce est faite sur ses réseaux sociaux officiels et reprise par la presse internationale. En juillet, retiens bien le statut : c'est une **candidature annoncée**, l'élection elle-même est pour octobre.",
+      "pourquoi": "Âge, durée au pouvoir, numéro du mandat visé et date de l'élection : quatre repères nets pour une question sur l'Afrique centrale.",
+      "aRetenir": "13 juillet 2025 · Paul Biya, 92 ans, au pouvoir depuis 1982 · candidature à un 8e mandat · présidentielle le 12 octobre 2025.",
+      "piege": "Ne confonds pas annonce de candidature en juillet et élection en octobre. Et c'est un huitième mandat visé, pas un septième.",
+      "source": {
+        "nom": "Le Temps (avec AFP)",
+        "url": "https://www.letemps.ch/monde/le-president-paul-biya-candidat-a-un-huitieme-mandat-au-cameroun",
+        "mention": "Presse reconnue reprenant l'annonce officielle du président camerounais."
+      }
+    },
+    {
+      "id": "2025-07-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Nigeria : décès de l'ancien président Muhammadu Buhari",
+      "date": "2025-07-13",
+      "lieu": "Londres, Royaume-Uni",
+      "quoi": "L'ancien président nigérian **Muhammadu Buhari** meurt à Londres à l'âge de **82 ans**, après une longue maladie. Son parcours est double : chef d'État militaire de **1983 à 1985**, puis président élu démocratiquement pour deux mandats, de **2015 à 2023**, avant de passer le pouvoir à **Bola Tinubu**. C'est d'ailleurs le président Tinubu qui annonce le décès, ordonne les **drapeaux en berne pendant sept jours** et envoie le vice-président **Kashim Shettima** à Londres pour accompagner la dépouille au Nigeria.",
+      "pourquoi": "Un ancien chef d'État de la première puissance démographique d'Afrique : dates des deux passages au pouvoir et successeur sont des repères classiques.",
+      "aRetenir": "13 juillet 2025 · Londres · Muhammadu Buhari, 82 ans · chef d'État militaire 1983-1985, président élu 2015-2023 · successeur Bola Tinubu.",
+      "piege": "Buhari a dirigé le Nigeria deux fois, sous deux régimes différents : d'abord militaire dans les années 1980, ensuite élu. Ne réduis pas son parcours à un seul mandat.",
+      "source": {
+        "nom": "Voice of Nigeria (média public nigérian)",
+        "url": "https://von.gov.ng/nigerias-former-president-muhammadu-buhari-s-dies-in-london/",
+        "mention": "Annonce de la présidence nigériane reprise par le média public ; recoupée par la presse nigériane."
+      }
+    },
+    {
+      "id": "2025-07-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Résultats provisoires officiels",
+      "titre": "Togo : le parti au pouvoir écrase les municipales",
+      "date": "2025-07-17",
+      "lieu": "Togo",
+      "quoi": "Les Togolais élisent leurs conseillers municipaux : **1 527 sièges** à pourvoir dans **117 communes**. Quatre jours plus tard, le **21 juillet**, la Commission électorale nationale indépendante proclame les **résultats provisoires** : l'**Union pour la République** (UNIR), parti au pouvoir, remporte **1 150 sièges**, soit environ **75 %** des sièges. L'Alliance nationale pour le changement arrive loin derrière avec **51 sièges**. La participation est de **56,74 %**, avec plus de 2,6 millions de votants sur environ 4,64 millions d'inscrits. Les résultats définitifs relèvent ensuite de la Cour suprême.",
+      "pourquoi": "Un scrutin voisin avec des chiffres très nets : sièges, communes, participation et écart entre premier et deuxième parti.",
+      "aRetenir": "17 juillet 2025, vote · 21 juillet, résultats provisoires de la CENI · UNIR 1 150 sièges sur 1 527 · 117 communes · participation 56,74 %.",
+      "piege": "Les chiffres de juillet sont provisoires : ils viennent de la CENI, la proclamation définitive par la Cour suprême vient après. Et 1 150, ce sont des sièges, pas des voix.",
+      "source": {
+        "nom": "Ministère togolais de l'Administration territoriale",
+        "url": "https://territoire.gouv.tg/scrutin-municipal-du-17-juillet-2025-au-togo-les-resultats-provisoires-issus-du-vote-rendus-officiellement-publics-par-la-ceni-a-lome/",
+        "mention": "Source officielle togolaise sur la proclamation provisoire du 21 juillet 2025."
+      }
+    },
+    {
+      "id": "2025-07-f16",
+      "zone": "region",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "CAN féminine : le Nigeria renverse le Maroc en finale",
+      "date": "2025-07-26",
+      "lieu": "Rabat, Maroc",
+      "quoi": "Finale renversante : le **Maroc**, pays hôte, mène **2-0 à la mi-temps** grâce à **Ghizlane Chebbak** et **Sanaâ Mssoudy**. Puis le **Nigeria** revient : penalty d'**Esther Okoronkwo** à la 64e minute, égalisation de **Folashade Ijamilusi** à la 71e, et but de la victoire de **Jennifer Echegini** à la **88e minute**. Score final : **3-2** pour les Nigérianes, qui décrochent leur **dixième couronne** continentale, la « Mission X » annoncée avant le tournoi. Le **Ghana** termine troisième, après sa victoire aux tirs au but contre l'Afrique du Sud.",
+      "pourquoi": "Une finale, un renversement de score et un dixième titre : le fait sportif africain du mois, facile à transformer en questions de score et de buteuses.",
+      "aRetenir": "26 juillet 2025 · Rabat · Nigeria bat Maroc 3-2 après avoir été mené 0-2 · 10e titre nigérian · Ghana troisième.",
+      "piege": "Le Maroc menait 2-0 mais n'a pas gagné : la victoire est nigériane, 3-2. Et c'est le dixième titre du Nigeria, pas le neuvième.",
+      "source": {
+        "nom": "Confédération africaine de football (CAF)",
+        "url": "https://www.cafonline.com/fr/coupe-dafrique-des-nations-feminine/infos/la-mission-x-accomplie-pour-le-nigeria/",
+        "mention": "Source officielle de l'organisateur de la compétition."
+      }
+    },
+    {
+      "id": "2025-07-f17",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Échéance de la période de transition",
+      "titre": "CEDEAO-AES : la période de transition arrive à son terme",
+      "date": "2025-07-29",
+      "lieu": "Espace CEDEAO",
+      "quoi": "Rappelle-toi la chronologie : le Burkina Faso, le Mali et le Niger, réunis dans la **Confédération des États du Sahel**, cessent officiellement d'être membres de la **CEDEAO** le **29 janvier 2025**, un an après l'annonce de leur retrait. Au sommet d'Abuja du 15 décembre 2024, la CEDEAO fixe une **période de transition du 29 janvier au 29 juillet 2025**, portes ouvertes au retour des trois pays, avec la médiation des présidents sénégalais **Bassirou Diomaye Faye** et togolais **Faure Gnassingbé**. Les trois pays répètent que leur décision est **irréversible**. Le 29 juillet 2025 marque donc la fin de cette période de transition, sans retour des pays de l'AES dans la CEDEAO.",
+      "pourquoi": "C'est l'échéance régionale qui concerne directement le Burkina : dates du retrait, de la transition et médiateurs sont à connaître par cœur.",
+      "aRetenir": "Retrait effectif le 29 janvier 2025 · période de transition du 29 janvier au 29 juillet 2025 · médiateurs Faye et Gnassingbé · décision AES dite irréversible.",
+      "piege": "Le retrait n'a pas lieu le 29 juillet : il est effectif depuis le 29 janvier. Le 29 juillet, c'est la fin de la période de transition de six mois.",
+      "source": {
+        "nom": "Journal du Mali",
+        "url": "https://journaldumali.com/cedeao-le-sommet-acte-la-rupture-avec-laes-et-annonce-une-reforme-de-fond/",
+        "mention": "Compte rendu du sommet de la CEDEAO de juin 2025 entérinant l'échéance du 29 juillet ; chronologie recoupée par Le Soleil."
+      }
+    },
+    {
+      "id": "2025-07-f18",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Côte d'Ivoire : Ouattara candidat à un quatrième mandat",
+      "date": "2025-07-29",
+      "lieu": "Abidjan, Côte d'Ivoire",
+      "quoi": "À **83 ans**, le président ivoirien **Alassane Ouattara** annonce sa candidature à l'élection présidentielle du **25 octobre 2025**. Au pouvoir depuis 2011, il briguerait, en cas de victoire, un **quatrième mandat**. Sa justification tient en trois points : la Constitution l'y autorise, sa santé le lui permet, et le pays fait face à des défis sécuritaires, économiques et monétaires. Comme pour le Cameroun, retiens le statut : en juillet, c'est une **candidature annoncée**, l'élection est pour octobre.",
+      "pourquoi": "Voisin direct du Burkina, quatrième mandat visé, âge et date d'élection : une fiche politique régionale incontournable.",
+      "aRetenir": "29 juillet 2025 · Alassane Ouattara, 83 ans · candidature à un 4e mandat · présidentielle le 25 octobre 2025.",
+      "piege": "Ne confonds pas les deux annonces de juillet : Biya vise un huitième mandat au Cameroun, Ouattara un quatrième en Côte d'Ivoire, avec des élections à des dates différentes en octobre.",
+      "source": {
+        "nom": "Anadolu (AA)",
+        "url": "https://www.aa.com.tr/fr/afrique/côte-d-ivoire-alassane-ouattara-83-ans-briguera-un-nouveau-mandat/3645419",
+        "mention": "Agence de presse internationale ; annonce recoupée par Xinhua."
+      }
+    },
+    {
+      "id": "2025-07-f19",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Sommet réalisé, engagements annoncés",
+      "titre": "Les BRICS se réunissent à Rio de Janeiro",
+      "date": "2025-07-06",
+      "lieu": "Rio de Janeiro, Brésil",
+      "quoi": "Le **17e sommet des BRICS** se tient les **6 et 7 juillet** sur le thème du renforcement de la coopération du **Sud global** pour une gouvernance plus inclusive et durable. La **Déclaration de Rio** est adoptée dès le 6 juillet. L'**Indonésie**, membre à part entière depuis le début de l'année 2025, y participe pour la première fois à un sommet et y est accueillie comme membre du groupe. Le texte parle notamment du **financement climatique** et de la **gouvernance mondiale de l'intelligence artificielle**. La présidence tournante du groupe passe à l'**Inde** pour 2026.",
+      "pourquoi": "BRICS, sommet, ville, nouveau membre et présidence suivante : une fiche courte mais très rentable pour les questions d'organisations internationales.",
+      "aRetenir": "6-7 juillet 2025 · Rio de Janeiro · 17e sommet · Déclaration de Rio · premier sommet de l'Indonésie comme membre · Inde présidente en 2026.",
+      "piege": "L'Indonésie est membre à part entière depuis le début de 2025, pas simple pays partenaire : Rio est son premier sommet. Et la présidence de 2026 revient à l'Inde, pas au Brésil qui accueille le sommet de 2025.",
+      "source": {
+        "nom": "Déclaration de Rio des BRICS (texte officiel)",
+        "url": "http://www.brics.utoronto.ca/docs/250706-BRICS_Leaders_Declaration_EN.pdf",
+        "mention": "Texte officiel de la déclaration, hébergé par l'Université de Toronto."
+      }
+    },
+    {
+      "id": "2025-07-f20",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Washington envoie ses lettres de droits de douane",
+      "date": "2025-07-07",
+      "lieu": "États-Unis",
+      "quoi": "Le président américain **Donald Trump** signe un décret qui repousse au **1er août 2025** l'entrée en vigueur des droits de douane dits réciproques, d'abord prévue le 9 juillet. Le même jour, des lettres partent vers **14 pays** pour annoncer leurs taux : de **25 % à 40 %** selon les pays, par exemple **25 % pour le Japon et la Corée du Sud**, **30 % pour l'Afrique du Sud** et **40 % pour le Laos et le Myanmar**. L'idée affichée : laisser quelques semaines pour négocier des accords bilatéraux avant l'échéance. Attention au statut : en juillet, ce sont des taux **annoncés** pour le 1er août, pas encore des taux appliqués.",
+      "pourquoi": "C'est le feuilleton économique mondial de l'été 2025 : mécanisme des lettres, échéance du 1er août et exemples de taux sont questionnables.",
+      "aRetenir": "7 juillet 2025 · lettres à 14 pays · taux annoncés de 25 % à 40 % · échéance repoussée du 9 juillet au 1er août 2025.",
+      "piege": "Ne dis pas que les taux s'appliquent dès juillet : juillet, c'est l'annonce par lettres ; l'échéance annoncée est le 1er août.",
+      "source": {
+        "nom": "EY (analyse des lettres tarifaires)",
+        "url": "https://www.ey.com/en_gl/technical/tax-alerts/us-sends-tariff-letters-to-various-countries-ahead-of-the-new-negotiation-deadline-of-1-august-2025",
+        "mention": "Analyse d'un cabinet international, recoupée par la presse francophone du 8 juillet 2025."
+      }
+    },
+    {
+      "id": "2025-07-f21",
+      "zone": "international",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Thaïlande et Cambodge acceptent un cessez-le-feu",
+      "date": "2025-07-28",
+      "lieu": "Putrajaya, Malaisie",
+      "quoi": "Après **cinq jours d'affrontements** à leur frontière, la Thaïlande et le Cambodge acceptent un cessez-le-feu **immédiat et inconditionnel**, qui entre en vigueur à **minuit** le 28 juillet. L'accord est conclu à **Putrajaya**, en Malaisie, sous la médiation du Premier ministre malaisien **Anwar Ibrahim**, président en exercice de l'**ASEAN**. Les bilans provisoires rapportés parlent d'au moins une trentaine de morts et de centaines de milliers de déplacés, avec des chiffres qui varient selon les sources. La pression américaine, liée aux discussions commerciales, est aussi rapportée dans le processus.",
+      "pourquoi": "Médiateur, lieu, heure d'entrée en vigueur et durée des combats : une fiche sécurité internationale nette, avec des bilans à manier prudemment.",
+      "aRetenir": "28 juillet 2025 · accord à Putrajaya · médiation d'Anwar Ibrahim, président en exercice de l'ASEAN · cessez-le-feu à minuit après cinq jours d'affrontements.",
+      "piege": "L'accord n'est signé ni à Bangkok ni à Phnom Penh, mais en Malaisie. Et les bilans humains de juillet sont provisoires et divergents : ne fige pas un chiffre unique.",
+      "source": {
+        "nom": "Le Temps (avec AFP)",
+        "url": "https://www.letemps.ch/monde/asie-oceanie/la-thailande-et-le-cambodge-s-entendent-sur-un-cessez-le-feu-immediat-et-inconditionnel",
+        "mention": "Presse reconnue ; bilans présentés comme provisoires."
+      }
+    },
+    {
+      "id": "2025-07-f22",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Conférence réalisée, engagements annoncés",
+      "titre": "ONU : la Déclaration de New York relance la solution à deux États",
+      "date": "2025-07-30",
+      "lieu": "New York, États-Unis",
+      "quoi": "La **France** et l'**Arabie saoudite** coprésident à l'ONU, du **28 au 30 juillet**, une conférence internationale de haut niveau sur le règlement pacifique de la question de Palestine. Il en sort la **Déclaration de New York** : agir collectivement pour mettre fin à la guerre à **Gaza** et mettre en œuvre la **solution à deux États**, un État palestinien indépendant vivant côte à côte avec Israël. Le texte dit aussi que le **Hamas doit cesser d'exercer son autorité sur Gaza** et remettre ses armes à l'Autorité palestinienne. En juillet, c'est une déclaration de conférence ; son adoption par l'Assemblée générale viendra en septembre.",
+      "pourquoi": "Coprésidents, lieu, nom de la déclaration et contenu sur Gaza et le Hamas : les repères diplomatiques mondiaux du mois.",
+      "aRetenir": "28-30 juillet 2025 · New York · coprésidence France-Arabie saoudite · Déclaration de New York · solution à deux États, fin de la guerre à Gaza.",
+      "piege": "La déclaration naît à la conférence de juillet ; le vote de l'Assemblée générale, c'est en septembre. Et le texte demande au Hamas de remettre ses armes, pas de les garder.",
+      "source": {
+        "nom": "Organisation des Nations Unies",
+        "url": "https://www.un.org/unispal/document/un-high-level-international-conference-new-york-declaration-29jul2025",
+        "mention": "Texte officiel de la déclaration sur le site de l'ONU."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "2 juillet 2025 ?",
+          "verso": "Nouveau découpage du Burkina : 17 régions et 47 provinces."
+        },
+        {
+          "recto": "3 et 8 juillet 2025, au Mali ?",
+          "verso": "Adoption puis promulgation du mandat de cinq ans renouvelable pour Assimi Goïta."
+        },
+        {
+          "recto": "4 juillet 2025 ?",
+          "verso": "Loi sur le contrôle des engrais adoptée à l'unanimité par l'ALT."
+        },
+        {
+          "recto": "13 juillet 2025, deux annonces régionales ?",
+          "verso": "Paul Biya candidat à un huitième mandat au Cameroun ; décès de Muhammadu Buhari à Londres."
+        },
+        {
+          "recto": "16 juillet 2025 ?",
+          "verso": "Projet de loi de dissolution de la CENI adopté en Conseil des ministres."
+        },
+        {
+          "recto": "26 juillet 2025, sport et culture ?",
+          "verso": "Le Nigeria gagne la CAN féminine 3-2 contre le Maroc ; un an de l'inscription de Tiébélé à l'UNESCO."
+        },
+        {
+          "recto": "28 juillet 2025 ?",
+          "verso": "Réaction du Burkina sur la mort d'Alino Faso ; cessez-le-feu Thaïlande-Cambodge ; lancement de Warikalan et TaoTao Money."
+        },
+        {
+          "recto": "29 juillet 2025 ?",
+          "verso": "Fin de la période de transition CEDEAO-AES ; Ouattara candidat à un quatrième mandat."
+        },
+        {
+          "recto": "30 juillet 2025 ?",
+          "verso": "Projet de Code de la presse transmis à l'Assemblée ; Déclaration de New York sur la solution à deux États."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Émile Zerbo ?",
+          "verso": "Ministre de l'Administration territoriale, au cœur du découpage et du dossier CENI."
+        },
+        {
+          "recto": "Rodrigue Oboulbiga ?",
+          "verso": "Secrétaire général du ministère de la Fonction publique, bilan des concours 2025."
+        },
+        {
+          "recto": "Assimi Goïta ?",
+          "verso": "Président de la Transition du Mali, mandat de cinq ans renouvelable."
+        },
+        {
+          "recto": "Anwar Ibrahim ?",
+          "verso": "Premier ministre malaisien, médiateur du cessez-le-feu Thaïlande-Cambodge."
+        },
+        {
+          "recto": "Bassirou Diomaye Faye et Faure Gnassingbé ?",
+          "verso": "Médiateurs CEDEAO auprès des pays de l'AES."
+        },
+        {
+          "recto": "Roger Baro ?",
+          "verso": "Ministre de l'Environnement, Journée nationale de l'arbre 2025."
+        },
+        {
+          "recto": "Alain Christophe Traoré ?",
+          "verso": "Dit Alino Faso, influenceur burkinabè mort en détention en Côte d'Ivoire ; le Burkina exige le rapatriement du corps."
+        },
+        {
+          "recto": "Paul Biya et Alassane Ouattara ?",
+          "verso": "Candidatures annoncées en juillet 2025 : huitième mandat visé au Cameroun, quatrième en Côte d'Ivoire."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "Régions et provinces après le 2 juillet 2025 ?",
+          "verso": "17 régions et 47 provinces, contre 13 et 45 avant."
+        },
+        {
+          "recto": "Concours directs 2025 en trois chiffres ?",
+          "verso": "2 401 977 candidatures, 397 083 candidats, 7 056 postes."
+        },
+        {
+          "recto": "Bac 2025, taux de juillet ?",
+          "verso": "56,45 % au niveau national ; Sahel premier à 65,76 %."
+        },
+        {
+          "recto": "Municipales togolaises, résultat UNIR ?",
+          "verso": "1 150 sièges sur 1 527, participation de 56,74 %."
+        },
+        {
+          "recto": "Finale de la CAN féminine 2025 ?",
+          "verso": "Nigeria 3-2 Maroc, après 0-2 à la mi-temps ; dixième titre nigérian."
+        },
+        {
+          "recto": "Lettres tarifaires américaines du 7 juillet ?",
+          "verso": "14 pays, taux annoncés de 25 % à 40 %, échéance au 1er août 2025."
+        },
+        {
+          "recto": "Loi sur les engrais en trois chiffres ?",
+          "verso": "51 articles, 7 chapitres, 123 amendements ; adoptée à l'unanimité le 4 juillet 2025."
+        },
+        {
+          "recto": "Campagne MILDA 2025 ?",
+          "verso": "6e campagne, 70 districts sanitaires, plus de 15 millions de moustiquaires annoncées au lancement."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "CENI dissoute en juillet 2025 ?",
+          "verso": "Non : projet de loi transmis à l'Assemblée, pas encore loi adoptée."
+        },
+        {
+          "recto": "56,45 % ou 56,61 % pour le bac 2025 ?",
+          "verso": "56,45 % en juillet ; 56,61 % au bilan présenté en août."
+        },
+        {
+          "recto": "Retrait de l'AES de la CEDEAO le 29 juillet ?",
+          "verso": "Non : retrait effectif le 29 janvier 2025 ; le 29 juillet finit la transition."
+        },
+        {
+          "recto": "Biya et Ouattara, qui vise quel mandat ?",
+          "verso": "Biya un huitième au Cameroun ; Ouattara un quatrième en Côte d'Ivoire."
+        },
+        {
+          "recto": "Tiébélé inscrite à l'UNESCO en 2025 ?",
+          "verso": "Non : inscrite le 26 juillet 2024 à Delhi ; premier anniversaire en 2025."
+        },
+        {
+          "recto": "Résultats togolais de juillet définitifs ?",
+          "verso": "Non : provisoires, proclamés par la CENI le 21 juillet."
+        },
+        {
+          "recto": "Code de la presse adopté en juillet 2025 ?",
+          "verso": "Non : projet transmis à l'Assemblée le 30 juillet, pas encore code adopté."
+        },
+        {
+          "recto": "Taux tarifaires américains appliqués dès juillet 2025 ?",
+          "verso": "Non : annoncés par lettres le 7 juillet, échéance repoussée au 1er août."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-07-q01",
+      "zone": "burkina",
+      "question": "Après le découpage adopté le 2 juillet 2025, combien de régions compte le Burkina Faso ?",
+      "propositions": [
+        "15 régions",
+        "17 régions",
+        "13 régions",
+        "19 régions"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le pays passe de 13 à 17 régions. A et D sont fausses, ce ne sont pas les chiffres adoptés. C est fausse aussi : 13, c'est l'ancien nombre de régions, avant le découpage."
+    },
+    {
+      "id": "2025-07-q02",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les nouvelles régions créées en juillet 2025 sont vraies ?",
+      "propositions": [
+        "La région du Soum a pour chef-lieu Djibo",
+        "La région de la Tapoa a pour chef-lieu Bogandé",
+        "La région du Sourou a pour chef-lieu Tougan",
+        "La région de la Sirba a pour chef-lieu Diapaga"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : Soum-Djibo et Sourou-Tougan. B est fausse, car le chef-lieu de la Tapoa est Diapaga, pas Bogandé. D est fausse aussi : Bogandé est le chef-lieu de la Sirba, pas Diapaga."
+    },
+    {
+      "id": "2025-07-q03",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le nouveau découpage administratif sont vraies ?",
+      "propositions": [
+        "Le nombre de provinces passe de 45 à 50",
+        "La période transitoire prévue dure douze mois",
+        "Le chef-lieu de la nouvelle région du Soum est Ouahigouya",
+        "Quatre nouvelles provinces sont créées"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. A est fausse : les provinces passent de 45 à 47. B est fausse : la transition prévue dure six mois. C est fausse : le chef-lieu du Soum est Djibo. D est fausse aussi : on crée quatre nouvelles régions, mais seulement deux nouvelles provinces, Dyamongou et Karo-Peli."
+    },
+    {
+      "id": "2025-07-q04",
+      "zone": "burkina",
+      "question": "Comment la loi sur le contrôle des engrais a-t-elle été adoptée le 4 juillet 2025 ?",
+      "propositions": [
+        "À une courte majorité",
+        "Par décret présidentiel",
+        "À l'unanimité des députés de l'ALT",
+        "Par référendum"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : l'Assemblée législative de Transition adopte la loi à l'unanimité, après 123 amendements. A est fausse, car le vote n'est pas serré. B et D sont fausses aussi : c'est une loi votée par l'Assemblée, ni un décret ni un référendum."
+    },
+    {
+      "id": "2025-07-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les concours directs 2025 sont vraies ?",
+      "propositions": [
+        "On compte 397 083 candidatures pour 2 401 977 candidats",
+        "Un quota de 502 postes est réservé aux VDP",
+        "252 concours directs ont été ouverts sur 253 autorisés",
+        "Les épreuves sur table ont lieu en juillet à l'ENAM"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : quota de 502 postes pour les Volontaires pour la défense de la patrie, et 252 concours directs ouverts sur 253 autorisés. A est fausse, car les chiffres sont inversés : 2 401 977 candidatures pour 397 083 candidats. D est fausse aussi : à l'ENAM, en juillet, ce sont les épreuves en ligne ; les épreuves sur table ont lieu du 1er au 10 août dans les chefs-lieux de région."
+    },
+    {
+      "id": "2025-07-q06",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les concours de la fonction publique 2025 sont vraies ?",
+      "propositions": [
+        "7 056 agents au total sont autorisés à être recrutés",
+        "Chaque candidat postule en moyenne à deux concours",
+        "Le quota réservé aux VDP est de 1 000 postes",
+        "Les 253 concours directs autorisés ont tous été ouverts"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. A est fausse : 7 056, ce sont les postes directs ; le total autorisé avec les concours professionnels est de 11 404 agents. B est fausse : la moyenne est d'environ six concours par candidat. C est fausse : le quota VDP est de 502 postes. D est fausse aussi : 252 concours directs ont été ouverts sur 253 autorisés."
+    },
+    {
+      "id": "2025-07-q07",
+      "zone": "burkina",
+      "question": "Quel est le taux national de réussite au baccalauréat 2025 publié en juillet 2025 ?",
+      "propositions": [
+        "52,61 %",
+        "56,61 %",
+        "50,72 %",
+        "56,45 %"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le taux national publié en juillet est de 56,45 %. A est fausse : 52,61 %, c'est le taux de la session 2024. B est fausse aussi : 56,61 %, c'est le bilan présenté plus tard, en août. C est fausse : 50,72 %, c'est le taux des Hauts-Bassins, la région dernière."
+    },
+    {
+      "id": "2025-07-q08",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les résultats du bac 2025 publiés en juillet sont vraies ?",
+      "propositions": [
+        "Le bilan présenté en août donne un taux national de 56,45 %",
+        "Aucune région n'affiche un taux inférieur à 50 %",
+        "La région du Sahel arrive en tête avec 65,76 %",
+        "Les Hauts-Bassins ferment la marche avec 50,72 %"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : aucune région sous 50 %, le Sahel premier avec 65,76 %, les Hauts-Bassins derniers avec 50,72 %. A est fausse : 56,45 % est le taux des résultats de juillet ; le bilan présenté en août donne 56,61 %."
+    },
+    {
+      "id": "2025-07-q09",
+      "zone": "burkina",
+      "question": "Que décide le Conseil des ministres du 16 juillet 2025 au sujet de la CENI ?",
+      "propositions": [
+        "Il dissout immédiatement la CENI par décret",
+        "Il nomme un nouveau président de la CENI",
+        "Il augmente la subvention annuelle de la CENI",
+        "Il adopte un projet de loi de dissolution, transmis à l'Assemblée"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : c'est un projet de loi adopté en Conseil des ministres et transmis à l'Assemblée législative de Transition. A est fausse, car la dissolution n'est pas immédiate en juillet. C est fausse aussi : l'argument officiel est au contraire d'économiser une subvention proche d'un demi-milliard de FCFA par an. B est fausse : il n'y a pas de nomination à la tête de la CENI."
+    },
+    {
+      "id": "2025-07-q10",
+      "zone": "burkina",
+      "question": "Combien de districts sanitaires la campagne de distribution de moustiquaires MILDA terminée le 22 juillet 2025 couvre-t-elle ?",
+      "propositions": [
+        "45 districts",
+        "100 districts",
+        "17 districts",
+        "70 districts"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : la 6e campagne nationale couvre les 70 districts sanitaires du pays. A est fausse, 45 renvoie à l'ancien nombre de provinces. C est fausse aussi, 17 est le nouveau nombre de régions. B est fausse : ce n'est pas le chiffre de la campagne."
+    },
+    {
+      "id": "2025-07-q11",
+      "zone": "burkina",
+      "question": "Quel objectif les régions du Bankui et du Sourou se fixent-elles pour la Journée nationale de l'arbre 2025 ?",
+      "propositions": [
+        "Planter au moins 600 000 arbres",
+        "Planter 20 millions d'arbres à elles deux",
+        "Planter 409 512 arbres en une heure",
+        "Reboiser uniquement les berges du Sourou"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : l'objectif régional annoncé est d'au moins 600 000 arbres. B est fausse, car 20 millions de plants, c'est l'objectif national annoncé. C est fausse aussi : 409 512 plants, c'est le chiffre cité pour l'heure patriotique du lancement national du 21 juin. D est fausse : l'objectif concerne les deux régions, pas seulement les berges d'un fleuve."
+    },
+    {
+      "id": "2025-07-q12",
+      "zone": "burkina",
+      "question": "Quand la Cour royale de Tiébélé a-t-elle été inscrite au patrimoine mondial de l'UNESCO ?",
+      "propositions": [
+        "Le 26 juillet 2025, à Ouagadougou",
+        "Le 26 juillet 2024, à Delhi",
+        "En 2019, à Bakou",
+        "Le 12 juillet 2025, à Manga"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'inscription a lieu le 26 juillet 2024 à Delhi, en Inde. A est fausse, car le 26 juillet 2025, on célèbre le premier anniversaire de l'inscription. C et D sont fausses aussi : ce ne sont ni la date ni le lieu de l'inscription."
+    },
+    {
+      "id": "2025-07-q13",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la mort d'Alino Faso sont vraies ?",
+      "propositions": [
+        "Le gouvernement burkinabè accepte la thèse du suicide",
+        "Alino Faso avait été interpellé en Côte d'Ivoire le 10 janvier 2025",
+        "Le Burkina exige le rapatriement du corps",
+        "Le décès a eu lieu à Ouagadougou"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : interpellation le 10 janvier 2025 en Côte d'Ivoire, et exigence burkinabè de rapatriement du corps. A est fausse, car Ouagadougou rejette la thèse du suicide avancée par le procureur ivoirien. D est fausse aussi : le décès est annoncé à l'École de gendarmerie d'Abidjan, le 24 juillet."
+    },
+    {
+      "id": "2025-07-q14",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les plateformes lancées le 28 juillet 2025 sont vraies ?",
+      "propositions": [
+        "Warikalan est une plateforme d'éducation financière en ligne",
+        "TaoTao Money sert aux institutions de microfinance",
+        "Le lancement a lieu à Ouagadougou",
+        "La rencontre porte sur l'intelligence artificielle et la finance digitale"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : Warikalan éduque financièrement, TaoTao Money est la plateforme mutualisée de mobile banking pour la microfinance, le lancement se fait à Ouagadougou lors du Cadre de concertation sur la finance digitale, consacré à l'intelligence artificielle et à la finance digitale."
+    },
+    {
+      "id": "2025-07-q15",
+      "zone": "burkina",
+      "question": "Que prévoit le projet de Code de la presse examiné le 30 juillet 2025 ?",
+      "propositions": [
+        "Fondre les lois de 2015 sur la presse en un code unique",
+        "Supprimer toute presse en ligne",
+        "Créer un ministère de la Presse",
+        "Interdire la radiodiffusion privée"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le projet fond en un code unique les lois de 2015 sur la presse écrite, la presse en ligne et l'audiovisuel, et il est transmis à l'Assemblée. B, C et D sont fausses : le projet ne supprime pas la presse en ligne, ne crée pas de ministère et n'interdit pas la radiodiffusion privée."
+    },
+    {
+      "id": "2025-07-q16",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la CENI en juillet 2025 sont vraies ?",
+      "propositions": [
+        "La loi de dissolution de la CENI est adoptée par l'Assemblée en juillet",
+        "Les attributions électorales sont renforcées au profit de la CENI",
+        "La subvention de la CENI coûte environ cinq milliards de FCFA par an",
+        "Le projet de dissolution est porté par le ministère des Sports"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. A est fausse : en juillet, il n'y a qu'un projet de loi transmis à l'Assemblée. B est fausse : les attributions doivent passer au ministère de l'Administration territoriale. C est fausse : la subvention citée approche un demi-milliard de FCFA par an, pas cinq milliards. D est fausse aussi : le dossier relève de l'Administration territoriale, avec le ministre Émile Zerbo."
+    },
+    {
+      "id": "2025-07-q17",
+      "zone": "region",
+      "question": "Que prévoit la révision de la Charte de la Transition adoptée au Mali en juillet 2025 ?",
+      "propositions": [
+        "Un mandat de trois ans non renouvelable pour Assimi Goïta",
+        "Des élections générales en décembre 2025",
+        "Un mandat de cinq ans renouvelable pour le président de la Transition",
+        "La dissolution du Conseil national de Transition"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : mandat de cinq ans renouvelable autant de fois que nécessaire, jusqu'à la pacification. A est fausse, car ni la durée ni le non-renouvellement ne sont ceux du texte. B est fausse aussi : aucune élection générale n'est fixée à décembre 2025. D est fausse : c'est au contraire le Conseil national de Transition qui adopte la révision, à l'unanimité des 131 votants."
+    },
+    {
+      "id": "2025-07-q18",
+      "zone": "region",
+      "question": "Quelles affirmations sur le mandat d'Assimi Goïta sont vraies ?",
+      "propositions": [
+        "Il est inéligible à la future élection présidentielle",
+        "La loi est promulguée le 8 juillet 2025",
+        "Son mandat est limité à un seul renouvellement",
+        "Son mandat peut être écourté si une élection apaisée devient possible"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : la loi est promulguée le 8 juillet 2025, et le mandat peut être écourté si une élection transparente et apaisée devient possible. A est fausse, car Assimi Goïta reste éligible à la future présidentielle. C est fausse aussi : le mandat est renouvelable autant de fois que nécessaire, sans limite d'un seul renouvellement."
+    },
+    {
+      "id": "2025-07-q19",
+      "zone": "region",
+      "question": "Combien de sièges le parti UNIR remporte-t-il aux municipales togolaises selon les résultats provisoires de juillet 2025 ?",
+      "propositions": [
+        "895 sièges",
+        "1 150 sièges sur 1 527",
+        "51 sièges",
+        "1 527 sièges sur 1 527"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'Union pour la République remporte 1 150 des 1 527 sièges de conseillers municipaux. A est fausse, ce n'est pas le résultat de 2025. C est fausse aussi : 51 sièges, c'est le résultat de l'Alliance nationale pour le changement, deuxième. D est fausse : l'UNIR ne prend pas la totalité des sièges."
+    },
+    {
+      "id": "2025-07-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur les municipales togolaises de juillet 2025 sont vraies ?",
+      "propositions": [
+        "Le vote a lieu le 17 juillet 2025",
+        "La participation est de 56,74 %",
+        "Les résultats de juillet sont définitifs et proclamés par la Cour suprême",
+        "Les conseillers sont élus dans 117 communes"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : vote le 17 juillet, participation de 56,74 %, 117 communes concernées. C est fausse : les résultats proclamés le 21 juillet par la CENI sont provisoires ; la proclamation définitive par la Cour suprême vient après."
+    },
+    {
+      "id": "2025-07-q21",
+      "zone": "region",
+      "question": "Qu'annonce Paul Biya le 13 juillet 2025 ?",
+      "propositions": [
+        "Sa candidature à un huitième mandat",
+        "Sa démission de la présidence du Cameroun",
+        "Le report de l'élection présidentielle",
+        "La dissolution de l'Assemblée nationale camerounaise"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : à 92 ans, au pouvoir depuis 1982, il annonce sa candidature à la présidentielle du 12 octobre 2025, pour un huitième mandat. B, C et D sont fausses : il ne démissionne pas, ne reporte pas l'élection et ne dissout pas l'Assemblée."
+    },
+    {
+      "id": "2025-07-q22",
+      "zone": "region",
+      "question": "Qui était Muhammadu Buhari, décédé le 13 juillet 2025 ?",
+      "propositions": [
+        "Le président du Nigeria en exercice",
+        "Un ancien président du Ghana",
+        "Un ancien chef d'État militaire puis président élu du Nigeria",
+        "Le secrétaire général de la CEDEAO"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : chef d'État militaire de 1983 à 1985, puis président élu de 2015 à 2023. A est fausse, car le président en exercice est Bola Tinubu, son successeur. B et D sont fausses aussi : Buhari n'a dirigé ni le Ghana ni la CEDEAO."
+    },
+    {
+      "id": "2025-07-q23",
+      "zone": "region",
+      "question": "Comment se termine la finale de la CAN féminine le 26 juillet 2025 ?",
+      "propositions": [
+        "Le Maroc bat le Nigeria 2-0",
+        "Le Nigeria bat le Maroc 3-2 après avoir été mené 0-2",
+        "Le Ghana bat l'Afrique du Sud en finale",
+        "Le Nigeria et le Maroc font match nul 2-2"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : menée 0-2 à la mi-temps, l'équipe du Nigeria renverse le Maroc 3-2 et gagne son dixième titre. A est fausse, car 2-0 était le score à la mi-temps, pas le score final. C est fausse aussi : le Ghana termine troisième. D est fausse : il y a bien un vainqueur, le Nigeria."
+    },
+    {
+      "id": "2025-07-q24",
+      "zone": "region",
+      "question": "Qu'annonce Alassane Ouattara le 29 juillet 2025 ?",
+      "propositions": [
+        "Sa candidature à un quatrième mandat en Côte d'Ivoire",
+        "Son retrait de la vie politique",
+        "Le report de la présidentielle ivoirienne à 2026",
+        "La dissolution du gouvernement ivoirien"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : à 83 ans, il annonce sa candidature à la présidentielle du 25 octobre 2025, pour un quatrième mandat. B, C et D sont fausses : il ne se retire pas, ne reporte pas l'élection et ne dissout pas le gouvernement."
+    },
+    {
+      "id": "2025-07-q25",
+      "zone": "region",
+      "question": "Quelles affirmations sur la CEDEAO et l'AES sont vraies ?",
+      "propositions": [
+        "Le Burkina, le Mali et le Niger quittent la CEDEAO le 29 juillet 2025",
+        "Les trois pays annoncent leur retour dans la CEDEAO en juillet 2025",
+        "La période de transition fixée par la CEDEAO dure douze mois",
+        "La médiation est confiée aux présidents du Nigeria et du Ghana"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. A est fausse : le retrait est effectif depuis le 29 janvier 2025 ; le 29 juillet marque la fin de la période de transition. B est fausse : les trois pays répètent que leur décision est irréversible. C est fausse aussi : la transition dure six mois, du 29 janvier au 29 juillet 2025. D est fausse : les médiateurs sont les présidents sénégalais Bassirou Diomaye Faye et togolais Faure Gnassingbé."
+    },
+    {
+      "id": "2025-07-q26",
+      "zone": "international",
+      "question": "Quelles affirmations sur le sommet des BRICS de juillet 2025 sont vraies ?",
+      "propositions": [
+        "Il se tient à Rio de Janeiro les 6 et 7 juillet",
+        "L'Indonésie y est accueillie comme membre",
+        "La présidence tournante passe au Brésil pour 2026",
+        "C'est le 10e sommet du groupe"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 17e sommet à Rio de Janeiro les 6 et 7 juillet, avec l'Indonésie, membre depuis le début de 2025, accueillie pour son premier sommet. C est fausse, car la présidence de 2026 revient à l'Inde. D est fausse aussi : c'est le 17e sommet, pas le 10e."
+    },
+    {
+      "id": "2025-07-q27",
+      "zone": "international",
+      "question": "Quelles affirmations sur les droits de douane américains annoncés en juillet 2025 sont vraies ?",
+      "propositions": [
+        "Les lettres tarifaires partent vers 14 pays le 7 août 2025",
+        "Les taux annoncés vont de 5 % à 10 % selon les pays",
+        "L'échéance d'entrée en vigueur reste fixée au 9 juillet 2025",
+        "Le Japon se voit annoncer un taux de 40 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. A est fausse : les lettres partent le 7 juillet 2025 vers 14 pays. B est fausse : les taux annoncés vont de 25 % à 40 %. C est fausse aussi : l'échéance est repoussée du 9 juillet au 1er août 2025. D est fausse : le Japon se voit annoncer 25 %, comme la Corée du Sud."
+    },
+    {
+      "id": "2025-07-q28",
+      "zone": "international",
+      "question": "Qui assure la médiation du cessez-le-feu entre la Thaïlande et le Cambodge fin juillet 2025 ?",
+      "propositions": [
+        "Le secrétaire général de l'ONU",
+        "Anwar Ibrahim, Premier ministre malaisien",
+        "Le président des États-Unis en personne à Putrajaya",
+        "Le roi de Thaïlande"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : Anwar Ibrahim, président en exercice de l'ASEAN, accueille les deux parties à Putrajaya. A est fausse, ce n'est pas le secrétaire général de l'ONU qui mène la médiation. C est fausse aussi : la pression américaine est rapportée, mais l'accord se conclut en Malaisie sous médiation malaisienne. D est fausse : le roi de Thaïlande n'est pas le médiateur."
+    },
+    {
+      "id": "2025-07-q29",
+      "zone": "international",
+      "question": "Quelles affirmations sur la Déclaration de New York de juillet 2025 sont vraies ?",
+      "propositions": [
+        "La conférence est coprésidée par la France et l'Arabie saoudite",
+        "Elle est adoptée par l'Assemblée générale de l'ONU en juillet 2025",
+        "Elle demande au Hamas de garder ses armes à Gaza",
+        "Elle défend la solution à deux États et la fin de la guerre à Gaza"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : coprésidence France-Arabie saoudite, solution à deux États et fin de la guerre à Gaza. B est fausse, car en juillet c'est une déclaration de conférence ; l'adoption par l'Assemblée générale vient en septembre. C est fausse aussi : le texte dit que le Hamas doit cesser d'exercer son autorité sur Gaza et remettre ses armes à l'Autorité palestinienne."
+    },
+    {
+      "id": "2025-07-q30",
+      "zone": "international",
+      "question": "Quelles affirmations sur le cessez-le-feu Thaïlande-Cambodge sont vraies ?",
+      "propositions": [
+        "Il entre en vigueur à minuit le 28 juillet 2025",
+        "Il fait suite à cinq jours d'affrontements frontaliers",
+        "L'accord est conclu à Putrajaya, en Malaisie",
+        "Il est signé à Bangkok sous médiation chinoise"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : entrée en vigueur à minuit le 28 juillet, après cinq jours d'affrontements, accord conclu à Putrajaya. D est fausse : ni Bangkok ni une médiation chinoise, mais la Malaisie d'Anwar Ibrahim, président en exercice de l'ASEAN."
+    }
+  ]
+}

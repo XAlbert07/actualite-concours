@@ -1,0 +1,1058 @@
+{
+  "id": "2025-06",
+  "type": "mois",
+  "titre": "Juin 2025",
+  "debut": "2025-06-01",
+  "fin": "2025-06-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Niger, 19 juin : la SOMAÏR, qui exploite l'uranium d'Arlit, et la NIGELEC sont nationalisées ; Orano détenait 63,40 % de la SOMAÏR.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO, 22 juin à Abuja : un négociateur en chef pour un retrait ordonné du Burkina, du Mali et du Niger ; Julius Maada Bio élu président pour un an.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Paludisme, 19 juin à Komsilga : lancement de la 6e campagne MILDA, plus de 15 millions de moustiquaires à distribuer.",
+      "probabilite": 5
+    },
+    {
+      "texte": "18 juin : création de la Brigade Laabal contre l'incivisme et de la Société des Aéroports du Faso (SAFA).",
+      "probabilite": 5
+    },
+    {
+      "texte": "Guerre des Douze Jours : frappes israéliennes dès le 13 juin, frappes américaines sur Fordo, Natanz et Ispahan, cessez-le-feu autour du 24 juin.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mali, 11 juin : projet de mandat de cinq ans renouvelable pour Assimi Goïta, pas encore voté en juin.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-06-f01",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Résultats confirmés",
+      "titre": "Étalons : battus par la Tunisie, relancés contre le Zimbabwe",
+      "date": "2025-06-06",
+      "lieu": "Radès (Tunisie) puis Mohammédia (Maroc)",
+      "quoi": "Retiens le contraste des deux matchs amicaux de la fenêtre FIFA. Le **2 juin**, les Étalons perdent **0-2 contre la Tunisie** à Radès. Quatre jours plus tard, le **6 juin** à Mohammédia, au Maroc, ils battent le **Zimbabwe 2-0**. **Stéphane Aziz Ki** ouvre le score sur une passe de **Cyriaque Irié**, puis Irié marque lui-même son **premier but en sélection**. C'est donc Irié, passeur puis buteur, qui illumine la victoire.",
+      "pourquoi": "Un résultat d'Étalons tombe facilement en question de sport : dates, scores, adversaires et buteurs. Retiens surtout le nom de Cyriaque Irié, révélé lors de ce rassemblement.",
+      "aRetenir": "2 juin 2025 : Tunisie 2-0 Burkina, à Radès · 6 juin : Burkina 2-0 Zimbabwe, à Mohammédia · buteurs Aziz Ki et Cyriaque Irié.",
+      "piege": "Ne confonds pas les deux scores identiques : 0-2 perdu contre la Tunisie, puis 2-0 gagné contre le Zimbabwe. Et le match contre le Zimbabwe se joue au Maroc, pas au Burkina.",
+      "source": {
+        "nom": "Filinfos",
+        "url": "https://filinfos.net/2025/06/06/football-cyriaque-irie-kalou-illumine-le-match-des-etalons-contre-le-zimbabwe/",
+        "mention": "Scores et buteurs recoupés par Orange Sports et la presse sportive burkinabè ; minute exacte du premier but variable selon les sources, non questionnée."
+      }
+    },
+    {
+      "id": "2025-06-f02",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Décret adopté",
+      "titre": "Biens saisis : l'ANAGRASC voit ses compétences élargies",
+      "date": "2025-06-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Quand la justice saisit l'argent ou les biens d'un trafiquant, il faut bien que quelqu'un les gère. Le Conseil des ministres adopte un décret qui encadre la **gestion et la vente des biens saisis, confisqués ou gelés** dans les procédures pénales. Il élargit les compétences de l'**ANAGRASC**, l'Agence nationale de gestion et de recouvrement des avoirs saisis ou confisqués, pour récupérer au mieux ces biens **au profit du budget de l'État**. L'objectif affiché : lutter contre la criminalité économique et financière, le blanchiment de capitaux et le financement du terrorisme.",
+      "pourquoi": "C'est un sigle et un mécanisme que les concours aiment : que devient l'argent saisi aux criminels ? Réponse : l'ANAGRASC le gère et le recouvre pour l'État.",
+      "aRetenir": "4 juin 2025 · décret sur les biens saisis ou confisqués · ANAGRASC = Agence nationale de gestion et de recouvrement des avoirs saisis ou confisqués · au profit du budget de l'État.",
+      "piege": "L'ANAGRASC n'est pas créée ce jour-là : elle existe déjà, le décret élargit ses compétences et précise les règles de gestion des biens.",
+      "source": {
+        "nom": "AIB (Agence d'Information du Burkina)",
+        "url": "https://www.aib.media/?p=118127",
+        "mention": "Compte rendu officiel du Conseil des ministres du 4 juin 2025, recoupé par leFaso.net."
+      }
+    },
+    {
+      "id": "2025-06-f03",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Décret adopté",
+      "titre": "Mines : cinq anciens actifs transférés à la SOPAMIB",
+      "date": "2025-06-11",
+      "lieu": "Ouagadougou",
+      "quoi": "L'idée simple : l'État reprend la main sur ses mines d'or. Le Conseil des ministres adopte un décret qui transfère à la **SOPAMIB**, la Société de participation minière du Burkina, les anciens actifs de **cinq sociétés** : Wahgnion Gold SA, SEMAFO Boungou SA, Ressources Ferké SARL, Gryphon Minerals Burkina Faso SARL et Lilium Mining Services Burkina Faso SARL. L'État avait acquis ces actifs le **24 août 2024** auprès d'**Endeavour Mining** et de **Lilium Mining**. Le transfert se fait selon le **Code minier de 2024**.",
+      "pourquoi": "C'est la souveraineté minière en acte, un thème central au Burkina : retiens le sigle SOPAMIB, le nombre cinq et la date d'acquisition de 2024.",
+      "aRetenir": "11 juin 2025 · transfert de 5 anciens actifs miniers à la SOPAMIB · acquis le 24 août 2024 auprès d'Endeavour Mining et Lilium Mining · Code minier du 18 juillet 2024.",
+      "piege": "Ne confonds pas les deux dates : acquisition par l'État en août 2024, transfert à la SOPAMIB en juin 2025. Et la SOPAMIB est burkinabè, pas nigérienne : au Niger, c'est la SOPAMIN.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/06/11/conseil-des-ministres-du-mercredi-11-juin-2025/",
+        "mention": "Compte rendu du Conseil des ministres du 11 juin 2025, recoupé par Reuters."
+      }
+    },
+    {
+      "id": "2025-06-f04",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Résultats publiés",
+      "titre": "BEPC 2025 : 48,55 % de réussite, l'Est en tête",
+      "date": "2025-06-17",
+      "lieu": "Burkina Faso",
+      "quoi": "Les résultats du **BEPC session 2025** sont publiés : le taux de réussite national est de **48,55 %**, en légère hausse par rapport aux **47,19 % de 2024**. Moins d'un candidat sur deux est donc admis. La région de l'**Est** arrive en tête avec **53,56 %**, devant le Centre-Est, le Centre et le Plateau-Central. En bas du classement, les **Hauts-Bassins** ferment la marche avec **42,69 %**.",
+      "pourquoi": "Les taux d'examens scolaires sont des classiques de concours : retiens 48,55 %, la hausse par rapport à 2024 et la région de l'Est en tête malgré le contexte sécuritaire.",
+      "aRetenir": "BEPC 2025 : 48,55 % au niveau national · 47,19 % en 2024 · Est en tête avec 53,56 % · Hauts-Bassins derniers avec 42,69 %.",
+      "piege": "Le taux publié en juin est 48,55 % ; un bilan ministériel ultérieur a donné un chiffre légèrement différent, 48,23 %. Retiens le chiffre de juin et la tendance : légère hausse.",
+      "source": {
+        "nom": "NetAfrique (données du ministère)",
+        "url": "https://netafrique.net/bepc-2025-au-burkina-faso-un-taux-national-en-legere-hausse-a-4855/",
+        "mention": "Taux national et régionaux publiés par le ministère le 17 juin 2025 ; bilan d'août 2025 légèrement différent, signalé dans le piège."
+      }
+    },
+    {
+      "id": "2025-06-f05",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Décret de création adopté",
+      "titre": "Une Société des Aéroports du Faso (SAFA) est créée",
+      "date": "2025-06-18",
+      "lieu": "Ouagadougou",
+      "quoi": "Au lieu de plusieurs structures qui se partagent les aéroports, l'État en crée une seule. Le Conseil des ministres adopte le décret de création de la **Société des Aéroports du Faso (SAFA)**, société d'État, et approuve ses statuts particuliers. Elle devient la structure unique de gestion et de développement des aéroports du pays, chargée de les **construire, développer et moderniser**. Elle reprend les attributions de trois anciennes structures : la **MOAD** (Maîtrise d'ouvrage de l'aéroport de Donsin), la **DAAN** (Délégation aux activités aéronautiques nationales) et la **RACGAE** (Régie administrative chargée de la gestion de l'assistance en escale). Le ministre **Émile Zerbo** a présenté la décision.",
+      "pourquoi": "Une création de société d'État avec trois sigles qui disparaissent : c'est exactement le genre de fait qu'un QCM peut tester.",
+      "aRetenir": "18 juin 2025 · création de la Société des Aéroports du Faso (SAFA) · elle reprend MOAD, DAAN et RACGAE · ministre Émile Zerbo.",
+      "piege": "Retiens le nom officiel : Société des Aéroports du **Faso**, sigle **SAFA**, et la **DAAN** (Délégation aux activités aéronautiques nationales). La société est créée et ses statuts approuvés en juin ; cela ne veut pas dire que les anciens services ont disparu du jour au lendemain.",
+      "source": {
+        "nom": "Burkina24 (compte rendu du Conseil des ministres)",
+        "url": "https://burkina24.com/2025/06/18/compte-rendu-du-conseil-des-ministres-du-mercredi-18-juin-2025/",
+        "mention": "Compte rendu détaillé officiel du Conseil des ministres du 18 juin 2025 : nom officiel SAFA et DAAN ; le résumé de la Présidence du Faso dit « Société des Aéroports du Burkina Faso » et « DAN », formes écartées au profit du compte rendu détaillé."
+      }
+    },
+    {
+      "id": "2025-06-f06",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Décret adopté",
+      "titre": "Brigade Laabal : une brigade civique contre l'incivisme",
+      "date": "2025-06-18",
+      "lieu": "Ouagadougou",
+      "quoi": "« Laabal », en langue fulfuldé, veut dire **droiture, probité et honnêteté**. C'est le nom de la nouvelle **Brigade civique pour l'ordre et la discipline**, créée par décret au Conseil des ministres, sous le ministère de la Sécurité. Sa mission : être présente sur le terrain, éduquer et interpeller de façon corrective face aux manquements à l'ordre public, au civisme et à la salubrité. Le ministre de la Sécurité, **Mahamadou Sana**, a présenté le texte.",
+      "pourquoi": "Un nom en langue nationale, sa signification et sa mission : retiens le trio Laabal, fulfuldé, incivisme. C'est un fait très questionnable.",
+      "aRetenir": "18 juin 2025 · Brigade Laabal créée par décret · Laabal = droiture, probité, honnêteté en fulfuldé · ministère de la Sécurité, Mahamadou Sana.",
+      "piege": "La Brigade Laabal n'est pas une unité de combat contre le terrorisme : elle vise l'incivisme et la discipline au quotidien, en complément des forces existantes.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-18-juin-2025-2/",
+        "mention": "Source officielle du Conseil des ministres du 18 juin 2025, recoupée par Sidwaya."
+      }
+    },
+    {
+      "id": "2025-06-f07",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Bilan présenté",
+      "titre": "Campagne agricole sèche : 78 893 hectares cultivés",
+      "date": "2025-06-18",
+      "lieu": "Ouagadougou",
+      "quoi": "La campagne sèche, ce sont les cultures de saison sèche, souvent irriguées, quand il ne pleut plus. Le bilan **2024-2025** présenté au Conseil des ministres est jugé satisfaisant : les superficies cultivées atteignent **78 893 hectares**, soit **8,3 % de plus** que l'année précédente. Le gouvernement dit avoir mis à disposition plus de **745 motopompes solaires** et **843,7 tonnes de semences**, et subventionné plus de **11 000 tonnes de fertilisants**. La campagne a aussi profité des eaux abondantes de la saison des pluies précédente.",
+      "pourquoi": "L'agriculture est au cœur de l'économie burkinabè : un bilan chiffré comme celui-ci se prête bien aux questions de chiffres.",
+      "aRetenir": "Campagne sèche 2024-2025 : 78 893 hectares, +8,3 % · plus de 745 motopompes solaires · 843,7 tonnes de semences · plus de 11 000 tonnes de fertilisants subventionnés.",
+      "piege": "Ne confonds pas campagne sèche et campagne humide : la sèche se fait en saison sèche, aidée par l'irrigation et les motopompes.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-18-juin-2025-2/",
+        "mention": "Source officielle du Conseil des ministres du 18 juin 2025."
+      }
+    },
+    {
+      "id": "2025-06-f08",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Lancement réalisé, distribution annoncée",
+      "titre": "Paludisme : plus de 15 millions de moustiquaires à distribuer",
+      "date": "2025-06-19",
+      "lieu": "Komsilga",
+      "quoi": "Le paludisme reste un tueur silencieux : plus de **10 millions de cas** et plus de **3 000 décès** en 2024 selon le ministère de la Santé. Pour y répondre, le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** lance à **Komsilga** la **6e campagne nationale** de distribution gratuite de moustiquaires imprégnées, les **MILDA**. Plus de **15 millions** de moustiquaires de dernière génération doivent être distribuées, pour près de **33 milliards de FCFA**, avec **33 000 volontaires** et **7 000 agents de santé** mobilisés.",
+      "pourquoi": "Un lancement national, un lieu, un chiffre énorme et un sigle : retiens MILDA, 15 millions, Komsilga et le nom du Premier ministre.",
+      "aRetenir": "19 juin 2025 · Komsilga · 6e campagne MILDA · plus de 15 millions de moustiquaires · près de 33 milliards FCFA · 33 000 volontaires, 7 000 agents de santé.",
+      "piege": "En juin, c'est le lancement et l'objectif annoncé : la distribution aux ménages suit après le dénombrement. Ne présente pas les 15 millions comme déjà distribués le jour du lancement.",
+      "source": {
+        "nom": "Ministère de la Santé et de l'Hygiène publique",
+        "url": "https://www.sante.gov.bf/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1048&cHash=914c19b3d124dafe9dd6c99a3b0eb555",
+        "mention": "Source officielle du lancement, recoupée par Sidwaya et Minute.bf ; dates de dénombrement et de distribution variables selon les sources, non questionnées."
+      }
+    },
+    {
+      "id": "2025-06-f09",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 5,
+      "statut": "Célébration réalisée, objectifs annoncés",
+      "titre": "Journée nationale de l'arbre : le défi de 5 millions d'arbres en une heure",
+      "date": "2025-06-21",
+      "lieu": "Manga",
+      "quoi": "La **7e Journée nationale de l'arbre** est célébrée à **Manga**, sous le thème « **Plantes médicinales : sources de résilience sanitaire et climatique des communautés** ». Le Premier ministre représente le Président du Faso. L'innovation de l'année : l'« **heure patriotique** », un défi de planter **5 millions d'arbres en une heure**, de 8 h à 9 h, dans tout le pays. L'objectif de la campagne de reforestation 2025 est de **20 millions de plants**. Quelques jours plus tôt, le 14 juin à **Guiba**, le Président avait lancé les bosquets à plantes médicinales, avec l'objectif de doter progressivement les **45 provinces** d'un bosquet à plantes médicinales.",
+      "pourquoi": "Thème, ville, édition et chiffres ronds : 7e édition, Manga, 5 millions en une heure, 20 millions pour la campagne. Très questionnable.",
+      "aRetenir": "21 juin 2025 · Manga · 7e Journée nationale de l'arbre · thème plantes médicinales · défi 5 millions d'arbres en 1 heure · objectif campagne 20 millions de plants.",
+      "piege": "Les 5 millions en une heure et les 20 millions de la campagne sont des objectifs annoncés, pas des résultats confirmés. Et les bosquets ont été lancés à Guiba le 14 juin, la journée elle-même à Manga le 21.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/carrefour/2025/07/01/journee-nationale-de-larbre-2025-20-millions-despeces-ligneuses-a-planter/",
+        "mention": "Bilan de presse de la journée, recoupé par le ministère de l'Environnement et leFaso.net ; objectifs distingués des résultats."
+      }
+    },
+    {
+      "id": "2025-06-f10",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Événement réalisé",
+      "titre": "Jeux universitaires : l'Université Norbert Zongo sacrée à Fada",
+      "date": "2025-06-28",
+      "lieu": "Fada N'Gourma",
+      "quoi": "Du **21 au 28 juin**, les **7es Jeux universitaires du Burkina Faso** rassemblent à **Fada N'Gourma** environ **1 200 étudiants** de **32 universités et instituts**, sous le thème « Sport et culture en milieu universitaire, levain de résilience et de cohésion sociale ». En finale de football, l'**Université Norbert Zongo de Koudougou** bat le Centre universitaire de Ziniaré **4 buts à 1** et remporte le trophée. La clôture est présidée par le Premier ministre.",
+      "pourquoi": "Un événement jeunesse et sport avec une université de Koudougou victorieuse : retiens l'édition, la ville, le score et le vainqueur.",
+      "aRetenir": "21-28 juin 2025 · Fada N'Gourma · 7es Jeux universitaires · 1 200 étudiants, 32 universités et instituts · finale : Université Norbert Zongo 4-1 Centre universitaire de Ziniaré.",
+      "piege": "Ne confonds pas le lieu des jeux, Fada N'Gourma, avec la ville de l'université victorieuse, Koudougou.",
+      "source": {
+        "nom": "Ministère de l'Enseignement supérieur (MESRSI)",
+        "url": "https://www.mesrsi.gov.bf/informations/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1349&cHash=64b688606304b7430b9bd5eacaad2109",
+        "mention": "Source officielle de la clôture, recoupée par leFaso.net et BurkinaInfo."
+      }
+    },
+    {
+      "id": "2025-06-f11",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Fait confirmé",
+      "titre": "Mine de Kiaka : premier or coulé, 5,7 kg de lingots",
+      "date": "2025-06-26",
+      "lieu": "Kiaka, province du Zoundwéogo",
+      "quoi": "Une nouvelle mine d'or entre en production. Le **26 juin**, le projet **Kiaka**, dans la province du Zoundwéogo près de Manga, coule ses premiers lingots : **5,7 kg d'or**. La société australienne **West African Resources**, qui exploite déjà la mine de **Sanbrado**, annonce une construction terminée **en avance et sous le budget**, à l'exception du raccordement au réseau électrique haute tension, encore en cours. Kiaka devient son deuxième pôle de production au Burkina Faso.",
+      "pourquoi": "L'or est la première ressource du pays : une nouvelle mine qui démarre, avec sa date et son premier lingot, peut tomber en question d'économie.",
+      "aRetenir": "26 juin 2025 · Kiaka (Zoundwéogo) · premiers lingots de 5,7 kg · West African Resources · deuxième pôle après Sanbrado.",
+      "piege": "Ne confonds pas Kiaka, la nouvelle mine près de Manga, avec Sanbrado, la mine déjà en production de la même société.",
+      "source": {
+        "nom": "West African Resources (annonce ASX)",
+        "url": "https://announcements.asx.com.au/asxpdf/20250630/pdf/06l7d7xm9b6gl4.pdf",
+        "mention": "Annonce officielle de la société du 30 juin 2025, recoupée par la presse minière."
+      }
+    },
+    {
+      "id": "2025-06-f12",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Décision confirmée",
+      "titre": "BCEAO : les taux directeurs baissent de 25 points de base",
+      "date": "2025-06-04",
+      "lieu": "Dakar (Sénégal)",
+      "quoi": "La **BCEAO**, la banque centrale des pays de l'UEMOA, décide de baisser ses taux directeurs de **25 points de base**, à compter du **16 juin**. Le taux principal passe de **3,50 % à 3,25 %**, et le taux du guichet de prêt marginal de **5,50 % à 5,25 %**. Le coefficient des réserves obligatoires des banques reste inchangé à **3 %**. Le gouverneur **Jean-Claude Kassi Brou** explique la décision par le recul de l'inflation dans l'Union. En mots simples : emprunter auprès de la banque centrale coûte un peu moins cher aux banques.",
+      "pourquoi": "La BCEAO et ses taux sont des classiques d'économie régionale : retiens 3,25 %, 5,25 %, 25 points de base et le nom du gouverneur.",
+      "aRetenir": "4 juin 2025 · Dakar · baisse de 25 points de base, effet le 16 juin · taux principal 3,25 %, guichet marginal 5,25 % · réserves obligatoires inchangées à 3 % · gouverneur Jean-Claude Kassi Brou.",
+      "piege": "Les taux baissent, ils ne montent pas. Et les réserves obligatoires, elles, ne bougent pas : 3 % avant, 3 % après.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/content/reunion-ordinaire-du-comite-de-politique-monetaire-de-la-bceao-tenue-le-4-juin-2025",
+        "mention": "Communiqué officiel du Comité de politique monétaire, recoupé par l'APS."
+      }
+    },
+    {
+      "id": "2025-06-f13",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Projet adopté en conseil des ministres",
+      "titre": "Mali : un projet de mandat de cinq ans renouvelable pour Assimi Goïta",
+      "date": "2025-06-11",
+      "lieu": "Bamako (Mali)",
+      "quoi": "Le gouvernement malien adopte en Conseil des ministres un **projet de loi** révisant la Charte de la Transition. Il accorderait au chef de l'État, le général d'armée **Assimi Goïta**, un **mandat de cinq ans renouvelable à partir de 2025**, « à l'instar de ses pairs de la Confédération AES ». Le texte reprend une recommandation des concertations des forces vives. En juin, ce n'est encore qu'un projet : il doit ensuite être voté par le **Conseil national de transition**, l'organe législatif de la transition.",
+      "pourquoi": "C'est un fait politique régional majeur : retiens la durée de cinq ans, le caractère renouvelable et le statut exact du texte en juin, un projet.",
+      "aRetenir": "11 juin 2025 · Bamako · projet de loi révisant la Charte de la Transition · mandat de 5 ans renouvelable pour Assimi Goïta à partir de 2025 · vote du CNT encore à venir en juin.",
+      "piege": "En juin 2025, le mandat n'est pas encore une loi : c'est un projet adopté par le gouvernement, en attente du vote du Conseil national de transition.",
+      "source": {
+        "nom": "Le Soleil (Sénégal)",
+        "url": "https://lesoleil.sn/international/mali-le-conseil-des-ministres-approuve-la-prorogation-du-mandat-du-president-de-la-transition/",
+        "mention": "Compte rendu du Conseil des ministres malien recoupé par plusieurs médias régionaux et internationaux."
+      }
+    },
+    {
+      "id": "2025-06-f14",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Projets d'ordonnance adoptés",
+      "titre": "Niger : la SOMAÏR et la NIGELEC nationalisées",
+      "date": "2025-06-19",
+      "lieu": "Niamey (Niger)",
+      "quoi": "Le Niger reprend le contrôle de son uranium et de son électricité. Le Conseil des ministres adopte les projets d'ordonnance de **nationalisation** de la **SOMAÏR**, la Société des Mines de l'Aïr qui exploite l'uranium d'**Arlit** depuis 1971, et de la **NIGELEC**, la société d'électricité. La SOMAÏR était détenue à **63,40 % par le groupe français Orano** et à **36,60 % par la SOPAMIN** nigérienne. Les actions et le patrimoine des deux sociétés sont transférés à l'État du Niger, avec indemnisation prévue des actionnaires.",
+      "pourquoi": "Souveraineté sur les ressources, uranium, Orano : c'est un fait régional très questionnable, avec des pourcentages précis à retenir.",
+      "aRetenir": "19 juin 2025 · Niamey · nationalisation de la SOMAÏR (uranium d'Arlit) et de la NIGELEC (électricité) · Orano détenait 63,40 % de la SOMAÏR, SOPAMIN 36,60 %.",
+      "piege": "Ne confonds pas SOPAMIN, la société minière nigérienne, avec SOPAMIB, son homologue burkinabè. Et la NIGELEC, c'est l'électricité, pas l'uranium.",
+      "source": {
+        "nom": "Agence Nigérienne de Presse (ANP)",
+        "url": "https://www.anp.ne/mines-le-niger-nationalise-la-somair-suite-aux-actes-irresponsables-de-lactionnaire-majoritaire-le-francais-orano/",
+        "mention": "Communiqué du Conseil des ministres nigérien du 19 juin 2025, recoupé par la presse internationale ; chiffres de production cumulée contestés, non questionnés."
+      }
+    },
+    {
+      "id": "2025-06-f15",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réunion réalisée, mise en place en cours",
+      "titre": "AES : première réunion des ministres de la Défense à Bamako",
+      "date": "2025-06-20",
+      "lieu": "Bamako (Mali)",
+      "quoi": "Les trois ministres de la Défense de la Confédération AES se réunissent pour la première fois : **Sadio Camara** pour le Mali, **Célestin Simporé** pour le Burkina Faso et **Salifou Modi** pour le Niger, à l'École de maintien de la paix Alioune Blondin Bèye de **Bamako**. Ils évaluent les opérations conjointes, travaillent aux modalités de la **force unifiée AES**, à un avant-projet de protocole additionnel défense et sécurité et à un mécanisme de partage du renseignement militaire.",
+      "pourquoi": "C'est le pilier sécurité de l'AES qui se construit : retiens les trois noms, la ville et l'idée de force unifiée.",
+      "aRetenir": "20 juin 2025 · Bamako · première réunion des ministres de la Défense AES · Camara (Mali), Simporé (Burkina), Modi (Niger) · force unifiée en mise en place.",
+      "piege": "En juin, la force unifiée est en mise en place : les ministres valident les documents et les modalités, elle n'est pas présentée comme déjà pleinement opérationnelle.",
+      "source": {
+        "nom": "AMAP (Agence malienne de presse)",
+        "url": "https://amap.ml/2025/06/20/force-unifiee-de-laes-les-documents-de-mise-en-oeuvre-du-pilier-securitaire-en-cours-de-validation/",
+        "mention": "Compte rendu de l'agence officielle malienne, recoupé par Maliweb."
+      }
+    },
+    {
+      "id": "2025-06-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Désignation réalisée, confirmation en attente",
+      "titre": "Côte d'Ivoire : Ouattara désigné candidat du RHDP",
+      "date": "2025-06-21",
+      "lieu": "Abidjan (Côte d'Ivoire)",
+      "quoi": "Lors du **2e congrès ordinaire du RHDP**, le parti au pouvoir en Côte d'Ivoire, le président sortant **Alassane Ouattara** est désigné candidat pour l'élection présidentielle du **25 octobre 2025**. La désignation est adoptée par acclamation, sur proposition du président du congrès, **Patrick Achi**. Mais attention : en juin, Ouattara lui-même n'a pas encore confirmé publiquement qu'il briguerait un nouveau mandat ; il dit qu'il prendra sa décision dans les jours suivants.",
+      "pourquoi": "Une présidentielle chez le voisin ivoirien concerne directement la région : retiens le parti, la date du scrutin et la nuance entre désignation et confirmation.",
+      "aRetenir": "21 juin 2025 · Abidjan · 2e congrès du RHDP · Alassane Ouattara désigné candidat · présidentielle prévue le 25 octobre 2025 · confirmation personnelle encore en attente en juin.",
+      "piege": "En juin, Ouattara est désigné par son parti, mais il n'a pas encore annoncé lui-même sa candidature : ne confonds pas les deux étapes.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/06/21/cote-divoire-alassane-ouattara-designe-candidat-du-rhdp-a-la-presidentielle-doctobre-2025/",
+        "mention": "Compte rendu du congrès recoupé par la presse ivoirienne et internationale."
+      }
+    },
+    {
+      "id": "2025-06-f17",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Décisions confirmées",
+      "titre": "CEDEAO : un négociateur en chef face au retrait des pays de l'AES",
+      "date": "2025-06-22",
+      "lieu": "Abuja (Nigeria)",
+      "quoi": "La **67e session ordinaire** de la Conférence des chefs d'État de la CEDEAO se tient à **Abuja**, sous la présidence du Nigérian **Bola Ahmed Tinubu**. Les dirigeants approuvent la nomination d'un **négociateur en chef** chargé de discuter avec le Burkina Faso, le Mali et le Niger pour un **retrait ordonné**, en protégeant les institutions, les citoyens et le marché régional. Le président de la Commission doit maintenir un **dialogue constructif** avec les trois pays. La Conférence élit aussi le Sierra-Léonais **Julius Maada Bio** président de la CEDEAO pour un an.",
+      "pourquoi": "C'est le feuilleton CEDEAO-AES : retiens le numéro de session, Abuja, le négociateur en chef et le nouveau président Julius Maada Bio.",
+      "aRetenir": "22 juin 2025 · Abuja · 67e session de la CEDEAO · négociateur en chef pour le retrait du Burkina, du Mali et du Niger · Julius Maada Bio élu président pour un an.",
+      "piege": "La CEDEAO ne ferme pas la porte : elle prépare un retrait ordonné tout en maintenant le dialogue. Et Julius Maada Bio succède à Bola Tinubu, il ne le remplace pas comme président du Nigeria.",
+      "source": {
+        "nom": "CEDEAO (communiqué final officiel)",
+        "url": "https://www.ecowas.int/wp-content/uploads/2025/06/Final-Communique_Summit_FRE.pdf",
+        "mention": "Communiqué final officiel de la 67e session, recoupé par la presse régionale."
+      }
+    },
+    {
+      "id": "2025-06-f18",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Déclaration adoptée",
+      "titre": "Océan : la conférence de Nice adopte son plan d'action",
+      "date": "2025-06-13",
+      "lieu": "Nice (France)",
+      "quoi": "La **3e Conférence des Nations unies sur l'océan**, co-organisée par la **France et le Costa Rica**, se termine à **Nice** après cinq jours. Plus de **170 pays** adoptent une déclaration intitulée « **Notre océan, notre avenir : unis pour une action urgente** », qui forme avec les engagements volontaires le **Plan d'action de Nice**. Pendant la conférence, **19 États** ratifient en plus le traité sur la haute mer, dit **BBNJ**, portant le total à **50 États, plus l'Union européenne** : il en manque encore **10** pour son entrée en vigueur.",
+      "pourquoi": "Environnement et diplomatie mondiale : retiens Nice, les deux pays co-organisateurs, le nom du plan et le traité BBNJ pas encore en vigueur.",
+      "aRetenir": "9-13 juin 2025 · Nice · 3e Conférence ONU sur l'océan, France et Costa Rica · plus de 170 pays · Plan d'action de Nice · traité BBNJ : 50 États plus l'Union européenne, 10 ratifications encore nécessaires.",
+      "piege": "Le traité BBNJ n'entre pas en vigueur à Nice : avec 50 États plus l'Union européenne, il faut encore 10 ratifications. Ne confonds pas signature et ratification.",
+      "source": {
+        "nom": "ONU",
+        "url": "https://www.un.org/en/desa-en/UNOC3-delivers-unified-call-to-action",
+        "mention": "Communiqué officiel de clôture de l'ONU, recoupé par ONU Info."
+      }
+    },
+    {
+      "id": "2025-06-f19",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 3,
+      "statut": "Compétition lancée",
+      "titre": "Coupe du monde des clubs : 32 équipes, une première",
+      "date": "2025-06-14",
+      "lieu": "États-Unis",
+      "quoi": "Le football de clubs change d'échelle. La nouvelle **Coupe du monde des clubs de la FIFA** débute aux **États-Unis** avec, pour la première fois, **32 clubs** venus des six confédérations, répartis dans **11 villes et 12 stades**. La compétition court du **14 juin au 13 juillet 2025**, avec la finale au MetLife Stadium, près de New York. C'est l'édition inaugurale de ce format élargi, pensé comme une vraie coupe du monde, mais pour les clubs.",
+      "pourquoi": "Un nouveau format mondial est un fait de sport questionnable : retiens 32 clubs, les États-Unis et les dates.",
+      "aRetenir": "14 juin-13 juillet 2025 · États-Unis · première Coupe du monde des clubs à 32 équipes · 11 villes, 12 stades · finale le 13 juillet.",
+      "piege": "Ne confonds pas Coupe du monde des clubs, en 2025 aux États-Unis, avec Coupe du monde des sélections, prévue en 2026.",
+      "source": {
+        "nom": "FIFA",
+        "url": "https://inside.fifa.com/fr/tournament-organisation/commercial/media-releases/pif-fifa-partenariat-coupe-du-monde-clubs-2025",
+        "mention": "Source officielle FIFA sur le format et les dates de la compétition."
+      }
+    },
+    {
+      "id": "2025-06-f20",
+      "zone": "international",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Fait confirmé",
+      "titre": "Guerre des Douze Jours entre Israël et l'Iran",
+      "date": "2025-06-24",
+      "lieu": "Israël et Iran",
+      "quoi": "Le **13 juin**, Israël lance des frappes massives contre l'Iran, visant notamment son programme nucléaire : c'est le début de la guerre dite des **Douze Jours**. L'Iran réplique par des missiles et des drones contre Israël. Dans la nuit du **21 au 22 juin**, les **États-Unis** frappent à leur tour trois sites nucléaires iraniens, **Fordo, Natanz et Ispahan**, dans l'opération « **Midnight Hammer** ». Un cessez-le-feu est annoncé et entre en vigueur autour du **24 juin**, mettant fin aux affrontements directs.",
+      "pourquoi": "C'est le grand fait géopolitique du mois : retiens les dates de début et de fin, les trois sites frappés et le nom de l'opération américaine.",
+      "aRetenir": "13-24 juin 2025 · frappes israéliennes dès le 13 juin · frappes américaines nuit du 21 au 22 juin sur Fordo, Natanz, Ispahan · opération Midnight Hammer · cessez-le-feu autour du 24 juin.",
+      "piege": "Les bilans humains et l'efficacité réelle des frappes sur le programme nucléaire iranien sont contestés : retiens les dates et les sites, pas un bilan figé.",
+      "source": {
+        "nom": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/evenement/12-25-juin-2025-bombardements-de-sites-nucleaires-iraniens/",
+        "mention": "Synthèse chronologique recoupée par la presse internationale ; bilans et efficacité des frappes contestés, non questionnés."
+      }
+    },
+    {
+      "id": "2025-06-f21",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Engagement annoncé",
+      "titre": "OTAN : cap sur 5 % du PIB pour la défense d'ici 2035",
+      "date": "2025-06-25",
+      "lieu": "La Haye (Pays-Bas)",
+      "quoi": "Réunis en sommet à **La Haye**, les dirigeants des pays de l'**OTAN** s'engagent à investir chaque année **5 % de leur PIB** dans la défense et la sécurité **d'ici 2035**. Le détail compte : au moins **3,5 %** pour la défense proprement dite, et jusqu'à **1,5 %** pour la sécurité au sens large, comme les infrastructures et la résilience. L'ancien repère était de **2 %**. La déclaration réaffirme aussi l'**article 5** : une attaque contre un allié est une attaque contre tous.",
+      "pourquoi": "Un chiffre rond, une échéance et un article célèbre : 5 %, 2035, article 5. C'est un fait international très questionnable.",
+      "aRetenir": "24-25 juin 2025 · La Haye · engagement OTAN de 5 % du PIB d'ici 2035 · au moins 3,5 % de défense, jusqu'à 1,5 % de sécurité au sens large · article 5 réaffirmé.",
+      "piege": "Les 5 % ne sont pas que des armes : 3,5 % de défense au sens strict, plus jusqu'à 1,5 % de dépenses liées à la sécurité. Et c'est un engagement pour 2035, pas un niveau déjà atteint.",
+      "source": {
+        "nom": "Déclaration du Sommet de La Haye (texte officiel)",
+        "url": "https://www.pm.gc.ca/fr/nouvelles/declarations/2025/06/25/declaration-du-sommet-de-la",
+        "mention": "Texte officiel de la déclaration du 25 juin 2025, recoupé par l'OTAN."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "4 juin 2025",
+          "verso": "BCEAO : baisse des taux directeurs de 25 points de base, décidée à Dakar ; décret burkinabè sur les biens saisis et l'ANAGRASC."
+        },
+        {
+          "recto": "11 juin 2025",
+          "verso": "Transfert de cinq anciens actifs miniers à la SOPAMIB ; au Mali, projet de mandat de cinq ans renouvelable pour Assimi Goïta."
+        },
+        {
+          "recto": "13 juin 2025",
+          "verso": "Début des frappes israéliennes contre l'Iran, guerre des Douze Jours ; clôture de la conférence ONU sur l'océan à Nice."
+        },
+        {
+          "recto": "18 juin 2025",
+          "verso": "Conseil des ministres burkinabè : Société des Aéroports du Faso (SAFA) créée, Brigade Laabal créée, bilan de la campagne agricole sèche."
+        },
+        {
+          "recto": "19 juin 2025",
+          "verso": "Lancement de la campagne MILDA à Komsilga ; nationalisation de la SOMAÏR et de la NIGELEC au Niger."
+        },
+        {
+          "recto": "20 juin 2025",
+          "verso": "Première réunion des ministres de la Défense de l'AES à Bamako."
+        },
+        {
+          "recto": "21 juin 2025",
+          "verso": "7e Journée nationale de l'arbre à Manga ; Ouattara désigné candidat du RHDP à Abidjan."
+        },
+        {
+          "recto": "22 juin 2025",
+          "verso": "67e session de la CEDEAO à Abuja ; Julius Maada Bio élu président."
+        },
+        {
+          "recto": "26 juin 2025",
+          "verso": "Premier or coulé à la mine de Kiaka : 5,7 kg de lingots."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Mahamadou Sana",
+          "verso": "Ministre burkinabè de la Sécurité, qui présente la Brigade Laabal."
+        },
+        {
+          "recto": "Émile Zerbo",
+          "verso": "Ministre qui présente la création de la Société des Aéroports du Faso (SAFA)."
+        },
+        {
+          "recto": "Rimtalba Jean Emmanuel Ouédraogo",
+          "verso": "Premier ministre du Burkina Faso : lance la campagne MILDA à Komsilga et représente le Président à la Journée de l'arbre."
+        },
+        {
+          "recto": "Jean-Claude Kassi Brou",
+          "verso": "Gouverneur de la BCEAO, qui annonce la baisse des taux directeurs."
+        },
+        {
+          "recto": "Assimi Goïta",
+          "verso": "Chef de l'État malien, visé par le projet de mandat de cinq ans renouvelable."
+        },
+        {
+          "recto": "Sadio Camara, Célestin Simporé, Salifou Modi",
+          "verso": "Ministres de la Défense du Mali, du Burkina Faso et du Niger, réunis à Bamako le 20 juin."
+        },
+        {
+          "recto": "Julius Maada Bio",
+          "verso": "Président de la Sierra Leone, élu président de la CEDEAO pour un an le 22 juin."
+        },
+        {
+          "recto": "Patrick Achi",
+          "verso": "Président du congrès du RHDP qui propose la désignation d'Alassane Ouattara."
+        },
+        {
+          "recto": "Cyriaque Irié",
+          "verso": "Jeune Étalon, passeur puis buteur contre le Zimbabwe le 6 juin, premier but en sélection."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "48,55 %",
+          "verso": "Taux de réussite national au BEPC 2025 au Burkina Faso, contre 47,19 % en 2024."
+        },
+        {
+          "recto": "Plus de 15 millions",
+          "verso": "Moustiquaires MILDA à distribuer lors de la 6e campagne nationale, pour près de 33 milliards de FCFA."
+        },
+        {
+          "recto": "78 893 hectares",
+          "verso": "Superficies de la campagne agricole sèche 2024-2025, en hausse de 8,3 %."
+        },
+        {
+          "recto": "5 millions en une heure",
+          "verso": "Défi de l'heure patriotique de la Journée nationale de l'arbre ; objectif de campagne : 20 millions de plants."
+        },
+        {
+          "recto": "63,40 %",
+          "verso": "Part que détenait Orano dans la SOMAÏR avant sa nationalisation par le Niger."
+        },
+        {
+          "recto": "3,25 % et 5,25 %",
+          "verso": "Nouveaux taux directeurs de la BCEAO après la baisse de 25 points de base."
+        },
+        {
+          "recto": "5 % du PIB d'ici 2035",
+          "verso": "Engagement des pays de l'OTAN pris au sommet de La Haye : au moins 3,5 % de défense, jusqu'à 1,5 % de sécurité au sens large."
+        },
+        {
+          "recto": "32 clubs",
+          "verso": "Format de la première Coupe du monde des clubs élargie, aux États-Unis du 14 juin au 13 juillet 2025."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "SOPAMIB ou SOPAMIN ?",
+          "verso": "SOPAMIB au Burkina Faso, SOPAMIN au Niger. Les deux sont des sociétés minières publiques, mais pas du même pays."
+        },
+        {
+          "recto": "Projet ou loi au Mali ?",
+          "verso": "En juin 2025, le mandat de cinq ans renouvelable d'Assimi Goïta est un projet adopté par le gouvernement, pas encore voté par le CNT."
+        },
+        {
+          "recto": "Désigné ou candidat confirmé ?",
+          "verso": "En juin, Ouattara est désigné par le RHDP mais n'a pas encore confirmé lui-même sa candidature."
+        },
+        {
+          "recto": "Objectif ou résultat ?",
+          "verso": "5 millions d'arbres en une heure et 15 millions de moustiquaires sont des objectifs annoncés au lancement, pas des résultats déjà obtenus."
+        },
+        {
+          "recto": "Force unifiée AES : prête ou en mise en place ?",
+          "verso": "En juin 2025, elle est en mise en place : documents et modalités validés à Bamako, pas encore pleinement opérationnelle."
+        },
+        {
+          "recto": "Traité BBNJ : en vigueur ?",
+          "verso": "Non : après Nice, 50 ratifications, il en manque encore 10 pour l'entrée en vigueur."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-06-q01",
+      "zone": "burkina",
+      "question": "Que signifie le sigle ANAGRASC, dont les compétences sont élargies par le décret du 4 juin 2025 ?",
+      "propositions": [
+        "Agence nationale de gestion des routes et des autoroutes",
+        "Autorité nationale de garantie des recettes agricoles",
+        "Agence nationale de gestion des archives et des registres",
+        "Agence nationale de gestion et de recouvrement des avoirs saisis ou confisqués"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : l'ANAGRASC est l'Agence nationale de gestion et de recouvrement des avoirs saisis ou confisqués. A, B et C sont fausses : elles inventent d'autres domaines, routes, agriculture ou archives, sans rapport avec les biens saisis par la justice."
+    },
+    {
+      "id": "2025-06-q02",
+      "zone": "burkina",
+      "question": "Le 11 juin 2025, combien d'anciens actifs miniers sont transférés à la SOPAMIB, et quand l'État les avait-il acquis ?",
+      "propositions": [
+        "Trois actifs, acquis en juin 2025",
+        "Sept actifs, acquis le 24 août 2024",
+        "Cinq actifs, acquis le 18 juillet 2025",
+        "Cinq actifs, acquis en 2023 auprès d'Orano"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse : cinq anciens actifs miniers sont transférés à la SOPAMIB le 11 juin 2025, et l'État les avait acquis le 24 août 2024 auprès d'Endeavour Mining et de Lilium Mining. A se trompe de nombre, B aussi, C se trompe d'année d'acquisition, et D cite Orano, qui concerne l'uranium du Niger, pas ces mines d'or burkinabè."
+    },
+    {
+      "id": "2025-06-q03",
+      "zone": "burkina",
+      "question": "Auprès de quels groupes l'État burkinabè avait-il acquis, en août 2024, les actifs transférés à la SOPAMIB ?",
+      "propositions": [
+        "Orano et TotalEnergies",
+        "Endeavour Mining et Lilium Mining",
+        "IAMGOLD et Nordgold",
+        "La Banque mondiale et le FMI"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'acquisition du 24 août 2024 s'est faite auprès d'Endeavour Mining et de Lilium Mining. A est fausse, Orano est lié à l'uranium du Niger. C et D sont fausses aussi : ces groupes et institutions ne sont pas les vendeurs de ces actifs."
+    },
+    {
+      "id": "2025-06-q04",
+      "zone": "burkina",
+      "question": "Quelles structures voient leurs attributions reprises par la Société des Aéroports du Faso (SAFA), créée le 18 juin 2025 ?",
+      "propositions": [
+        "La MOAD, Maîtrise d'ouvrage de l'aéroport de Donsin",
+        "La DAAN, Délégation aux activités aéronautiques nationales",
+        "La RACGAE, Régie administrative chargée de la gestion de l'assistance en escale",
+        "La SONABEL, société d'électricité"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : la SAFA reprend les attributions de la MOAD, de la DAAN et de la RACGAE. D est fausse : la SONABEL est la société d'électricité, elle n'a rien à voir avec les aéroports."
+    },
+    {
+      "id": "2025-06-q05",
+      "zone": "burkina",
+      "question": "Que signifie « Laabal », le nom de la brigade civique créée le 18 juin 2025 ?",
+      "propositions": [
+        "La force et la bravoure, en mooré",
+        "Le bouclier du Faso, en dioula",
+        "La vigilance des anciens, en bamanankan",
+        "La rapidité d'intervention, en gulmancema"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse : « Laabal » signifie droiture, probité et honnêteté, en langue fulfuldé. A, B, C et D sont fausses : elles donnent d'autres sens et d'autres langues que ceux annoncés lors de la création de la brigade."
+    },
+    {
+      "id": "2025-06-q06",
+      "zone": "burkina",
+      "question": "Quel bilan la campagne agricole sèche 2024-2025 affiche-t-elle ?",
+      "propositions": [
+        "78 893 hectares, en hausse de 8,3 %",
+        "52 000 hectares, en baisse de 8,3 %",
+        "120 000 hectares, en hausse de 20 %",
+        "78 893 hectares, en baisse de 8,3 %"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 78 893 hectares cultivés, soit 8,3 % de plus que l'année précédente. B et C sont fausses sur la superficie. D est fausse sur le sens : c'est une hausse, pas une baisse."
+    },
+    {
+      "id": "2025-06-q07",
+      "zone": "burkina",
+      "question": "Qu'est-ce qui a aidé la campagne agricole sèche 2024-2025, selon le bilan présenté au Conseil des ministres ?",
+      "propositions": [
+        "Les eaux abondantes de la campagne humide précédente",
+        "Plus de 745 motopompes solaires mises à disposition",
+        "843,7 tonnes de semences fournies aux producteurs",
+        "Plus de 11 000 tonnes de fertilisants subventionnés"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : le bilan cite les eaux de la saison des pluies précédente, plus de 745 motopompes solaires, 843,7 tonnes de semences et plus de 11 000 tonnes de fertilisants subventionnés. Aucune proposition n'est fausse ici."
+    },
+    {
+      "id": "2025-06-q08",
+      "zone": "burkina",
+      "question": "Où et quand la 6e campagne nationale de distribution de moustiquaires MILDA est-elle lancée ?",
+      "propositions": [
+        "À Ouagadougou, le 4 juin 2025",
+        "À Bobo-Dioulasso, le 21 juin 2025",
+        "À Komsilga, le 19 juin 2025",
+        "À Manga, le 28 juin 2025"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le Premier ministre lance la campagne à Komsilga le 19 juin 2025. A, B et D sont fausses : ce sont d'autres villes et d'autres dates du mois, comme Manga pour la Journée de l'arbre."
+    },
+    {
+      "id": "2025-06-q09",
+      "zone": "burkina",
+      "question": "Quels chiffres correspondent à la campagne MILDA lancée en juin 2025 ?",
+      "propositions": [
+        "5 millions de moustiquaires à distribuer",
+        "Plus de 15 millions de moustiquaires à distribuer",
+        "3 000 volontaires mobilisés",
+        "Près de 33 milliards de FCFA mobilisés"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : plus de 15 millions de moustiquaires, pour près de 33 milliards de FCFA. A est fausse, elle divise le nombre de moustiquaires par trois. C est fausse aussi : ce sont 33 000 volontaires, pas 3 000."
+    },
+    {
+      "id": "2025-06-q10",
+      "zone": "burkina",
+      "question": "Quel est le taux de réussite national au BEPC 2025, et quelle région arrive en tête ?",
+      "propositions": [
+        "38,27 %, région du Centre",
+        "47,19 %, région des Hauts-Bassins",
+        "48,55 %, région de l'Est",
+        "56,61 %, région du Sahel"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 48,55 % au niveau national, avec la région de l'Est en tête à 53,56 %. A est fausse, 38,27 % était le taux de 2023. B est fausse, 47,19 % était le taux de 2024 et les Hauts-Bassins sont derniers. D est fausse, ce taux concerne le baccalauréat, pas le BEPC."
+    },
+    {
+      "id": "2025-06-q11",
+      "zone": "burkina",
+      "question": "Quels résultats les Étalons obtiennent-ils lors de la fenêtre FIFA de juin 2025 ?",
+      "propositions": [
+        "Défaite 0-2 contre la Tunisie le 2 juin",
+        "Victoire 2-0 contre la Tunisie le 2 juin",
+        "Victoire 2-0 contre le Zimbabwe le 6 juin",
+        "Défaite 0-2 contre le Zimbabwe le 6 juin"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : défaite 0-2 contre la Tunisie à Radès, puis victoire 2-0 contre le Zimbabwe à Mohammédia. B et D sont fausses : elles inversent les deux résultats."
+    },
+    {
+      "id": "2025-06-q12",
+      "zone": "burkina",
+      "question": "Quel est le thème de la 7e Journée nationale de l'arbre, célébrée le 21 juin 2025 à Manga ?",
+      "propositions": [
+        "Un arbre pour chaque écolier",
+        "Reverdir les villes du Faso",
+        "L'arbre, source de revenus pour les jeunes",
+        "Plantes médicinales : sources de résilience sanitaire et climatique des communautés"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le thème met en avant les plantes médicinales et la résilience des communautés. A, B et C sont fausses : ce sont des thèmes plausibles, mais pas celui de l'édition 2025."
+    },
+    {
+      "id": "2025-06-q13",
+      "zone": "burkina",
+      "question": "Quels objectifs sont annoncés pour la Journée nationale de l'arbre et la campagne de reforestation 2025 ?",
+      "propositions": [
+        "Planter 5 millions d'arbres en une heure le 21 juin",
+        "Avoir déjà planté 20 millions d'arbres avant le 21 juin",
+        "Planter 20 millions de plants pendant la campagne 2025",
+        "Créer progressivement un bosquet à plantes médicinales par province"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : le défi de 5 millions d'arbres en une heure, l'objectif de 20 millions de plants pour la campagne et un bosquet médicinal par province. B est fausse : les 20 millions sont un objectif à atteindre, pas un résultat déjà obtenu avant la journée."
+    },
+    {
+      "id": "2025-06-q14",
+      "zone": "burkina",
+      "question": "Que se passe-t-il le 26 juin 2025 à la mine de Kiaka ?",
+      "propositions": [
+        "La mine est nationalisée par l'État",
+        "La mine ferme après un accident",
+        "Un nouveau permis d'exploration est accordé",
+        "Les premiers lingots d'or, 5,7 kg, sont coulés"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Kiaka coule ses premiers lingots, 5,7 kg d'or, en avance sur le calendrier. A est fausse, il n'y a pas de nationalisation de Kiaka. B et C sont fausses aussi : ni fermeture ni nouveau permis ce jour-là."
+    },
+    {
+      "id": "2025-06-q15",
+      "zone": "burkina",
+      "question": "Quels faits correspondent aux 7es Jeux universitaires du Burkina Faso, en juin 2025 ?",
+      "propositions": [
+        "Ils se tiennent à Fada N'Gourma du 21 au 28 juin",
+        "La finale de football est gagnée par le Centre universitaire de Ziniaré",
+        "L'Université Norbert Zongo gagne la finale de football 4 buts à 1",
+        "Ils rassemblent 300 étudiants de 8 universités"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : les jeux se tiennent à Fada N'Gourma et l'Université Norbert Zongo de Koudougou gagne la finale 4 à 1. B est fausse, Ziniaré est le finaliste battu. D est fausse aussi : environ 1 200 étudiants de 32 universités et instituts participent."
+    },
+    {
+      "id": "2025-06-q16",
+      "zone": "region",
+      "question": "Quelle décision la BCEAO prend-elle le 4 juin 2025 ?",
+      "propositions": [
+        "Elle relève son taux principal à 3,75 %",
+        "Elle maintient tous ses taux inchangés",
+        "Elle baisse ses taux directeurs de 25 points de base, le taux principal passant à 3,25 %",
+        "Elle supprime le coefficient des réserves obligatoires"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : baisse de 25 points de base, taux principal à 3,25 % et guichet marginal à 5,25 %, à compter du 16 juin. A est fausse, les taux baissent au lieu de monter. B est fausse aussi. D est fausse : les réserves obligatoires restent à 3 %."
+    },
+    {
+      "id": "2025-06-q17",
+      "zone": "region",
+      "question": "Après la décision de la BCEAO du 4 juin 2025, quels taux s'appliquent à compter du 16 juin ?",
+      "propositions": [
+        "Taux principal 3,50 %, guichet marginal 5,50 %",
+        "Taux principal 3,00 %, guichet marginal 5,00 %",
+        "Taux principal 3,25 %, réserves obligatoires portées à 5 %",
+        "Taux principal 3,75 %, guichet marginal 5,25 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse : taux principal à 3,25 %, guichet de prêt marginal à 5,25 %, et réserves obligatoires inchangées à 3 %. A donne les anciens taux, B baisse trop, C invente un changement des réserves, et D relève le taux principal au lieu de le baisser."
+    },
+    {
+      "id": "2025-06-q18",
+      "zone": "region",
+      "question": "Quel est le statut exact, en juin 2025, du mandat de cinq ans renouvelable envisagé pour Assimi Goïta ?",
+      "propositions": [
+        "Un projet de loi adopté par le gouvernement, en attente du vote du Conseil national de transition",
+        "Une loi déjà promulguée et en vigueur",
+        "Une décision de la CEDEAO",
+        "Le résultat d'une élection présidentielle"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le 11 juin, le gouvernement adopte un projet de loi révisant la Charte de la Transition ; le vote du Conseil national de transition reste à venir. B est fausse, ce n'est pas encore une loi en juin. C et D sont fausses aussi : ni la CEDEAO ni une élection ne sont à l'origine du texte."
+    },
+    {
+      "id": "2025-06-q19",
+      "zone": "region",
+      "question": "Que prévoit le projet de loi adopté par le gouvernement malien le 11 juin 2025 ?",
+      "propositions": [
+        "Un mandat de cinq ans renouvelable pour le chef de l'État à partir de 2025",
+        "Des élections présidentielles immédiates",
+        "Un mandat unique de sept ans non renouvelable",
+        "Une révision de la Charte de la Transition"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : le projet révise la Charte de la Transition et accorde un mandat de cinq ans renouvelable à partir de 2025. B est fausse, le texte ne convoque pas d'élection immédiate. C est fausse aussi : cinq ans renouvelable, pas sept ans non renouvelable."
+    },
+    {
+      "id": "2025-06-q20",
+      "zone": "region",
+      "question": "Avant sa nationalisation en juin 2025, comment le capital de la SOMAÏR était-il réparti ?",
+      "propositions": [
+        "100 % à l'État du Niger",
+        "63,40 % à la SOPAMIN et 36,60 % à Orano",
+        "50 % à Orano et 50 % à la SOPAMIN",
+        "63,40 % à Orano et 36,60 % à la SOPAMIN"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Orano détenait 63,40 % de la SOMAÏR et la SOPAMIN nigérienne 36,60 %. A est fausse, l'État ne détenait pas tout avant la nationalisation. B inverse les deux parts. C est fausse aussi, le partage n'était pas égal."
+    },
+    {
+      "id": "2025-06-q21",
+      "zone": "region",
+      "question": "Quelles décisions le Conseil des ministres du Niger prend-il le 19 juin 2025 ?",
+      "propositions": [
+        "Le maintien d'Orano comme actionnaire majoritaire de la SOMAÏR",
+        "La nationalisation de la SOMAÏR, société d'uranium d'Arlit",
+        "La nationalisation de la NIGELEC, société d'électricité",
+        "Le transfert des actions et du patrimoine des deux sociétés à l'État"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : SOMAÏR et NIGELEC sont nationalisées, leurs actions et leur patrimoine passent à l'État. A est fausse : la nationalisation met justement fin à la position majoritaire d'Orano dans la SOMAÏR."
+    },
+    {
+      "id": "2025-06-q22",
+      "zone": "region",
+      "question": "Qui participe à la première réunion des ministres de la Défense de l'AES, le 20 juin 2025 à Bamako ?",
+      "propositions": [
+        "Sadio Camara, Célestin Simporé et Salifou Modi",
+        "Ibrahim Traoré, Assimi Goïta et Abdourahamane Tiani",
+        "Mahamadou Sana, Émile Zerbo et Roger Baro",
+        "Bola Tinubu, Julius Maada Bio et Alassane Ouattara"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : les ministres de la Défense du Mali, du Burkina Faso et du Niger se réunissent à Bamako. B est fausse, ce sont les chefs d'État, pas leurs ministres de la Défense. C et D sont fausses aussi : ministres burkinabè d'autres portefeuilles et dirigeants de la CEDEAO."
+    },
+    {
+      "id": "2025-06-q23",
+      "zone": "region",
+      "question": "Qui est élu président de la CEDEAO lors de la 67e session du 22 juin 2025 à Abuja ?",
+      "propositions": [
+        "Bola Ahmed Tinubu, pour un nouveau mandat",
+        "Bassirou Diomaye Faye",
+        "Alassane Ouattara",
+        "Patrice Talon"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse : Julius Maada Bio, président de la Sierra Leone, est élu président de la CEDEAO pour un an. A est fausse, Bola Tinubu préside la session mais passe la main. B, C et D sont fausses aussi : ces dirigeants ne sont pas élus à ce poste ce jour-là."
+    },
+    {
+      "id": "2025-06-q24",
+      "zone": "region",
+      "question": "Que décide la CEDEAO, le 22 juin 2025, au sujet du retrait du Burkina Faso, du Mali et du Niger ?",
+      "propositions": [
+        "Elle expulse immédiatement les trois pays de toutes ses institutions",
+        "Elle approuve un négociateur en chef pour un retrait ordonné",
+        "Elle demande de maintenir un dialogue constructif avec les trois pays",
+        "Elle annule le retrait des trois pays"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : un négociateur en chef pour un retrait ordonné, et le maintien d'un dialogue constructif. A est fausse, la CEDEAO cherche au contraire à limiter les perturbations. D est fausse aussi : elle n'annule pas le retrait."
+    },
+    {
+      "id": "2025-06-q25",
+      "zone": "region",
+      "question": "Quelle est la situation d'Alassane Ouattara après le congrès du RHDP des 21 et 22 juin 2025 ?",
+      "propositions": [
+        "Il annonce sa retraite politique",
+        "Il est désigné candidat par son parti, sans avoir encore confirmé lui-même sa candidature",
+        "Il est réélu président de la Côte d'Ivoire",
+        "Il devient président de la CEDEAO"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le RHDP le désigne candidat pour la présidentielle du 25 octobre 2025, mais en juin il n'a pas encore confirmé publiquement sa décision. A est fausse, il ne se retire pas. C est fausse aussi, l'élection n'a pas encore eu lieu. D est fausse : c'est Julius Maada Bio qui prend la présidence de la CEDEAO."
+    },
+    {
+      "id": "2025-06-q26",
+      "zone": "international",
+      "question": "Quels faits correspondent à la guerre des Douze Jours entre Israël et l'Iran, en juin 2025 ?",
+      "propositions": [
+        "Les frappes israéliennes commencent le 13 juin",
+        "La guerre dure trois mois",
+        "Les États-Unis frappent Fordo, Natanz et Ispahan dans la nuit du 21 au 22 juin",
+        "Un cessez-le-feu entre en vigueur le 30 juin"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : début des frappes israéliennes le 13 juin, et frappes américaines sur Fordo, Natanz et Ispahan dans la nuit du 21 au 22 juin. B est fausse : le conflit direct dure environ douze jours, pas trois mois. D est fausse aussi : le cessez-le-feu entre en vigueur autour du 24 juin, pas le 30."
+    },
+    {
+      "id": "2025-06-q27",
+      "zone": "international",
+      "question": "Comment s'appelle l'opération américaine contre les sites nucléaires iraniens, en juin 2025 ?",
+      "propositions": [
+        "Rising Lion",
+        "Midnight Hammer",
+        "Desert Storm",
+        "Promesse honnête"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'opération américaine s'appelle Midnight Hammer. A est fausse, c'est le nom de l'offensive israélienne. C est fausse aussi, c'est une opération ancienne contre l'Irak. D renvoie à la riposte iranienne, pas à l'opération américaine."
+    },
+    {
+      "id": "2025-06-q28",
+      "zone": "international",
+      "question": "Quel engagement les pays de l'OTAN prennent-ils au sommet de La Haye, en juin 2025 ?",
+      "propositions": [
+        "Investir 2 % de leur PIB dans la défense d'ici 2030",
+        "Investir 10 % de leur PIB dans la défense dès 2026",
+        "Investir 5 % de leur PIB chaque année dans la défense et la sécurité d'ici 2035",
+        "Supprimer l'article 5 du traité de Washington"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 5 % du PIB par an d'ici 2035, dont au moins 3,5 % de défense proprement dite. A est fausse, 2 % était l'ancien repère. B est fausse aussi, le chiffre est 5 %, pas 10 %. D est fausse : l'article 5 est réaffirmé, pas supprimé."
+    },
+    {
+      "id": "2025-06-q29",
+      "zone": "international",
+      "question": "Comment se décompose l'engagement de 5 % du PIB pris par les pays de l'OTAN à La Haye ?",
+      "propositions": [
+        "Au moins 3,5 % pour la défense proprement dite",
+        "Jusqu'à 1,5 % pour la sécurité au sens large, comme les infrastructures et la résilience",
+        "3,5 % pour la sécurité au sens large et 1,5 % pour la défense",
+        "5 % uniquement pour l'achat d'armes"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : au moins 3,5 % de défense au sens strict, plus jusqu'à 1,5 % de dépenses liées à la sécurité. C inverse les deux parts. D est fausse : tout n'est pas de l'achat d'armes."
+    },
+    {
+      "id": "2025-06-q30",
+      "zone": "international",
+      "question": "Quel est le bilan du traité sur la haute mer, dit BBNJ, après la conférence de Nice de juin 2025 ?",
+      "propositions": [
+        "Le traité entre en vigueur à Nice",
+        "60 États l'ont ratifié, le seuil est atteint",
+        "Le traité est abandonné par les États",
+        "La France et le Costa Rica sont les seuls à l'avoir ratifié"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse : après 19 ratifications supplémentaires à Nice, le traité compte 50 ratifications d'États, plus l'Union européenne, et il en faut encore 10 pour son entrée en vigueur. A et B sont fausses, le seuil de 60 n'est pas atteint. C est fausse, le traité avance. D est fausse aussi : 50 États plus l'Union européenne l'ont ratifié, pas seulement les deux co-organisateurs."
+    },
+    {
+      "id": "2025-06-q31",
+      "zone": "international",
+      "question": "Quel est le format de la Coupe du monde des clubs de la FIFA qui débute le 14 juin 2025 ?",
+      "propositions": [
+        "32 clubs, aux États-Unis, du 14 juin au 13 juillet 2025",
+        "16 clubs, au Qatar, en décembre 2025",
+        "32 sélections nationales, au Canada et au Mexique",
+        "8 clubs, en Arabie saoudite, sur une semaine"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : première édition élargie à 32 clubs, aux États-Unis, du 14 juin au 13 juillet 2025. B et D sont fausses sur le nombre d'équipes et le lieu. C est fausse aussi : ce sont des clubs, pas des sélections nationales."
+    }
+  ]
+}

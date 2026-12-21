@@ -496,3 +496,60 @@ test('vague octobre 2025-janvier 2026 : quatorze périodes précédentes, janvie
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });
+
+test('vague juin-septembre 2025 : dix-huit périodes précédentes, septembre, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  for (const mois of ['Novembre 2026', 'Octobre 2025', 'Septembre 2025',
+    'Août 2025', 'Juillet 2025', 'Juin 2025']) {
+    await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
+  }
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Juin 2025/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop -= 180; });
+  await page.screenshot({ path: 'captures/vague4-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Septembre 2025/ }).scrollIntoViewIfNeeded();
+  await page.getByRole('button', { name: /Septembre 2025/ }).click();
+  await expect(page.getByText('Septembre 2025').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/vague4-02-septembre-domaines.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await page.getByRole('button', { name: /Nouveau Code des personnes/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague4-03-fiche-code-famille.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Septembre 2025/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await page.getByRole('button', { name: /Test · Septembre 2025/ }).click();
+  await expect(page.getByText('Question 1/29')).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  await cocher(page, bonnesDe('2025-09.json')[0]);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague4-04-qcm-multi.png' });
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Bonne réponse.')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});

@@ -1,0 +1,1107 @@
+{
+  "id": "2025-08",
+  "type": "mois",
+  "titre": "Août 2025",
+  "debut": "2025-08-01",
+  "fin": "2025-08-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Stade du 4-Août rouvert le 4 août à Ouagadougou, après l'homologation CAF du 1er juillet ; le 5 août marque les 65 ans de l'indépendance.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Première immersion patriotique obligatoire : environ 60 000 bacheliers, 30 jours, 29 localités, attestation exigée pour l'université.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Vaccination contre le paludisme étendue aux 70 districts le 15 août : le R21 entre dans les 43 districts restants, enfants de 5 à 23 mois.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Carol Flore-Smereczniak, coordonnatrice résidente de l'ONU, déclarée persona non grata le 18 août ; l'ONU réagit le 29 août.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mali : Moussa Mara détenu le 1er août, Choguel Maïga sous mandat de dépôt le 19 août ; Niger : visas restreints pour cinq pays européens.",
+      "probabilite": 4
+    },
+    {
+      "texte": "International : 80 ans d'Hiroshima et Nagasaki, sommet Trump-Poutine en Alaska sans cessez-le-feu, famine confirmée à Gaza le 22 août.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-08-f01",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Le stade du 4-Août rouvre ses portes",
+      "date": "2025-08-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'image : le grand stade de Ouagadougou, fermé aux matchs internationaux depuis **2021** parce qu'il ne répondait plus aux normes de la CAF, accueille de nouveau le public. La cérémonie de réouverture est présidée par le capitaine **Ibrahim Traoré**. La CAF avait homologué le stade par courrier du **1er juillet 2025**, en **catégorie 3**.",
+      "pourquoi": "Un stade national qui rouvre, c'est un fait de sport très questionnable : la date, le président présent, l'année de suspension et l'homologation se prêtent bien aux QCM.",
+      "aRetenir": "4 août 2025 · Ouagadougou · réouverture présidée par Ibrahim Traoré · suspendu par la CAF en 2021 · homologué le 1er juillet 2025, catégorie 3.",
+      "piege": "Ne confonds pas les deux dates : homologation CAF le 1er juillet, réouverture officielle le 4 août. Le nom du stade vient de la date du 4 août 1983, pas de la réouverture.",
+      "source": {
+        "nom": "Foot Africa",
+        "url": "https://foot-africa.com/actualites/burkina-faso-le-stade-du-4-aout-renove-et-homologue-rouvre-plus-beau-828801/",
+        "mention": "Recoupé par Sport News Africa. Capacité et coût écartés : les sources divergent."
+      }
+    },
+    {
+      "id": "2025-08-f02",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "65 ans d'indépendance : le message du président",
+      "date": "2025-08-05",
+      "lieu": "Ouagadougou",
+      "quoi": "Fais le calcul simplement : indépendance de la Haute-Volta le **5 août 1960**, donc **65 ans** en 2025. Dans son message, le président **Ibrahim Traoré** parle d'histoire, de diversité culturelle, d'unité et de souveraineté, avec la devise **« La Patrie ou la mort, nous vaincrons »**.",
+      "pourquoi": "Les anniversaires d'indépendance tombent souvent en concours : date de 1960, nombre d'années en 2025 et nom du président sont des réponses courtes et nettes.",
+      "aRetenir": "5 août 1960 → 5 août 2025 = 65e anniversaire · message d'Ibrahim Traoré · unité et souveraineté.",
+      "piege": "65e en 2025, pas 66e : le 66e anniversaire, c'est en 2026. Et le pays s'appelait Haute-Volta en 1960.",
+      "source": {
+        "nom": "West Africa Weekly",
+        "url": "https://westafricaweekly.com/president-traore-marks-burkina-fasos-65th-independence-anniversary-calls-for-unity-and-self-determination/",
+        "mention": "Message présidentiel rapporté ; date d'indépendance de 1960 bien établie."
+      }
+    },
+    {
+      "id": "2025-08-f03",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Atelier réalisé, objectifs annoncés",
+      "titre": "Faso Mêbo et les six initiatives présidentielles présentées à Bobo-Dioulasso",
+      "date": "2025-08-05",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Du **5 au 10 août**, le Bureau national des grands projets du Burkina explique aux journalistes et communicateurs les **six initiatives présidentielles** : IP-RELIS, IPEQ, IPS, IP-P3A, IPDC et **Faso Mêbo**, le programme de bitumage et de pavage. Faso Mêbo, adopté en Conseil des ministres le **16 octobre 2024**, vise **3 000 à 5 000 km de routes bitumées par an**. À l'atelier, on annonce **9 à 10 km** déjà bitumés à Ouagadougou.",
+      "pourquoi": "C'est le grand chantier routier du moment : retiens le nom Faso Mêbo, l'objectif annuel en kilomètres et la ville de l'atelier.",
+      "aRetenir": "5-10 août 2025 · Bobo-Dioulasso · six initiatives présidentielles · Faso Mêbo vise 3 000 à 5 000 km bitumés par an.",
+      "piege": "3 000 à 5 000 km, c'est l'objectif annoncé par an, pas ce qui est déjà fait : on parlait de 9 à 10 km bitumés à Ouagadougou.",
+      "source": {
+        "nom": "L'Économiste du Faso",
+        "url": "https://leconomistedufaso.com/2025/09/23/bureau-national-des-grands-projets-du-burkina-quand-les-initiatives-presidentielles-souvrent-aux-medias/",
+        "mention": "Compte rendu de l'atelier du 5 au 10 août 2025, publié le 23 septembre ; recoupé par LeFaso.net et Faso Vox Press. Réalisations présentées comme annoncées à l'atelier, objectif routier comme cible."
+      }
+    },
+    {
+      "id": "2025-08-f04",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Simulation antiterroriste à Ouagadougou et Bobo-Dioulasso",
+      "date": "2025-08-09",
+      "lieu": "Ouagadougou et Bobo-Dioulasso",
+      "quoi": "Pas d'attaque réelle ici : c'est un **exercice grandeur nature**. Le ministère de la Sécurité, la Défense et l'État-major général des armées testent la réaction des forces, la vidéosurveillance et la communication de crise. À Ouagadougou, les zones de simulation sont le siège du **FESPACO** et l'**hôtel des municipalités**. Le ministre **Mahamadou Sana** et le chef d'État-major, le général de brigade **Moussa Diallo**, suivent l'exercice.",
+      "pourquoi": "Le piège de concours est dans le mot simulation : on teste les dispositifs, on ne repousse pas une vraie attaque.",
+      "aRetenir": "9 août 2025 · Ouagadougou et Bobo-Dioulasso · simulation, pas attaque · Mahamadou Sana et Moussa Diallo.",
+      "piege": "Si une proposition parle d'une attaque repoussée le 9 août à Ouagadougou, elle est fausse : c'était un exercice.",
+      "source": {
+        "nom": "Faso7",
+        "url": "https://faso7.com/2025/08/09/burkina-faso-le-ministere-de-la-securite-evalue-ses-dispositifs-a-ouagadougou-et-bobo-dioulasso/",
+        "mention": "Exercice rapporté avec lieux et responsables nommés."
+      }
+    },
+    {
+      "id": "2025-08-f05",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Immersion patriotique obligatoire : 60 000 bacheliers en internat",
+      "date": "2025-08-13",
+      "lieu": "29 localités du Burkina Faso",
+      "quoi": "C'est une première : environ **60 000 nouveaux bacheliers** partent pour **30 jours** d'immersion patriotique en internat strict, dans **29 localités**. Le regroupement commence les **11 et 12 août**, le lancement officiel a lieu le **13 août**. Au programme : histoire et institutions, droits et devoirs du citoyen, discipline, activités communautaires. L'**attestation** d'immersion est exigée pour s'inscrire à l'université. Dérogations pour les bacheliers fonctionnaires et les filles enceintes ou allaitant un bébé de moins de 2 ans.",
+      "pourquoi": "Fait d'éducation majeur et nouveau : chiffres, durée, attestation et dérogations sont tous questionnables.",
+      "aRetenir": "13 août 2025 · environ 60 000 bacheliers · 30 jours · 29 localités · attestation exigée pour l'université.",
+      "piege": "Regroupement dès le 11 août, lancement officiel le 13 : ne mélange pas les deux dates. Et c'est la première édition.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/spip.php?article140100",
+        "mention": "Recoupé par la presse régionale et l'AIB. Décret instituant l'immersion adopté en Conseil des ministres le 2 mai 2025, décret présidentiel du 24 juin 2025."
+      }
+    },
+    {
+      "id": "2025-08-f06",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Décision annoncée en Conseil des ministres",
+      "titre": "Nayala : 450 hectares pour l'Offensive agropastorale",
+      "date": "2025-08-13",
+      "lieu": "Ouagadougou",
+      "quoi": "Au Conseil des ministres du **13 août**, présidé par **Ibrahim Traoré**, l'État déclare d'**utilité publique urgente** le patrimoine de l'Association pour le développement de la province du **Nayala**. L'idée : exploiter **450 hectares** dans le cadre de l'**Offensive agropastorale et halieutique**, le grand programme agricole du pays.",
+      "pourquoi": "Retiens le trio : Nayala, 450 hectares, Offensive agropastorale. C'est le fait agriculture du mois.",
+      "aRetenir": "13 août 2025 · Conseil des ministres · Nayala · 450 hectares · utilité publique urgente.",
+      "piege": "C'est une décision d'exploitation annoncée, pas une récolte déjà faite.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres du 13 août 2025 (PDF relayé par Burkina24)",
+        "url": "https://burkina24.com/wp-content/uploads/2025/08/CONSEIL_DES_MINISTRES__N__25_DU_13_AOUT_2025.pdf",
+        "mention": "Document officiel relayé ; recoupé par Burkina Demain."
+      }
+    },
+    {
+      "id": "2025-08-f07",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Décisions annoncées en Conseil des ministres",
+      "titre": "Recrutement exceptionnel de 1 367 agents et logement social",
+      "date": "2025-08-13",
+      "lieu": "Ouagadougou",
+      "quoi": "Le même Conseil des ministres du **13 août** annonce un recrutement exceptionnel de **1 367 agents** en 2025 : **778** par concours directs sans formation et **589** par sélection sur dossiers. Vérifie l'addition : 778 + 589 = 1 367. Un décret fixe aussi les conditions d'accès au **logement social**.",
+      "pourquoi": "Les chiffres qui s'additionnent sont des classiques de QCM : total, puis les deux parts.",
+      "aRetenir": "13 août 2025 · 1 367 agents = 778 concours directs + 589 sélection sur dossiers · décret logement social.",
+      "piege": "Ne confonds pas les deux voies : 778 par concours directs, 589 sur dossiers, pas l'inverse.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres du 13 août 2025 (PDF relayé par Burkina24)",
+        "url": "https://burkina24.com/wp-content/uploads/2025/08/CONSEIL_DES_MINISTRES__N__25_DU_13_AOUT_2025.pdf",
+        "mention": "Document officiel relayé ; recoupé par Burkina Demain."
+      }
+    },
+    {
+      "id": "2025-08-f08",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "CHAN : les Étalons locaux éliminés par la Mauritanie",
+      "date": "2025-08-13",
+      "lieu": "Dar es Salaam (Tanzanie)",
+      "quoi": "Au CHAN, le championnat réservé aux joueurs du **championnat national**, le Burkina Faso perd **0-1 contre la Mauritanie** le **13 août** et sort dès la phase de groupes. Avant cela : défaite 0-2 contre la Tanzanie, victoire **4-2 contre la Centrafrique** le 6 août. Le dernier match, perdu 1-2 contre Madagascar le 16 août, ne change plus rien. Sélectionneur : **Issa Balboné**.",
+      "pourquoi": "Retiens le score qui élimine, l'adversaire et le sélectionneur. Et le piège du nom de l'édition, juste en dessous.",
+      "aRetenir": "13 août 2025 · Burkina Faso 0-1 Mauritanie · élimination au CHAN · sélectionneur Issa Balboné.",
+      "piege": "L'édition s'appelle CHAN 2024 mais elle se joue en 2025, au Kenya, en Tanzanie et en Ouganda. L'élimination est actée le 13 août, pas le 16.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/08/14/elimination-du-burkina-au-chan-2024-on-est-decu-de-cette-defaite-yves-koutiama/",
+        "mention": "Parcours et scores recoupés ; points et nombre de participations écartés, sources divergentes."
+      }
+    },
+    {
+      "id": "2025-08-f09",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Vaccination contre le paludisme : les 70 districts couverts, le R21 dans 43",
+      "date": "2025-08-15",
+      "lieu": "Pouytenga",
+      "quoi": "Le lancement officiel a lieu au CSPS de Ramessin, à **Pouytenga**. Le vaccin **R21/Matrix-M** entre dans les **43 districts sanitaires** restants. Avec les 27 districts qui vaccinaient déjà depuis février 2024, avec l'autre vaccin **RTS,S**, ce sont les **70 districts** du pays qui vaccinent contre le paludisme. Cible pour 2025 : plus de **627 000 enfants** de **5 à 23 mois**, avec 4 doses à 5, 6, 7 et 15 mois.",
+      "pourquoi": "Grand fait de santé publique : retiens R21 dans 43 districts, 43 + 27 = 70 districts couverts, et l'âge des enfants.",
+      "aRetenir": "15 août 2025 · Pouytenga · R21 dans 43 districts, 70 districts couverts au total · enfants de 5 à 23 mois.",
+      "piege": "Août 2025, c'est le passage à tout le pays, pas le début de la vaccination : 27 districts vaccinaient déjà depuis 2024, avec le RTS,S. Le R21, lui, démarre dans les 43 autres.",
+      "source": {
+        "nom": "UNICEF Burkina Faso",
+        "url": "https://www.unicef.org/burkinafaso/recits/vaccination-palu",
+        "mention": "Recoupé par Sidwaya et Burkina24. Nombre de doses livrées écarté : les sources divergent."
+      }
+    },
+    {
+      "id": "2025-08-f10",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Carol Flore-Smereczniak déclarée persona non grata",
+      "date": "2025-08-18",
+      "lieu": "Ouagadougou",
+      "quoi": "Le gouvernement déclare **persona non grata** — c'est-à-dire indésirable sur le territoire — **Carol Flore-Smereczniak**, coordonnatrice résidente du Système des **Nations unies** au Burkina Faso. Motif officiel : un rapport de l'ONU sur les enfants et le conflit armé, produit selon Ouagadougou sans concertation et mettant sur le même plan forces burkinabè et groupes terroristes. Le **29 août**, l'ONU regrette la décision et rappelle que seul le secrétaire général peut retirer un fonctionnaire de l'ONU. Entre-temps, le **25 août**, un coordonnateur résident intérimaire, **Maurice Azonnankpo**, est présenté aux autorités burkinabè.",
+      "pourquoi": "Nom, fonction, motif et réaction de l'ONU : quatre réponses possibles pour un seul fait de diplomatie.",
+      "aRetenir": "18 août 2025 · Carol Flore-Smereczniak · coordonnatrice résidente de l'ONU · persona non grata · réaction de l'ONU le 29 août.",
+      "piege": "Ce n'est pas la première fois : sa prédécesseure Barbara Manzi avait été déclarée persona non grata en décembre 2022.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/08/19/carol-flore-smereczniak-persona-non-grata-au-burkina-une-succession-dimpairs-du-systeme-des-nations-unies/",
+        "mention": "Recoupé par la déclaration du porte-parole du secrétaire général de l'ONU du 29 août 2025 et Human Rights Watch."
+      }
+    },
+    {
+      "id": "2025-08-f11",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Bilan officiel annoncé",
+      "titre": "Foutouri : une attaque repoussée dans l'Est",
+      "date": "2025-08-20",
+      "lieu": "Foutouri",
+      "quoi": "Selon l'Agence d'information du Burkina, environ **600 terroristes** attaquent le détachement militaire de **Foutouri**, dans l'Est, par vagues successives. Le bilan officiel annoncé parle de **plus de 100 assaillants neutralisés**, d'un drone kamikaze abattu et d'armes et motos saisis.",
+      "pourquoi": "Retiens le lieu, la date et le bilan annoncé. La formulation compte : c'est le bilan donné par l'AIB.",
+      "aRetenir": "20 août 2025 · Foutouri (Est) · environ 600 assaillants · plus de 100 neutralisés selon l'AIB.",
+      "piege": "Bilan officiel annoncé, pas confirmé de façon indépendante. Ne mélange pas avec l'opération de Kantchari, rapportée une dizaine de jours plus tôt.",
+      "source": {
+        "nom": "Burkina24, reprenant l'AIB",
+        "url": "https://burkina24.com/2025/08/21/foutouri-plus-de-100-terroristes-neutralises-deux-cerveaux-abattus/",
+        "mention": "Bilan présenté comme annoncé par l'AIB, sans confirmation indépendante retrouvée."
+      }
+    },
+    {
+      "id": "2025-08-f12",
+      "zone": "region",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Mali : l'ancien Premier ministre Moussa Mara en détention",
+      "date": "2025-08-01",
+      "lieu": "Bamako (Mali)",
+      "quoi": "**Moussa Mara**, Premier ministre du Mali en **2014-2015** et président du parti **Yelema**, est placé sous mandat de dépôt le **1er août**. On lui reproche notamment « atteinte au crédit de l'État » et « opposition à l'autorité légitime », après un message du 4 juillet de solidarité à des détenus qu'il qualifiait de prisonniers d'opinion.",
+      "pourquoi": "Deux anciens Premiers ministres maliens détenus le même mois : c'est exactement le genre de confusion qu'un QCM aime tester.",
+      "aRetenir": "1er août 2025 · Moussa Mara · Premier ministre en 2014-2015 · parti Yelema · mandat de dépôt.",
+      "piege": "Mara le 1er août, Choguel Maïga le 19 août : deux personnes, deux dates, deux dossiers différents.",
+      "source": {
+        "nom": "Sahel Tribune",
+        "url": "https://saheltribune.com/mali-garde-a-vue-de-choguel-kokalla-maiga-deces-de-tiebile-drame-et-incarceration-de-moussa-mara-trois-secousses-politiques-en-moins-de-deux-semaines/",
+        "mention": "Recoupé par la presse régionale. Le procès était alors fixé au 29 septembre 2025."
+      }
+    },
+    {
+      "id": "2025-08-f13",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Ghana : deux ministres tués dans un crash d'hélicoptère",
+      "date": "2025-08-06",
+      "lieu": "Région d'Ashanti (Ghana)",
+      "quoi": "Un hélicoptère militaire **Z-9** décolle d'Accra vers **Obuasi**, zone d'orpaillage, pour un événement contre l'exploitation minière illégale. Il disparaît des radars et s'écrase dans la région d'**Ashanti** : **8 morts**, dont **Edward Omane Boamah**, ministre de la Défense, et **Ibrahim Murtala Muhammed**, ministre de l'Environnement. Le gouvernement parle de « tragédie nationale ».",
+      "pourquoi": "Retiens les deux ministres et leurs portefeuilles : défense et environnement, c'est la paire qu'on te demandera.",
+      "aRetenir": "6 août 2025 · Ghana · 8 morts · Edward Omane Boamah (Défense) et Ibrahim Murtala Muhammed (Environnement).",
+      "piege": "La cause n'était pas connue au moment des faits : ne retiens aucune cause comme établie en août 2025.",
+      "source": {
+        "nom": "Burkina24, reprenant Africanews",
+        "url": "https://burkina24.com/2025/08/06/ghana-un-crash-dhelicoptere-fait-8-morts-dont-deux-ministres/",
+        "mention": "Recoupé par AP et la presse ghanéenne : 5 passagers, 3 membres d'équipage."
+      }
+    },
+    {
+      "id": "2025-08-f14",
+      "zone": "region",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Mali : Choguel Maïga, de la garde à vue au mandat de dépôt",
+      "date": "2025-08-19",
+      "lieu": "Bamako (Mali)",
+      "quoi": "**Choguel Kokalla Maïga**, Premier ministre de transition de **2021 à novembre 2024**, est placé en garde à vue le **12 août**, puis sous mandat de dépôt le **19 août**. L'enquête porte sur une atteinte présumée aux biens publics, des faux et usage de faux, à partir de rapports de vérification. Il conteste et reste présumé innocent.",
+      "pourquoi": "Retiens les deux dates dans l'ordre : garde à vue le 12, mandat de dépôt le 19.",
+      "aRetenir": "12 août garde à vue, 19 août mandat de dépôt · Choguel Kokalla Maïga · Premier ministre de transition 2021-2024.",
+      "piege": "Ne le confonds pas avec Moussa Mara, détenu dès le 1er août dans un autre dossier.",
+      "source": {
+        "nom": "Sahel Tribune",
+        "url": "https://saheltribune.com/mali-garde-a-vue-de-choguel-kokalla-maiga-deces-de-tiebile-drame-et-incarceration-de-moussa-mara-trois-secousses-politiques-en-moins-de-deux-semaines/",
+        "mention": "Recoupé par la presse régionale ; présomption d'innocence rappelée."
+      }
+    },
+    {
+      "id": "2025-08-f15",
+      "zone": "region",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "AfroBasket : l'Angola écrase le Mali en finale, 12e titre",
+      "date": "2025-08-24",
+      "lieu": "Luanda (Angola)",
+      "quoi": "Devant son public à Luanda, l'**Angola** bat le **Mali 70-43** en finale de l'AfroBasket masculin. C'est son **12e titre** continental, un record, le premier depuis **2013**. Le Mali, lui, jouait sa **première finale**. Meilleur joueur du tournoi : **Childe Dundao**, le meneur angolais. Le Sénégal prend la troisième place.",
+      "pourquoi": "Score, record de titres et première finale malienne : trois réponses nettes pour le sport régional.",
+      "aRetenir": "24 août 2025 · Luanda · Angola 70-43 Mali · 12e titre angolais · première finale du Mali · MVP Childe Dundao.",
+      "piege": "Le Mali est finaliste, pas champion : le titre va à l'Angola, pays organisateur.",
+      "source": {
+        "nom": "FIBA",
+        "url": "https://www.fiba.basketball/fr/events/fiba-afrobasket-2025/news/angola-are-the-2025-fiba-afrobasket-champions",
+        "mention": "Source officielle de la fédération internationale ; recoupé par Anadolu et Xinhua."
+      }
+    },
+    {
+      "id": "2025-08-f16",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Décision annoncée",
+      "titre": "Niger : visas restreints pour cinq pays européens, au nom de la réciprocité",
+      "date": "2025-08-20",
+      "lieu": "Niamey (Niger)",
+      "quoi": "Par note du **20 août**, rendue publique les 26-27 août, le Niger change les règles de visa pour les ressortissants de **cinq pays** : Italie, Pays-Bas, Allemagne, Belgique et Royaume-Uni. Leurs visas d'entrée ne seront délivrés qu'aux ambassades du Niger à **Genève, Ankara et Moscou**. Exception : les passeports diplomatiques et de service passent par l'ambassade du Niger à **Bruxelles**. Le ministre des Affaires étrangères, **Bakary Yaou Sangaré**, invoque la **réciprocité** : les Nigériens peinent à obtenir des visas européens.",
+      "pourquoi": "Fait de diplomatie typique de l'AES : retiens les cinq pays, les trois villes et le mot réciprocité.",
+      "aRetenir": "Note du 20 août 2025 · 5 pays européens · visas délivrés à Genève, Ankara, Moscou · réciprocité.",
+      "piege": "Ce n'est pas une interdiction d'entrée, c'est une restriction des lieux de délivrance. Et la France n'est pas dans la liste des cinq.",
+      "source": {
+        "nom": "Studio Kalangou",
+        "url": "https://www.studiokalangou.org/136994-le-niger-fixe-de-nouvelles-regles-pour-la-delivrance-de-visas-aux-ressortissants-de-cinq-pays-europeens",
+        "mention": "Recoupé par TRT Afrika et Yeni Şafak."
+      }
+    },
+    {
+      "id": "2025-08-f17",
+      "zone": "region",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "CHAN : le Maroc champion pour la troisième fois",
+      "date": "2025-08-30",
+      "lieu": "Nairobi (Kenya)",
+      "quoi": "En finale du CHAN, le **Maroc** bat **Madagascar 3-2** à Nairobi et devient l'équipe la plus titrée de la compétition avec **trois titres**, après 2018 et 2020. **Oussama Lamlioui** marque deux fois, dont le but de la victoire en fin de match, et termine meilleur buteur avec **6 buts**. Le Sénégal prend la troisième place.",
+      "pourquoi": "Champion, score, record et meilleur buteur : la finale complète en quatre réponses.",
+      "aRetenir": "30 août 2025 · Nairobi · Maroc 3-2 Madagascar · 3e titre marocain · Lamlioui meilleur buteur, 6 buts.",
+      "piege": "Édition appelée CHAN 2024, jouée en 2025 au Kenya, en Tanzanie et en Ouganda. Madagascar était finaliste pour la première fois.",
+      "source": {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/fr/championnat-dafrique-des-nations/news/du-chaos-a-la-couronne-la-resurrection-magique-du-maroc-vers-le-titre-du-chan-totalenergies-2024/",
+        "mention": "Source officielle de la CAF ; recoupé par l'agence MAP."
+      }
+    },
+    {
+      "id": "2025-08-f18",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Hiroshima et Nagasaki : 80 ans des bombes atomiques",
+      "date": "2025-08-06",
+      "lieu": "Hiroshima et Nagasaki (Japon)",
+      "quoi": "Fais la soustraction : 2025 moins 1945 égale **80 ans**. Le **6 août 1945**, la bombe « Little Boy » tombe sur **Hiroshima** à 8h15 ; le **9 août**, c'est **Nagasaki**. En 2025, une minute de silence est observée à Hiroshima à 8h15, devant des représentants de **120 pays et régions**. Le bilan final souvent cité : environ **140 000 morts** à Hiroshima, **74 000** à Nagasaki.",
+      "pourquoi": "Dates de culture générale très questionnables : 6 août, 9 août, 80 ans.",
+      "aRetenir": "6 août 1945 Hiroshima, 9 août 1945 Nagasaki · 80e anniversaire en 2025 · capitulation du Japon le 15 août 1945.",
+      "piege": "Hiroshima le 6, Nagasaki le 9, capitulation le 15 : trois dates d'août à ne pas mélanger.",
+      "source": {
+        "nom": "Agence ivoirienne de presse, reprenant l'AFP",
+        "url": "https://www.aip.ci/231103/cote-divoire-aip-inter-hiroshima-commemore-les-80-ans-de-la-premiere-attaque-nucleaire/",
+        "mention": "Cérémonie et anniversaire recoupés par la presse internationale."
+      }
+    },
+    {
+      "id": "2025-08-f19",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Sommet Trump-Poutine en Alaska, sans cessez-le-feu",
+      "date": "2025-08-15",
+      "lieu": "Anchorage (Alaska, États-Unis)",
+      "quoi": "**Donald Trump** et **Vladimir Poutine** se rencontrent à **Anchorage**, en Alaska, sur la base d'Elmendorf-Richardson. Sujet principal : la guerre en **Ukraine**. À la sortie, **aucun accord de cessez-le-feu** n'est annoncé. Le président ukrainien **Volodymyr Zelensky** n'était pas invité.",
+      "pourquoi": "Retiens le lieu inhabituel, le sujet et le résultat : pas de cessez-le-feu.",
+      "aRetenir": "15 août 2025 · Anchorage, Alaska · Trump-Poutine · guerre en Ukraine · aucun cessez-le-feu annoncé.",
+      "piege": "Le sommet a lieu en Alaska, pas en Ukraine ni en Russie, et Zelensky n'y participe pas.",
+      "source": {
+        "nom": "RTS",
+        "url": "https://www.rts.ch/info/monde/2025/minute-par-minute/28968575.html",
+        "mention": "Recoupé par la presse économique et internationale du jour."
+      }
+    },
+    {
+      "id": "2025-08-f20",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "TICAD 9 à Yokohama : le Japon et l'Afrique « co-créent »",
+      "date": "2025-08-20",
+      "lieu": "Yokohama (Japon)",
+      "quoi": "La **9e Conférence internationale de Tokyo sur le développement de l'Afrique**, la TICAD 9, se tient à **Yokohama du 20 au 22 août**. **49 pays africains** participent, dont 33 au niveau des chefs d'État et de gouvernement. Thème : **« Co-créer des solutions innovantes avec l'Afrique »**. La **Déclaration de Yokohama** est adoptée le dernier jour, et 324 documents de coopération sont conclus.",
+      "pourquoi": "Sigle, ville, dates et nombre de pays : le fait Afrique-Japon du mois, bien questionnable.",
+      "aRetenir": "20-22 août 2025 · Yokohama · TICAD 9 · 49 pays africains · Déclaration de Yokohama.",
+      "piege": "La TICAD se tient à Yokohama en 2025, même si son nom parle de Tokyo. Elle existe depuis 1993.",
+      "source": {
+        "nom": "Ministère des Affaires étrangères du Japon",
+        "url": "https://www.mofa.go.jp/files/100896887.pdf",
+        "mention": "Déclaration de Yokohama officielle, traduction provisoire française."
+      }
+    },
+    {
+      "id": "2025-08-f21",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Confirmé par l'IPC",
+      "titre": "Famine confirmée à Gaza, une première au Moyen-Orient",
+      "date": "2025-08-22",
+      "lieu": "Gaza",
+      "quoi": "Le **22 août**, l'analyse **IPC** — le classement international de l'insécurité alimentaire — confirme la **famine** dans le gouvernorat de Gaza. Dans l'ensemble de la bande de Gaza, plus d'**un demi-million de personnes** sont en situation de famine, le niveau le plus grave, la phase 5. FAO, UNICEF, PAM et OMS parlent de la **première famine officiellement confirmée au Moyen-Orient**. La projection annonce plus de 640 000 personnes en phase 5 d'ici fin septembre.",
+      "pourquoi": "Retiens la date, l'organisme de classement IPC et le chiffre d'un demi-million.",
+      "aRetenir": "22 août 2025 · famine confirmée par l'IPC dans le gouvernorat de Gaza · plus de 500 000 personnes en phase 5 dans la bande de Gaza · première au Moyen-Orient.",
+      "piege": "Au 22 août, la famine est confirmée dans le gouvernorat de Gaza ; son extension à d'autres zones est une projection, pas encore un fait confirmé.",
+      "source": {
+        "nom": "ONU, communiqué conjoint FAO, UNICEF, PAM et OMS",
+        "url": "https://www.un.org/unispal/en/document/joint-press-release-by-fao-unicef-who-and-wfp-22aug25",
+        "mention": "Recoupé par UNICEF et l'OMS."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er août 2025, au Mali ?",
+          "verso": "Moussa Mara placé sous mandat de dépôt."
+        },
+        {
+          "recto": "4 août 2025, à Ouagadougou ?",
+          "verso": "Réouverture officielle du stade du 4-Août."
+        },
+        {
+          "recto": "5 août 2025 ?",
+          "verso": "65e anniversaire de l'indépendance du Burkina Faso ; début de l'atelier Faso Mêbo à Bobo-Dioulasso."
+        },
+        {
+          "recto": "6 août 2025 ?",
+          "verso": "Crash d'hélicoptère au Ghana, deux ministres tués ; 80 ans d'Hiroshima."
+        },
+        {
+          "recto": "9 août 2025 ?",
+          "verso": "Simulation antiterroriste à Ouagadougou et Bobo-Dioulasso ; 80 ans de Nagasaki."
+        },
+        {
+          "recto": "13 août 2025 ?",
+          "verso": "Lancement de l'immersion patriotique ; Conseil des ministres ; élimination des Étalons locaux au CHAN."
+        },
+        {
+          "recto": "15 août 2025 ?",
+          "verso": "Vaccination contre le paludisme étendue aux 70 districts (R21 dans 43) ; sommet Trump-Poutine en Alaska."
+        },
+        {
+          "recto": "18 août 2025 ?",
+          "verso": "Carol Flore-Smereczniak déclarée persona non grata."
+        },
+        {
+          "recto": "19 août 2025, au Mali ?",
+          "verso": "Choguel Maïga placé sous mandat de dépôt."
+        },
+        {
+          "recto": "20 août 2025 ?",
+          "verso": "Attaque repoussée à Foutouri ; note du Niger sur les visas ; ouverture de la TICAD 9 à Yokohama."
+        },
+        {
+          "recto": "22 août 2025 ?",
+          "verso": "Famine confirmée à Gaza par l'IPC ; Déclaration de Yokohama de la TICAD 9."
+        },
+        {
+          "recto": "24 août 2025 ?",
+          "verso": "L'Angola bat le Mali 70-43 en finale de l'AfroBasket, 12e titre."
+        },
+        {
+          "recto": "30 août 2025 ?",
+          "verso": "Le Maroc bat Madagascar 3-2 en finale du CHAN, troisième titre."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Mahamadou Sana ?",
+          "verso": "Ministre de la Sécurité, suit la simulation du 9 août."
+        },
+        {
+          "recto": "Moussa Diallo ?",
+          "verso": "Chef d'État-major général des armées, général de brigade."
+        },
+        {
+          "recto": "Issa Balboné ?",
+          "verso": "Sélectionneur des Étalons locaux au CHAN."
+        },
+        {
+          "recto": "Carol Flore-Smereczniak ?",
+          "verso": "Coordonnatrice résidente du Système des Nations unies, déclarée persona non grata le 18 août."
+        },
+        {
+          "recto": "Barbara Manzi ?",
+          "verso": "Prédécesseure de Carol Flore-Smereczniak, déclarée persona non grata en décembre 2022."
+        },
+        {
+          "recto": "Moussa Mara ?",
+          "verso": "Ancien Premier ministre du Mali (2014-2015), président du parti Yelema, détenu le 1er août."
+        },
+        {
+          "recto": "Choguel Kokalla Maïga ?",
+          "verso": "Premier ministre de transition du Mali (2021-2024), mandat de dépôt le 19 août."
+        },
+        {
+          "recto": "Edward Omane Boamah et Ibrahim Murtala Muhammed ?",
+          "verso": "Ministres ghanéens de la Défense et de l'Environnement, tués le 6 août."
+        },
+        {
+          "recto": "Bakary Yaou Sangaré ?",
+          "verso": "Ministre des Affaires étrangères du Niger, mesure de réciprocité sur les visas."
+        },
+        {
+          "recto": "Childe Dundao ?",
+          "verso": "Meneur angolais, meilleur joueur de l'AfroBasket 2025."
+        },
+        {
+          "recto": "Oussama Lamlioui ?",
+          "verso": "Attaquant marocain, meilleur buteur du CHAN avec 6 buts."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "65 ?",
+          "verso": "Années d'indépendance du Burkina Faso en 2025, depuis le 5 août 1960."
+        },
+        {
+          "recto": "3 000 à 5 000 km ?",
+          "verso": "Objectif annuel de bitumage annoncé pour Faso Mêbo."
+        },
+        {
+          "recto": "60 000, 30, 29 ?",
+          "verso": "Bacheliers en immersion patriotique, jours de durée, localités."
+        },
+        {
+          "recto": "450 hectares ?",
+          "verso": "Terres du Nayala destinées à l'Offensive agropastorale."
+        },
+        {
+          "recto": "1 367 = 778 + 589 ?",
+          "verso": "Recrutement exceptionnel d'agents : concours directs plus sélection sur dossiers."
+        },
+        {
+          "recto": "43 + 27 = 70 ?",
+          "verso": "Districts sanitaires couverts par la vaccination antipaludique après le 15 août."
+        },
+        {
+          "recto": "5 à 23 mois ?",
+          "verso": "Âge des enfants visés par le vaccin R21."
+        },
+        {
+          "recto": "8 morts ?",
+          "verso": "Bilan du crash d'hélicoptère au Ghana, dont deux ministres."
+        },
+        {
+          "recto": "70-43 et 12 ?",
+          "verso": "Score de la finale de l'AfroBasket Angola-Mali et nombre de titres angolais."
+        },
+        {
+          "recto": "3-2 et 3 ?",
+          "verso": "Score de la finale du CHAN Maroc-Madagascar et nombre de titres marocains."
+        },
+        {
+          "recto": "49 pays ?",
+          "verso": "Pays africains participants à la TICAD 9 à Yokohama."
+        },
+        {
+          "recto": "Plus de 500 000 ?",
+          "verso": "Personnes en situation de famine dans le gouvernorat de Gaza selon l'IPC."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "1er juillet ou 4 août pour le stade ?",
+          "verso": "Homologation CAF le 1er juillet, réouverture officielle le 4 août."
+        },
+        {
+          "recto": "65e ou 66e anniversaire en 2025 ?",
+          "verso": "65e en 2025 ; le 66e tombe en 2026."
+        },
+        {
+          "recto": "Attaque ou simulation le 9 août ?",
+          "verso": "Simulation grandeur nature, aucune attaque réelle."
+        },
+        {
+          "recto": "11 ou 13 août pour l'immersion ?",
+          "verso": "Regroupement dès le 11, lancement officiel le 13."
+        },
+        {
+          "recto": "CHAN 2024 ou CHAN 2025 ?",
+          "verso": "Édition appelée CHAN 2024, jouée en 2025."
+        },
+        {
+          "recto": "R21 : début ou extension ?",
+          "verso": "Extension à tout le pays : le R21 entre dans 43 districts, 27 vaccinaient déjà depuis février 2024 avec le RTS,S."
+        },
+        {
+          "recto": "Mara ou Maïga le 1er août ?",
+          "verso": "Moussa Mara le 1er août ; Choguel Maïga sous mandat le 19 août."
+        },
+        {
+          "recto": "La France dans la liste du Niger ?",
+          "verso": "Non : Italie, Pays-Bas, Allemagne, Belgique, Royaume-Uni."
+        },
+        {
+          "recto": "Interdiction d'entrée au Niger ?",
+          "verso": "Non : restriction des lieux de délivrance des visas, Genève, Ankara, Moscou."
+        },
+        {
+          "recto": "6, 9, 15 août 1945 ?",
+          "verso": "Hiroshima le 6, Nagasaki le 9, capitulation du Japon le 15."
+        },
+        {
+          "recto": "TICAD à Tokyo ou Yokohama ?",
+          "verso": "À Yokohama en 2025, malgré le nom de la conférence."
+        },
+        {
+          "recto": "Famine à Gaza : confirmée partout ?",
+          "verso": "Confirmée dans le gouvernorat de Gaza ; l'extension restait une projection."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-08-q01",
+      "zone": "burkina",
+      "question": "Quand le stade du 4-Août de Ouagadougou a-t-il officiellement rouvert en 2025 ?",
+      "propositions": [
+        "Le 1er juillet 2025",
+        "Le 4 août 2025",
+        "Le 5 août 2025",
+        "Le 13 août 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : la réouverture officielle a lieu le 4 août 2025, présidée par Ibrahim Traoré. A est fausse : le 1er juillet, c'est l'homologation par la CAF. C et D sont fausses : le 5 août marque les 65 ans d'indépendance, le 13 août l'immersion patriotique et le Conseil des ministres."
+    },
+    {
+      "id": "2025-08-q02",
+      "zone": "burkina",
+      "question": "Quand la CAF a-t-elle homologué le stade du 4-Août avant sa réouverture ?",
+      "propositions": [
+        "Le 4 août 2025",
+        "Le 5 août 2025",
+        "Le 13 août 2025",
+        "Le 15 août 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : l'homologation de la CAF date du 1er juillet 2025, en catégorie 3. A est le jour de la réouverture, B celui des 65 ans d'indépendance, C celui de l'immersion patriotique, D celui du lancement du vaccin R21."
+    },
+    {
+      "id": "2025-08-q03",
+      "zone": "burkina",
+      "question": "Que marque le 5 août 2025 au Burkina Faso ?",
+      "propositions": [
+        "Le 65e anniversaire de l'indépendance",
+        "Le 66e anniversaire de l'indépendance",
+        "L'indépendance de la Haute-Volta le 5 août 1960, 65 ans plus tôt",
+        "La proclamation de la République en 1958"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : indépendance de la Haute-Volta le 5 août 1960, donc 65e anniversaire en 2025. B est fausse : le 66e anniversaire tombe en 2026. D est fausse : la République est proclamée en 1958, pas un 5 août."
+    },
+    {
+      "id": "2025-08-q04",
+      "zone": "burkina",
+      "question": "Quel objectif annuel de bitumage le programme Faso Mêbo annonce-t-il ?",
+      "propositions": [
+        "300 à 500 km par an",
+        "600 à 800 km par an",
+        "1 000 km par an",
+        "10 000 km par an"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : Faso Mêbo vise 3 000 à 5 000 km de routes bitumées par an. C'est un objectif annoncé, pas un résultat : à l'atelier de Bobo-Dioulasso, on parlait de 9 à 10 km déjà bitumés à Ouagadougou."
+    },
+    {
+      "id": "2025-08-q05",
+      "zone": "burkina",
+      "question": "Qu'est-ce qui est vrai au sujet de l'exercice du 9 août 2025 à Ouagadougou et Bobo-Dioulasso ?",
+      "propositions": [
+        "C'était une simulation antiterroriste grandeur nature",
+        "Les zones de simulation à Ouagadougou comprenaient le siège du FESPACO",
+        "Mahamadou Sana et Moussa Diallo suivaient l'exercice",
+        "Une attaque réelle a été repoussée ce jour-là dans la capitale"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : simulation le 9 août, zones au FESPACO et à l'hôtel des municipalités, suivie par le ministre de la Sécurité Mahamadou Sana et le chef d'État-major Moussa Diallo. D est fausse : il n'y a eu aucune attaque réelle, c'était un exercice."
+    },
+    {
+      "id": "2025-08-q06",
+      "zone": "burkina",
+      "question": "Combien de nouveaux bacheliers environ participent à la première immersion patriotique obligatoire ?",
+      "propositions": [
+        "Environ 6 000",
+        "Environ 60 000",
+        "Environ 600 000",
+        "Environ 16 000"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : environ 60 000 bacheliers, pour 30 jours en internat dans 29 localités. A, C et D sont fausses : ce sont des chiffres voisins inventés pour te faire hésiter sur les zéros."
+    },
+    {
+      "id": "2025-08-q07",
+      "zone": "burkina",
+      "question": "Qu'est-ce qui est vrai au sujet de l'immersion patriotique des bacheliers ?",
+      "propositions": [
+        "L'attestation d'immersion est exigée pour s'inscrire à l'université",
+        "Elle dure 7 jours",
+        "Elle ne concerne que Ouagadougou",
+        "Les bacheliers fonctionnaires peuvent en être dispensés"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : attestation exigée pour l'inscription à l'université, dérogation pour les bacheliers fonctionnaires, comme pour les filles enceintes ou allaitant un bébé de moins de 2 ans. B est fausse : elle dure 30 jours. C est fausse : elle se déroule dans 29 localités."
+    },
+    {
+      "id": "2025-08-q08",
+      "zone": "burkina",
+      "question": "Quelle superficie le Conseil des ministres du 13 août 2025 destine-t-il à l'exploitation dans le Nayala ?",
+      "propositions": [
+        "45 hectares",
+        "150 hectares",
+        "450 hectares",
+        "4 500 hectares"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 450 hectares du patrimoine de l'Association pour le développement de la province du Nayala, déclarés d'utilité publique urgente pour l'Offensive agropastorale et halieutique. A, B et D sont fausses : ce sont des variantes du bon chiffre."
+    },
+    {
+      "id": "2025-08-q09",
+      "zone": "burkina",
+      "question": "Comment se compose le recrutement exceptionnel de 1 367 agents annoncé le 13 août 2025 ?",
+      "propositions": [
+        "778 agents par concours directs sans formation",
+        "589 agents par sélection sur dossiers",
+        "1 367 agents par concours directs",
+        "778 agents par sélection sur dossiers"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 778 par concours directs sans formation et 589 par sélection sur dossiers, total 1 367. C est fausse : tout le recrutement ne passe pas par concours. D est fausse : elle inverse les deux voies."
+    },
+    {
+      "id": "2025-08-q10",
+      "zone": "burkina",
+      "question": "Contre qui les Étalons locaux sont-ils éliminés au CHAN le 13 août 2025 ?",
+      "propositions": [
+        "La Tanzanie",
+        "La Centrafrique",
+        "Madagascar",
+        "La Mauritanie"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : défaite 0-1 contre la Mauritanie le 13 août, élimination dès la phase de groupes. A est fausse : la Tanzanie avait battu le Burkina 2-0 plus tôt. B est fausse : le Burkina avait battu la Centrafrique 4-2. C est fausse : Madagascar gagne le dernier match sans enjeu, le 16 août."
+    },
+    {
+      "id": "2025-08-q11",
+      "zone": "burkina",
+      "question": "Quel est le score du match Burkina Faso-Mauritanie au CHAN le 13 août 2025 ?",
+      "propositions": [
+        "1-0 pour le Burkina Faso",
+        "2-2",
+        "3-1 pour le Burkina Faso",
+        "0-0"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : la Mauritanie gagne 1-0, et cette défaite élimine les Étalons locaux. Retiens aussi le piège du nom : édition appelée CHAN 2024, jouée en 2025."
+    },
+    {
+      "id": "2025-08-q12",
+      "zone": "burkina",
+      "question": "Qu'est-ce qui est vrai au sujet du vaccin R21 contre le paludisme en août 2025 ?",
+      "propositions": [
+        "Il entre dans les 43 districts sanitaires restants",
+        "C'est la première vaccination contre le paludisme au Burkina Faso",
+        "Les 70 districts du pays sont désormais couverts",
+        "Il ne concerne que les adultes"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : le R21 entre dans les 43 districts restants, et avec les 27 déjà couverts, les 70 districts du pays vaccinent. B est fausse : 27 districts vaccinaient déjà depuis février 2024, avec l'autre vaccin, le RTS,S. D est fausse : la cible, ce sont les enfants de 5 à 23 mois."
+    },
+    {
+      "id": "2025-08-q13",
+      "zone": "burkina",
+      "question": "Quels enfants le vaccin R21 vise-t-il au Burkina Faso ?",
+      "propositions": [
+        "Les enfants de 0 à 11 mois",
+        "Les enfants de 5 à 23 mois",
+        "Les enfants de 5 à 10 ans",
+        "Les nouveau-nés uniquement"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : les enfants de 5 à 23 mois, plus de 627 000 enfants visés en 2025, avec 4 doses à 5, 6, 7 et 15 mois. A, C et D sont fausses : ce ne sont pas les tranches d'âge du programme."
+    },
+    {
+      "id": "2025-08-q14",
+      "zone": "burkina",
+      "question": "Quelle fonction occupait Carol Flore-Smereczniak au Burkina Faso ?",
+      "propositions": [
+        "Ambassadrice de France",
+        "Représentante de l'Union européenne",
+        "Coordonnatrice résidente du Système des Nations unies",
+        "Directrice de la Banque mondiale"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : coordonnatrice résidente du Système des Nations unies et coordonnatrice humanitaire, déclarée persona non grata le 18 août 2025. A, B et D sont fausses : elle ne représentait ni la France, ni l'Union européenne, ni la Banque mondiale."
+    },
+    {
+      "id": "2025-08-q15",
+      "zone": "burkina",
+      "question": "Qui avait été déclarée persona non grata au Burkina Faso avant Carol Flore-Smereczniak ?",
+      "propositions": [
+        "Barbara Manzi, en décembre 2022",
+        "Carol Flore-Smereczniak elle-même, en 2020",
+        "Aucune responsable de l'ONU avant elle",
+        "La représentante de l'UNICEF, en 2024"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Barbara Manzi, sa prédécesseure, avait été déclarée persona non grata en décembre 2022. B, C et D sont fausses : pas d'antécédent pour Carol Flore-Smereczniak elle-même, et le précédent connu est bien Barbara Manzi."
+    },
+    {
+      "id": "2025-08-q16",
+      "zone": "burkina",
+      "question": "Selon le bilan officiel annoncé, combien d'assaillants ont été neutralisés à Foutouri le 20 août 2025 ?",
+      "propositions": [
+        "Une dizaine",
+        "Aucun, l'attaque a réussi",
+        "Environ 600",
+        "Plus de 100"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : plus de 100 assaillants neutralisés selon l'AIB. C est fausse : environ 600, c'est le nombre d'assaillants estimé, pas celui des neutralisés. A et B sont fausses : l'attaque est présentée comme repoussée, avec un bilan lourd. Retiens que c'est un bilan officiel annoncé."
+    },
+    {
+      "id": "2025-08-q17",
+      "zone": "region",
+      "question": "Qu'est-ce qui est vrai au sujet de Moussa Mara en août 2025 ?",
+      "propositions": [
+        "Il est arrêté pour atteinte aux biens publics",
+        "Il était Premier ministre du Mali en 2021-2024",
+        "Il préside le parti Yelema",
+        "Il est placé sous mandat de dépôt le 1er août"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : président du parti Yelema, placé sous mandat de dépôt le 1er août, ancien Premier ministre en 2014-2015. B est fausse : 2021-2024, c'est Choguel Maïga. A est fausse : l'atteinte présumée aux biens publics concerne le dossier Maïga ; Mara est poursuivi notamment pour atteinte au crédit de l'État et opposition à l'autorité légitime."
+    },
+    {
+      "id": "2025-08-q18",
+      "zone": "region",
+      "question": "Quels ministres ghanéens meurent dans le crash d'hélicoptère du 6 août 2025 ?",
+      "propositions": [
+        "Le ministre des Finances",
+        "Edward Omane Boamah, ministre de la Défense",
+        "Le ministre des Affaires étrangères",
+        "Ibrahim Murtala Muhammed, ministre de l'Environnement"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : Edward Omane Boamah à la Défense et Ibrahim Murtala Muhammed à l'Environnement, parmi 8 morts. A et C sont fausses : ni le ministre des Finances ni celui des Affaires étrangères n'étaient à bord."
+    },
+    {
+      "id": "2025-08-q19",
+      "zone": "region",
+      "question": "Quand Choguel Kokalla Maïga est-il placé sous mandat de dépôt ?",
+      "propositions": [
+        "Le 1er août 2025",
+        "Le 12 août 2025",
+        "Le 19 août 2025",
+        "Le 29 septembre 2025"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : garde à vue le 12 août, mandat de dépôt le 19 août. A est fausse : le 1er août, c'est Moussa Mara. B est fausse : le 12 août marque le début de la garde à vue. D est fausse : le 29 septembre était la date de procès alors fixée pour Mara."
+    },
+    {
+      "id": "2025-08-q20",
+      "zone": "region",
+      "question": "Lequel de ces pays est concerné par les restrictions de visa du Niger d'août 2025 ?",
+      "propositions": [
+        "La France",
+        "L'Espagne",
+        "Le Portugal",
+        "La Suisse"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : les cinq pays concernés sont l'Italie, les Pays-Bas, l'Allemagne, la Belgique et le Royaume-Uni. La France, souvent citée par réflexe, n'est pas dans la liste. Et ne te laisse pas piéger par Genève : c'est une ville de délivrance des visas, la Suisse n'est pas un pays concerné."
+    },
+    {
+      "id": "2025-08-q21",
+      "zone": "region",
+      "question": "Pour les passeports ordinaires, dans quelles villes les ambassades du Niger délivreront-elles les visas des cinq pays européens concernés ?",
+      "propositions": [
+        "Genève",
+        "Ankara",
+        "Paris",
+        "Moscou"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : Genève, Ankara et Moscou pour les passeports ordinaires. C est fausse : Paris n'est pas retenue, c'est tout le sens de la mesure de réciprocité annoncée par le ministre Bakary Yaou Sangaré. Seule exception : les passeports diplomatiques et de service passent par Bruxelles."
+    },
+    {
+      "id": "2025-08-q22",
+      "zone": "region",
+      "question": "Quel est le score de la finale de l'AfroBasket masculin 2025 ?",
+      "propositions": [
+        "Mali 70-43 Angola",
+        "Angola 74-73 Mali",
+        "Angola 98-72 Mali",
+        "Angola 70-43 Mali"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : l'Angola bat le Mali 70-43 à Luanda le 24 août. A est fausse : elle inverse le vainqueur. B est fausse : 74-73, c'est la demi-finale Angola-Cameroun. C est fausse : 98-72, c'est le match pour la troisième place, Sénégal-Cameroun."
+    },
+    {
+      "id": "2025-08-q23",
+      "zone": "region",
+      "question": "Combien de titres continentaux l'Angola compte-t-il après l'AfroBasket 2025 ?",
+      "propositions": [
+        "12 titres, un record",
+        "5 titres",
+        "8 titres",
+        "3 titres"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 12e titre, un record, le premier depuis 2013. B, C et D sont fausses. Le Mali, battu en finale, jouait sa première finale de l'histoire de la compétition."
+    },
+    {
+      "id": "2025-08-q24",
+      "zone": "region",
+      "question": "Qui remporte le CHAN joué en 2025, et sur quel score en finale ?",
+      "propositions": [
+        "Madagascar, 3-2 contre le Maroc",
+        "Le Maroc, 3-2 contre Madagascar",
+        "Le Sénégal, 4-2 aux tirs au but",
+        "Le Maroc, 1-0 contre le Sénégal"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le Maroc bat Madagascar 3-2 à Nairobi le 30 août, troisième titre après 2018 et 2020. A inverse le vainqueur. C est fausse : le Sénégal gagne le match pour la troisième place aux tirs au but contre le Soudan. D est fausse : la finale oppose le Maroc à Madagascar."
+    },
+    {
+      "id": "2025-08-q25",
+      "zone": "international",
+      "question": "Quand la bombe atomique tombe-t-elle sur Hiroshima ?",
+      "propositions": [
+        "Le 6 août 1945",
+        "Le 9 août 1945",
+        "Le 15 août 1945",
+        "Le 6 août 1944"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le 6 août 1945 à 8h15. B est fausse : le 9 août, c'est Nagasaki. C est fausse : le 15 août marque la capitulation du Japon. D est fausse d'un an."
+    },
+    {
+      "id": "2025-08-q26",
+      "zone": "international",
+      "question": "Quel anniversaire des bombardements atomiques commémore-t-on en août 2025 ?",
+      "propositions": [
+        "Le 70e anniversaire",
+        "Le 75e anniversaire",
+        "Le 85e anniversaire",
+        "Le 90e anniversaire"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : 2025 moins 1945 égale 80 ans. C'est le 80e anniversaire d'Hiroshima, le 6 août, et de Nagasaki, le 9 août."
+    },
+    {
+      "id": "2025-08-q27",
+      "zone": "international",
+      "question": "Qu'est-ce qui est vrai au sujet du sommet Trump-Poutine du 15 août 2025 ?",
+      "propositions": [
+        "Volodymyr Zelensky y participe aux côtés des deux présidents",
+        "Le sujet principal est la guerre en Ukraine",
+        "Aucun accord de cessez-le-feu n'est annoncé à la sortie",
+        "Il se tient à Anchorage, en Alaska"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : guerre en Ukraine au centre, aucun cessez-le-feu annoncé, sommet à Anchorage en Alaska. A est fausse : Zelensky n'était pas invité à ce sommet."
+    },
+    {
+      "id": "2025-08-q28",
+      "zone": "international",
+      "question": "Qu'est-ce qui est vrai au sujet de la TICAD 9 ?",
+      "propositions": [
+        "Elle se tient à Tokyo du 20 au 22 août 2025",
+        "Elle se tient à Yokohama du 20 au 22 août 2025",
+        "49 pays africains y participent",
+        "20 pays africains y participent"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : Yokohama du 20 au 22 août 2025, 49 pays africains dont 33 au niveau des chefs d'État et de gouvernement. A est fausse : malgré son nom, la conférence de 2025 a lieu à Yokohama, pas à Tokyo. D est fausse sur le nombre de pays."
+    },
+    {
+      "id": "2025-08-q29",
+      "zone": "international",
+      "question": "Que confirme l'analyse IPC le 22 août 2025 au sujet de Gaza ?",
+      "propositions": [
+        "La famine dans le gouvernorat de Gaza, avec plus d'un demi-million de personnes en phase 5 dans la bande de Gaza",
+        "La fin de la crise alimentaire à Gaza",
+        "La famine dans tout le Moyen-Orient",
+        "Un simple risque de famine, sans confirmation"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : famine confirmée dans le gouvernorat de Gaza, plus de 500 000 personnes en phase 5 dans l'ensemble de la bande de Gaza, première famine officiellement confirmée au Moyen-Orient selon FAO, UNICEF, PAM et OMS. B et D sont fausses : la famine est confirmée, pas écartée. C est fausse : l'extension à d'autres zones restait une projection au 22 août."
+    },
+    {
+      "id": "2025-08-q30",
+      "zone": "burkina",
+      "question": "Qu'est-ce qui se passe au Burkina Faso en août 2025 ?",
+      "propositions": [
+        "Le stade du 4-Août rouvre le 4 août",
+        "La première immersion patriotique des bacheliers est lancée le 13 août",
+        "La vaccination contre le paludisme couvre les 70 districts du pays à partir du 15 août",
+        "Carol Flore-Smereczniak est déclarée persona non grata le 18 août"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : réouverture du stade le 4 août, immersion patriotique lancée le 13, vaccination antipaludique dans les 70 districts à partir du 15, coordonnatrice de l'ONU déclarée persona non grata le 18. C'est le mois d'août 2025 en quatre dates."
+    }
+  ]
+}
