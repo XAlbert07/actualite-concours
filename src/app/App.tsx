@@ -1802,8 +1802,9 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
         Mettre en pause, reprendre plus tard
       </button>
       {!confirmerCorrection ? (
-        <button className="pause-btn" onClick={() => setConfirmerCorrection(true)}>
-          Voir la correction complète
+        <button className="pause-btn" onClick={() => setConfirmerCorrection(true)}
+          aria-label="Correction complète de toutes les questions">
+          Correction
         </button>
       ) : (
         <section className="notice correction-confirm">
@@ -1904,8 +1905,9 @@ function Bilan({ editions, etat, go, startTest }: {
           Retravailler les ratées maintenant
         </button>
       )}
-      <button className="pause-btn" onClick={() => setToutVoir(true)}>
-        Voir la correction complète
+      <button className="pause-btn" onClick={() => setToutVoir(true)}
+        aria-label="Correction complète de toutes les questions">
+        Correction
       </button>
       <section className="card list-card">
         <ActionRow icon="zap" titre="Révision éclair"

@@ -1271,7 +1271,11 @@ test('navigation : onglets gardent leur place, retour téléphone, correction co
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await page.getByRole('button', { name: /Test · Juin 2026/ }).click();
   await expect(page.getByText(/Question 1\//)).toBeVisible();
-  await page.getByRole('button', { name: 'Voir la correction complète' }).click();
+  const btnCorrection = page.getByRole('button', { name: 'Correction complète de toutes les questions' });
+  await expect(btnCorrection).toHaveText('Correction');
+  await btnCorrection.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: 'captures/navigation-bouton-correction.png' });
+  await btnCorrection.click();
   await expect(page.getByText(/ne compteront ni juste ni fausse/)).toBeVisible();
   await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
   await expect(page.getByText('Correction complète', { exact: true })).toBeVisible();
