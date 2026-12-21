@@ -509,6 +509,12 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
 
 /* ================= Fiche fait ================= */
 
+/* Gras **…** des fiches, rendu en vrai gras, jamais en astérisques. */
+function texteRiche(texte: string) {
+  return texte.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? <strong key={i}>{part}</strong> : part);
+}
+
 function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
   fait: Fait; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void; goBack: () => void;
@@ -557,17 +563,15 @@ function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
 
         <div className="fait-body">
           <h3>Ce qui s’est passé</h3>
-          <p>{fait.quoi}</p>
+          <p>{texteRiche(fait.quoi)}</p>
           <h3>Pourquoi c’est important</h3>
-          <p>{fait.pourquoi}</p>
+          <p>{texteRiche(fait.pourquoi)}</p>
           <div className="retenir-box">
             <h3>À retenir</h3>
-            <p>{fait.aRetenir}</p>
+            <p>{texteRiche(fait.aRetenir)}</p>
           </div>
-          <div className="piege-box">
-            <h3>Piège possible</h3>
-            <p>{fait.piege}</p>
-          </div>
+          <h3>Piège possible</h3>
+          <p>{texteRiche(fait.piege)}</p>
           <p className="source-line">
             Source : {fait.source.url
               ? <a href={fait.source.url} target="_blank" rel="noreferrer">{fait.source.nom}</a>
@@ -579,14 +583,14 @@ function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
       <div className="fiche-position">
         Fait {idx + 1} sur {ordonnes.length} · {ZONE_LABEL[fait.zone]}
       </div>
-      <div className="q-nav">
-        <button className="btn prev" disabled={!precedent}
+      <div className="fiche-nav">
+        <button className="fiche-nav-btn" disabled={!precedent}
           onClick={() => precedent && openFait(precedent.id)}>
-          Précédent
+          <Icon name="back" /> Précédent
         </button>
-        <button className="btn primary next" disabled={!suivant}
+        <button className="fiche-nav-btn next" disabled={!suivant}
           onClick={() => suivant && openFait(suivant.id)}>
-          {suivant ? 'Fait suivant' : 'Dernier fait'}
+          {suivant ? 'Fait suivant' : 'Dernier fait'} <Chev />
         </button>
       </div>
     </>

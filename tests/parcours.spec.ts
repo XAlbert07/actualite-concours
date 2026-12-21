@@ -67,11 +67,19 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByText('À retenir', { exact: true })).toBeVisible();
   await expect(page.getByText('Piège possible')).toBeVisible();
   await aucunMotInterne(page);
+  await expect(page.getByText(/Retiens d'abord ceci/)).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
   await page.getByRole('button', { name: /Favori/ }).click();
   await expect(page.getByRole('button', { name: /Favori/ })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: /À revoir/ }).click();
+  await expect(page.getByRole('button', { name: /À revoir/ })).toHaveAttribute('aria-pressed', 'true');
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-05-fiche-fait.png' });
 
+  await page.getByRole('button', { name: 'Fait suivant' }).click();
+  await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
+  await page.getByRole('button', { name: /Précédent/ }).click();
+  await expect(page.getByText(/CHR de Manga officiellement/)).toBeVisible();
   await page.getByRole('button', { name: 'Fait suivant' }).click();
   await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
   await page.getByRole('button', { name: /Retour/ }).click();
@@ -128,4 +136,32 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'Accueil', exact: true }).click();
   await expect(page.getByText('3 faits lus sur 20')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Continuer la lecture' })).toBeVisible();
+});
+
+test('fiche allégée ton Nebila : captures céréalière, AES, bas de fiche', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await page.getByPlaceholder('Rechercher un fait').fill('céréalière');
+  await page.getByRole('button', { name: /Campagne céréalière/ }).click();
+  await expect(page.getByText(/Comprends d'abord le sens des chiffres/)).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/fiche-01-cerealiere.png' });
+
+  await page.getByText('Piège possible').scrollIntoViewIfNeeded();
+  await expect(page.getByText(/Source : Sidwaya/)).toBeVisible();
+  await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/fiche-03-bas-de-fiche.png' });
+
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: 'Effacer la recherche' }).click();
+  await page.getByPlaceholder('Rechercher un fait').fill('escalier');
+  await expect(page.getByText('1 résultat')).toBeVisible();
+  await page.getByRole('button', { name: /Conseil des ministres de l'AES/ }).click();
+  await expect(page.getByText(/Imagine un escalier à trois marches/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/fiche-02-aes.png' });
 });
