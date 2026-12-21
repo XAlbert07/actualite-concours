@@ -585,8 +585,8 @@
       "question": "Combien de visiteurs le Mémorial Thomas Sankara avait-il accueillis au 30 septembre 2026 ?",
       "propositions": [
         "Plus d'un million",
-        "Plus de 100 000",
-        "Plus de 50 000",
+        "Entre 50 000 et 100 000",
+        "Entre 100 000 et 200 000",
         "Plus de 200 000"
       ],
       "bonneReponse": 3,
