@@ -21,9 +21,18 @@ async function cocher(page: import('@playwright/test').Page, indices: number[]) 
 test.use({ viewport: { width: 390, height: 844 } });
 
 async function pasDeDebordement(page: import('@playwright/test').Page) {
-  const deborde = await page.evaluate(() =>
-    document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
-  expect(deborde).toBe(false);
+  const info = await page.evaluate(() => {
+    const w = document.documentElement.clientWidth;
+    const fautifs: string[] = [];
+    document.querySelectorAll('*').forEach((e) => {
+      const r = e.getBoundingClientRect();
+      if (r.right > w + 1 || r.left < -1) {
+        fautifs.push(`${e.tagName}.${e.className} ${Math.round(r.left)}..${Math.round(r.right)}`);
+      }
+    });
+    return { sw: document.documentElement.scrollWidth, w, fautifs: fautifs.slice(0, 8) };
+  });
+  expect(info.sw, `débordement: ${JSON.stringify(info)}`).toBeLessThanOrEqual(info.w + 1);
 }
 
 async function aucunMotInterne(page: import('@playwright/test').Page) {
@@ -36,7 +45,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
   await expect(page.getByText('20 faits à découvrir')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Commencer la lecture' })).toBeVisible();
-  await expect(page.getByText('L’essentiel')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'L’essentiel' })).toBeVisible();
   await expect(page.getByText('1/10')).toBeVisible();
   await expect(page.getByText(/Conseil des ministres de l'AES/)).toBeVisible();
   await expect(page.getByText(/Campagne céréalière 2026/)).toHaveCount(0);
@@ -56,7 +65,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
   await aucunMotInterne(page);
   await page.getByRole('button', { name: /Retour/ }).click();
-  await expect(page.getByText('L’essentiel')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'L’essentiel' })).toBeVisible();
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
   await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
@@ -82,7 +91,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: /CHR de Manga/ }).click();
   await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
   await expect(page.getByText('Pourquoi c’est important')).toBeVisible();
-  await expect(page.getByText('À retenir', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'À retenir' })).toBeVisible();
   await expect(page.getByText('Piège possible')).toBeVisible();
   await aucunMotInterne(page);
   await expect(page.getByText(/Retiens d'abord ceci/)).toBeVisible();
@@ -823,7 +832,7 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
   await page.getByRole('button', { name: 'Réviser 10 cartes', exact: true }).click();
   await expect(page.getByText('Carte 1/10')).toBeVisible();
   await expect(page.locator('.flash-type')).toContainText(/Dates|Noms|Chiffres|Pièges/);
-  await expect(page.getByText(/Réponds dans ta tête/)).toBeVisible();
+  await expect(page.locator('.flash-hint')).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/reviser-maquette-02-carte.png' });
@@ -842,6 +851,7 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
     await page.getByRole('button', {
       name: i < 3 ? 'Pas encore' : 'Je sais', exact: true,
     }).click();
+    await page.waitForTimeout(1300); // réaction du coach 3D
   }
   await expect(page.getByText('Je sais : 7')).toBeVisible();
   await expect(page.getByText('Pas encore : 3')).toBeVisible();
@@ -857,6 +867,7 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
   for (let i = 0; i < 3; i++) {
     await page.locator('.flash-card').click();
     await page.getByRole('button', { name: 'Je sais', exact: true }).click();
+    await page.waitForTimeout(1300); // réaction du coach 3D
   }
   await expect(page.getByText('Tout est su. Beau travail.')).toBeVisible();
   await expect(page.getByText('Pas encore : 0')).toBeVisible();
@@ -878,6 +889,252 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
   await page.getByRole('button', { name: /Réviser 10 cartes · Semaine/ }).click();
   await expect(page.getByText('Carte 1/10')).toBeVisible();
   await expect(page.locator('.flash-type')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});
+
+test('coach local : plan du jour, faiblesses, session ciblée, aide fiche et QCM', async ({ page }) => {
+  test.setTimeout(120_000);
+  // État local semé : 4 cartes Dates pas encore dues, 2 sues, 3 QCM ratées.
+  const empreinte = (texte: string) => {
+    let h = 5381;
+    for (let i = 0; i < texte.length; i++) h = ((h << 5) + h + texte.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  };
+  const index = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
+  const cartes: Record<string, unknown> = {};
+  let nDates = 0;
+  for (const e of index.editions) {
+    const ed = JSON.parse(readFileSync(`public${e.fichier}`, 'utf8'));
+    for (const b of ed.revision) {
+      if (b.type !== 'Dates à retenir') continue;
+      for (const c of b.cartes) {
+        if (nDates >= 6) break;
+        const id = `${ed.id}|${b.type}|${empreinte(`${c.recto}${c.verso}`)}`;
+        const pasEncore = nDates < 4;
+        cartes[id] = {
+          vues: 1, su: pasEncore ? 0 : 1, pasEncore: pasEncore ? 1 : 0,
+          serie: pasEncore ? 0 : 1,
+          dernierResultat: pasEncore ? 'pas-encore' : 'su',
+          derniereVue: '2026-12-19T10:00:00.000Z',
+          prochaineRevision: pasEncore ? '2026-12-20T10:00:00.000Z' : '2027-01-20T10:00:00.000Z',
+        };
+        nDates += 1;
+      }
+    }
+  }
+  const semaine = JSON.parse(readFileSync('public/data/editions/2026-12-14_20.json', 'utf8'));
+  const qcm: Record<string, unknown> = {};
+  for (const q of semaine.qcm.slice(0, 3)) {
+    qcm[q.id] = {
+      vues: 1, ok: 0, ko: 1, serie: 0, dernierResultat: 'ko',
+      derniereVue: '2026-12-20T10:00:00.000Z',
+      prochaineRevision: '2026-12-21T10:00:00.000Z',
+    };
+  }
+  await page.addInitScript((etat) => {
+    localStorage.setItem('actualite-concours-etat-v1', JSON.stringify(etat));
+  }, {
+    lus: [], favoris: [], aRevoir: [], qcm, cartes, session: null,
+    sessionCartes: null, planJour: null, testsTermines: 1, derniereEditionVue: null,
+  });
+
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Aujourd’hui' })).toBeVisible({ timeout: 20_000 });
+  await expect(page.locator('.coach-etape .action-title').first()).toHaveText('Réviser tes cartes dues');
+  await expect(page.getByText(/4 dues aujourd’hui/)).toBeVisible();
+  await expect(page.getByText('Retravailler tes QCM ratées')).toBeVisible();
+  await expect(page.getByText('Lire l’essentiel de la semaine')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.locator('.coach').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: 'captures/coach-01-aujourdhui.png' });
+
+  // Commencer le plan : première étape, session de cartes.
+  await page.getByRole('button', { name: 'Commencer le plan' }).click();
+  await expect(page.getByText('Carte 1/10')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+
+  // Faiblesses réelles dans Réviser, session ciblée Dates.
+  await expect(page.getByText('Tes points à retravailler')).toBeVisible();
+  await expect(page.getByText(/Dates à retenir : 4 cartes pas encore sues sur 6 vues/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByText('Tes points à retravailler').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: 'captures/coach-02-faiblesses.png' });
+  await page.getByRole('button', { name: /Session ciblée/ }).first().click();
+  await expect(page.getByText(/Carte 1\//)).toBeVisible();
+  await expect(page.locator('.flash-type')).toContainText('Dates à retenir');
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+
+  // Aide sur une fiche : uniquement les champs vérifiés.
+  await page.getByRole('button', { name: 'Accueil', exact: true }).click();
+  await page.locator('.essentiel-card').click();
+  await expect(page.getByRole('button', { name: 'Explique simplement' })).toBeVisible();
+  await page.getByRole('button', { name: 'Le piège', exact: true }).click();
+  await expect(page.locator('.aide-panneau')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Le piège', exact: true }))
+    .toHaveAttribute('aria-pressed', 'true');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/coach-03-aide-fiche.png' });
+  await page.getByRole('button', { name: 'À retenir', exact: true }).click();
+  await expect(page.locator('.aide-panneau')).toBeVisible();
+  await page.getByRole('button', { name: /Retour/ }).click();
+
+  // Aide après correction QCM.
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await page.getByRole('button', { name: /Test de la semaine/ }).click();
+  await cocher(page, [0]);
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Explication')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Explique simplement' })).toBeVisible();
+  await page.getByRole('button', { name: 'À retenir', exact: true }).click();
+  await expect(page.locator('.aide-panneau')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/coach-04-aide-qcm.png' });
+});
+
+
+test('coach 3D interactif : arrivée, salut, toucher, réactions, bilan', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Aujourd’hui' })).toBeVisible({ timeout: 20_000 });
+  const coach = page.locator('.coach .coach3d');
+  await page.waitForSelector('.coach .coach3d');
+  await page.evaluate(() => document.querySelector('.coach .coach3d')
+    ?.scrollIntoView({ block: 'center' }));
+  await expect(coach).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(coach.locator('canvas')).toBeVisible();
+  await expect(coach.locator('.coach3d-bulle')).toContainText(/Salut\.|Aujourd’hui/);
+  // Il arrive en marchant, puis salue.
+  await expect.poll(async () => coach.getAttribute('data-clip'),
+    { timeout: 10_000 }).toMatch(/Walking|Wave|ThumbsUp|Idle/);
+  await page.waitForTimeout(1800);
+  await page.screenshot({ path: 'captures/coach3d-01-arrivee-salut.png' });
+  // Toucher le coach : phrase suivante, réaction.
+  const avant = await coach.locator('.coach3d-bulle').innerText();
+  await coach.getByRole('button', { name: /Toucher Robo/ }).click();
+  await expect(coach.locator('.coach3d-bulle')).not.toHaveText(avant);
+  await page.screenshot({ path: 'captures/coach3d-02-toucher-conseil.png' });
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+
+  // Réviser : encouragement, réaction Pas encore puis Je sais, bilan dansé.
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await page.getByRole('button', { name: 'Réviser 10 cartes', exact: true }).click();
+  const petit = page.locator('.coach3d-petit');
+  await expect(petit).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(petit.locator('.coach3d-bulle')).toContainText(/Réponds dans ta tête/);
+  await page.screenshot({ path: 'captures/coach3d-03-reviser-encourage.png' });
+  await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+  await page.getByRole('button', { name: 'Pas encore', exact: true }).click();
+  await expect(petit.locator('.coach3d-bulle')).toContainText(/Pas grave/);
+  await page.screenshot({ path: 'captures/coach3d-04-pas-encore.png' });
+  await page.waitForTimeout(1300);
+  await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+  await page.getByRole('button', { name: 'Je sais', exact: true }).click();
+  await expect(petit.locator('.coach3d-bulle')).toContainText(/c’est su/);
+  await page.screenshot({ path: 'captures/coach3d-05-je-sais.png' });
+  await page.waitForTimeout(1300);
+  for (let i = 2; i < 10; i++) {
+    await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+    await page.getByRole('button', { name: 'Je sais', exact: true }).click();
+    await page.waitForTimeout(1300);
+  }
+  const bilan = page.locator('.coach3d-grand').first();
+  await expect(bilan).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(bilan.locator('.coach3d-bulle')).toContainText(/9 sues sur 10|Tout est su/);
+  await expect.poll(async () => bilan.getAttribute('data-clip'),
+    { timeout: 10_000 }).toMatch(/Dance|Idle/);
+  await page.screenshot({ path: 'captures/coach3d-06-bilan.png' });
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});
+
+
+test('choix du coach : robot, femme, prénom, homme, persistance, Réviser', async ({ page }) => {
+  test.setTimeout(180_000);
+  await page.goto('/');
+  await page.waitForSelector('.coach .coach3d');
+  await page.evaluate(() => document.querySelector('.coach .coach3d')
+    ?.scrollIntoView({ block: 'center' }));
+  const coach = page.locator('.coach .coach3d');
+  await expect(coach).toHaveAttribute('data-personnage', 'robo');
+  await expect(coach).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  // Sans prénom : salut neutre, aucun nom inventé, invitation discrète.
+  await expect(coach.locator('.coach3d-bulle')).toContainText(/Salut\./);
+  await page.getByRole('button', { name: /Dis-moi ton prénom/ }).click();
+  await expect(page.getByRole('heading', { name: 'Choisir ton coach' })).toBeVisible();
+  await expect(page.getByText('Robo est ton coach actuel.')).toBeVisible();
+  await page.screenshot({ path: 'captures/coach-choix-01-personnages.png' });
+
+  // Aperçu femme puis choix : état actif impossible à manquer.
+  await page.locator('.coach-row', { hasText: 'Aïcha' }).click();
+  const apercu = page.locator('.coach3d-grand').first();
+  await expect(apercu).toHaveAttribute('data-personnage', 'aicha');
+  await expect(apercu).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(apercu.locator('.coach3d-bulle')).toContainText(/Moi, c’est Aïcha/);
+  await page.waitForTimeout(2200);
+  await page.screenshot({ path: 'captures/coach-choix-02-aicha-apercu.png' });
+  await page.getByRole('button', { name: 'Choisir Aïcha comme coach' }).click();
+  await expect(page.getByText('Aïcha est ton coach actuel.')).toBeVisible();
+  await expect(page.locator('.coach-row.on', { hasText: 'Aïcha' }))
+    .toHaveAttribute('aria-current', 'true');
+
+  // Prénom : saisi, enregistré, utilisé dans la bulle.
+  await page.getByLabel(/Comment le coach doit t’appeler/).fill('Albert');
+  await page.getByLabel(/Comment le coach doit t’appeler/).scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, 220));
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: 'captures/coach-choix-03-prenom.png' });
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByText(/t’appellera Albert/)).toBeVisible();
+  await expect(apercu.locator('.coach3d-bulle')).toContainText(/Salut Albert/);
+
+  // Retour accueil : Aïcha salue Albert, plan inchangé.
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.evaluate(() => document.querySelector('.coach .coach3d')
+    ?.scrollIntoView({ block: 'center' }));
+  await expect(coach).toHaveAttribute('data-personnage', 'aicha');
+  await expect(coach).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(coach.locator('.coach3d-bulle')).toContainText(/Salut Albert/);
+  await page.waitForTimeout(2200);
+  await page.evaluate(() => document.querySelector('.coach .coach3d')
+    ?.scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: 'captures/coach-choix-04-aicha-accueil.png' });
+
+  // Rechargement : choix et prénom conservés.
+  await page.reload();
+  await page.waitForSelector('.coach .coach3d');
+  await page.evaluate(() => document.querySelector('.coach .coach3d')
+    ?.scrollIntoView({ block: 'center' }));
+  await expect(coach).toHaveAttribute('data-personnage', 'aicha');
+  await expect(coach.locator('.coach3d-bulle')).toContainText(/Salut Albert/);
+
+  // Changement vers un homme depuis Réviser.
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await page.getByRole('button', { name: /Ton coach : Aïcha/ }).click();
+  await page.locator('.coach-row', { hasText: 'Issa' }).click();
+  await expect(apercu).toHaveAttribute('data-personnage', 'issa');
+  await expect(apercu).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await page.getByRole('button', { name: 'Choisir Issa comme coach' }).click();
+  await expect(page.getByText('Issa est ton coach actuel.')).toBeVisible();
+  await page.getByRole('button', { name: /Retour/ }).click();
+
+  // Session Réviser : Issa réagit et utilise le prénom.
+  await page.getByRole('button', { name: 'Réviser 10 cartes', exact: true }).click();
+  const petit = page.locator('.coach3d-petit');
+  await expect(petit).toHaveAttribute('data-personnage', 'issa');
+  await expect(petit).toHaveAttribute('data-coach3d', 'pret', { timeout: 20_000 });
+  await expect(petit.locator('.coach3d-bulle')).toContainText(/Albert/);
+  await page.screenshot({ path: 'captures/coach-choix-05-issa-reviser.png' });
+  await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+  await page.getByRole('button', { name: 'Je sais', exact: true }).click();
+  await expect(petit.locator('.coach3d-bulle')).toContainText(/Oui, Albert/);
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });

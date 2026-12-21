@@ -1,19 +1,24 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste } from '../domain/types';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, editionSemaine, faitEssentiel,
-  filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme,
-  moisLabel, progressionLecture, questionsDues, questionsRatees, themeFait,
-  toutesCartes, type ModeCartes,
+  construireSession, construireSessionCartes, dateJour, editionSemaine,
+  faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
+  grouperParTheme, moisLabel, planDuJour, progressionLecture, questionsDues,
+  questionsRatees, themeFait, toutesCartes, type EtapePlan, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
 import QuestionCard, { Ring } from '../components/QuestionCard';
 import { registerPwa } from '../pwa';
+import type { HumeurCoach } from '../components/Coach3D';
+import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from '../domain/coach';
 
-type View = 'home' | 'actus' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan';
+// Le coach 3D (Three.js + modèle) ne se charge que lorsqu'il apparaît.
+const Coach3D = lazy(() => import('../components/Coach3D'));
+
+type View = 'home' | 'actus' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix';
 const NAV: [View, string, string][] = [
   ['home', 'Accueil', 'home'],
   ['actus', 'Actualités', 'newspaper'],
@@ -44,6 +49,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const [installApp, setInstallApp] = useState<(() => Promise<boolean>) | null>(null);
+  const [ouvrirCartes, setOuvrirCartes] = useState(0);
 
   useEffect(() => {
     registerPwa({
@@ -123,8 +129,31 @@ export default function App() {
     go('test');
   }, [editions, etat, edition, update, go]);
 
+  const demarrerCartes = useCallback((
+    mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string },
+  ) => {
+    if (!editions) return;
+    const session = construireSessionCartes(editions, etat, {
+      mode, editionId: edition?.id ?? null,
+      type: opts?.type ?? null, ids: opts?.ids, titre: opts?.titre,
+    });
+    if (!session) return;
+    update((s) => { s.sessionCartes = session; });
+    setOuvrirCartes((n) => n + 1);
+    go('reviser');
+  }, [editions, etat, edition, update, go]);
+  const ouvrirPeriode = useCallback((id: string) => {
+    setEditionId(id); setDomaine(null); setRecherche('');
+    go('actus');
+  }, [go]);
+
   const active: View = view === 'fait' ? faitBack
-    : view === 'test' || view === 'bilan' ? 'qcm' : view;
+    : view === 'test' || view === 'bilan' ? 'qcm'
+    : view === 'coach-choix' ? 'home' : view;
+  const [choixRetour, setChoixRetour] = useState<View>('home');
+  const ouvrirChoixCoach = useCallback((retour: View) => {
+    setChoixRetour(retour); go('coach-choix');
+  }, [go]);
 
   return (
     <>
@@ -177,9 +206,10 @@ export default function App() {
         )}
 
         {editions && semaine && view === 'home' && (
-          <Home editions={editions} edition={semaine} etat={etat}
-            go={go} goDomaines={() => goDomaines(true)}
-            openFait={openFait} startTest={startTest} />
+          <Home editions={editions} edition={semaine} etat={etat} update={update}
+            go={go} openFait={openFait} startTest={startTest}
+            demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
+            ouvrirChoixCoach={() => ouvrirChoixCoach('home')} />
         )}
         {editions && edition && view === 'actus' && (
           <Actus editions={editions} edition={edition} etat={etat}
@@ -194,7 +224,9 @@ export default function App() {
         )}
         {editions && edition && view === 'reviser' && (
           <Reviser editions={editions} edition={edition} etat={etat} update={update}
-            changerEdition={changerEdition} openFait={openFait} />
+            changerEdition={changerEdition} openFait={openFait}
+            ouvrirCartes={ouvrirCartes}
+            ouvrirChoixCoach={() => ouvrirChoixCoach('reviser')} />
         )}
         {editions && edition && view === 'qcm' && (
           <QcmHome editions={editions} edition={edition} etat={etat}
@@ -204,6 +236,10 @@ export default function App() {
         {editions && view === 'test' && etat.session && (
           <Test editions={editions} etat={etat} update={update}
             onFinish={() => go('bilan')} goQcm={() => go('qcm')} />
+        )}
+        {view === 'coach-choix' && (
+          <ChoixCoach etat={etat} update={update}
+            goBack={() => go(choixRetour)} />
         )}
         {editions && view === 'bilan' && etat.session && (
           <Bilan editions={editions} etat={etat} go={go} startTest={startTest} />
@@ -294,11 +330,14 @@ function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, go, goDomaines, openFait, startTest }: {
+function Home({ editions, edition, etat, update, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
   editions: Edition[]; edition: Edition; etat: Etat;
+  update: (m: (s: Etat) => void) => void;
   go: (v: View) => void;
-  goDomaines: () => void;
   openFait: (id: string, back: View) => void; startTest: (m: ModeTest) => void;
+  demarrerCartes: (mode: ModeCartes) => void;
+  ouvrirPeriode: (id: string) => void;
+  ouvrirChoixCoach: () => void;
 }) {
   const prog = progressionLecture(edition, etat);
   const session = etat.session;
@@ -383,18 +422,10 @@ function Home({ editions, edition, etat, go, goDomaines, openFait, startTest }: 
         </section>
       )}
 
-      <div className="section-label">Continuer</div>
-      <section className="card list-card">
-        <ActionRow icon="newspaper" titre="Actualités par domaine"
-          sub="Burkina Faso, région, international"
-          onClick={goDomaines} />
-        <ActionRow icon="layers" titre="QCM de la semaine"
-          sub={`${edition.qcm.length} questions, bilan à la fin`}
-          onClick={() => startTest('semaine')} />
-        <ActionRow icon="zap" titre="Révision éclair"
-          sub="Dates, noms, chiffres et pièges"
-          onClick={() => go('reviser')} />
-      </section>
+      <Coach editions={editions} etat={etat} update={update}
+        openFait={openFait} startTest={startTest}
+        demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
+        ouvrirChoixCoach={ouvrirChoixCoach} />
 
       {marques.length > 0 && (
         <>
@@ -408,6 +439,246 @@ function Home({ editions, edition, etat, go, goDomaines, openFait, startTest }: 
           </section>
         </>
       )}
+    </>
+  );
+}
+
+
+/* ================= Coach local : Aujourd'hui =================
+   Pas d'IA : un plan calculé des données réelles locales, sur l'accueil
+   à la place de l'ancienne section « Continuer » qui doublait la
+   navigation basse. Les faiblesses vivent dans Réviser, là où la
+   session ciblée se lance. */
+
+function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
+  editions: Edition[]; etat: Etat;
+  update: (m: (s: Etat) => void) => void;
+  openFait: (id: string, back: View) => void;
+  startTest: (m: ModeTest) => void;
+  demarrerCartes: (mode: ModeCartes) => void;
+  ouvrirPeriode: (id: string) => void;
+  ouvrirChoixCoach: () => void;
+}) {
+  const perso = personnageCoach(etat.coachId);
+  const nom = etat.nomUtilisateur;
+  const etapes = useMemo(() => planDuJour(editions, etat), [editions, etat]);
+  const jour = dateJour();
+  const faites = etat.planJour?.date === jour ? etat.planJour.faites : [];
+
+  // Plan du jour persisté : nouvelle date = nouveau plan, coches du jour
+  // conservées ; une étape se coche seule quand son travail est fait
+  // (session de cartes ou de QCM terminée aujourd'hui, essentiel lu).
+  useEffect(() => {
+    const auto = new Set<string>();
+    const memeJour = (iso: string) => dateJour(new Date(iso)) === jour;
+    if (etat.sessionCartes?.terminee && memeJour(etat.sessionCartes.demarreeLe)) auto.add('cartes');
+    if (etat.session?.terminee && memeJour(etat.session.demarreeLe)) auto.add('qcm');
+    if (!etapes.some((e) => e.id === 'essentiel')) auto.add('essentiel');
+    const voulues = [...new Set([...faites, ...auto])]
+      .filter((id) => etapes.some((e) => e.id === id) || id === 'essentiel');
+    if (etat.planJour?.date !== jour
+      || voulues.length !== faites.length
+      || voulues.some((id) => !faites.includes(id))) {
+      update((s) => { s.planJour = { date: jour, faites: voulues }; });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [jour, etapes.map((e) => e.id).join(','), etat.sessionCartes?.terminee,
+    etat.session?.terminee]);
+
+  const lancer = (etape: EtapePlan) => {
+    if (etape.type === 'cartes') demarrerCartes('jour');
+    else if (etape.type === 'qcm') {
+      startTest(questionsRatees(editions, etat).length > 0 ? 'ratees' : 'rappel');
+    } else if (etape.type === 'essentiel' && etape.faitId) {
+      openFait(etape.faitId, 'home');
+    } else if (etape.type === 'periode' && etape.editionId) {
+      ouvrirPeriode(etape.editionId);
+    }
+  };
+  const basculer = (id: string) => update((s) => {
+    const actuel = s.planJour?.date === jour ? s.planJour.faites : [];
+    s.planJour = {
+      date: jour,
+      faites: actuel.includes(id) ? actuel.filter((x) => x !== id) : [...actuel, id],
+    };
+  });
+  const prochaine = etapes.find((e) => !faites.includes(e.id));
+  const phrases = [
+    prochaine
+      ? `${salutation(nom)} Aujourd’hui : ${prochaine.titre.toLowerCase()}. On y va pas à pas.`
+      : `Plan du jour terminé. Beau travail${appel(nom)}.`, 
+    ...etapes.filter((e) => !faites.includes(e.id)).slice(1)
+      .map((e) => `Ensuite : ${e.titre.toLowerCase()}. ${e.detail}`),
+    'Touche-moi quand tu veux un conseil. Je ne devine pas, je lis ta progression.',
+  ];
+  const [phraseIdx, setPhraseIdx] = useState(0);
+  const [tapSignal, setTapSignal] = useState(0);
+
+  return (
+    <section className="coach" aria-label="Aujourd’hui">
+      <Suspense fallback={<div className="coach3d coach3d-grand" aria-hidden="true" />}>
+        <Coach3D personnage={perso} humeur={tapSignal > 0 ? 'point' : 'arrive'} signal={tapSignal}
+          phrase={phrases[phraseIdx % phrases.length]}
+          onTap={() => {
+            setPhraseIdx((i) => i + 1);
+            setTapSignal((n) => n + 1);
+          }} />
+      </Suspense>
+      <div className="coach-head">
+        <h3>Aujourd’hui avec {perso.nom}</h3>
+        <span className="coach-count">
+          {etapes.filter((e) => faites.includes(e.id)).length}/{etapes.length}
+        </span>
+      </div>
+      <div className="card list-card coach-card">
+        {etapes.map((etape) => {
+          const fait = faites.includes(etape.id);
+          return (
+            <div key={etape.id} className={`coach-etape${fait ? ' fait' : ''}`}>
+              <button className={`read-check coach-check${fait ? ' done' : ''}`}
+                aria-pressed={fait}
+                aria-label={fait ? `Marquer « ${etape.titre} » comme à faire` : `Marquer « ${etape.titre} » comme fait`}
+                onClick={() => basculer(etape.id)}>
+                {fait && <Icon name="check" />}
+              </button>
+              <button className="coach-main" onClick={() => lancer(etape)}>
+                <span className="action-title">{etape.titre}</span>
+                <span className="action-sub">{etape.detail}</span>
+              </button>
+              <Chev />
+            </div>
+          );
+        })}
+      </div>
+      {prochaine ? (
+        <button className="btn primary coach-action" onClick={() => lancer(prochaine)}>
+          Commencer le plan
+        </button>
+      ) : (
+        <p className="coach-termine">Plan du jour terminé. Beau travail{appel(nom)}.</p>
+      )}
+      <div className="coach-choix-liens">
+        <button className="coach-choix-lien" onClick={ouvrirChoixCoach}>
+          Changer de coach · {perso.nom} ({perso.typeLabel.toLowerCase()})
+        </button>
+        {!nom && (
+          <button className="coach-choix-lien" onClick={ouvrirChoixCoach}>
+            Dis-moi ton prénom, je l’utiliserai
+          </button>
+        )}
+      </div>
+    </section>
+  );
+}
+
+
+/* ================= Choix du coach et prénom =================
+   Plusieurs personnages 3D, aperçu vivant un à la fois, état actif
+   impossible à manquer, prénom persisté local, jamais bloquant. */
+
+function ChoixCoach({ etat, update, goBack }: {
+  etat: Etat;
+  update: (m: (s: Etat) => void) => void;
+  goBack: () => void;
+}) {
+  const [apercuId, setApercuId] = useState(etat.coachId);
+  const [nomSaisi, setNomSaisi] = useState(etat.nomUtilisateur);
+  const [message, setMessage] = useState('');
+  const apercu = personnageCoach(apercuId);
+  const actif = apercu.id === etat.coachId;
+  const nomPropre = nettoyerNom(nomSaisi);
+
+  const enregistrerNom = () => {
+    update((s) => { s.nomUtilisateur = nomPropre; });
+    setNomSaisi(nomPropre);
+    setMessage(nomPropre
+      ? `C’est noté. ${apercu.nom} t’appellera ${nomPropre}.`
+      : 'Prénom effacé. Le coach te parlera sans prénom.');
+  };
+  const choisir = () => {
+    update((s) => { s.coachId = apercu.id; });
+    setMessage(`${apercu.nom} est ton coach. Tu pourras changer quand tu veux.`);
+  };
+
+  return (
+    <>
+      <button className="back-link" onClick={goBack}>
+        <Icon name="back" /> Retour
+      </button>
+      <div className="semaine-head">
+        <div className="kicker">Ton coach</div>
+        <h2 className="semaine-title">Choisir ton coach</h2>
+        <p className="reviser-intro">
+          Touche un personnage pour le voir bouger, puis choisis-le.
+          Tu pourras changer à tout moment, ta progression ne bouge pas.
+        </p>
+      </div>
+
+      <Suspense fallback={<div className="coach3d coach3d-grand" aria-hidden="true" />}>
+        <Coach3D key={apercu.id} personnage={apercu} humeur="arrive"
+          phrase={`${salutation(etat.nomUtilisateur)} Moi, c’est ${apercu.nom}. ${actif ? 'Je suis ton coach.' : 'Tu veux réviser avec moi ?'}`} />
+      </Suspense>
+
+      {actif ? (
+        <p className="coach-actif-note">
+          <span className="periode-check" aria-hidden="true"><Icon name="check" /></span>
+          {apercu.nom} est ton coach actuel.
+        </p>
+      ) : (
+        <button className="btn primary primary-action" onClick={choisir}>
+          Choisir {apercu.nom} comme coach
+        </button>
+      )}
+      {message && <p className="coach-message" role="status">{message}</p>}
+
+      <div className="section-label">Les personnages</div>
+      <section className="card list-card" aria-label="Choisir un personnage">
+        {COACHS.map((c) => {
+          const estActif = c.id === etat.coachId;
+          const estApercu = c.id === apercu.id;
+          return (
+            <button key={c.id}
+              className={`action-row periode-row coach-row${estActif ? ' on' : ''}${estApercu && !estActif ? ' apercu' : ''}`}
+              aria-pressed={estApercu}
+              aria-current={estActif ? 'true' : undefined}
+              onClick={() => { setApercuId(c.id); setMessage(''); window.scrollTo(0, 0); }}>
+              <span className="action-ic"><Icon name="star" /></span>
+              <span className="action-main">
+                <span className="action-title">{c.nom}</span>
+                <span className="action-sub">
+                  {c.typeLabel}
+                  {estActif ? ' · Coach actuel' : estApercu ? ' · En aperçu' : ''}
+                </span>
+              </span>
+              {estActif
+                ? <span className="periode-check" aria-hidden="true"><Icon name="check" /></span>
+                : <Chev />}
+            </button>
+          );
+        })}
+      </section>
+
+      <div className="section-label">Ton prénom</div>
+      <section className="card coach-nom-card">
+        <label className="coach-nom-label" htmlFor="coach-nom">
+          Comment le coach doit t’appeler ?
+        </label>
+        <div className="coach-nom-row">
+          <input id="coach-nom" value={nomSaisi} maxLength={30}
+            autoComplete="given-name" placeholder="Ton prénom"
+            onChange={(e) => setNomSaisi(e.target.value)}
+            onKeyDown={(e) => { if (e.key === 'Enter') enregistrerNom(); }} />
+          <button className="btn primary coach-nom-btn" onClick={enregistrerNom}>
+            Enregistrer
+          </button>
+        </div>
+        <p className="qcm-note coach-nom-note">
+          {etat.nomUtilisateur
+            ? `${apercu.nom} t’appelle ${etat.nomUtilisateur}. Tu peux changer ou effacer.`
+            : 'Sans prénom, le coach te parle simplement, sans inventer de nom.'}
+          {' '}Il reste sur ton téléphone, rien n’est envoyé.
+        </p>
+      </section>
     </>
   );
 }
@@ -568,6 +839,54 @@ function texteRiche(texte: string) {
     i % 2 === 1 ? <strong key={i}>{part}</strong> : part);
 }
 
+
+/* Aide locale sur une fiche : trois boutons discrets qui montrent
+   uniquement les champs vérifiés de la fiche. Aucun texte généré. */
+function AideFait({ fait, edition, openFait }: {
+  fait: Fait; edition: Edition; openFait?: (id: string) => void;
+}) {
+  const [ouvert, setOuvert] = useState<'explique' | 'piege' | 'retenir' | null>(null);
+  const lies = edition.faits
+    .filter((f) => f.id !== fait.id
+      && themeFait(f.categorie) === themeFait(fait.categorie))
+    .slice(0, 3);
+  const boutons: [('explique' | 'piege' | 'retenir'), string][] = [
+    ['explique', 'Explique simplement'],
+    ['piege', 'Le piège'],
+    ['retenir', 'À retenir'],
+  ];
+  return (
+    <div className="aide">
+      <div className="aide-boutons" role="group" aria-label="Aide sur ce fait">
+        {boutons.map(([cle, label]) => (
+          <button key={cle} className={`aide-btn${ouvert === cle ? ' on' : ''}`}
+            aria-pressed={ouvert === cle}
+            onClick={() => setOuvert(ouvert === cle ? null : cle)}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {ouvert && (
+        <div className="aide-panneau">
+          {ouvert === 'explique' && <p>{texteRiche(fait.pourquoi)}</p>}
+          {ouvert === 'piege' && <p>{texteRiche(fait.piege)}</p>}
+          {ouvert === 'retenir' && <p>{texteRiche(fait.aRetenir)}</p>}
+          {lies.length > 0 && openFait && (
+            <div className="aide-lies">
+              <span className="aide-lies-titre">Faits liés · {themeFait(fait.categorie)}</span>
+              {lies.map((f) => (
+                <button key={f.id} className="aide-lie" onClick={() => openFait(f.id)}>
+                  {f.titre} <Chev />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
   fait: Fait; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void; goBack: () => void;
@@ -614,6 +933,8 @@ function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
           </button>
         </div>
 
+        <AideFait fait={fait} edition={edition} openFait={openFait} />
+
         <div className="fait-body">
           <h3>Ce qui s’est passé</h3>
           <p>{texteRiche(fait.quoi)}</p>
@@ -656,18 +977,33 @@ const TYPES_CARTES = [
   'Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions',
 ];
 
-function Reviser({ editions, edition, etat, update, changerEdition, openFait }: {
+function Reviser({ editions, edition, etat, update, changerEdition, openFait, ouvrirCartes, ouvrirChoixCoach }: {
   editions: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
+  ouvrirCartes: number;
+  ouvrirChoixCoach: () => void;
 }) {
+  const perso = personnageCoach(etat.coachId);
+  const nom = etat.nomUtilisateur;
   const [ecran, setEcran] = useState<'accueil' | 'session' | 'bilan'>('accueil');
   const [revele, setRevele] = useState(false);
+  const [reaction, setReaction] = useState<{ humeur: HumeurCoach; phrase: string; signal: number } | null>(null);
   // Chaque écran de Réviser s'ouvre en haut : accueil, session, bilan.
   useEffect(() => { window.scrollTo(0, 0); }, [ecran]);
   const session = etat.sessionCartes;
+  // Session lancée depuis le plan du jour sur l'accueil : on l'ouvre ici.
+  useEffect(() => {
+    if (ouvrirCartes > 0 && etat.sessionCartes && !etat.sessionCartes.terminee) {
+      setRevele(false);
+      setEcran('session');
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ouvrirCartes]);
   const toutes = useMemo(() => toutesCartes(editions), [editions]);
+  const pointsFaibles = useMemo(() => faiblesses(editions, etat), [editions, etat]);
+  const vues = Object.keys(etat.qcm).length + Object.keys(etat.cartes).length;
   const parId = useMemo(
     () => new Map(toutes.map((c) => [c.id, c])),
     [toutes],
@@ -681,9 +1017,10 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [toutes, etat.aRevoir, etat.favoris]);
 
-  const demarrer = (mode: ModeCartes, opts?: { type?: string; ids?: string[] }) => {
+  const demarrer = (mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string }) => {
     const nouvelle = construireSessionCartes(editions, etat, {
       mode, editionId: edition.id, type: opts?.type ?? null, ids: opts?.ids,
+      titre: opts?.titre,
     });
     if (!nouvelle) return;
     update((s) => { s.sessionCartes = nouvelle; });
@@ -696,7 +1033,17 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
     const carte = parId.get(session.ids[session.index]);
     if (carte) {
       const noter = (su: boolean) => {
+        if (reaction) return;
         const derniere = session.index >= session.ids.length - 1;
+        setReaction({
+          humeur: su ? 'cheer' : 'think',
+          phrase: su
+            ? `Oui${appel(nom)}, c’est su. Cette carte va s’espacer.`
+            : `Pas grave${appel(nom)}. Elle reviendra demain, on la retravaillera.`, 
+          signal: Date.now(),
+        });
+        window.setTimeout(() => {
+        setReaction(null);
         update((s) => {
           s.cartes[carte.id] = appliquerResultatCarte(s.cartes[carte.id], su);
           if (s.sessionCartes) {
@@ -708,6 +1055,7 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
         setRevele(false);
         if (derniere) setEcran('bilan');
         window.scrollTo(0, 0);
+        }, 1150);
       };
       return (
         <>
@@ -721,7 +1069,16 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
           <div className="q-progress" aria-hidden="true">
             <i style={{ width: `${(session.index / session.ids.length) * 100}%` }} />
           </div>
-          <button className="card flash-card" onClick={() => setRevele(!revele)}
+          <Suspense fallback={<div className="coach3d coach3d-petit" aria-hidden="true" />}>
+            <Coach3D personnage={perso} taille="petit"
+              humeur={reaction?.humeur ?? 'encourage'}
+              signal={reaction?.signal ?? session.index}
+              phrase={reaction?.phrase
+                ?? (revele ? `Alors${appel(nom)}, tu la savais ? Sois honnête, c’est comme ça qu’on retient.`
+                  : `Réponds dans ta tête${appel(nom)}. Je te laisse réfléchir.`)} />
+          </Suspense>
+          <button className="card flash-card" disabled={!!reaction}
+            onClick={() => setRevele(!revele)}
             aria-label={revele ? 'Masquer la réponse' : 'Révéler la réponse'}>
             <span className="flash-type">{carte.type} · {carte.editionTitre}</span>
             <span className="flash-recto">{carte.recto}</span>
@@ -732,10 +1089,10 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
           {revele ? (
             <>
               <div className="carte-actions">
-                <button className="btn carte-pas-encore" onClick={() => noter(false)}>
+                <button className="btn carte-pas-encore" disabled={!!reaction} onClick={() => noter(false)}>
                   Pas encore
                 </button>
-                <button className="btn primary carte-su" onClick={() => noter(true)}>
+                <button className="btn primary carte-su" disabled={!!reaction} onClick={() => noter(true)}>
                   Je sais
                 </button>
               </div>
@@ -759,6 +1116,12 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
     const pasEncore = session.ids.filter((id) => session.resultats[id] === false);
     return (
       <>
+        <Suspense fallback={<div className="coach3d coach3d-grand" aria-hidden="true" />}>
+          <Coach3D personnage={perso} humeur="celebrate"
+            phrase={pasEncore.length === 0
+              ? `Tout est su. On fête ça${appel(nom)}.`
+              : `${sues} sues sur ${session.ids.length}${appel(nom)}. Les autres reviendront, on ne les lâche pas.`} />
+        </Suspense>
         <section className="card bilan-hero">
           <div className="bilan-kicker">{session.titre}</div>
           <p className="bilan-mention">
@@ -841,6 +1204,41 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait }: 
         <button className="btn primary primary-action" onClick={() => demarrer('jour')}>
           Réviser 10 cartes
         </button>
+      )}
+
+      <div className="coach-choix-liens">
+        <button className="coach-choix-lien" onClick={ouvrirChoixCoach}>
+          Ton coach : {perso.nom} ({perso.typeLabel.toLowerCase()}) · Changer
+        </button>
+        {!nom && (
+          <button className="coach-choix-lien" onClick={ouvrirChoixCoach}>
+            Dis à {perso.nom} ton prénom
+          </button>
+        )}
+      </div>
+
+      {pointsFaibles.length > 0 ? (
+        <>
+          <div className="section-label">Tes points à retravailler</div>
+          <section className="card list-card">
+            {pointsFaibles.map((f) => (
+              <div key={f.id} className="faiblesse">
+                <p className="faiblesse-phrase">{f.phrase}</p>
+                <button className="btn faiblesse-btn"
+                  onClick={() => demarrer('cible', {
+                    ids: f.carteIds, titre: `Retravailler · ${f.cle}`,
+                  })}>
+                  Session ciblée · {f.carteIds.length} carte{f.carteIds.length > 1 ? 's' : ''}
+                </button>
+              </div>
+            ))}
+          </section>
+        </>
+      ) : vues > 0 && (
+        <p className="qcm-note">
+          Pas encore assez de résultats pour repérer un point faible.
+          Continue, le coach ne devine pas.
+        </p>
       )}
 
       <div className="section-label">Choisir autrement</div>
@@ -1020,6 +1418,12 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
               <h3>Explication</h3>
               {q.explication}
             </div>
+            {(() => {
+              const faitLie = faitCarte(q.question, q.explication, entree.edition.faits);
+              return faitLie
+                ? <AideFait fait={faitLie} edition={entree.edition} />
+                : null;
+            })()}
           </>
         )}
       </section>

@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, estDue, filtrerFaits,
+  construireSession, construireSessionCartes, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
-  progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
+  planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, type Edition } from './types';
+import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from './coach';
 
 function edition(id: string, debut: string, nq: number): Edition {
   return {
@@ -324,5 +325,149 @@ describe('Réviser : cartes, sélection, espacement, migration', () => {
     expect(migre.cartes).toEqual({});
     expect(migre.sessionCartes).toBeNull();
     expect(migrerEtat(null).cartes).toEqual({});
+  });
+});
+
+describe('Coach local : plan du jour et faiblesses', () => {
+  function editionCoach(id: string, debut: string, type: 'semaine' | 'mois'): Edition {
+    const types = ['Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions'];
+    return {
+      id, titre: type === 'semaine' ? `Semaine ${id}` : `Mois ${id}`,
+      debut, fin: debut, numero: null, type,
+      essentiel: [{ texte: 'Hôpital de Manga inauguré, 167 lits.', probabilite: 5 }],
+      faits: [{
+        id: `${id}-f1`, zone: 'burkina', categorie: 'Santé', probabilite: 5,
+        statut: 'Réalisé', titre: `Hôpital de Manga ${id}`, date: debut, lieu: 'Manga',
+        quoi: `Inauguration hôpital Manga ${id}, 167 lits opérationnels.`, pourquoi: 'p',
+        aRetenir: `Hôpital Manga ${id} : 167 lits`, piege: '300 lits prévus',
+        source: { nom: 'AIB', url: '', mention: '' },
+      }],
+      revision: types.map((t) => ({
+        type: t,
+        cartes: Array.from({ length: 4 }, (_, i) => ({
+          recto: `${t} ${id} carte ${i} hôpital Manga`,
+          verso: `Réponse ${id} ${i} : hôpital Manga 167 lits opérationnels`,
+        })),
+      })),
+      qcm: [{
+        id: `${id}-q0`, zone: 'burkina' as const,
+        question: `Hôpital Manga ${id} : combien de lits opérationnels ?`,
+        propositions: ['167', '300', '100', '50'], bonnesReponses: [0],
+        explication: `Hôpital Manga ${id} : 167 lits opérationnels, 300 prévus.`,
+      }],
+    };
+  }
+  const sem = editionCoach('sem', '2026-12-14', 'semaine');
+  const mois = editionCoach('mois', '2026-11-01', 'mois');
+  const t = new Date('2026-12-21T10:00:00');
+
+  it('sans données : démarrage honnête, essentiel puis 10 cartes', () => {
+    const plan = planDuJour([sem, mois], structuredClone(ETAT_VIDE), t);
+    expect(plan.map((e) => e.type)).toEqual(['essentiel', 'cartes']);
+    expect(plan[0].faitId).toBe('sem-f1');
+    expect(faiblesses([sem, mois], structuredClone(ETAT_VIDE))).toEqual([]);
+  });
+
+  it('avec données : cartes dues, QCM ratées, essentiel, 3 étapes max', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    const carte = toutesCartes([sem, mois])[0];
+    etat.cartes[carte.id] = appliquerResultatCarte(
+      undefined, false, new Date('2026-12-19T10:00:00'));
+    etat.qcm['sem-q0'] = appliquerReponse(undefined, false, t);
+    const plan = planDuJour([sem, mois], etat, t);
+    expect(plan.map((e) => e.type)).toEqual(['cartes', 'qcm', 'essentiel']);
+    expect(plan[0].detail).toContain('due');
+    expect(plan[1].detail).toContain('1 ratée');
+  });
+
+  it('période peu touchée quand le reste est fait', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    etat.lus = ['sem-f1'];
+    const plan = planDuJour([sem, mois], etat, t);
+    expect(plan).toHaveLength(1);
+    expect(plan[0]).toMatchObject({ type: 'periode', editionId: 'mois' });
+    expect(plan[0].detail).toContain('0/1 faits lus');
+  });
+
+  it('faiblesses : seuils prudents, pas de diagnostic sur 1 erreur', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    const dates = toutesCartes([sem, mois])
+      .filter((c) => c.type === 'Dates à retenir');
+    etat.cartes[dates[0].id] = appliquerResultatCarte(undefined, false, t);
+    expect(faiblesses([sem, mois], etat)).toEqual([]);
+    // 4 pas encore sur 6 vues en Dates : diagnostic, session ciblée.
+    dates.slice(0, 6).forEach((c, i) => {
+      etat.cartes[c.id] = appliquerResultatCarte(undefined, i >= 4, t);
+    });
+    const f = faiblesses([sem, mois], etat);
+    const datesF = f.find((x) => x.dimension === 'type' && x.cle === 'Dates à retenir');
+    expect(datesF).toMatchObject({ erreurs: 4, tentatives: 6 });
+    expect(datesF!.phrase).toContain('4 cartes pas encore sues sur 6 vues');
+    expect(datesF!.carteIds.length).toBeGreaterThan(0);
+    const session = construireSessionCartes([sem, mois], etat, {
+      mode: 'cible', ids: datesF!.carteIds, titre: 'Retravailler · Dates à retenir',
+      maintenant: t,
+    })!;
+    expect(session.titre).toBe('Retravailler · Dates à retenir');
+    expect(session.ids.length).toBeLessThanOrEqual(10);
+  });
+
+  it('migration : planJour ajouté, ancien état préservé', () => {
+    const migre = migrerEtat({ lus: ['x'], testsTermines: 2 });
+    expect(migre.lus).toEqual(['x']);
+    expect(migre.planJour).toBeNull();
+    const avecPlan = migrerEtat({
+      lus: [], planJour: { date: dateJour(t), faites: ['cartes'] },
+    });
+    expect(avecPlan.planJour).toEqual({ date: dateJour(t), faites: ['cartes'] });
+    expect(migrerEtat({ planJour: { date: 3 } }).planJour).toBeNull();
+  });
+});
+
+
+describe('coachs 3D et prénom', () => {
+  it('catalogue : robot, au moins 2 hommes et 2 femmes, fichiers distincts', () => {
+    expect(COACHS.filter((c) => c.type === 'robot')).toHaveLength(1);
+    expect(COACHS.filter((c) => c.type === 'homme').length).toBeGreaterThanOrEqual(2);
+    expect(COACHS.filter((c) => c.type === 'femme').length).toBeGreaterThanOrEqual(2);
+    expect(new Set(COACHS.map((c) => c.fichier)).size).toBe(COACHS.length);
+    for (const c of COACHS) {
+      expect(c.clips.idle).toBeTruthy();
+      expect(c.clips.marche).toBeTruthy();
+      expect(c.clips.celebration).toBeTruthy();
+    }
+    expect(personnageCoach('aicha').type).toBe('femme');
+    expect(personnageCoach('inconnu').id).toBe('robo');
+    expect(personnageCoach(null).id).toBe('robo');
+  });
+
+  it('prénom : nettoyage doux, longueur bornée, aucun caractère bizarre', () => {
+    expect(nettoyerNom('  Albert  ')).toBe('Albert');
+    expect(nettoyerNom('Aïcha-Mariam')).toBe('Aïcha-Mariam');
+    expect(nettoyerNom("N'Diaye")).toBe("N'Diaye");
+    expect(nettoyerNom('<script>Albert123')).toBe('scriptAlbert');
+    expect(nettoyerNom('a'.repeat(40))).toHaveLength(24);
+    expect(nettoyerNom(42)).toBe('');
+    expect(nettoyerNom('')).toBe('');
+  });
+
+  it('bulles : prénom utilisé, neutre sans prénom inventé', () => {
+    expect(salutation('Albert')).toBe('Salut Albert.');
+    expect(salutation('')).toBe('Salut.');
+    expect(appel('Albert')).toBe(', Albert');
+    expect(appel('')).toBe('');
+  });
+
+  it('migration : coach et prénom ajoutés, invalides corrigés, progression préservée', () => {
+    const ancien = migrerEtat({ lus: ['x'], testsTermines: 3 });
+    expect(ancien.coachId).toBe('robo');
+    expect(ancien.nomUtilisateur).toBe('');
+    expect(ancien.lus).toEqual(['x']);
+    const choisi = migrerEtat({ coachId: 'fatou', nomUtilisateur: '  Albert ' });
+    expect(choisi.coachId).toBe('fatou');
+    expect(choisi.nomUtilisateur).toBe('Albert');
+    const invalide = migrerEtat({ coachId: 'personne', nomUtilisateur: 12 });
+    expect(invalide.coachId).toBe('robo');
+    expect(invalide.nomUtilisateur).toBe('');
   });
 });

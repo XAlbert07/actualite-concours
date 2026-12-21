@@ -27,11 +27,14 @@ function serviceWorkerPlugin(): Plugin {
         (f) => '/' + relative(publicDir, f).split('\\').join('/'),
       );
       const dataFiles = publicFiles.filter((f) => f.startsWith('/data/')).sort();
+      // Les modèles 3D des coachs ne sont pas précachés : seul le
+      // personnage choisi se charge en ligne la première fois, puis le
+      // service worker le sert depuis son cache, hors ligne compris.
       const shellFiles = [
         '/',
         '/index.html',
         ...Object.keys(bundle).map((f) => '/' + f),
-        ...publicFiles.filter((f) => !f.startsWith('/data/')),
+        ...publicFiles.filter((f) => !f.startsWith('/data/') && !f.startsWith('/models/')),
       ].filter((f, i, a) => a.indexOf(f) === i).sort();
 
       const hash = createHash('sha256');

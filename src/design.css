@@ -815,3 +815,94 @@ main { padding: 16px 16px 24px; }
 .carte-actions .btn { min-height: 60px; font-size: 16.5px; margin: 0; text-align: center; justify-content: center; scroll-margin-bottom: 120px; }
 .carte-pas-encore { background: var(--card); border: 1.5px solid var(--brand-line); color: var(--ink); }
 .carte-pas-encore:active { background: var(--brand-soft); }
+
+/* Coach local : Aujourd'hui, faiblesses, aide fiche (maquette 21/12/2026)
+   discret, aucune bulle flottante, aucun chat libre */
+.coach { margin-bottom: 6px; }
+.coach-head { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 2px 8px; }
+.coach-head h3 { font-size: 17px; font-weight: 730; letter-spacing: -.2px; margin: 0; color: var(--ink); }
+.coach-count { font-size: 13px; font-weight: 650; color: var(--muted); font-variant-numeric: tabular-nums; }
+.coach-etape { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line-2); min-height: 60px; }
+.coach-etape:last-child { border-bottom: none; }
+.coach-check { cursor: pointer; padding: 0; background: none; }
+.coach-check.done { background: var(--ok); }
+.coach-main { flex: 1; min-width: 0; text-align: left; background: none; border: none; cursor: pointer; color: var(--ink); font: inherit; padding: 4px 0; min-height: 48px; }
+.coach-etape.fait .action-title { color: var(--muted); text-decoration: line-through; }
+.coach-action { width: 100%; min-height: 52px; margin: 12px 0 18px; justify-content: center; }
+.coach-termine { color: var(--brand); font-weight: 680; font-size: 15px; margin: 12px 2px 18px; }
+.faiblesse { padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+.faiblesse:last-child { border-bottom: none; }
+.faiblesse-phrase { margin: 0 0 10px; font-size: 15.5px; line-height: 1.5; color: var(--ink); }
+.faiblesse-btn { min-height: 48px; background: var(--card); border: 1.5px solid var(--brand-line); color: var(--brand); font-weight: 700; justify-content: center; }
+.aide { margin-top: 14px; }
+.aide-boutons { display: flex; flex-wrap: wrap; gap: 8px; }
+.aide-btn { min-height: 44px; padding: 10px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); font-size: 14px; font-weight: 650; cursor: pointer; font-family: inherit; }
+.aide-btn.on { background: var(--brand); border-color: var(--brand); color: #f6f2e7; }
+.aide-panneau { margin-top: 10px; background: var(--card-2); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 var(--r-m) var(--r-m) 0; padding: 14px 16px; }
+.aide-panneau p { margin: 0; font-size: 15.5px; line-height: 1.6; overflow-wrap: anywhere; }
+.aide-lies { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; display: grid; gap: 2px; }
+.aide-lies-titre { font-size: 12px; font-weight: 720; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.aide-lie { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; background: none; border: none; cursor: pointer; color: var(--brand); font-size: 14.5px; font-weight: 640; padding: 9px 0; min-height: 44px; font-family: inherit; }
+
+/* Coach 3D interactif (maquette 21/12/2026) : personnage vivant,
+   bulle courte, jamais par-dessus le contenu important. */
+.coach3d { display: flex; align-items: flex-end; gap: 6px; margin: 4px 0 10px; }
+.coach3d-grand { min-height: 216px; }
+.coach3d-petit { min-height: 132px; margin-bottom: 4px; }
+.coach3d-scene {
+  position: relative; flex: none; border: none; background: none; cursor: pointer;
+  padding: 0; -webkit-tap-highlight-color: transparent;
+}
+.coach3d-grand .coach3d-scene { width: 168px; height: 216px; }
+.coach3d-petit .coach3d-scene { width: 104px; height: 132px; }
+.coach3d-mount { position: absolute; inset: 0; display: block; }
+.coach3d-mount canvas { display: block; max-width: 100%; }
+.coach3d-repli {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: var(--brand);
+}
+.coach3d-repli svg { width: 72px; height: 72px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.coach3d-bulle {
+  position: relative; flex: 1; min-width: 0; align-self: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 13px 15px; box-shadow: var(--shadow); margin-bottom: 26px;
+}
+.coach3d-petit .coach3d-bulle { margin-bottom: 12px; padding: 10px 13px; }
+.coach3d-bulle::before {
+  content: ""; position: absolute; left: -7px; bottom: 26px; width: 12px; height: 12px;
+  background: var(--card); border-left: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  transform: rotate(45deg);
+}
+.coach3d-bulle p { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--ink); font-weight: 560; }
+.coach3d-petit .coach3d-bulle p { font-size: 14.5px; }
+@media (prefers-reduced-motion: reduce) {
+  .coach3d-bulle { transition: none; }
+}
+
+/* Choix du coach et prénom (maquette 21/12/2026) */
+.coach3d-apercu { min-height: 216px; }
+.coach3d-apercu .coach3d-scene { width: 168px; height: 216px; }
+.coach-choix-liens { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 2px 2px 16px; }
+.coach-choix-lien {
+  background: none; border: none; cursor: pointer; font: inherit;
+  max-width: 100%; white-space: normal; overflow-wrap: anywhere;
+  color: var(--brand); font-size: 14.5px; font-weight: 680;
+  padding: 10px 0; min-height: 44px; text-align: left;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.coach-row.apercu { background: var(--brand-soft); }
+.coach-actif-note {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--brand); font-weight: 700; font-size: 15.5px; margin: 8px 2px 16px;
+}
+.coach-message { color: var(--brand); font-weight: 640; font-size: 15px; margin: 4px 2px 14px; }
+.coach-nom-card { padding: 18px; margin-bottom: 22px; }
+.coach-nom-label { display: block; font-size: 16px; font-weight: 720; color: var(--ink); margin-bottom: 12px; }
+.coach-nom-row { display: flex; gap: 10px; }
+.coach-nom-row input {
+  flex: 1; min-width: 0; min-height: 52px; font: inherit; font-size: 16px;
+  padding: 12px 14px; border-radius: 12px;
+  border: 1.5px solid var(--brand-line); background: var(--card-2); color: var(--ink);
+}
+.coach-nom-btn { min-height: 52px; margin: 0; flex: none; width: auto; justify-content: center; }
+.coach-nom-note { margin: 12px 0 0; }

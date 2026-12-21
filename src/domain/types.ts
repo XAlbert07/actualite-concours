@@ -152,6 +152,13 @@ export interface SessionCartes {
   terminee: boolean;
 }
 
+export interface PlanJour {
+  /** Date locale AAAA-MM-JJ du plan. */
+  date: string;
+  /** Étapes cochées, par identifiant d'étape stable. */
+  faites: string[];
+}
+
 export interface Etat {
   lus: string[];
   favoris: string[];
@@ -160,11 +167,17 @@ export interface Etat {
   cartes: Record<string, CarteStat>;
   session: SessionQcm | null;
   sessionCartes: SessionCartes | null;
+  planJour: PlanJour | null;
   testsTermines: number;
   derniereEditionVue: string | null;
+  /** Personnage coach 3D choisi (catalogue domain/coach.ts). */
+  coachId: string;
+  /** Nom que le coach utilise pour appeler l'utilisateur. Vide = neutre. */
+  nomUtilisateur: string;
 }
 
 export const ETAT_VIDE: Etat = {
   lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
-  sessionCartes: null, testsTermines: 0, derniereEditionVue: null,
+  sessionCartes: null, planJour: null, testsTermines: 0, derniereEditionVue: null,
+  coachId: 'robo', nomUtilisateur: '',
 };

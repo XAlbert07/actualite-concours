@@ -2,7 +2,8 @@ import type {
   CarteStat, Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionCartes,
   SessionQcm, Zone,
 } from './types';
-import { ETAT_VIDE, selectionJuste } from './types';
+import { ETAT_VIDE, ZONE_LABEL, selectionJuste } from './types';
+import { COACHS, COACH_DEFAUT, nettoyerNom } from './coach';
 
 export function fmtDate(iso: string): string {
   const d = new Date(iso + 'T12:00:00');
@@ -372,7 +373,7 @@ export function cartesDues(editions: Edition[], etat: Etat, maintenant = new Dat
   });
 }
 
-export type ModeCartes = 'jour' | 'periode' | 'type' | 'marques' | 'refaire';
+export type ModeCartes = 'jour' | 'periode' | 'type' | 'marques' | 'refaire' | 'cible';
 
 function faitsQcmPrioritaires(editions: Edition[], etat: Etat, maintenant: Date): {
   ratees: Set<string>; dues: Set<string>;
@@ -406,7 +407,7 @@ export function construireSessionCartes(
   editions: Edition[], etat: Etat,
   options: {
     mode: ModeCartes; editionId?: string | null; type?: string | null;
-    ids?: string[]; taille?: number; maintenant?: Date; rnd?: () => number;
+    ids?: string[]; taille?: number; maintenant?: Date; rnd?: () => number; titre?: string;
   },
 ): SessionCartes | null {
   const maintenant = options.maintenant ?? new Date();
@@ -415,11 +416,13 @@ export function construireSessionCartes(
   const toutes = toutesCartes(editions);
   const parId = new Map(toutes.map((c) => [c.id, c]));
 
-  if (options.mode === 'refaire') {
-    const ids = [...new Set(options.ids ?? [])].filter((id) => parId.has(id));
+  if (options.mode === 'refaire' || options.mode === 'cible') {
+    const ids = [...new Set(options.ids ?? [])]
+      .filter((id) => parId.has(id))
+      .slice(0, options.mode === 'cible' ? taille : undefined);
     if (ids.length === 0) return null;
     return {
-      titre: 'Refaire les cartes pas encore sues', ids, index: 0,
+      titre: options.titre ?? 'Refaire les cartes pas encore sues', ids, index: 0,
       resultats: {}, demarreeLe: maintenant.toISOString(), terminee: false,
     };
   }
@@ -487,6 +490,212 @@ export function construireSessionCartes(
   };
 }
 
+
+/* ---------- Coach local : plan du jour et faiblesses ----------
+   Pas d'IA, aucun réseau : des règles simples sur la progression locale
+   et les fiches vérifiées. Le coach ne diagnostique rien sur une seule
+   erreur, et sans données il propose un démarrage honnête. */
+
+export function dateJour(maintenant = new Date()): string {
+  const m = `${maintenant.getMonth() + 1}`.padStart(2, '0');
+  const j = `${maintenant.getDate()}`.padStart(2, '0');
+  return `${maintenant.getFullYear()}-${m}-${j}`;
+}
+
+export type TypeEtape = 'cartes' | 'qcm' | 'essentiel' | 'periode';
+
+export interface EtapePlan {
+  id: string;
+  type: TypeEtape;
+  titre: string;
+  detail: string;
+  editionId: string | null;
+  faitId: string | null;
+}
+
+export function aDesDonnees(etat: Etat): boolean {
+  return etat.lus.length > 0 || etat.favoris.length > 0 || etat.aRevoir.length > 0
+    || etat.testsTermines > 0
+    || Object.keys(etat.qcm).length > 0 || Object.keys(etat.cartes).length > 0;
+}
+
+/**
+ * Plan du jour, 3 étapes maximum, dans cet ordre de priorité :
+ * cartes dues ou pas encore, QCM ratées ou dues, essentiel de la
+ * semaine non lu, période la moins touchée. Sans aucune donnée :
+ * essentiel de la semaine puis 10 cartes, aucun faux diagnostic.
+ */
+export function planDuJour(
+  editions: Edition[], etat: Etat, maintenant = new Date(),
+): EtapePlan[] {
+  const semaine = editionSemaine(editions);
+  const essentielNonLus = semaine
+    ? semaine.essentiel
+      .map((e) => faitEssentiel(e.texte, semaine.faits))
+      .filter((f): f is Fait => f != null && !etat.lus.includes(f.id))
+    : [];
+  const etapeEssentiel: EtapePlan | null = essentielNonLus.length > 0 ? {
+    id: 'essentiel', type: 'essentiel',
+    titre: 'Lire l’essentiel de la semaine',
+    detail: `${essentielNonLus.length} fait${essentielNonLus.length > 1 ? 's' : ''} essentiel${essentielNonLus.length > 1 ? 's' : ''} pas encore lu${essentielNonLus.length > 1 ? 's' : ''}`,
+    editionId: semaine?.id ?? null, faitId: essentielNonLus[0].id,
+  } : null;
+  const etapeCartesDemarrage: EtapePlan = {
+    id: 'cartes', type: 'cartes', titre: 'Réviser 10 cartes',
+    detail: 'Dates, noms, chiffres et pièges mélangés',
+    editionId: null, faitId: null,
+  };
+
+  if (!aDesDonnees(etat)) {
+    return [...(etapeEssentiel ? [etapeEssentiel] : []), etapeCartesDemarrage];
+  }
+
+  const etapes: EtapePlan[] = [];
+  const dues = cartesDues(editions, etat, maintenant).length;
+  const pasEncore = Object.values(etat.cartes)
+    .filter((c) => c.dernierResultat === 'pas-encore').length;
+  if (dues > 0 || pasEncore > 0) {
+    etapes.push({
+      id: 'cartes', type: 'cartes',
+      titre: dues > 0 ? 'Réviser tes cartes dues' : 'Refaire tes cartes pas encore sues',
+      detail: [
+        dues > 0 ? `${dues} due${dues > 1 ? 's' : ''} aujourd’hui` : null,
+        pasEncore > 0 ? `${pasEncore} pas encore sue${pasEncore > 1 ? 's' : ''}` : null,
+      ].filter(Boolean).join(' · '),
+      editionId: null, faitId: null,
+    });
+  }
+  const ratees = questionsRatees(editions, etat).length;
+  const qDues = questionsDues(editions, etat, maintenant).length;
+  if (ratees > 0 || qDues > 0) {
+    etapes.push({
+      id: 'qcm', type: 'qcm',
+      titre: ratees > 0 ? 'Retravailler tes QCM ratées' : 'Revoir tes QCM dues',
+      detail: [
+        ratees > 0 ? `${ratees} ratée${ratees > 1 ? 's' : ''}` : null,
+        qDues > 0 ? `${qDues} due${qDues > 1 ? 's' : ''} aujourd’hui` : null,
+      ].filter(Boolean).join(' · '),
+      editionId: null, faitId: null,
+    });
+  }
+  if (etapeEssentiel) etapes.push(etapeEssentiel);
+  if (etapes.length < 3) {
+    const mois = editions.filter((e) => (e.type ?? 'semaine') === 'mois');
+    const moinsTouchee = mois
+      .map((e) => ({
+        e, lus: e.faits.filter((f) => etat.lus.includes(f.id)).length,
+      }))
+      .filter((x) => x.e.faits.length > 0 && x.lus / x.e.faits.length < 0.5)
+      .sort((a, b) => (a.lus / a.e.faits.length) - (b.lus / b.e.faits.length))[0];
+    if (moinsTouchee) {
+      etapes.push({
+        id: `periode:${moinsTouchee.e.id}`, type: 'periode',
+        titre: moinsTouchee.lus === 0
+          ? `Découvrir ${moinsTouchee.e.titre}` : `Reprendre ${moinsTouchee.e.titre}`,
+        detail: `${moinsTouchee.lus}/${moinsTouchee.e.faits.length} faits lus, période la moins touchée`,
+        editionId: moinsTouchee.e.id, faitId: null,
+      });
+    }
+  }
+  if (etapes.length === 0) etapes.push(etapeCartesDemarrage);
+  return etapes.slice(0, 3);
+}
+
+export interface Faiblesse {
+  id: string;
+  dimension: 'theme' | 'domaine' | 'periode' | 'type';
+  cle: string;
+  phrase: string;
+  erreurs: number;
+  tentatives: number;
+  carteIds: string[];
+}
+
+/**
+ * Faiblesses réelles, seuils prudents : au moins 3 erreurs, au moins
+ * 5 vues et au moins 40 % d'erreurs dans le groupe. Une seule erreur
+ * ne donne jamais un diagnostic. Sources : dernier résultat des QCM
+ * (reliées au fait seulement si l'appariement est net) et des cartes.
+ */
+export function faiblesses(editions: Edition[], etat: Etat): Faiblesse[] {
+  interface Agg { erreurs: number; tentatives: number }
+  const groupes = new Map<string, Agg & { dimension: Faiblesse['dimension']; cle: string }>();
+  const ajouter = (dimension: Faiblesse['dimension'], cle: string, erreur: boolean) => {
+    const id = `${dimension}:${cle}`;
+    const g = groupes.get(id) ?? { dimension, cle, erreurs: 0, tentatives: 0 };
+    g.tentatives += 1;
+    if (erreur) g.erreurs += 1;
+    groupes.set(id, g);
+  };
+  const faitParId = new Map(
+    editions.flatMap((e) => e.faits.map((f) => [f.id, { fait: f, edition: e }] as const)),
+  );
+  for (const e of editions) {
+    for (const q of e.qcm) {
+      const stat = etat.qcm[q.id];
+      if (!stat || stat.vues === 0 || !stat.dernierResultat) continue;
+      const fait = faitCarte(q.question, q.explication, e.faits);
+      if (!fait) continue;
+      const erreur = stat.dernierResultat === 'ko';
+      ajouter('theme', themeFait(fait.categorie), erreur);
+      ajouter('domaine', ZONE_LABEL[fait.zone], erreur);
+      ajouter('periode', e.titre, erreur);
+    }
+  }
+  const cartes = toutesCartes(editions);
+  for (const c of cartes) {
+    const stat = etat.cartes[c.id];
+    if (!stat || stat.vues === 0 || !stat.dernierResultat) continue;
+    const erreur = stat.dernierResultat === 'pas-encore';
+    ajouter('type', c.type, erreur);
+    ajouter('periode', c.editionTitre, erreur);
+    const lie = c.faitId ? faitParId.get(c.faitId) : undefined;
+    if (lie) {
+      ajouter('theme', themeFait(lie.fait.categorie), erreur);
+      ajouter('domaine', ZONE_LABEL[lie.fait.zone], erreur);
+    }
+  }
+
+  const correspond = (f: { dimension: Faiblesse['dimension']; cle: string }, c: CarteRef): boolean => {
+    if (f.dimension === 'type') return c.type === f.cle;
+    if (f.dimension === 'periode') return c.editionTitre === f.cle;
+    const lie = c.faitId ? faitParId.get(c.faitId) : undefined;
+    if (!lie) return false;
+    return f.dimension === 'theme'
+      ? themeFait(lie.fait.categorie) === f.cle
+      : ZONE_LABEL[lie.fait.zone] === f.cle;
+  };
+
+  return [...groupes.values()]
+    .filter((g) => g.erreurs >= 3 && g.tentatives >= 5 && g.erreurs / g.tentatives >= 0.4)
+    .sort((a, b) => b.erreurs - a.erreurs
+      || (b.erreurs / b.tentatives) - (a.erreurs / a.tentatives))
+    .slice(0, 3)
+    .map((g) => {
+      const candidates = cartes.filter((c) => correspond(g, c));
+      const rang = (c: CarteRef): number => {
+        const s = etat.cartes[c.id];
+        if (s?.dernierResultat === 'pas-encore') return 0;
+        if (!s) return 1;
+        return 2;
+      };
+      const carteIds = [...candidates]
+        .sort((a, b) => rang(a) - rang(b)).slice(0, 10).map((c) => c.id);
+      const phrase = g.dimension === 'type'
+        ? `${g.cle} : ${g.erreurs} cartes pas encore sues sur ${g.tentatives} vues.`
+        : g.dimension === 'periode'
+          ? `Tes erreurs se concentrent sur ${g.cle} : ${g.erreurs} sur ${g.tentatives} vues.`
+          : g.dimension === 'domaine'
+            ? `Tes erreurs se concentrent sur le domaine ${g.cle} : ${g.erreurs} sur ${g.tentatives} vues.`
+            : `Tes erreurs se concentrent en ${g.cle} : ${g.erreurs} sur ${g.tentatives} vues.`;
+      return {
+        id: `${g.dimension}:${g.cle}`, dimension: g.dimension, cle: g.cle,
+        phrase, erreurs: g.erreurs, tentatives: g.tentatives, carteIds,
+      };
+    })
+    .filter((f) => f.carteIds.length > 0);
+}
+
 /** Migration de l'état local : les anciennes clés sont préservées,
     les nouvelles (cartes, sessionCartes) arrivent vides si absentes. */
 export function migrerEtat(brut: unknown): Etat {
@@ -494,6 +703,11 @@ export function migrerEtat(brut: unknown): Etat {
   const etat = { ...structuredClone(ETAT_VIDE), ...(brut as Partial<Etat>) };
   if (!etat.cartes || typeof etat.cartes !== 'object') etat.cartes = {};
   if (etat.sessionCartes === undefined) etat.sessionCartes = null;
+  if (!etat.planJour || typeof etat.planJour !== 'object'
+    || typeof etat.planJour.date !== 'string'
+    || !Array.isArray(etat.planJour.faites)) etat.planJour = null;
+  if (!COACHS.some((c) => c.id === etat.coachId)) etat.coachId = COACH_DEFAUT;
+  etat.nomUtilisateur = nettoyerNom(etat.nomUtilisateur);
   if (etat.session?.reponses) {
     for (const [id, v] of Object.entries(etat.session.reponses)) {
       if (typeof v === 'number') etat.session.reponses[id] = [v];
