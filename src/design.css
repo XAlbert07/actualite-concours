@@ -771,3 +771,38 @@ main { padding: 16px 16px 24px; }
 .fait-body p.source-line { font-size: 12.5px; }
 
 .q-consigne{margin:2px 0 10px;font-size:13px;color:var(--muted,#5c6b62)}
+
+/* période collante dans Actualités (retour d'Albert, 21/12/2026) :
+   le mois choisi reste visible pendant tout le défilement */
+.periode-head-collant {
+  position: sticky; top: 0; z-index: 15;
+  background: var(--bg);
+  margin: -16px -16px 14px;
+  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* période active dans le sélecteur (retour d'Albert, 21/12/2026) :
+   le bouton cliqué reste dans la liste et se voit actif immédiatement,
+   rempli vert profond, coche sable, texte clair ; les autres restent clairs */
+.periode-row {
+  margin: 0 -16px; padding: 14px 16px; width: calc(100% + 32px);
+  transition: background .15s ease, color .15s ease;
+}
+.periode-row:first-child { border-radius: 14px 14px 0 0; }
+.periode-row:last-child { border-radius: 0 0 14px 14px; }
+.periode-row:active { opacity: 1; background: var(--brand-soft); }
+.periode-row.on {
+  background: linear-gradient(160deg, var(--brand-2), var(--brand));
+  color: #f6f2e7; border-bottom-color: transparent;
+}
+.periode-row.on:active { background: var(--brand); }
+.periode-row.on .action-title { font-weight: 760; }
+.periode-row.on .action-sub { color: #c9dcd2; font-weight: 620; }
+.periode-row.on .action-ic { background: rgba(246, 242, 231, .16); color: #f0d9ae; }
+.periode-check {
+  width: 30px; height: 30px; flex: none; border-radius: 50%;
+  background: var(--accent); color: #fff8ea;
+  display: flex; align-items: center; justify-content: center;
+}
+.periode-check svg { width: 17px; height: 17px; }

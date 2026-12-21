@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste } from '../domain/types';
 import {
@@ -76,7 +76,12 @@ export default function App() {
   }, [go, editions]);
   const changerEdition = useCallback((id: string) => {
     setEditionId(id); setDomaine(null); setRecherche('');
+    // Nouvelle période = nouvelle page : on arrive en haut, sur son titre,
+    // jamais au milieu de la liste là où le doigt a cliqué.
+    window.scrollTo(0, 0);
   }, []);
+  // Position dans Actualités, pour retrouver sa place au retour d'une fiche.
+  const scrollActus = useRef(0);
 
   const edition = useMemo(
     () => editions?.find((e) => e.id === editionId) ?? editions?.[0] ?? null,
@@ -94,8 +99,18 @@ export default function App() {
   }, [editions, faitId]);
 
   const openFait = useCallback((id: string, back: View) => {
+    if (back === 'actus') scrollActus.current = window.scrollY;
     setFaitId(id); setFaitBack(back); setView('fait'); window.scrollTo(0, 0);
   }, []);
+  const retourFiche = useCallback(() => {
+    setView(faitBack);
+    if (faitBack === 'actus') {
+      // Retrouver la ligne du fait qu'on vient de lire, pas le haut de page.
+      requestAnimationFrame(() => window.scrollTo(0, scrollActus.current));
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [faitBack]);
 
   const startTest = useCallback((mode: ModeTest, cibleId?: string) => {
     if (!editions) return;
@@ -172,7 +187,7 @@ export default function App() {
         )}
         {editions && edition && view === 'fait' && fait && (
           <FicheFait fait={fait.fait} edition={fait.edition} etat={etat} update={update}
-            goBack={() => go(faitBack)}
+            goBack={retourFiche}
             openFait={(id) => openFait(id, faitBack)} />
         )}
         {editions && edition && view === 'reviser' && (
@@ -246,12 +261,13 @@ function FaitRow({ fait, etat, onClick, meta }: {
   );
 }
 
-function PeriodePicker({ editions, edition, changerEdition }: {
+function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
   editions: Edition[]; edition: Edition; changerEdition: (id: string) => void;
+  collant?: boolean;
 }) {
   const idx = editions.findIndex((e) => e.id === edition.id);
   return (
-    <div className="periode-head">
+    <div className={`periode-head${collant ? ' periode-head-collant' : ''}`}>
       <div className="periode-text">
         <div className="kicker">{(edition.type ?? 'semaine') === 'mois' ? 'Période précédente' : moisLabel(edition.debut)}</div>
         <div className="periode-title">{edition.titre}</div>
@@ -408,12 +424,17 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
   const faitsDomaine = domaine ? edition.faits.filter((f) => f.zone === domaine) : [];
   const groupes = grouperParTheme(faitsDomaine);
   const lusDomaine = faitsDomaine.filter((f) => etat.lus.includes(f.id)).length;
+  // Changer de domaine = changer de page : on arrive en haut, période visible.
+  const choisirDomaine = (z: Zone | null) => {
+    setDomaine(z); window.scrollTo(0, 0);
+  };
 
   return (
     <>
-      {(domaine == null || enRecherche) && (
-        <PeriodePicker editions={editions} edition={edition} changerEdition={changerEdition} />
-      )}
+      {/* La période reste affichée et collante : on sait toujours où on est,
+          dans les domaines comme au milieu des thèmes et des faits. */}
+      <PeriodePicker editions={editions} edition={edition}
+        changerEdition={changerEdition} collant />
       {(domaine == null || enRecherche) && (
       <div className="search-row">
         <span className="search-ic"><Icon name="search" /></span>
@@ -456,7 +477,7 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
               ? `${themesList.slice(0, 4).join(' · ')} · +${themesList.length - 4} thèmes`
               : themesList.join(' · ');
             return (
-              <button key={z} className="domaine-card" onClick={() => setDomaine(z)}>
+              <button key={z} className="domaine-card" onClick={() => choisirDomaine(z)}>
                 <span className={`zone-ic zone-${z}`}><Icon name={ZONE_ICON[z]} /></span>
                 <span className="domaine-main">
                   <span className="domaine-name">{ZONE_LABEL[z]}</span>
@@ -473,26 +494,34 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
             );
           })}
         </section>
-        {editions.filter((e) => e.id !== edition.id).length > 0 && (
+        {editions.length > 1 && (
           <>
-            <div className="section-label">
-              {(edition.type ?? 'semaine') === 'semaine'
-                ? 'Périodes précédentes' : 'Autres périodes'}
-            </div>
-            <section className="card list-card">
-              {editions.filter((e) => e.id !== edition.id).map((e) => {
+            <div className="section-label">Choisir une période</div>
+            {/* Toutes les périodes restent dans la liste, y compris celle
+                affichée : le bouton cliqué ne disparaît plus en silence,
+                il devient visiblement actif (retour d'Albert, 21/12/2026). */}
+            <section className="card list-card periode-list"
+              aria-label="Choisir une période">
+              {editions.map((e) => {
                 const lus = e.faits.filter((f) => etat.lus.includes(f.id)).length;
+                const actif = e.id === edition.id;
                 return (
-                  <button key={e.id} className="action-row"
+                  <button key={e.id}
+                    className={`action-row periode-row${actif ? ' on' : ''}`}
+                    aria-pressed={actif}
+                    aria-current={actif ? 'true' : undefined}
                     onClick={() => changerEdition(e.id)}>
                     <span className="action-ic"><Icon name="calendar" /></span>
                     <span className="action-main">
                       <span className="action-title">{e.titre}</span>
                       <span className="action-sub">
+                        {actif ? 'Période affichée · ' : ''}
                         {e.faits.length} faits · {e.qcm.length} QCM · {lus}/{e.faits.length} lus
                       </span>
                     </span>
-                    <Chev />
+                    {actif
+                      ? <span className="periode-check" aria-hidden="true"><Icon name="check" /></span>
+                      : <Chev />}
                   </button>
                 );
               })}
@@ -502,7 +531,7 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
         </>
       ) : (
         <>
-          <button className="back-link" onClick={() => setDomaine(null)}>
+          <button className="back-link" onClick={() => choisirDomaine(null)}>
             <Icon name="back" /> Tous les domaines
           </button>
           <div className="domaine-head">

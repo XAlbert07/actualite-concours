@@ -196,7 +196,7 @@ test('novembre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', a
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   await expect(page.getByRole('button', { name: /Novembre 2026/ })).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
@@ -247,7 +247,7 @@ test('octobre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', as
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   await expect(page.getByRole('button', { name: /Novembre 2026/ })).toBeVisible();
   await expect(page.getByRole('button', { name: /Octobre 2026/ })).toBeVisible();
   await aucunMotInterne(page);
@@ -304,7 +304,7 @@ test('vague juin-septembre 2026 : six périodes précédentes, septembre, fiche,
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Octobre 2026', 'Septembre 2026',
     'Août 2026', 'Juillet 2026', 'Juin 2026']) {
     await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
@@ -384,7 +384,7 @@ test('vague février-mai 2026 : dix périodes précédentes, mai, fiche, QCM', a
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Octobre 2026', 'Septembre 2026',
     'Août 2026', 'Juillet 2026', 'Juin 2026', 'Mai 2026', 'Avril 2026',
     'Mars 2026', 'Février 2026']) {
@@ -446,7 +446,7 @@ test('vague octobre 2025-janvier 2026 : quatorze périodes précédentes, janvie
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Février 2026', 'Janvier 2026',
     'Décembre 2025', 'Novembre 2025', 'Octobre 2025']) {
     await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
@@ -503,7 +503,7 @@ test('vague juin-septembre 2025 : dix-huit périodes précédentes, septembre, f
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Octobre 2025', 'Septembre 2025',
     'Août 2025', 'Juillet 2025', 'Juin 2025']) {
     await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
@@ -560,7 +560,7 @@ test('vague février-mai 2025 : vingt-deux périodes précédentes, mai, fiche, 
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Juin 2025', 'Mai 2025',
     'Avril 2025', 'Mars 2025', 'Février 2025']) {
     await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
@@ -617,7 +617,7 @@ test('janvier 2025, dernier mois : vingt-trois périodes précédentes, domaines
   await aucunMotInterne(page);
 
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
   for (const mois of ['Novembre 2026', 'Février 2025', 'Janvier 2025']) {
     await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
   }
@@ -665,4 +665,143 @@ test('janvier 2025, dernier mois : vingt-trois périodes précédentes, domaines
   await expect(page.getByText('Question 1/20')).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
+});
+
+test('période cliquée en bas de liste : arrivée en haut, mois toujours visible', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+
+  // Descendre tout en bas des périodes précédentes, cliquer janvier 2025.
+  const janvier = page.getByRole('button', { name: /Janvier 2025/ });
+  await janvier.scrollIntoViewIfNeeded();
+  const avant = await page.evaluate(() => window.scrollY);
+  expect(avant).toBeGreaterThan(800);
+  await janvier.click();
+
+  // Arrivée immédiate en haut : titre de la période visible sans remonter.
+  await expect(page.locator('.periode-title')).toHaveText('Janvier 2025');
+  const arrivee = await page.evaluate(() => {
+    const r = document.querySelector('.periode-title')!.getBoundingClientRect();
+    return { scrollY: window.scrollY, top: r.top, bottom: r.bottom };
+  });
+  expect(arrivee.scrollY).toBeLessThan(5);
+  expect(arrivee.top).toBeGreaterThanOrEqual(0);
+  expect(arrivee.bottom).toBeLessThan(844);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-01-arrivee-haut.png' });
+
+  // Défiler dans la période : le mois reste visible en haut de l'écran.
+  await page.evaluate(() => window.scrollTo(0, 900));
+  await page.waitForTimeout(150);
+  const defile = await page.evaluate(() => {
+    const r = document.querySelector('.periode-head-collant')!.getBoundingClientRect();
+    return { top: r.top, bottom: r.bottom };
+  });
+  expect(defile.top).toBeLessThanOrEqual(1);
+  expect(defile.bottom).toBeGreaterThan(30);
+  await expect(page.locator('.periode-title')).toHaveText('Janvier 2025');
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-02-defile-mois-visible.png' });
+
+  // Entrer dans un domaine depuis le bas : arrivée en haut, mois toujours là.
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  const domaine = await page.evaluate(() => window.scrollY);
+  expect(domaine).toBeLessThan(5);
+  await expect(page.locator('.periode-title')).toHaveText('Janvier 2025');
+  await page.evaluate(() => window.scrollTo(0, 700));
+  await page.waitForTimeout(150);
+  const defileDomaine = await page.evaluate(() => {
+    const r = document.querySelector('.periode-head-collant')!.getBoundingClientRect();
+    return { top: r.top, bottom: r.bottom };
+  });
+  expect(defileDomaine.top).toBeLessThanOrEqual(1);
+  expect(defileDomaine.bottom).toBeGreaterThan(30);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-03-domaine-defile.png' });
+
+  // Ouvrir une fiche depuis le bas du domaine, revenir : on retrouve sa place.
+  const fait = page.locator('.fait-row').last();
+  await fait.scrollIntoViewIfNeeded();
+  const positionAvant = await page.evaluate(() => window.scrollY);
+  await fait.click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.waitForTimeout(200);
+  const positionApres = await page.evaluate(() => window.scrollY);
+  expect(Math.abs(positionApres - positionAvant)).toBeLessThan(80);
+  await expect(page.locator('.periode-title')).toHaveText('Janvier 2025');
+
+  // Retour à tous les domaines : en haut, période visible.
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+  const retour = await page.evaluate(() => window.scrollY);
+  expect(retour).toBeLessThan(5);
+  await expect(page.locator('.periode-title')).toHaveText('Janvier 2025');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});
+
+test('bouton période actif visible : juin 2026 cliqué ne reste plus silencieux', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Choisir une période')).toBeVisible();
+
+  // Au départ, un seul bouton actif : la semaine en cours, reconnaissable.
+  await expect(page.locator('.periode-row.on')).toHaveCount(1);
+  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await expect(page.locator('.periode-row.on')).toContainText('Période affichée');
+  await expect(page.locator('.periode-row.on .periode-check')).toBeVisible();
+
+  // Cliquer juin 2026 dans la liste : actif tout de suite, arrivée en haut.
+  const juin = page.locator('.periode-row', { hasText: 'Juin 2026' });
+  await juin.scrollIntoViewIfNeeded();
+  await expect(juin).toHaveAttribute('aria-pressed', 'false');
+  await juin.click();
+  await expect(page.locator('.periode-title')).toHaveText('Juin 2026');
+  expect(await page.evaluate(() => window.scrollY)).toBeLessThan(5);
+
+  // Redescendre à la liste : juin 2026 est toujours là, visiblement actif.
+  await juin.scrollIntoViewIfNeeded();
+  await expect(juin).toHaveClass(/(^|\s)on(\s|$)/);
+  await expect(juin).toHaveAttribute('aria-pressed', 'true');
+  await expect(juin).toHaveAttribute('aria-current', 'true');
+  await expect(juin).toContainText('Période affichée');
+  await expect(juin.locator('.periode-check')).toBeVisible();
+  await expect(page.locator('.periode-row.on')).toHaveCount(1);
+  const fond = await juin.evaluate((el) => getComputedStyle(el).backgroundImage);
+  expect(fond).toContain('linear-gradient');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-04-juin-actif.png' });
+
+  // Cliquer un autre mois : l'actif se déplace, toujours un seul.
+  const mai = page.locator('.periode-row', { hasText: 'Mai 2026' });
+  await mai.scrollIntoViewIfNeeded();
+  await mai.click();
+  await expect(page.locator('.periode-title')).toHaveText('Mai 2026');
+  expect(await page.evaluate(() => window.scrollY)).toBeLessThan(5);
+  await mai.scrollIntoViewIfNeeded();
+  await expect(mai).toHaveClass(/(^|\s)on(\s|$)/);
+  await expect(mai).toHaveAttribute('aria-pressed', 'true');
+  await expect(juin).not.toHaveClass(/(^|\s)on(\s|$)/);
+  await expect(juin).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.periode-row.on')).toHaveCount(1);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-05-mai-actif.png' });
+
+  // Défiler dans la période : le mois reste collé en haut.
+  await page.evaluate(() => window.scrollTo(0, 900));
+  await page.waitForTimeout(150);
+  const collant = await page.evaluate(() => {
+    const r = document.querySelector('.periode-head-collant')!.getBoundingClientRect();
+    return { top: r.top, bottom: r.bottom };
+  });
+  expect(collant.top).toBeLessThanOrEqual(1);
+  expect(collant.bottom).toBeGreaterThan(30);
+  await expect(page.locator('.periode-title')).toHaveText('Mai 2026');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/ajust-periode-06-defile-mois-visible.png' });
 });
