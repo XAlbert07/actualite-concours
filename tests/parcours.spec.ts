@@ -106,13 +106,8 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByRole('button', { name: /International/ })).toBeVisible();
 
   await page.getByRole('button', { name: 'Réviser', exact: true }).click();
-  await expect(page.getByText(/Carte 1\/12/)).toBeVisible();
-  await page.getByRole('button', { name: 'Révéler la réponse' }).click();
-  await expect(page.getByText(/Première consultation diplomatique AES–Iran, Niamey/)).toBeVisible();
-  await page.getByRole('button', { name: 'Suivante', exact: true }).click();
-  await expect(page.getByText(/Carte 2\/12/)).toBeVisible();
-  await page.getByRole('button', { name: /Pièges et confusions/ }).click();
-  await expect(page.getByText(/Carte 1\/8/)).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Réviser 10 cartes', exact: true })).toBeVisible();
+  await expect(page.getByText(/tes ratées, tes faits à revoir/)).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-06-revision.png' });
@@ -804,4 +799,85 @@ test('bouton période actif visible : juin 2026 cliqué ne reste plus silencieux
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/ajust-periode-06-defile-mois-visible.png' });
+});
+
+
+test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto('/');
+  await expect(page.getByRole('button', { name: 'Commencer la lecture' }))
+    .toBeVisible({ timeout: 20_000 });
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Réviser 10 cartes', exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Réviser' })).toBeVisible();
+  await expect(page.getByText(/10 cartes choisies pour toi/)).toBeVisible();
+  await expect(page.getByText('Choisir autrement')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Dates à retenir/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Pièges et confusions/ })).toBeVisible();
+  await expect(page.getByText('Réviser une période')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/reviser-maquette-01-accueil.png' });
+
+  // Session du jour : carte une à la fois, type et période visibles.
+  await page.getByRole('button', { name: 'Réviser 10 cartes', exact: true }).click();
+  await expect(page.getByText('Carte 1/10')).toBeVisible();
+  await expect(page.locator('.flash-type')).toContainText(/Dates|Noms|Chiffres|Pièges/);
+  await expect(page.getByText(/Réponds dans ta tête/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/reviser-maquette-02-carte.png' });
+
+  // Révélation puis grands boutons Je sais / Pas encore.
+  await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+  await expect(page.locator('.flash-verso')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Pas encore', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Je sais', exact: true })).toBeVisible();
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/reviser-maquette-03-revelee.png' });
+
+  // 3 pas encore, 7 je sais, jusqu'au bilan.
+  for (let i = 0; i < 10; i++) {
+    if (i > 0) await page.getByRole('button', { name: 'Révéler la réponse' }).click();
+    await page.getByRole('button', {
+      name: i < 3 ? 'Pas encore' : 'Je sais', exact: true,
+    }).click();
+  }
+  await expect(page.getByText('Je sais : 7')).toBeVisible();
+  await expect(page.getByText('Pas encore : 3')).toBeVisible();
+  await expect(page.getByText('À retravailler')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/reviser-maquette-04-bilan.png' });
+
+  // Refaire seulement les pas encore.
+  await page.getByRole('button', { name: 'Refaire les 3 pas encore' }).click();
+  await expect(page.getByText('Carte 1/3')).toBeVisible();
+  await page.waitForTimeout(500);
+  for (let i = 0; i < 3; i++) {
+    await page.locator('.flash-card').click();
+    await page.getByRole('button', { name: 'Je sais', exact: true }).click();
+  }
+  await expect(page.getByText('Tout est su. Beau travail.')).toBeVisible();
+  await expect(page.getByText('Pas encore : 0')).toBeVisible();
+  await page.getByRole('button', { name: 'Retour à Réviser' }).click();
+
+  // Mode type, pause, reprise après rechargement (session persistante).
+  await page.getByRole('button', { name: /Pièges et confusions/ }).click();
+  await expect(page.getByText('Carte 1/10')).toBeVisible();
+  await expect(page.locator('.flash-type')).toContainText('Pièges et confusions');
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await expect(page.getByRole('button', { name: /Reprendre la session/ })).toBeVisible();
+  await page.reload();
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await page.getByRole('button', { name: /Reprendre la session/ }).click();
+  await expect(page.getByText('Carte 1/10')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+
+  // Mode période choisie.
+  await page.getByRole('button', { name: /Réviser 10 cartes · Semaine/ }).click();
+  await expect(page.getByText('Carte 1/10')).toBeVisible();
+  await expect(page.locator('.flash-type')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
 });

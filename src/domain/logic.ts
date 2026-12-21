@@ -1,5 +1,8 @@
-import type { Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionQcm, Zone } from './types';
-import { selectionJuste } from './types';
+import type {
+  CarteStat, Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionCartes,
+  SessionQcm, Zone,
+} from './types';
+import { ETAT_VIDE, selectionJuste } from './types';
 
 export function fmtDate(iso: string): string {
   const d = new Date(iso + 'T12:00:00');
@@ -283,4 +286,218 @@ export function faitEssentiel(texte: string, faits: Fait[]): Fait | null {
 export function editionSemaine(editions: Edition[]): Edition | null {
   return editions.find((e) => (e.type ?? 'semaine') === 'semaine')
     ?? editions[0] ?? null;
+}
+
+/* ---------- Réviser : session de cartes choisie pour Albert ----------
+   Les cartes des éditions n'ont pas d'identifiant de fait. On leur donne
+   un identifiant stable (édition + type + empreinte du texte) pour
+   l'état local, et on ne les relie à un fait que si l'appariement est
+   net : score élevé et avance claire sur le deuxième fait. Sinon aucun
+   lien affiché, jamais une mauvaise fiche. */
+
+export interface CarteRef {
+  id: string;
+  editionId: string;
+  editionTitre: string;
+  type: string;
+  recto: string;
+  verso: string;
+  faitId: string | null;
+}
+
+function empreinte(texte: string): string {
+  let h = 5381;
+  for (let i = 0; i < texte.length; i++) h = ((h << 5) + h + texte.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+
+export function faitCarte(recto: string, verso: string, faits: Fait[]): Fait | null {
+  const mots = motsUtiles(`${recto} ${verso}`);
+  let meilleur: Fait | null = null;
+  let meilleurScore = 0;
+  let deuxiemeScore = 0;
+  for (const f of faits) {
+    const titre = motsUtiles(f.titre);
+    const corps = motsUtiles(`${f.aRetenir} ${f.quoi} ${f.piege}`);
+    let score = 0;
+    for (const m of mots) {
+      if (titre.has(m)) score += 3;
+      else if (corps.has(m)) score += 1;
+    }
+    if (score > meilleurScore) {
+      deuxiemeScore = meilleurScore;
+      meilleurScore = score;
+      meilleur = f;
+    } else if (score > deuxiemeScore) {
+      deuxiemeScore = score;
+    }
+  }
+  return meilleurScore >= 9 && meilleurScore - deuxiemeScore >= 4 ? meilleur : null;
+}
+
+export function toutesCartes(editions: Edition[]): CarteRef[] {
+  return editions.flatMap((e) => e.revision.flatMap((b) => b.cartes.map((c) => ({
+    id: `${e.id}|${b.type}|${empreinte(`${c.recto}${c.verso}`)}`,
+    editionId: e.id,
+    editionTitre: e.titre,
+    type: b.type,
+    recto: c.recto,
+    verso: c.verso,
+    faitId: faitCarte(c.recto, c.verso, e.faits)?.id ?? null,
+  }))));
+}
+
+export function appliquerResultatCarte(
+  stat: CarteStat | undefined, su: boolean, maintenant = new Date(),
+): CarteStat {
+  const s: CarteStat = stat
+    ? { ...stat }
+    : { vues: 0, su: 0, pasEncore: 0, serie: 0, dernierResultat: null, derniereVue: null, prochaineRevision: null };
+  s.vues += 1;
+  if (su) { s.su += 1; s.serie += 1; s.dernierResultat = 'su'; }
+  else { s.pasEncore += 1; s.serie = 0; s.dernierResultat = 'pas-encore'; }
+  s.derniereVue = maintenant.toISOString();
+  // Pas encore : revient demain. Su : s'espace, 2, 4, 7, 14 puis 30 jours.
+  const delais = [2, 4, 7, 14, 30];
+  const jours = su ? delais[Math.min(Math.max(s.serie - 1, 0), delais.length - 1)] : 1;
+  s.prochaineRevision = new Date(maintenant.getTime() + jours * JOUR).toISOString();
+  return s;
+}
+
+export function cartesDues(editions: Edition[], etat: Etat, maintenant = new Date()): CarteRef[] {
+  return toutesCartes(editions).filter((c) => {
+    const s = etat.cartes[c.id];
+    return !!s?.prochaineRevision
+      && new Date(s.prochaineRevision).getTime() <= maintenant.getTime();
+  });
+}
+
+export type ModeCartes = 'jour' | 'periode' | 'type' | 'marques' | 'refaire';
+
+function faitsQcmPrioritaires(editions: Edition[], etat: Etat, maintenant: Date): {
+  ratees: Set<string>; dues: Set<string>;
+} {
+  const ratees = new Set<string>();
+  const dues = new Set<string>();
+  for (const e of editions) {
+    for (const q of e.qcm) {
+      const stat = etat.qcm[q.id];
+      if (!stat) continue;
+      const estRatee = stat.dernierResultat === 'ko';
+      const estDueQ = estDue(stat, maintenant);
+      if (!estRatee && !estDueQ) continue;
+      const fait = faitCarte(q.question, q.explication, e.faits);
+      if (!fait) continue;
+      if (estRatee) ratees.add(fait.id);
+      if (estDueQ) dues.add(fait.id);
+    }
+  }
+  return { ratees, dues };
+}
+
+/**
+ * Sélection d'une session de cartes, sans doublon.
+ * Priorité réelle, dans l'ordre : cartes dues et « pas encore », faits
+ * liés aux QCM ratées puis dues, faits à revoir, favoris, cartes jamais
+ * vues des périodes récentes, puis le reste. Les types sont mélangés
+ * (pas plus de 4 cartes du même type si d'autres existent).
+ */
+export function construireSessionCartes(
+  editions: Edition[], etat: Etat,
+  options: {
+    mode: ModeCartes; editionId?: string | null; type?: string | null;
+    ids?: string[]; taille?: number; maintenant?: Date; rnd?: () => number;
+  },
+): SessionCartes | null {
+  const maintenant = options.maintenant ?? new Date();
+  const rnd = options.rnd ?? Math.random;
+  const taille = options.taille ?? 10;
+  const toutes = toutesCartes(editions);
+  const parId = new Map(toutes.map((c) => [c.id, c]));
+
+  if (options.mode === 'refaire') {
+    const ids = [...new Set(options.ids ?? [])].filter((id) => parId.has(id));
+    if (ids.length === 0) return null;
+    return {
+      titre: 'Refaire les cartes pas encore sues', ids, index: 0,
+      resultats: {}, demarreeLe: maintenant.toISOString(), terminee: false,
+    };
+  }
+
+  let candidates = toutes;
+  let titre = 'Réviser 10 cartes';
+  if (options.mode === 'periode') {
+    const ed = editions.find((e) => e.id === options.editionId) ?? editions[0];
+    if (!ed) return null;
+    candidates = toutes.filter((c) => c.editionId === ed.id);
+    titre = `Réviser · ${ed.titre}`;
+  } else if (options.mode === 'type' && options.type) {
+    candidates = toutes.filter((c) => c.type === options.type);
+    titre = `Réviser · ${options.type}`;
+  } else if (options.mode === 'marques') {
+    const marques = new Set([...etat.aRevoir, ...etat.favoris]);
+    candidates = toutes.filter((c) => c.faitId != null && marques.has(c.faitId));
+    titre = 'Réviser · tes faits marqués';
+  }
+  if (candidates.length === 0) return null;
+
+  const { ratees, dues } = faitsQcmPrioritaires(editions, etat, maintenant);
+  const rangEdition = new Map(editions.map((e, i) => [e.id, editions.length - i]));
+  const score = (c: CarteRef): number => {
+    const s = etat.cartes[c.id];
+    // À priorité égale, mélange réel des périodes ; légère préférence récente.
+    let points = rnd() * 5 + (rangEdition.get(c.editionId) ?? 0) / 100;
+    if (s?.prochaineRevision
+      && new Date(s.prochaineRevision).getTime() <= maintenant.getTime()) points += 100;
+    if (s?.dernierResultat === 'pas-encore') points += 80;
+    if (c.faitId && ratees.has(c.faitId)) points += 60;
+    if (c.faitId && dues.has(c.faitId)) points += 45;
+    if (c.faitId && etat.aRevoir.includes(c.faitId)) points += 55;
+    if (c.faitId && etat.favoris.includes(c.faitId)) points += 35;
+    if (!s) points += 20;
+    return points;
+  };
+  const triees = melanger(candidates, rnd)
+    .map((c) => ({ c, points: score(c) }))
+    .sort((a, b) => b.points - a.points)
+    .map((x) => x.c);
+
+  // Mélange des types : on évite une session d'un seul type quand la
+  // matière permet de varier, sans écarter les cartes prioritaires.
+  const choisies: CarteRef[] = [];
+  const parType = new Map<string, number>();
+  for (const c of triees) {
+    if (choisies.length >= taille) break;
+    if ((parType.get(c.type) ?? 0) >= 4
+      && triees.some((x) => !choisies.includes(x) && (parType.get(x.type) ?? 0) < 4)) {
+      continue;
+    }
+    choisies.push(c);
+    parType.set(c.type, (parType.get(c.type) ?? 0) + 1);
+  }
+  for (const c of triees) {
+    if (choisies.length >= Math.min(taille, triees.length)) break;
+    if (!choisies.includes(c)) choisies.push(c);
+  }
+  const ids = [...new Set(melanger(choisies, rnd).map((c) => c.id))];
+  if (ids.length === 0) return null;
+  return {
+    titre, ids, index: 0, resultats: {},
+    demarreeLe: maintenant.toISOString(), terminee: false,
+  };
+}
+
+/** Migration de l'état local : les anciennes clés sont préservées,
+    les nouvelles (cartes, sessionCartes) arrivent vides si absentes. */
+export function migrerEtat(brut: unknown): Etat {
+  if (!brut || typeof brut !== 'object') return structuredClone(ETAT_VIDE);
+  const etat = { ...structuredClone(ETAT_VIDE), ...(brut as Partial<Etat>) };
+  if (!etat.cartes || typeof etat.cartes !== 'object') etat.cartes = {};
+  if (etat.sessionCartes === undefined) etat.sessionCartes = null;
+  if (etat.session?.reponses) {
+    for (const [id, v] of Object.entries(etat.session.reponses)) {
+      if (typeof v === 'number') etat.session.reponses[id] = [v];
+    }
+  }
+  return etat;
 }

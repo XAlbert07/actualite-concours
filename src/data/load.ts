@@ -1,5 +1,6 @@
 import type { DataIndex, Edition, Etat } from '../domain/types';
 import { ETAT_VIDE } from '../domain/types';
+import { migrerEtat } from '../domain/logic';
 
 export async function loadEditions(): Promise<{ index: DataIndex; editions: Edition[] }> {
   const res = await fetch('/data/index.json');
@@ -19,15 +20,7 @@ export function loadEtat(): Etat {
   try {
     const brut = localStorage.getItem(CLE);
     if (!brut) return structuredClone(ETAT_VIDE);
-    const etat = { ...structuredClone(ETAT_VIDE), ...(JSON.parse(brut) as Partial<Etat>) };
-    // Migration : anciennes sessions à réponse unique (nombre) vers
-    // sélection multiple (tableau d'indices, [4] = « aucune »).
-    if (etat.session?.reponses) {
-      for (const [id, v] of Object.entries(etat.session.reponses)) {
-        if (typeof v === 'number') etat.session.reponses[id] = [v];
-      }
-    }
-    return etat;
+    return migrerEtat(JSON.parse(brut));
   } catch {
     return structuredClone(ETAT_VIDE);
   }

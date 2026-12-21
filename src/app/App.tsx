@@ -2,9 +2,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste } from '../domain/types';
 import {
-  appliquerReponse, bilanSession, construireSession, editionSemaine, faitEssentiel,
-  filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme, melanger,
+  appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
+  construireSession, construireSessionCartes, editionSemaine, faitEssentiel,
+  filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme,
   moisLabel, progressionLecture, questionsDues, questionsRatees, themeFait,
+  toutesCartes, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
@@ -191,7 +193,7 @@ export default function App() {
             openFait={(id) => openFait(id, faitBack)} />
         )}
         {editions && edition && view === 'reviser' && (
-          <Reviser editions={editions} edition={edition} etat={etat}
+          <Reviser editions={editions} edition={edition} etat={etat} update={update}
             changerEdition={changerEdition} openFait={openFait} />
         )}
         {editions && edition && view === 'qcm' && (
@@ -648,68 +650,222 @@ function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
   );
 }
 
-/* ================= Révision éclair ================= */
+/* ================= Réviser : 10 cartes choisies pour toi ================= */
 
-function Reviser({ editions, edition, etat, changerEdition, openFait }: {
+const TYPES_CARTES = [
+  'Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions',
+];
+
+function Reviser({ editions, edition, etat, update, changerEdition, openFait }: {
   editions: Edition[]; edition: Edition; etat: Etat;
+  update: (m: (s: Etat) => void) => void;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
 }) {
-  const types = edition.revision.map((b) => b.type);
-  const [type, setType] = useState(types[0] ?? '');
-  const [ordre, setOrdre] = useState<number[]>([]);
-  const [pos, setPos] = useState(0);
+  const [ecran, setEcran] = useState<'accueil' | 'session' | 'bilan'>('accueil');
   const [revele, setRevele] = useState(false);
-  const bloc = edition.revision.find((b) => b.type === type) ?? edition.revision[0];
-  const cartes = bloc?.cartes ?? [];
-  const indices = ordre.length === cartes.length ? ordre : cartes.map((_, i) => i);
-  const carte = cartes[indices[pos] ?? 0];
-  const choisir = (t: string) => { setType(t); setOrdre([]); setPos(0); setRevele(false); };
+  // Chaque écran de Réviser s'ouvre en haut : accueil, session, bilan.
+  useEffect(() => { window.scrollTo(0, 0); }, [ecran]);
+  const session = etat.sessionCartes;
+  const toutes = useMemo(() => toutesCartes(editions), [editions]);
+  const parId = useMemo(
+    () => new Map(toutes.map((c) => [c.id, c])),
+    [toutes],
+  );
+  const dues = useMemo(() => cartesDues(editions, etat).length, [editions, etat]);
   const marques = editions.flatMap((e) => e.faits)
     .filter((f) => etat.aRevoir.includes(f.id) || etat.favoris.includes(f.id));
-  return (
-    <>
-      <PeriodePicker editions={editions} edition={edition} changerEdition={(id) => {
-        changerEdition(id); setPos(0); setRevele(false); setOrdre([]);
-      }} />
-      <div className="type-grid" role="tablist" aria-label="Type de cartes">
-        {edition.revision.map((b) => (
-          <button key={b.type} className={`type-btn${bloc?.type === b.type ? ' on' : ''}`}
-            aria-label={b.type}
-            onClick={() => choisir(b.type)}>
-            <span>{b.type.split(' ')[0]}</span>
-            <span className="type-count">{b.cartes.length}</span>
-          </button>
-        ))}
-      </div>
-      {carte ? (
+  const cartesMarques = useMemo(() => {
+    const ids = new Set(marques.map((f) => f.id));
+    return toutes.filter((c) => c.faitId != null && ids.has(c.faitId)).length;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [toutes, etat.aRevoir, etat.favoris]);
+
+  const demarrer = (mode: ModeCartes, opts?: { type?: string; ids?: string[] }) => {
+    const nouvelle = construireSessionCartes(editions, etat, {
+      mode, editionId: edition.id, type: opts?.type ?? null, ids: opts?.ids,
+    });
+    if (!nouvelle) return;
+    update((s) => { s.sessionCartes = nouvelle; });
+    setRevele(false);
+    setEcran('session');
+    window.scrollTo(0, 0);
+  };
+
+  if (ecran === 'session' && session && !session.terminee) {
+    const carte = parId.get(session.ids[session.index]);
+    if (carte) {
+      const noter = (su: boolean) => {
+        const derniere = session.index >= session.ids.length - 1;
+        update((s) => {
+          s.cartes[carte.id] = appliquerResultatCarte(s.cartes[carte.id], su);
+          if (s.sessionCartes) {
+            s.sessionCartes.resultats[carte.id] = su;
+            if (derniere) s.sessionCartes.terminee = true;
+            else s.sessionCartes.index += 1;
+          }
+        });
+        setRevele(false);
+        if (derniere) setEcran('bilan');
+        window.scrollTo(0, 0);
+      };
+      return (
         <>
+          <button className="back-link" onClick={() => setEcran('accueil')}>
+            <Icon name="back" /> Mettre en pause
+          </button>
+          <div className="q-head">
+            <span className="q-count">Carte {session.index + 1}/{session.ids.length}</span>
+            <span className="q-context">{session.titre}</span>
+          </div>
+          <div className="q-progress" aria-hidden="true">
+            <i style={{ width: `${(session.index / session.ids.length) * 100}%` }} />
+          </div>
           <button className="card flash-card" onClick={() => setRevele(!revele)}
             aria-label={revele ? 'Masquer la réponse' : 'Révéler la réponse'}>
-            <span className="flash-type">Carte {pos + 1}/{cartes.length}</span>
+            <span className="flash-type">{carte.type} · {carte.editionTitre}</span>
             <span className="flash-recto">{carte.recto}</span>
             {revele
               ? <span className="flash-verso">{carte.verso}</span>
-              : <span className="flash-hint">Touche la carte pour révéler</span>}
+              : <span className="flash-hint">Réponds dans ta tête, puis touche la carte</span>}
           </button>
-          <div className="q-nav">
-            <button className="btn prev" disabled={pos <= 0}
-              onClick={() => { setPos(pos - 1); setRevele(false); }}>
-              Précédente
-            </button>
-            <button className="btn shuffle-btn" aria-label="Mélanger les cartes"
-              onClick={() => { setOrdre(melanger(cartes.map((_, i) => i))); setPos(0); setRevele(false); }}>
-              <Icon name="refresh" />
-            </button>
-            <button className="btn primary next" disabled={pos >= cartes.length - 1}
-              onClick={() => { setPos(pos + 1); setRevele(false); }}>
-              Suivante
-            </button>
-          </div>
+          {revele ? (
+            <>
+              <div className="carte-actions">
+                <button className="btn carte-pas-encore" onClick={() => noter(false)}>
+                  Pas encore
+                </button>
+                <button className="btn primary carte-su" onClick={() => noter(true)}>
+                  Je sais
+                </button>
+              </div>
+              {carte.faitId && (
+                <button className="pause-btn" onClick={() => openFait(carte.faitId!, 'reviser')}>
+                  Lire le fait complet
+                </button>
+              )}
+            </>
+          ) : (
+            <p className="qcm-note">Touche la carte quand tu as ta réponse.</p>
+          )}
         </>
+      );
+    }
+  }
+
+  if (ecran === 'bilan' && session?.terminee) {
+    const resultats = session.ids.map((id) => session.resultats[id]);
+    const sues = resultats.filter(Boolean).length;
+    const pasEncore = session.ids.filter((id) => session.resultats[id] === false);
+    return (
+      <>
+        <section className="card bilan-hero">
+          <div className="bilan-kicker">{session.titre}</div>
+          <p className="bilan-mention">
+            {pasEncore.length === 0
+              ? 'Tout est su. Beau travail.'
+              : sues >= pasEncore.length
+                ? 'Bien, la plupart est retenue.'
+                : 'C’est en cours, ces cartes vont revenir.'}
+          </p>
+          <div className="bilan-split">
+            <div className="bilan-bar">
+              <span className="seg-ok" style={{ width: `${session.ids.length ? (sues / session.ids.length) * 100 : 0}%` }} />
+              <span className="seg-ko" style={{ width: `${session.ids.length ? (pasEncore.length / session.ids.length) * 100 : 0}%` }} />
+            </div>
+            <div className="bilan-legend">
+              <span><span className="dot ok" />Je sais : {sues}</span>
+              <span><span className="dot ko" />Pas encore : {pasEncore.length}</span>
+            </div>
+          </div>
+          <p className="bilan-next">
+            Les cartes sues s’espacent. Les « pas encore » reviennent demain,
+            ou tout de suite si tu les refais.
+          </p>
+        </section>
+        {pasEncore.length > 0 && (
+          <>
+            <div className="section-label">À retravailler</div>
+            <section className="card list-card">
+              {pasEncore.map((id) => {
+                const c = parId.get(id);
+                if (!c) return null;
+                return (
+                  <div className="wrong-item" key={id}>
+                    <div className="w-statement">{c.recto}</div>
+                    <div className="w-answer">{c.verso}</div>
+                    <div className="w-theme">{c.type} · {c.editionTitre}</div>
+                  </div>
+                );
+              })}
+            </section>
+            <button className="btn primary primary-action"
+              onClick={() => demarrer('refaire', { ids: pasEncore })}>
+              Refaire les {pasEncore.length} pas encore
+            </button>
+          </>
+        )}
+        <button className="btn primary primary-action" onClick={() => demarrer('jour')}>
+          Réviser 10 autres cartes
+        </button>
+        <button className="btn ghost" onClick={() => setEcran('accueil')}>
+          Retour à Réviser
+        </button>
+      </>
+    );
+  }
+
+  return (
+    <>
+      <div className="semaine-head">
+        <div className="kicker">Révision éclair</div>
+        <h2 className="semaine-title">Réviser</h2>
+        <p className="reviser-intro">
+          10 cartes choisies pour toi, dates, noms, chiffres et pièges
+          mélangés : tes ratées, tes faits à revoir et les cartes dues
+          d’abord.
+        </p>
+        {dues > 0 && (
+          <p className="reviser-dues">
+            {dues} carte{dues > 1 ? 's' : ''} due{dues > 1 ? 's' : ''} aujourd’hui.
+          </p>
+        )}
+      </div>
+
+      {session && !session.terminee ? (
+        <button className="btn primary primary-action"
+          onClick={() => { setRevele(false); setEcran('session'); }}>
+          Reprendre la session · carte {session.index + 1}/{session.ids.length}
+        </button>
       ) : (
-        <section className="card"><p className="empty-note">Pas encore de cartes pour cette période.</p></section>
+        <button className="btn primary primary-action" onClick={() => demarrer('jour')}>
+          Réviser 10 cartes
+        </button>
       )}
+
+      <div className="section-label">Choisir autrement</div>
+      <section className="card list-card">
+        {TYPES_CARTES.map((t) => {
+          const n = toutes.filter((c) => c.type === t).length;
+          return (
+            <ActionRow key={t} icon="zap" titre={t}
+              sub={`${n} cartes, toutes périodes`}
+              onClick={() => demarrer('type', { type: t })} />
+          );
+        })}
+        {cartesMarques > 0 && (
+          <ActionRow icon="bookmark" titre="Tes faits marqués"
+            sub={`${cartesMarques} carte${cartesMarques > 1 ? 's' : ''} de tes faits à revoir et favoris`}
+            onClick={() => demarrer('marques')} />
+        )}
+      </section>
+
+      <div className="section-label">Réviser une période</div>
+      <PeriodePicker editions={editions} edition={edition}
+        changerEdition={changerEdition} />
+      <button className="btn primary primary-action" onClick={() => demarrer('periode')}>
+        Réviser 10 cartes · {edition.titre}
+      </button>
 
       {marques.length > 0 && (
         <>

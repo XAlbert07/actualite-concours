@@ -133,17 +133,38 @@ export interface SessionQcm {
   terminee: boolean;
 }
 
+export interface CarteStat {
+  vues: number;
+  su: number;
+  pasEncore: number;
+  serie: number;
+  dernierResultat: 'su' | 'pas-encore' | null;
+  derniereVue: string | null;
+  prochaineRevision: string | null;
+}
+
+export interface SessionCartes {
+  titre: string;
+  ids: string[];
+  index: number;
+  resultats: Record<string, boolean>;
+  demarreeLe: string;
+  terminee: boolean;
+}
+
 export interface Etat {
   lus: string[];
   favoris: string[];
   aRevoir: string[];
   qcm: Record<string, QcmStat>;
+  cartes: Record<string, CarteStat>;
   session: SessionQcm | null;
+  sessionCartes: SessionCartes | null;
   testsTermines: number;
   derniereEditionVue: string | null;
 }
 
 export const ETAT_VIDE: Etat = {
-  lus: [], favoris: [], aRevoir: [], qcm: {}, session: null,
-  testsTermines: 0, derniereEditionVue: null,
+  lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
+  sessionCartes: null, testsTermines: 0, derniereEditionVue: null,
 };

@@ -806,3 +806,12 @@ main { padding: 16px 16px 24px; }
   display: flex; align-items: center; justify-content: center;
 }
 .periode-check svg { width: 17px; height: 17px; }
+
+/* Réviser : session de 10 cartes (maquette 21/12/2026)
+   une action principale, carte une à la fois, Je sais / Pas encore */
+.reviser-intro { font-size: 15.5px; line-height: 1.55; color: var(--ink-2); margin: 0; }
+.reviser-dues { font-size: 14px; font-weight: 680; color: var(--brand); margin: 10px 0 0; }
+.carte-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.carte-actions .btn { min-height: 60px; font-size: 16.5px; margin: 0; text-align: center; justify-content: center; scroll-margin-bottom: 120px; }
+.carte-pas-encore { background: var(--card); border: 1.5px solid var(--brand-line); color: var(--ink); }
+.carte-pas-encore:active { background: var(--brand-soft); }

@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
-  appliquerReponse, bilanSession, construireSession, estDue, filtrerFaits,
-  editionSemaine, faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
-  questionsRatees, themeFait,
+  appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
+  construireSession, construireSessionCartes, estDue, filtrerFaits,
+  editionSemaine, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
+  progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, type Edition } from './types';
 
@@ -200,5 +201,128 @@ describe('périodes précédentes', () => {
     const c = construireSession('cumulatif', [ed1, mois], ETAT_VIDE, null, () => 0.5);
     expect(c?.ids).toHaveLength(20);
     expect(new Set(c?.ids).size).toBe(20);
+  });
+});
+
+
+describe('Réviser : cartes, sélection, espacement, migration', () => {
+  function editionCartes(id: string, debut: string): Edition {
+    const types = ['Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions'];
+    return {
+      id, titre: `Période ${id}`, debut, fin: debut, numero: null, type: 'mois',
+      essentiel: [],
+      faits: [{
+        id: `${id}-f1`, zone: 'burkina', categorie: 'Santé', probabilite: 5,
+        statut: 'Réalisé', titre: `Hôpital de Manga ${id}`, date: debut, lieu: 'Manga',
+        quoi: `Inauguration hôpital Manga ${id}, 167 lits opérationnels.`, pourquoi: 'p',
+        aRetenir: `Hôpital Manga ${id} : 167 lits`, piege: '300 lits prévus, pas opérationnels',
+        source: { nom: 'AIB', url: '', mention: '' },
+      }],
+      revision: types.map((type) => ({
+        type,
+        cartes: Array.from({ length: 4 }, (_, i) => ({
+          recto: `${type} ${id} carte ${i} hôpital Manga`,
+          verso: `Réponse ${id} ${i} : hôpital Manga 167 lits opérationnels`,
+        })),
+      })),
+      qcm: [{
+        id: `${id}-q0`, zone: 'burkina' as const,
+        question: `Hôpital Manga ${id} : combien de lits opérationnels ?`,
+        propositions: ['167', '300', '100', '50'], bonnesReponses: [0],
+        explication: `Hôpital Manga ${id} : 167 lits opérationnels, 300 prévus.`,
+      }],
+    };
+  }
+  const edA = editionCartes('a', '2026-12-01');
+  const edB = editionCartes('b', '2026-11-01');
+  const t = new Date('2026-12-21T10:00:00Z');
+
+  it('espacement : pas encore demain, su 2 puis 4 puis 7 jours', () => {
+    const ko = appliquerResultatCarte(undefined, false, t);
+    expect(ko.dernierResultat).toBe('pas-encore');
+    expect(ko.prochaineRevision).toBe('2026-12-22T10:00:00.000Z');
+    let s = appliquerResultatCarte(undefined, true, t);
+    expect(s.prochaineRevision).toBe('2026-12-23T10:00:00.000Z');
+    s = appliquerResultatCarte(s, true, t);
+    expect(s.prochaineRevision).toBe('2026-12-25T10:00:00.000Z');
+    s = appliquerResultatCarte(s, true, t);
+    expect(s.prochaineRevision).toBe('2026-12-28T10:00:00.000Z');
+    expect(appliquerResultatCarte(s, false, t).serie).toBe(0);
+  });
+
+  it('session du jour : 10 cartes sans doublon, types mélangés, prioritaires dedans', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    const toutes = toutesCartes([edA, edB]);
+    const due = toutes.find((c) => c.editionId === 'b')!;
+    etat.cartes[due.id] = {
+      ...appliquerResultatCarte(undefined, false, new Date('2026-12-19T10:00:00Z')),
+    };
+    etat.aRevoir = ['b-f1'];
+    etat.qcm['b-q0'] = appliquerReponse(undefined, false, t);
+    const s = construireSessionCartes([edA, edB], etat, {
+      mode: 'jour', maintenant: t, rnd: () => 0.42,
+    })!;
+    expect(s.ids).toHaveLength(10);
+    expect(new Set(s.ids).size).toBe(10);
+    expect(s.ids).toContain(due.id);
+    const types = s.ids.map((id) => toutes.find((c) => c.id === id)!.type);
+    expect(new Set(types).size).toBeGreaterThan(1);
+    expect(Math.max(...[...new Set(types)].map(
+      (ty) => types.filter((x) => x === ty).length))).toBeLessThanOrEqual(4);
+    expect(cartesDues([edA, edB], etat, t).map((c) => c.id)).toContain(due.id);
+  });
+
+  it('modes période, type, marques et refaire', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    etat.favoris = ['a-f1'];
+    const toutes = toutesCartes([edA, edB]);
+    const periode = construireSessionCartes([edA, edB], etat, {
+      mode: 'periode', editionId: 'b', maintenant: t, rnd: () => 0.42,
+    })!;
+    expect(periode.ids.every(
+      (id) => toutes.find((c) => c.id === id)!.editionId === 'b')).toBe(true);
+    const type = construireSessionCartes([edA, edB], etat, {
+      mode: 'type', type: 'Pièges et confusions', maintenant: t, rnd: () => 0.42,
+    })!;
+    expect(type.ids).toHaveLength(8);
+    expect(type.ids.every(
+      (id) => toutes.find((c) => c.id === id)!.type === 'Pièges et confusions')).toBe(true);
+    const marques = construireSessionCartes([edA, edB], etat, {
+      mode: 'marques', maintenant: t, rnd: () => 0.42,
+    })!;
+    expect(marques.ids.length).toBeGreaterThan(0);
+    expect(marques.ids.every(
+      (id) => toutes.find((c) => c.id === id)!.faitId === 'a-f1')).toBe(true);
+    const refaire = construireSessionCartes([edA, edB], etat, {
+      mode: 'refaire', ids: [toutes[0].id, toutes[0].id, 'inexistante'], maintenant: t,
+    })!;
+    expect(refaire.ids).toEqual([toutes[0].id]);
+  });
+
+  it('lien carte-fait seulement si appariement net', () => {
+    expect(faitCarte('Hôpital Manga a, 167 lits', '167 lits opérationnels', edA.faits)?.id)
+      .toBe('a-f1');
+    expect(faitCarte('Sujet sans rapport', 'Rien ici', edA.faits)).toBeNull();
+  });
+
+  it('migration : ancien état préservé, cartes ajoutées vides', () => {
+    const ancien = {
+      lus: ['x'], favoris: ['y'], aRevoir: [], testsTermines: 3,
+      qcm: { q1: appliquerReponse(undefined, true, t) },
+      session: {
+        mode: 'semaine', editionId: 'e1', titre: 'T', ids: ['q1'], index: 0,
+        reponses: { q1: 2 }, validees: [], demarreeLe: t.toISOString(), terminee: false,
+      },
+      derniereEditionVue: 'e1',
+    };
+    const migre = migrerEtat(ancien);
+    expect(migre.lus).toEqual(['x']);
+    expect(migre.favoris).toEqual(['y']);
+    expect(migre.testsTermines).toBe(3);
+    expect(migre.qcm.q1.ok).toBe(1);
+    expect(migre.session?.reponses.q1).toEqual([2]);
+    expect(migre.cartes).toEqual({});
+    expect(migre.sessionCartes).toBeNull();
+    expect(migrerEtat(null).cartes).toEqual({});
   });
 });
