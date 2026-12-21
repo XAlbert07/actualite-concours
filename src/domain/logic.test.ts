@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, dateJour, estDue, faiblesses, filtrerFaits,
+  construireSession, construireSessionCartes, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
   notificationsNonLues, planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
@@ -90,6 +90,20 @@ describe('bilanSession', () => {
     const b = bilanSession(s, [ed1]);
     expect(b).toMatchObject({ total: 20, ok: 19, ko: 1, pct: 95, tone: 'excellent' });
     expect(b.ratees.map((q) => q.id)).toEqual(['e1-q0']);
+  });
+});
+
+describe('correctionComplete', () => {
+  it('consultée sans réponse : ni juste ni ratée, ordre conservé', () => {
+    const s = construireSession('semaine', [ed1], ETAT_VIDE, 'e1')!;
+    const q0 = ed1.qcm[0];
+    s.reponses[q0.id] = [...q0.bonnesReponses];
+    s.validees = [q0.id];
+    s.consultation = true; s.terminee = true;
+    const lignes = correctionComplete(s, [ed1]);
+    expect(lignes).toHaveLength(20);
+    expect(lignes[0]).toMatchObject({ repondue: true, juste: true });
+    expect(lignes[1]).toMatchObject({ repondue: false, juste: false });
   });
 });
 

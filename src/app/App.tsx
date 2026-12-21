@@ -3,7 +3,7 @@ import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQcm } from '../domain/types';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, dateJour, editionSemaine,
+  construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
   faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
   planDuJour, progressionLecture, questionsDues,
@@ -41,19 +41,76 @@ const MODE_LABEL: Record<ModeTest, string> = {
   rappel: 'Rappel espacé',
 };
 
+/* Navigation : chaque écran est une route complète (onglet, période,
+   domaine, fiche, session, défilement). Les routes vivent dans
+   l'historique du téléphone : le bouton retour recule d'un niveau à
+   la fois et ne sort que depuis l'accueil. Chaque onglet garde sa
+   dernière route, et la route courante est sauvée en session pour
+   rouvrir exactement à la même place après une mise à jour. */
+type EcranReviser = 'accueil' | 'session' | 'bilan';
+interface Route {
+  view: View;
+  editionId: string | null;
+  faitId: string | null;
+  faitBack: View;
+  domaine: Zone | null;
+  recherche: string;
+  choixRetour: View;
+  essentielPos: number;
+  reviserEcran: EcranReviser;
+  carteRevelee: boolean;
+  coachApercuId: string | null;
+  scrollY: number;
+}
+const ROUTE_DEFAUT: Route = {
+  view: 'home', editionId: null, faitId: null, faitBack: 'actus',
+  domaine: null, recherche: '', choixRetour: 'home', essentielPos: 0,
+  reviserEcran: 'accueil', carteRevelee: false, coachApercuId: null, scrollY: 0,
+};
+const CLE_ROUTE = 'actualite-route-en-cours';
+const CLE_MAJ = 'actualite-mise-a-jour-en-cours';
+function ongletDe(r: Route): View {
+  return r.view === 'fait' ? (r.faitBack === 'majeurs' ? 'actus' : r.faitBack)
+    : r.view === 'majeurs' ? 'actus'
+    : r.view === 'test' || r.view === 'bilan' ? 'qcm'
+    : r.view === 'coach-choix' ? r.choixRetour : r.view;
+}
+function routeSauvee(): Route | null {
+  try {
+    // Restauration seulement après une mise à jour demandée : une
+    // réouverture ordinaire repart de l'accueil, comme avant.
+    if (sessionStorage.getItem(CLE_MAJ) !== '1') return null;
+    sessionStorage.removeItem(CLE_MAJ);
+    const brut = sessionStorage.getItem(CLE_ROUTE);
+    if (!brut) return null;
+    const r = JSON.parse(brut) as Partial<Route>;
+    if (!r || typeof r.view !== 'string') return null;
+    return { ...ROUTE_DEFAUT, ...r };
+  } catch { return null; }
+}
+
 export default function App() {
   const [editions, setEditions] = useState<Edition[] | null>(null);
   const [etat, setEtat] = useState<Etat>(() => loadEtat());
-  const [view, setView] = useState<View>('home');
-  const [editionId, setEditionId] = useState<string | null>(null);
-  const [faitId, setFaitId] = useState<string | null>(null);
-  const [faitBack, setFaitBack] = useState<View>('actus');
-  const [domaine, setDomaine] = useState<Zone | null>(null);
-  const [recherche, setRecherche] = useState('');
+  const [routeInitiale] = useState<Route>(() => routeSauvee() ?? ROUTE_DEFAUT);
+  const [view, setView] = useState<View>(routeInitiale.view);
+  const [editionId, setEditionId] = useState<string | null>(routeInitiale.editionId);
+  const [faitId, setFaitId] = useState<string | null>(routeInitiale.faitId);
+  const [faitBack, setFaitBack] = useState<View>(routeInitiale.faitBack);
+  const [domaine, setDomaine] = useState<Zone | null>(routeInitiale.domaine);
+  const [recherche, setRecherche] = useState(routeInitiale.recherche);
+  const [essentielPos, setEssentielPos] = useState(routeInitiale.essentielPos);
+  const [reviserEcran, setReviserEcran] = useState<EcranReviser>(routeInitiale.reviserEcran);
+  const [carteRevelee, setCarteRevelee] = useState(routeInitiale.carteRevelee);
+  const [choixRetour, setChoixRetour] = useState<View>(routeInitiale.choixRetour);
+  const [coachApercuId, setCoachApercuId] = useState<string | null>(routeInitiale.coachApercuId);
   const [error, setError] = useState<string | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const [installApp, setInstallApp] = useState<(() => Promise<boolean>) | null>(null);
-  const [ouvrirCartes, setOuvrirCartes] = useState(0);
+  const routeRef = useRef<Route>(routeInitiale);
+  const profondeurRef = useRef(0);
+  const pileRef = useRef<Route[]>([routeInitiale]);
+  const routesOnglets = useRef<Partial<Record<View, Route>>>({ [ongletDe(routeInitiale)]: routeInitiale });
   const [permissionNotif, setPermissionNotif] = useState<PermissionNotifications>(
     () => permissionNotifications());
 
@@ -74,9 +131,9 @@ export default function App() {
           ? eds.find((e) => e.faits.some((f) => f.id === faitDemande)) : null;
         if (faitDemande && editionDemandee) {
           if ((editionDemandee.type ?? 'semaine') === 'majeurs') {
-            setView('majeurs');
+            naviguer({ view: 'majeurs' }, { remplacer: true });
           } else {
-            setFaitId(faitDemande); setFaitBack('home'); setView('fait');
+            naviguer({ view: 'fait', faitId: faitDemande, faitBack: 'home' }, { remplacer: true });
           }
           window.history.replaceState(null, '', window.location.pathname);
         }
@@ -93,24 +150,102 @@ export default function App() {
     });
   }, []);
 
-  const go = useCallback((v: View) => { setView(v); window.scrollTo(0, 0); }, []);
-  const goDomaines = useCallback((retourSemaine = false) => {
-    setDomaine(null); setRecherche('');
-    if (retourSemaine && editions) {
-      const sem = editionSemaine(editions);
-      if (sem) setEditionId(sem.id);
-    }
-    go('actus');
-  }, [go, editions]);
-  const changerEdition = useCallback((id: string) => {
-    setEditionId(id); setDomaine(null); setRecherche('');
-    // Nouvelle période = nouvelle page : on arrive en haut, sur son titre,
-    // jamais au milieu de la liste là où le doigt a cliqué.
-    window.scrollTo(0, 0);
+  const appliquerRoute = useCallback((r: Route) => {
+    routeRef.current = r;
+    routesOnglets.current[ongletDe(r)] = r;
+    try { sessionStorage.setItem(CLE_ROUTE, JSON.stringify(r)); } catch { /* session pleine */ }
+    setView(r.view); setEditionId(r.editionId); setFaitId(r.faitId);
+    setFaitBack(r.faitBack); setDomaine(r.domaine); setRecherche(r.recherche);
+    setChoixRetour(r.choixRetour); setEssentielPos(r.essentielPos);
+    setReviserEcran(r.reviserEcran); setCarteRevelee(r.carteRevelee);
+    setCoachApercuId(r.coachApercuId);
+    window.scrollTo(0, r.scrollY);
+    requestAnimationFrame(() => requestAnimationFrame(
+      () => window.scrollTo(0, r.scrollY)));
   }, []);
-  // Position dans Actualités, pour retrouver sa place au retour d'une fiche.
-  const scrollActus = useRef(0);
+  const naviguer = useCallback((patch: Partial<Route>, opts?: { remplacer?: boolean; garderScroll?: boolean }) => {
+    const courante: Route = { ...routeRef.current, scrollY: window.scrollY };
+    routesOnglets.current[ongletDe(courante)] = courante;
+    const suivante: Route = {
+      ...courante, ...patch,
+      scrollY: patch.scrollY ?? (opts?.garderScroll ? courante.scrollY : 0),
+    };
+    if (opts?.remplacer) {
+      pileRef.current[profondeurRef.current] = suivante;
+      window.history.replaceState({ route: suivante, profondeur: profondeurRef.current }, '');
+    } else {
+      pileRef.current[profondeurRef.current] = courante;
+      window.history.replaceState({ route: courante, profondeur: profondeurRef.current }, '');
+      profondeurRef.current += 1;
+      pileRef.current = pileRef.current.slice(0, profondeurRef.current);
+      pileRef.current.push(suivante);
+      window.history.pushState({ route: suivante, profondeur: profondeurRef.current }, '');
+    }
+    appliquerRoute(suivante);
+  }, [appliquerRoute]);
+  // Bouton retour dans l'app : même chemin que le bouton du téléphone.
+  const retour = useCallback((repli: Partial<Route>) => {
+    // Reculer dans l'historique seulement si l'écran précédent est
+    // bien le parent visé ; sinon aller directement au parent
+    // (ex. fiche suivante, puis Retour : on revient à la liste,
+    // pas à la fiche précédente).
+    const precedente = pileRef.current[profondeurRef.current - 1];
+    const parentJuste = precedente
+      && (!repli.view || precedente.view === repli.view)
+      && (!repli.reviserEcran || precedente.reviserEcran === repli.reviserEcran);
+    if (profondeurRef.current > 0 && parentJuste) window.history.back();
+    else naviguer(repli);
+  }, [naviguer]);
+  // Historique interne : entrée initiale + bouton retour du téléphone.
+  useEffect(() => {
+    if (routeRef.current.view !== 'home') {
+      // Après une mise à jour, l'historique repart de zéro : on repose
+      // l'accueil dessous pour que retour recule au lieu de sortir.
+      window.history.replaceState({ route: ROUTE_DEFAUT, profondeur: 0 }, '');
+      pileRef.current = [ROUTE_DEFAUT, routeRef.current];
+      profondeurRef.current = 1;
+      window.history.pushState({ route: routeRef.current, profondeur: 1 }, '');
+    } else {
+      window.history.replaceState(
+        { route: routeRef.current, profondeur: profondeurRef.current }, '');
+    }
+    const surRetour = (e: PopStateEvent) => {
+      const etatHist = e.state as { route?: Route; profondeur?: number } | null;
+      profondeurRef.current = etatHist?.profondeur ?? 0;
+      const r = etatHist?.route ? { ...ROUTE_DEFAUT, ...etatHist.route } : ROUTE_DEFAUT;
+      pileRef.current[profondeurRef.current] = r;
+      appliquerRoute(r);
+    };
+    window.addEventListener('popstate', surRetour);
+    const sauverPlace = () => {
+      const r: Route = { ...routeRef.current, scrollY: window.scrollY };
+      try { sessionStorage.setItem(CLE_ROUTE, JSON.stringify(r)); } catch { /* ignore */ }
+    };
+    window.addEventListener('beforeunload', sauverPlace);
+    return () => {
+      window.removeEventListener('popstate', surRetour);
+      window.removeEventListener('beforeunload', sauverPlace);
+    };
+  }, [appliquerRoute]);
+  // Restauration après mise à jour : retrouver le défilement exact.
+  useEffect(() => {
+    if (routeInitiale.scrollY > 0) {
+      const t = window.setTimeout(() => window.scrollTo(0, routeInitiale.scrollY), 60);
+      return () => window.clearTimeout(t);
+    }
+  }, [routeInitiale.scrollY, editions != null]);
 
+  const go = useCallback((v: View) => { naviguer({ view: v }); }, [naviguer]);
+  const changerEdition = useCallback((id: string) => {
+    // Nouvelle période = nouvelle page : on arrive en haut, sur son titre.
+    naviguer({ editionId: id, domaine: null, recherche: '' });
+  }, [naviguer]);
+  const choisirDomaine = useCallback((z: Zone | null) => {
+    naviguer({ domaine: z });
+  }, [naviguer]);
+  const changerRecherche = useCallback((r: string) => {
+    naviguer({ recherche: r }, { remplacer: true, garderScroll: true });
+  }, [naviguer]);
   const edition = useMemo(
     () => editions?.find((e) => e.id === editionId && (e.type ?? 'semaine') !== 'majeurs')
       ?? (editions ? editionSemaine(editions) : null),
@@ -163,18 +298,11 @@ export default function App() {
     update((s) => {
       if (!s.notificationsVues.includes(id)) s.notificationsVues.push(id);
     });
-    if (back === 'actus') scrollActus.current = window.scrollY;
-    setFaitId(id); setFaitBack(back); setView('fait'); window.scrollTo(0, 0);
-  }, [update]);
+    naviguer({ view: 'fait', faitId: id, faitBack: back });
+  }, [update, naviguer]);
   const retourFiche = useCallback(() => {
-    setView(faitBack);
-    if (faitBack === 'actus') {
-      // Retrouver la ligne du fait qu'on vient de lire, pas le haut de page.
-      requestAnimationFrame(() => window.scrollTo(0, scrollActus.current));
-    } else {
-      window.scrollTo(0, 0);
-    }
-  }, [faitBack]);
+    retour({ view: faitBack });
+  }, [retour, faitBack]);
 
   const startTest = useCallback((mode: ModeTest, cibleId?: string) => {
     if (!editions) return;
@@ -182,8 +310,8 @@ export default function App() {
       cibleId ?? edition?.id ?? null);
     if (!session) return;
     update((s) => { s.session = session; });
-    go('test');
-  }, [editions, etat, edition, update, go]);
+    naviguer({ view: 'test' });
+  }, [editions, etat, edition, update, naviguer]);
 
   const demarrerCartes = useCallback((
     mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string },
@@ -195,22 +323,37 @@ export default function App() {
     });
     if (!session) return;
     update((s) => { s.sessionCartes = session; });
-    setOuvrirCartes((n) => n + 1);
-    go('reviser');
-  }, [editions, etat, edition, update, go]);
+    naviguer({ view: 'reviser', reviserEcran: 'session', carteRevelee: false });
+  }, [editions, etat, edition, update, naviguer]);
   const ouvrirPeriode = useCallback((id: string) => {
-    setEditionId(id); setDomaine(null); setRecherche('');
-    go('actus');
-  }, [go]);
+    naviguer({ view: 'actus', editionId: id, domaine: null, recherche: '' });
+  }, [naviguer]);
 
-  const active: View = view === 'fait' ? (faitBack === 'majeurs' ? 'actus' : faitBack)
-    : view === 'majeurs' ? 'actus'
-    : view === 'test' || view === 'bilan' ? 'qcm'
-    : view === 'coach-choix' ? 'home' : view;
-  const [choixRetour, setChoixRetour] = useState<View>('home');
-  const ouvrirChoixCoach = useCallback((retour: View) => {
-    setChoixRetour(retour); go('coach-choix');
-  }, [go]);
+  const active: View = ongletDe(routeRef.current.view === view ? routeRef.current : { ...routeRef.current, view, faitBack, choixRetour });
+  const ouvrirChoixCoach = useCallback((retourVue: View) => {
+    naviguer({ view: 'coach-choix', choixRetour: retourVue, coachApercuId: null });
+  }, [naviguer]);
+  // Onglets : chacun garde sa place. Retoucher l'onglet courant depuis
+  // une sous-page ramène à sa page principale ; déjà dessus, en haut.
+  const allerOnglet = useCallback((v: View) => {
+    const courante = routeRef.current;
+    if (ongletDe(courante) === v) {
+      const racine: Partial<Route> = v === 'actus'
+        ? { view: 'actus', domaine: null, recherche: '' }
+        : v === 'reviser' ? { view: 'reviser', reviserEcran: 'accueil' }
+        : { view: v };
+      if (courante.view === v && (v !== 'actus' || courante.domaine == null)
+        && (v !== 'reviser' || courante.reviserEcran === 'accueil')) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      naviguer(racine);
+      return;
+    }
+    const gardee = routesOnglets.current[v];
+    if (gardee) naviguer({ ...gardee });
+    else naviguer({ view: v, ...(v === 'reviser' ? { reviserEcran: 'accueil' as EcranReviser } : {}) });
+  }, [naviguer]);
 
   return (
     <>
@@ -244,7 +387,15 @@ export default function App() {
         {applyUpdate && (
           <section className="notice">
             <p><b>Nouvelles actualités disponibles.</b> Ta progression est conservée.</p>
-            <button className="btn primary" onClick={applyUpdate}>Mettre à jour</button>
+            <button className="btn primary" onClick={() => {
+              // Mémoriser la place exacte avant le rechargement.
+              const r: Route = { ...routeRef.current, scrollY: window.scrollY };
+              try {
+                sessionStorage.setItem(CLE_ROUTE, JSON.stringify(r));
+                sessionStorage.setItem(CLE_MAJ, '1');
+              } catch { /* ignore */ }
+              applyUpdate();
+            }}>Mettre à jour</button>
           </section>
         )}
         {installApp && (
@@ -283,6 +434,7 @@ export default function App() {
 
         {editions && semaine && view === 'home' && (
           <Home editions={editions} edition={semaine} etat={etat} update={update}
+            pos={essentielPos} setPos={(n) => naviguer({ essentielPos: n }, { remplacer: true, garderScroll: true })}
             go={go} openFait={openFait} startTest={startTest}
             demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
             ouvrirChoixCoach={() => ouvrirChoixCoach('home')} />
@@ -292,12 +444,12 @@ export default function App() {
             edition={edition} etat={etat}
             changerEdition={changerEdition} openFait={openFait}
             ouvrirMajeurs={() => go('majeurs')}
-            domaine={domaine} setDomaine={setDomaine}
-            recherche={recherche} setRecherche={setRecherche} />
+            domaine={domaine} setDomaine={choisirDomaine}
+            recherche={recherche} setRecherche={changerRecherche} />
         )}
         {editions && view === 'majeurs' && (
           <FaitsMajeurs espaces={majeurs} etat={etat} openFait={openFait}
-            startTest={startTest} goBack={() => go('actus')} />
+            startTest={startTest} goBack={() => retour({ view: 'actus' })} />
         )}
         {editions && edition && view === 'fait' && fait && (
           <FicheFait fait={fait.fait} edition={fait.edition} etat={etat} update={update}
@@ -308,24 +460,31 @@ export default function App() {
           <Reviser editions={editions} periodes={editionsPeriodes(editions)}
             edition={edition} etat={etat} update={update}
             changerEdition={changerEdition} openFait={openFait}
-            ouvrirCartes={ouvrirCartes}
+            ecran={reviserEcran}
+            setEcran={(e) => naviguer({ reviserEcran: e, carteRevelee: false })}
+            retourAccueil={() => retour({ view: 'reviser', reviserEcran: 'accueil' })}
+            revele={carteRevelee}
+            setRevele={(b) => naviguer({ carteRevelee: b }, { remplacer: true, garderScroll: true })}
             ouvrirChoixCoach={() => ouvrirChoixCoach('reviser')} />
         )}
         {editions && edition && view === 'qcm' && (
           <QcmHome editions={editions} periodes={editionsPeriodes(editions)}
             edition={edition} etat={etat}
             changerEdition={changerEdition} startTest={startTest}
-            reprendre={() => go(etat.session?.terminee ? 'bilan' : 'test')} />
+            reprendre={() => naviguer({ view: etat.session?.terminee ? 'bilan' : 'test' })} />
         )}
         {editions && view === 'test' && etat.session && (
           <Test editions={editions} etat={etat} update={update}
-            onFinish={() => go('bilan')} goQcm={() => go('qcm')} />
+            onFinish={() => naviguer({ view: 'bilan' })}
+            goQcm={() => retour({ view: 'qcm' })} />
         )}
         {view === 'coach-choix' && (
           <ChoixCoach etat={etat} update={update}
+            apercuId={coachApercuId ?? etat.coachId}
+            setApercuId={(id) => naviguer({ coachApercuId: id }, { remplacer: true })}
             permissionNotif={permissionNotif}
             demanderNotif={() => { void demanderNotifications().then(setPermissionNotif); }}
-            goBack={() => go(choixRetour)} />
+            goBack={() => retour({ view: choixRetour })} />
         )}
         {editions && view === 'bilan' && etat.session && (
           <Bilan editions={editions} etat={etat} go={go} startTest={startTest} />
@@ -335,7 +494,7 @@ export default function App() {
       <nav className="bottom" aria-label="Navigation principale">
         {NAV.map(([v, label, ic]) => (
           <button key={v} className={active === v ? 'on' : ''} aria-label={label}
-            onClick={() => (v === 'actus' ? goDomaines(false) : go(v))}>
+            onClick={() => allerOnglet(v)}>
             <span className="nav-ic">
               <Icon name={ic} />
               {v === 'actus' && notifications.length > 0 && (
@@ -423,9 +582,10 @@ function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, update, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
+function Home({ editions, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
   editions: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
+  pos: number; setPos: (n: number) => void;
   go: (v: View) => void;
   openFait: (id: string, back: View) => void; startTest: (m: ModeTest) => void;
   demarrerCartes: (mode: ModeCartes) => void;
@@ -441,8 +601,6 @@ function Home({ editions, edition, etat, update, go, openFait, startTest, demarr
       .filter((f): f is Fait => f != null),
     [edition],
   );
-  const [pos, setPos] = useState(0);
-  useEffect(() => { setPos(0); }, [edition.id]);
   const faitEss = essentiel[Math.min(pos, Math.max(essentiel.length - 1, 0))];
   const marques = editions.flatMap((e) => e.faits)
     .filter((f) => etat.favoris.includes(f.id) || etat.aRevoir.includes(f.id));
@@ -565,7 +723,7 @@ function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ou
     const auto = new Set<string>();
     const memeJour = (iso: string) => dateJour(new Date(iso)) === jour;
     if (etat.sessionCartes?.terminee && memeJour(etat.sessionCartes.demarreeLe)) auto.add('cartes');
-    if (etat.session?.terminee && memeJour(etat.session.demarreeLe)) auto.add('qcm');
+    if (etat.session?.terminee && !etat.session.consultation && memeJour(etat.session.demarreeLe)) auto.add('qcm');
     if (!etapes.some((e) => e.id === 'essentiel')) auto.add('essentiel');
     const voulues = [...new Set([...faites, ...auto])]
       .filter((id) => etapes.some((e) => e.id === id) || id === 'essentiel');
@@ -669,14 +827,14 @@ function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ou
    Plusieurs personnages 3D, aperçu vivant un à la fois, état actif
    impossible à manquer, prénom persisté local, jamais bloquant. */
 
-function ChoixCoach({ etat, update, permissionNotif, demanderNotif, goBack }: {
+function ChoixCoach({ etat, update, apercuId, setApercuId, permissionNotif, demanderNotif, goBack }: {
   etat: Etat;
   update: (m: (s: Etat) => void) => void;
+  apercuId: string; setApercuId: (id: string) => void;
   permissionNotif: PermissionNotifications;
   demanderNotif: () => void;
   goBack: () => void;
 }) {
-  const [apercuId, setApercuId] = useState(etat.coachId);
   const [nomSaisi, setNomSaisi] = useState(etat.nomUtilisateur);
   const [message, setMessage] = useState('');
   const apercu = personnageCoach(apercuId);
@@ -736,7 +894,7 @@ function ChoixCoach({ etat, update, permissionNotif, demanderNotif, goBack }: {
               className={`action-row periode-row coach-row${estActif ? ' on' : ''}${estApercu && !estActif ? ' apercu' : ''}`}
               aria-pressed={estApercu}
               aria-current={estActif ? 'true' : undefined}
-              onClick={() => { setApercuId(c.id); setMessage(''); window.scrollTo(0, 0); }}>
+              onClick={() => { setApercuId(c.id); setMessage(''); }}>
               <span className="action-ic"><Icon name="star" /></span>
               <span className="action-main">
                 <span className="action-title">{c.nom}</span>
@@ -841,9 +999,7 @@ function Actus({ editions, majeurs, edition, etat, changerEdition, openFait, ouv
   const groupes = grouperParTheme(faitsDomaine);
   const lusDomaine = faitsDomaine.filter((f) => etat.lus.includes(f.id)).length;
   // Changer de domaine = changer de page : on arrive en haut, période visible.
-  const choisirDomaine = (z: Zone | null) => {
-    setDomaine(z); window.scrollTo(0, 0);
-  };
+  const choisirDomaine = (z: Zone | null) => { setDomaine(z); };
 
   return (
     <>
@@ -1178,30 +1334,21 @@ const TYPES_CARTES = [
   'Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions',
 ];
 
-function Reviser({ editions, periodes, edition, etat, update, changerEdition, openFait, ouvrirCartes, ouvrirChoixCoach }: {
+function Reviser({ editions, periodes, edition, etat, update, changerEdition, openFait, ecran, setEcran, retourAccueil, revele, setRevele, ouvrirChoixCoach }: {
   editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
-  ouvrirCartes: number;
+  ecran: EcranReviser; setEcran: (e: EcranReviser) => void;
+  retourAccueil: () => void;
+  revele: boolean; setRevele: (b: boolean) => void;
   ouvrirChoixCoach: () => void;
 }) {
   const perso = personnageCoach(etat.coachId);
   const nom = etat.nomUtilisateur;
-  const [ecran, setEcran] = useState<'accueil' | 'session' | 'bilan'>('accueil');
-  const [revele, setRevele] = useState(false);
   const [reaction, setReaction] = useState<{ humeur: HumeurCoach; phrase: string; signal: number } | null>(null);
-  // Chaque écran de Réviser s'ouvre en haut : accueil, session, bilan.
-  useEffect(() => { window.scrollTo(0, 0); }, [ecran]);
   const session = etat.sessionCartes;
   // Session lancée depuis le plan du jour sur l'accueil : on l'ouvre ici.
-  useEffect(() => {
-    if (ouvrirCartes > 0 && etat.sessionCartes && !etat.sessionCartes.terminee) {
-      setRevele(false);
-      setEcran('session');
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ouvrirCartes]);
   const toutes = useMemo(() => toutesCartes(editions), [editions]);
   const pointsFaibles = useMemo(() => faiblesses(editions, etat), [editions, etat]);
   const vues = Object.keys(etat.qcm).length + Object.keys(etat.cartes).length;
@@ -1225,9 +1372,7 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
     });
     if (!nouvelle) return;
     update((s) => { s.sessionCartes = nouvelle; });
-    setRevele(false);
     setEcran('session');
-    window.scrollTo(0, 0);
   };
 
   if (ecran === 'session' && session && !session.terminee) {
@@ -1253,14 +1398,13 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
             else s.sessionCartes.index += 1;
           }
         });
-        setRevele(false);
         if (derniere) setEcran('bilan');
-        window.scrollTo(0, 0);
+        else { setRevele(false); window.scrollTo(0, 0); }
         }, 1150);
       };
       return (
         <>
-          <button className="back-link" onClick={() => setEcran('accueil')}>
+          <button className="back-link" onClick={retourAccueil}>
             <Icon name="back" /> Mettre en pause
           </button>
           <div className="q-head">
@@ -1372,7 +1516,7 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
         <button className="btn primary primary-action" onClick={() => demarrer('jour')}>
           Réviser 10 autres cartes
         </button>
-        <button className="btn ghost" onClick={() => setEcran('accueil')}>
+        <button className="btn ghost" onClick={retourAccueil}>
           Retour à Réviser
         </button>
       </>
@@ -1398,7 +1542,7 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
 
       {session && !session.terminee ? (
         <button className="btn primary primary-action"
-          onClick={() => { setRevele(false); setEcran('session'); }}>
+          onClick={() => setEcran('session')}>
           Reprendre la session · carte {session.index + 1}/{session.ids.length}
         </button>
       ) : (
@@ -1552,6 +1696,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
       </section>
     );
   }
+  const [confirmerCorrection, setConfirmerCorrection] = useState(false);
   const q: Qcm = entree.q;
   const selected = session.reponses[id] ?? [];
   const revealed = session.validees.includes(id);
@@ -1590,6 +1735,15 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
       update((s) => { if (s.session) s.session.index += 1; });
       window.scrollTo(0, 0);
     }
+  };
+  const voirCorrectionComplete = () => {
+    update((s) => {
+      if (s.session && !s.session.terminee) {
+        s.session.terminee = true;
+        s.session.consultation = true;
+      }
+    });
+    onFinish();
   };
   const precedent = () => {
     update((s) => { if (s.session && s.session.index > 0) s.session.index -= 1; });
@@ -1647,6 +1801,24 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
       <button className="pause-btn" onClick={goQcm}>
         Mettre en pause, reprendre plus tard
       </button>
+      {!confirmerCorrection ? (
+        <button className="pause-btn" onClick={() => setConfirmerCorrection(true)}>
+          Voir la correction complète
+        </button>
+      ) : (
+        <section className="notice correction-confirm">
+          <p><b>Voir toutes les corrections maintenant ?</b> Les questions
+            sans réponse ne compteront ni juste ni fausse.</p>
+          <div className="notice-actions">
+            <button className="btn primary" onClick={voirCorrectionComplete}>
+              Voir la correction
+            </button>
+            <button className="btn ghost" onClick={() => setConfirmerCorrection(false)}>
+              Continuer le test
+            </button>
+          </div>
+        </section>
+      )}
     </>
   );
 }
@@ -1658,6 +1830,41 @@ function Bilan({ editions, etat, go, startTest }: {
   const session = etat.session!;
   const b = bilanSession(session, editions);
   const ratees = questionsRatees(editions, etat).length;
+  const [toutVoir, setToutVoir] = useState(false);
+  if (session.consultation || toutVoir) {
+    const lignes = correctionComplete(session, editions);
+    const repondues = lignes.filter((l) => l.repondue).length;
+    return (
+      <>
+        <section className="card bilan-hero">
+          <div className="bilan-kicker">{session.titre}</div>
+          <p className="bilan-mention">Correction complète</p>
+          <p className="bilan-next">
+            {repondues} question{repondues > 1 ? 's' : ''} répondue{repondues > 1 ? 's' : ''} sur {lignes.length}.
+            Les autres sont consultées : elles ne comptent ni juste ni fausse.
+          </p>
+        </section>
+        <section className="card" aria-label="Correction complète">
+          {lignes.map(({ q, repondue, juste }, i) => (
+            <div className="wrong-item" key={q.id}>
+              <div className="w-statement">{i + 1}. {q.question}</div>
+              <div className="w-answer">Réponses justes : {libelleBonneReponse(q)}</div>
+              <p className="w-expl">{q.explication}</p>
+              <div className="w-theme">
+                {ZONE_LABEL[q.zone]} · {repondue ? (juste ? 'Répondue juste' : 'Répondue, à retravailler') : 'Consultée sans réponse'}
+              </div>
+            </div>
+          ))}
+        </section>
+        {ratees > 0 && (
+          <button className="btn primary" onClick={() => startTest('ratees')}>
+            Retravailler les ratées maintenant
+          </button>
+        )}
+        <button className="btn ghost" onClick={() => go('home')}>Retour à l’accueil</button>
+      </>
+    );
+  }
   return (
     <>
       <section className="card bilan-hero">
@@ -1697,6 +1904,9 @@ function Bilan({ editions, etat, go, startTest }: {
           Retravailler les ratées maintenant
         </button>
       )}
+      <button className="pause-btn" onClick={() => setToutVoir(true)}>
+        Voir la correction complète
+      </button>
       <section className="card list-card">
         <ActionRow icon="zap" titre="Révision éclair"
           sub="Dates, noms, chiffres et pièges"

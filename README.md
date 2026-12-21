@@ -280,6 +280,23 @@ nouveaux totaux. Dimanche, l'édition complète transforme cet espace
 en semaine complète en gardant identifiants, fiches et QCM, sans
 doublon. »
 
+## Navigation et correction complète (21/12/2026 soir)
+
+Mêmes corrections que Nebila Prépa, adaptées : chaque écran est une
+route complète (onglet, période, domaine, fiche, session, défilement)
+dans l'historique du téléphone. Le bouton retour recule d'un niveau
+à la fois (fiche, domaine, domaines, accueil) et ne sort que depuis
+l'accueil. Chaque onglet garde sa place au retour. Une mise à jour
+mémorise la place exacte avant le rechargement et rouvre au même
+endroit ; une réouverture ordinaire repart de l'accueil.
+
+Actualité n'a pas de mode libre/guidé/strict : dans un test QCM, le
+bouton discret « Voir la correction complète », avec confirmation,
+ouvre directement la correction globale de toutes les questions.
+Les questions sans réponse sont « consultées » : ni justes ni
+fausses, aucune statistique, ratée ou échéance de révision touchée,
+le plan du jour du coach n'est pas coché par une consultation.
+
 ## Commandes
 
 ```sh

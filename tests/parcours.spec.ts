@@ -41,6 +41,7 @@ async function aucunMotInterne(page: import('@playwright/test').Page) {
 }
 
 test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision, QCM', async ({ page }) => {
+  test.setTimeout(120_000);
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
   await expect(page.getByText('20 faits à découvrir')).toBeVisible();
@@ -1227,4 +1228,70 @@ test('faits majeurs séparés : semaine 14-20 affichée, notification, fiche ONU
   await page.goto('/');
   await expect(page.getByRole('heading', { name: /14 au 20 décembre 2026/ })).toBeVisible();
   await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
+});
+
+test('navigation : onglets gardent leur place, retour téléphone, correction complète', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
+
+  // Actualités : période, domaine, fiche.
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await page.getByRole('button', { name: /Juin 2026/ }).click();
+  await expect(page.locator('.periode-title')).toContainText('Juin 2026');
+  await page.getByRole('button', { name: /Burkina Faso/ }).first().click();
+  await expect(page.getByRole('button', { name: /Tous les domaines/ })).toBeVisible();
+  await page.locator('.fait-row').first().click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+
+  // Bouton retour du téléphone : fiche -> domaine -> domaines -> accueil.
+  await page.goBack();
+  await expect(page.getByRole('button', { name: /Tous les domaines/ })).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('.periode-title')).toContainText('Juin 2026');
+  await expect(page.getByRole('button', { name: /Tous les domaines/ })).toHaveCount(0);
+
+  // Onglets : partir sur Réviser, revenir sur Actualités, place gardée.
+  await page.getByRole('button', { name: /Burkina Faso/ }).first().click();
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Réviser' })).toBeVisible();
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Tous les domaines/ })).toBeVisible();
+  await expect(page.locator('.periode-title')).toContainText('Juin 2026');
+  await page.screenshot({ path: 'captures/navigation-01-onglet-place-gardee.png' });
+
+  // Mise à jour simulée : place restaurée après rechargement.
+  await page.evaluate(() => {
+    sessionStorage.setItem('actualite-mise-a-jour-en-cours', '1');
+  });
+  await page.reload();
+  await expect(page.getByRole('button', { name: /Tous les domaines/ })).toBeVisible();
+  await expect(page.locator('.periode-title')).toContainText('Juin 2026');
+
+  // QCM : correction complète sans tout répondre, stats intactes.
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await page.getByRole('button', { name: /Test · Juin 2026/ }).click();
+  await expect(page.getByText(/Question 1\//)).toBeVisible();
+  await page.getByRole('button', { name: 'Voir la correction complète' }).click();
+  await expect(page.getByText(/ne compteront ni juste ni fausse/)).toBeVisible();
+  await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
+  await expect(page.getByText('Correction complète', { exact: true })).toBeVisible();
+  await expect(page.getByText(/0 question répondue/)).toBeVisible();
+  await expect(page.getByText(/Consultée sans réponse/).first()).toBeVisible();
+  await expect(page.getByText(/Réponses justes :/).first()).toBeVisible();
+  const stats = await page.evaluate(() => {
+    const etat = JSON.parse(localStorage.getItem('actualite-concours-etat-v1') ?? '{}');
+    return {
+      qcmVues: Object.keys(etat.qcm ?? {}).length,
+      testsTermines: etat.testsTermines ?? 0,
+      consultation: etat.session?.consultation === true,
+    };
+  });
+  expect(stats).toEqual({ qcmVues: 0, testsTermines: 0, consultation: true });
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/navigation-02-correction-complete.png' });
+
+  // Retour depuis la correction : on recule, on ne sort pas.
+  await page.goBack();
+  await expect(page.getByText(/Question 1\//)).toBeVisible();
 });

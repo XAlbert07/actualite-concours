@@ -153,6 +153,10 @@ export interface SessionQcm {
   validees: string[];
   demarreeLe: string;
   terminee: boolean;
+  /** Correction complète consultée sans tout répondre : les questions
+      non validées ne comptent ni juste ni fausse, aucune statistique
+      ni échéance de révision n'est touchée pour elles. */
+  consultation?: boolean;
 }
 
 export interface CarteStat {

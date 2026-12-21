@@ -157,6 +157,26 @@ export function bilanSession(session: SessionQcm, editions: Edition[]): Bilan {
   return { total, ok, ko: total - ok, pct, mention, suite, tone, ratees };
 }
 
+export interface LigneCorrection {
+  q: Qcm;
+  /** Répondue et validée pendant le test, ou seulement consultée. */
+  repondue: boolean;
+  juste: boolean;
+}
+
+/** Correction complète d'une session : toutes les questions, dans
+    l'ordre, avec leur état réel. Une question consultée sans réponse
+    n'est ni juste ni ratée. */
+export function correctionComplete(session: SessionQcm, editions: Edition[]): LigneCorrection[] {
+  const parId = new Map(editions.flatMap((e) => e.qcm).map((q) => [q.id, q]));
+  return session.ids.flatMap((id) => {
+    const q = parId.get(id);
+    if (!q) return [];
+    const repondue = session.validees.includes(id);
+    return [{ q, repondue, juste: repondue && selectionJuste(session.reponses[id], q) }];
+  });
+}
+
 export interface NotificationFait { fait: Fait; edition: Edition }
 
 /** Notifications dans l'app : faits majeurs pas encore ouverts.
