@@ -1,0 +1,960 @@
+{
+  "id": "2026-04",
+  "type": "mois",
+  "titre": "Avril 2026",
+  "debut": "2026-04-01",
+  "fin": "2026-04-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "RPP : An I le 1er avril 2026, Manifeste de 52 pages et 6 chapitres lancé le 26 avril à Bobo-Dioulasso.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Réserve militaire : projet transmis à l'ALP le 24 avril, objectif de 100 000 réservistes d'ici fin 2026.",
+      "probabilite": 5
+    },
+    {
+      "texte": "SOFITEX nationalisée le 16 avril : l'État, déjà à environ 89 %, vise 100 % du capital de 19,5 milliards FCFA.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mali : attaques coordonnées le 25 avril, le ministre de la Défense Sadio Camara tué dans l'attaque de sa résidence à Kati, décès confirmé le 26 avril.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Bénin : Romuald Wadagni proclamé élu président avec 94,27 % le 16 avril, mandat de sept ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "États-Unis-Iran : cessez-le-feu de deux semaines annoncé le 8 avril, médiation du Pakistan, détroit d'Ormuz au centre.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-04-f01",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "An I de la Révolution Progressiste Populaire",
+      "date": "2026-04-01",
+      "lieu": "Palais de Koulouba, Ouagadougou",
+      "quoi": "Retiens la date repère : la Révolution Progressiste Populaire, la **RPP**, a été proclamée le **1er avril 2025**. Un an après, le capitaine Ibrahim Traoré préside la montée des couleurs des Journées nationales d'engagement patriotique et de participation citoyenne, les **JEPPC**. Il annonce aussi la publication prochaine d'un **Manifeste de la Révolution**.",
+      "pourquoi": "C'est une date que le concours peut tester sous plusieurs formes : proclamation, premier anniversaire, annonce du Manifeste. Trois moments différents, ne les mélange pas.",
+      "aRetenir": "RPP proclamée le 1er avril 2025 · An I le 1er avril 2026 · JEPPC · Manifeste annoncé.",
+      "piege": "Le Manifeste est seulement annoncé le 1er avril ; son lancement a lieu plus tard dans le mois, à Bobo-Dioulasso.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/an-i-de-la-proclamation-de-la-revolution-progressiste-populaire/",
+        "mention": "An I et annonce du Manifeste, 1er avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f02",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Le Manifeste de la RPP est lancé à Bobo-Dioulasso",
+      "date": "2026-04-26",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Le document annoncé le 1er avril devient concret : le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo**, représentant le Président du Faso, lance le Manifeste de la Révolution Progressiste Populaire en marge de la Semaine Nationale de la Culture. Les Premiers ministres du Mali et du Niger sont présents. Le texte fait **52 pages** et compte **6 chapitres**, de la défense nationale au réarmement culturel. Sa traduction dans les langues officielles nationales et en anglais est annoncée.",
+      "pourquoi": "Un texte de référence de la RPP, avec deux chiffres faciles à questionner : 52 pages, 6 chapitres. Retiens aussi la ville, Bobo-Dioulasso, pas Ouagadougou.",
+      "aRetenir": "26 avril 2026 · Bobo-Dioulasso · 52 pages · 6 chapitres · lancé par le Premier ministre.",
+      "piege": "Ne confonds pas le Manifeste, document d'orientation, avec un plan de développement chiffré. Et la traduction est annoncée, pas encore réalisée en avril.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/revolution-progressiste-populaire-le-manifeste-est-disponible/",
+        "mention": "Lancement à Bobo-Dioulasso, 26 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f03",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Réserve militaire : un projet de loi, 100 000 réservistes visés",
+      "date": "2026-04-24",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Le Conseil des ministres examine un projet de loi pour organiser une **réserve militaire**, présenté par le ministre de la Guerre et de la Défense patriotique, le général de division **Célestin Simporé**. L'idée est simple : garder des personnes prêtes à renforcer l'armée si le pays en a besoin. Il y aurait deux groupes : des personnels expérimentés, mobilisables tout de suite, et des citoyens à former. L'objectif annoncé est de recruter et former **100 000 réservistes d'ici fin 2026**. Le texte est transmis à l'Assemblée législative du Peuple.",
+      "pourquoi": "Le piège est dans le statut : en avril, c'est un projet transmis aux députés, pas encore une loi votée. Et 100 000 est un objectif, pas un effectif déjà atteint.",
+      "aRetenir": "24 avril 2026 · projet transmis à l'ALP · deux composantes · objectif 100 000 réservistes fin 2026.",
+      "piege": "Ne confonds pas réservistes et VDP : ce sont deux dispositifs différents. Et ne dis pas que la loi est déjà votée en avril.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-24-avril-2026/",
+        "mention": "Objectif de 100 000 réservistes et présentation par Célestin Simporé ; transmission à l'ALP confirmée par le compte rendu du SIG."
+      }
+    },
+    {
+      "id": "2026-04-f04",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "118 associations dissoutes, puis 359 suspendues",
+      "date": "2026-04-15",
+      "lieu": "Burkina Faso",
+      "quoi": "Deux décisions à ne pas mélanger. Le **15 avril**, **118 associations** sont réputées dissoutes pour non-conformité à la loi n°011-2025/ALT du 17 juillet 2025 sur la liberté d'association. Le **21 avril**, **359 autres associations** sont suspendues pour ne pas avoir renouvelé leurs instances ; celles-là peuvent régulariser leur situation pour reprendre leurs activités.",
+      "pourquoi": "Les deux chiffres et les deux dates sont typiquement questionnables, justement parce qu'on peut les confondre. Dissoute et suspendue, ce n'est pas la même chose.",
+      "aRetenir": "15 avril : 118 dissoutes · 21 avril : 359 suspendues · loi n°011-2025/ALT de 2025 sur la liberté d'association.",
+      "piege": "N'additionne pas les deux chiffres en disant « 477 associations dissoutes » : les 359 sont suspendues et régularisables.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/04/15/burkina-faso-le-gouvernement-dissout-118-associations-pour-non-conformite-avec-la-loi-de-2025/",
+        "mention": "Dissolution du 15 avril ; suspension du 21 avril : Burkina24, 22 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f05",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "SOFITEX nationalisée : l'État vers actionnaire unique",
+      "date": "2026-04-16",
+      "lieu": "Ouagadougou",
+      "quoi": "La SOFITEX, la société des fibres textiles qui achète le coton des producteurs, passe entièrement aux mains de l'État. Le Conseil des ministres adopte deux décrets : la **nationalisation** et les nouveaux statuts. Le capital est de **19,5 milliards de FCFA**, détenu à **89 %** par l'État, **5 %** par ses démembrements et **6 %** par des acteurs privés. L'objectif annoncé : nationaliser les parts privées pour que l'État devienne seul actionnaire, à **100 %**.",
+      "pourquoi": "C'est la souveraineté économique appliquée au coton, filière clé du pays. Retiens que l'État était déjà très majoritaire : on ne crée pas une entreprise publique, on la rend entièrement publique.",
+      "aRetenir": "16 avril 2026 · capital 19,5 milliards FCFA · État 89 %, démembrements 5 %, privés 6 % · objectif 100 % État · filière coton.",
+      "piege": "Ne dis pas que l'État découvre la SOFITEX en avril : il la contrôlait déjà. La nouveauté, c'est la nationalisation des parts privées pour devenir actionnaire unique.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-16-avril-2026/",
+        "mention": "Conseil des ministres du 16 avril 2026, répartition du capital 89 % / 5 % / 6 %."
+      }
+    },
+    {
+      "id": "2026-04-f06",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "22e Semaine Nationale de la Culture à Bobo-Dioulasso",
+      "date": "2026-04-25",
+      "lieu": "Stade Aboubakar-Sangoulé-Lamizana, Bobo-Dioulasso",
+      "quoi": "Trois coups de gong du Président du Faso ouvrent la **22e édition** de la Semaine Nationale de la Culture, la **SNC**, qui se tient du 25 avril au 2 mai. Le thème : « **Culture, jeunesse et transmission des valeurs sociales** ». Le **Ghana** est le pays invité d'honneur, et les trois Premiers ministres de l'AES sont présents.",
+      "pourquoi": "La SNC est un rendez-vous culturel majeur, biennal, à Bobo-Dioulasso. Numéro d'édition, thème et pays invité d'honneur sont les trois repères du concours.",
+      "aRetenir": "25 avril 2026 · Bobo-Dioulasso · 22e édition · Ghana invité d'honneur · thème jeunesse et valeurs sociales.",
+      "piege": "La SNC a lieu tous les deux ans, pas chaque année. Et l'ouverture est en avril, la clôture en mai.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/ceremonie-douverture-officielle-de-la-semaine-nationale-de-la-culture-bobo-2026-un-acte-inconditionnel-de-souverainete-culturelle-dixit-le-capitaine-ibrahim-traore/",
+        "mention": "Cérémonie d'ouverture officielle, Bobo 2026."
+      }
+    },
+    {
+      "id": "2026-04-f07",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "VDP agricoles : la 3e cohorte achève son immersion",
+      "date": "2026-04-07",
+      "lieu": "Badnogo, Ouagadougou",
+      "quoi": "**2 610 entrepreneurs agricoles**, dont **376 femmes**, âgés de 18 à 40 ans, terminent un mois d'immersion patriotique à Badnogo : formation civique et patriotique, discipline militaire, y compris le maniement des armes, et panels sur le blé, l'élevage et la pisciculture. C'est la **3e cohorte** des VDP agricoles, dans le cadre de l'Initiative présidentielle pour la production agricole. Le coordonnateur déclare l'objectif cumulé de **8 000 volontaires** atteint.",
+      "pourquoi": "Cela relie agriculture, jeunesse et souveraineté alimentaire. Retiens la différence entre la cohorte du mois, 2 610, et le cumul déclaré, 8 000.",
+      "aRetenir": "7 avril 2026 · Badnogo · 2 610 dont 376 femmes · cumul déclaré 8 000.",
+      "piege": "VDP agricoles ne veut pas dire déployés au front : la formation comprend une part civique et militaire, mais la mission est de produire.",
+      "source": {
+        "nom": "Agence d'information du Burkina (AIB)",
+        "url": "https://www.aib.media/?p=145762",
+        "mention": "Sortie officielle de la 3e cohorte, 7 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f08",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Tour cycliste féminin Yennenga : Awa Bamogo entre dans l'histoire",
+      "date": "2026-04-18",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "C'est la **première édition** du Tour cycliste féminin Yennenga, en cinq étapes. La Nigériane Osaretin Grace Godwin gagne la dernière étape, mais le classement général revient à la Burkinabè **Awa Bamogo**, en **8 h 55 min 16 s**, avec 22 secondes d'avance sur Lamoussa Zoungrana. Elle prend aussi le maillot vert.",
+      "pourquoi": "Une première édition remportée par une Burkinabè : nom, épreuve et caractère historique sont questionnables. Attention, vainqueure de la dernière étape et vainqueure du général sont deux personnes différentes.",
+      "aRetenir": "18 avril 2026 · première édition · Awa Bamogo au général · Godwin gagne la dernière étape.",
+      "piege": "Ne donne pas la victoire finale à Godwin : elle gagne l'étape, Bamogo gagne le Tour.",
+      "source": {
+        "nom": "Agence d'information du Burkina (AIB)",
+        "url": "https://www.aib.media/?p=147132",
+        "mention": "Victoire au général et maillot vert ; temps de 8 h 55 min 16 s recoupé par Sidwaya, 18 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f09",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Carrières des enseignants : opération de régularisation à Koudougou",
+      "date": "2026-04-21",
+      "lieu": "Koudougou",
+      "quoi": "Des agents de l'Enseignement secondaire attendaient depuis des années la régularisation de leur carrière. Un atelier organisé à **Koudougou** du 16 au 23 avril traite les retards de 2022 à 2024 : **4 730 actes** traités et validés à mi-parcours, sur un objectif de **5 700 dossiers**, dont des avancements, des indemnités et des allocations familiales. Le ministre Moumouni Zoungrana vient superviser l'opération le 21 avril.",
+      "pourquoi": "C'est l'administration qui réduit ses retards, avec un effet annoncé sur les salaires. Retiens la ville, Koudougou, et l'écart entre actes traités et objectif.",
+      "aRetenir": "16-23 avril 2026 · Koudougou · 4 730 actes à mi-parcours · objectif 5 700 dossiers.",
+      "piege": "Actes traités ne veut pas dire nombre d'agents : un même agent peut avoir plusieurs actes. Et 4 730 est un bilan de mi-parcours, pas le bilan final. La décomposition publiée par catégories ne totalise d'ailleurs pas 4 730 : retiens le total et l'objectif, pas le détail.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/04/22/en-finir-avec-le-depot-physique-le-reve-dautomatisation-du-ministre-zoungrana-pour-les-carrieres-au-mesftp/",
+        "mention": "Visite de supervision du ministre le 21 avril 2026 ; bilan de mi-parcours."
+      }
+    },
+    {
+      "id": "2026-04-f10",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Un robot nettoyeur pour la centrale solaire de Zagtouli",
+      "date": "2026-04-17",
+      "lieu": "Centrale photovoltaïque de Zagtouli, Ouagadougou",
+      "quoi": "Des panneaux solaires couverts de poussière produisent moins. Pour y répondre, WASCAL remet à la SONABEL un **robot nettoyeur**, le SolarCleano L1, d'une valeur de **50 millions de FCFA**. Capacité annoncée : **2 000 m² nettoyés par heure**, de quoi nettoyer la centrale de **33 MW** en moins de dix jours. C'est une phase pilote, pour tester l'équipement en milieu sahélien.",
+      "pourquoi": "Énergie solaire, poussière du Sahel, technologie adaptée : le lien est facile à retenir. Mais les performances sont des capacités annoncées en phase pilote, pas encore des résultats mesurés sur la durée.",
+      "aRetenir": "17 avril 2026 · Zagtouli · robot L1 · 50 millions FCFA · centrale de 33 MW.",
+      "piege": "C'est un don de WASCAL, pas un achat de l'État. Et la centrale fait 33 MW en avril ; son extension est seulement annoncée.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/04/17/centrale-photovoltaique-de-zagtouli-comment-le-robot-l1-va-t-il-booster-la-production-de-lenergie/",
+        "mention": "Don WASCAL du 17 avril 2026 ; capacité de 2 000 m² par heure et centrale de 33 MW recoupées par leFaso.net."
+      }
+    },
+    {
+      "id": "2026-04-f11",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Mali : attaques coordonnées, le ministre de la Défense tué",
+      "date": "2026-04-25",
+      "lieu": "Kati et plusieurs villes du Mali",
+      "quoi": "Le Mali subit une offensive coordonnée dans plusieurs villes, dont Bamako/Kati, Gao, Kidal et Sévaré. Le ministre d'État chargé de la Défense, le général **Sadio Camara**, est mortellement blessé à Kati dans l'attaque de sa résidence. Le gouvernement confirme son décès le **26 avril** et décrète un deuil national de deux jours à partir du 27 avril. Le Front de libération de l'Azawad revendique la prise de Kidal, ville reprise par l'armée malienne en novembre 2023.",
+      "pourquoi": "C'est l'événement sécuritaire majeur du mois dans l'AES, avec un ministre de la Défense tué. Retiens le nom, Sadio Camara, et distingue le jour des attaques, le 25, de la confirmation officielle, le 26.",
+      "aRetenir": "25 avril 2026 attaques · Sadio Camara tué à Kati · confirmation le 26 avril · deuil national deux jours.",
+      "piege": "La prise de Kidal est une revendication du FLA rapportée par des sources humanitaires et médiatiques, pas un fait confirmé par Bamako. Ne fige pas de bilan humain définitif : il restait incertain fin avril.",
+      "source": {
+        "nom": "L'Essor (Mali)",
+        "url": "https://lessor.ml/posts/les-circonstances-de-la-mort-tragique-du-ministre-sadio-camara-69ef15bf4d2cc",
+        "mention": "Recoupement ACAPS/RFI pour l'offensive et Kidal."
+      }
+    },
+    {
+      "id": "2026-04-f12",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Lomé : le dialogue AES-CEDEAO reprend, sans réintégration",
+      "date": "2026-04-17",
+      "lieu": "Lomé, Togo",
+      "quoi": "À Lomé, les ministres des Affaires étrangères des trois pays de l'AES rencontrent le président de la Commission de la CEDEAO, **Omar Alieu Touray**, et le négociateur en chef de la CEDEAO, Lansana Kouyaté. On parle de préserver les acquis de l'intégration, de sécurité et de corridors logistiques, et de la nécessité d'un cadre formel de concertation. Le lendemain, le Togo dévoile sa **Stratégie Togo-Sahel 2026-2028**, en cinq piliers.",
+      "pourquoi": "C'est la reprise du dialogue entre l'AES et la CEDEAO, sous médiation togolaise. Mais dialogue ne veut pas dire retour : la séparation institutionnelle demeure.",
+      "aRetenir": "17 avril 2026 dialogue AES-CEDEAO à Lomé · 18 avril Stratégie Togo-Sahel 2026-2028 · cinq piliers.",
+      "piege": "Ne dis pas que l'AES revient dans la CEDEAO en avril : aucun accord de réintégration n'est signé, on cherche un cadre de consultation.",
+      "source": {
+        "nom": "République togolaise",
+        "url": "https://www.republiquetogolaise.tg/politique/2004-11802-dialogue-cooperation-multilateralisme-le-togo-renouvelle-son-engagement-au-sahel",
+        "mention": "Stratégie Togo-Sahel 2026-2028 du 18 avril ; dialogue AES-CEDEAO du 17 avril recoupé par APA."
+      }
+    },
+    {
+      "id": "2026-04-f13",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Bénin : Romuald Wadagni proclamé élu avec 94,27 %",
+      "date": "2026-04-12",
+      "lieu": "Bénin",
+      "quoi": "Le ministre de l'Économie et des Finances, **Romuald Wadagni**, remporte la présidentielle dès le premier tour. Le 16 avril, la Cour constitutionnelle le proclame élu provisoirement avec **94,27 %** des suffrages exprimés, devant Paul Hounkpè à **5,73 %**, avec une participation de **63,57 %**. Sa colistière **Mariam Chabi Talata** est proclamée vice-présidente. Le mandat présidentiel dure désormais **sept ans**. Attention aux étapes : la CENA avait publié des résultats provisoires le 13 avril, à 94,05 % et 58,75 % de participation ; après la proclamation de la Cour, les candidats disposent de cinq jours pour un recours avant la déclaration définitive.",
+      "pourquoi": "Une élection majeure chez un voisin du Burkina, avec un score écrasant et un mandat passé de cinq à sept ans : deux repères forts pour le concours.",
+      "aRetenir": "12 avril 2026 scrutin · 13 avril CENA 94,05 % · 16 avril Cour 94,27 %, participation 63,57 % · mandat de sept ans.",
+      "piege": "Ne mélange pas les étapes : 94,05 % est le provisoire de la CENA, 94,27 % le chiffre proclamé par la Cour le 16 avril, encore ouvert à recours pendant cinq jours avant la déclaration définitive.",
+      "source": {
+        "nom": "Cour constitutionnelle du Bénin",
+        "url": "https://www.courconstitutionnelle.bj/public/files/documents/1777888375_proclamation_des.pdf",
+        "mention": "Décision portant proclamation provisoire des résultats, 16 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f14",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Force unifiée de l'AES : les chefs d'état-major se réunissent",
+      "date": "2026-04-16",
+      "lieu": "Ouagadougou",
+      "quoi": "Pour la première fois, le Comité des chefs d'état-major de la Confédération AES se réunit en session ordinaire, les **16 et 17 avril** à Ouagadougou, après des travaux d'experts. Objectif : valider les textes qui rendent la **Force unifiée de l'AES** opérationnelle, avec un état-major à **Niamey** et un effectif projeté de **15 000 soldats** des trois pays.",
+      "pourquoi": "C'est l'architecture militaire de l'AES qui se construit. Le chiffre à retenir est 15 000, mais comme objectif projeté, pas comme troupes déjà déployées.",
+      "aRetenir": "16-17 avril 2026 · Ouagadougou · Force unifiée AES · état-major à Niamey · 15 000 soldats projetés.",
+      "piege": "Ne présente pas les 15 000 comme déjà sur le terrain en avril : c'est l'effectif visé par la montée en puissance.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/04/16/force-unifiee-ce-qui-a-reuni-les-chefs-detat-major-de-laes-a-ouagadougou/",
+        "mention": "Première réunion ordinaire du Comité des chefs d'état-major, 16-17 avril 2026 ; recoupé par le gouvernement malien."
+      }
+    },
+    {
+      "id": "2026-04-f15",
+      "zone": "region",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Niger : enrôlement de masse pour la carte d'identité biométrique AES",
+      "date": "2026-04-25",
+      "lieu": "Niamey, Niger",
+      "quoi": "Le Niger lance l'enrôlement général pour la **carte nationale d'identité biométrique AES**, d'abord dans les **20 commissariats** de Niamey, avant l'extension au reste du pays. La redevance est de **4 500 FCFA**. L'idée commune aux trois pays de l'AES : une carte valable dans les trois États, en attendant un passeport numérique commun. Le président Tiani s'était enrôlé dès le 27 mars.",
+      "pourquoi": "Identité, numérique et intégration AES se rejoignent. Retiens la date du lancement de masse, le 25 avril, et le prix, 4 500 FCFA.",
+      "aRetenir": "25 avril 2026 · Niamey · 20 commissariats · 4 500 FCFA · carte valable dans les trois pays de l'AES.",
+      "piege": "Carte d'identité ne veut pas dire passeport AES déjà délivré au Niger en avril. Et le 25 avril est l'enrôlement de masse, pas la première carte.",
+      "source": {
+        "nom": "Agence nigérienne de presse (ANP)",
+        "url": "https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/",
+        "mention": "Lancement officiel de l'enrôlement général à Niamey, 25 avril 2026."
+      }
+    },
+    {
+      "id": "2026-04-f16",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Cessez-le-feu de deux semaines entre les États-Unis et l'Iran",
+      "date": "2026-04-08",
+      "lieu": "Détroit d'Ormuz, médiation du Pakistan",
+      "quoi": "Après plus de cinq semaines de frappes commencées le 28 février, les États-Unis et l'Iran conviennent d'un **cessez-le-feu de deux semaines**, annoncé dans la nuit du 7 au 8 avril. Condition américaine : la réouverture totale et sécurisée du **détroit d'Ormuz**, par lequel transitait environ **20 % du pétrole mondial** avant la guerre. Le **Pakistan** joue le rôle de médiateur, et l'ONU salue l'annonce.",
+      "pourquoi": "Ormuz, pétrole, prix de l'énergie : ce fait touche directement les économies africaines. Retiens la durée, deux semaines, et le médiateur, le Pakistan.",
+      "aRetenir": "8 avril 2026 · cessez-le-feu de deux semaines · détroit d'Ormuz · médiation du Pakistan.",
+      "piege": "Ce n'est ni la fin de la guerre ni un accord de paix définitif : c'est une trêve temporaire, et son extension au Liban était contestée.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/04/1158662",
+        "mention": "Trêve de deux semaines saluée par l'ONU, Pakistan remercié pour sa facilitation ; réouverture d'Ormuz recoupée par l'AFP."
+      }
+    },
+    {
+      "id": "2026-04-f17",
+      "zone": "international",
+      "categorie": "Science et technologie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Artemis II : quatre astronautes autour de la Lune",
+      "date": "2026-04-01",
+      "lieu": "Kennedy Space Center, Floride, puis océan Pacifique",
+      "quoi": "Le **1er avril**, la capsule Orion décolle avec quatre astronautes : Reid Wiseman, Victor Glover et Christina Koch pour la NASA, et **Jeremy Hansen** pour le Canada. La mission survole la Lune le 6 avril, s'éloigne à environ **252 760 miles** de la Terre, plus loin que le record d'Apollo 13 en 1970, puis amerrit le **10 avril** dans le Pacifique. C'est le premier vol habité autour de la Lune depuis plus de cinquante ans.",
+      "pourquoi": "Un fait de science majeur, avec un piège classique : Artemis II tourne autour de la Lune, elle ne s'y pose pas. Retiens aussi l'astronaute canadien, pas américain.",
+      "aRetenir": "1er avril lancement · 6 avril survol lunaire · 10 avril amerrissage · quatre astronautes dont un Canadien.",
+      "piege": "Ne dis pas que les astronautes ont marché sur la Lune en avril 2026 : aucun alunissage, un vol d'essai habité autour de la Lune.",
+      "source": {
+        "nom": "NASA",
+        "url": "https://www.nasa.gov/missions/nasa-answers-your-most-pressing-artemis-ii-questions/",
+        "mention": "Mission Artemis II : lancement, survol lunaire et amerrissage."
+      }
+    },
+    {
+      "id": "2026-04-f18",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "FMI : croissance mondiale prévue à 3,1 % en 2026",
+      "date": "2026-04-14",
+      "lieu": "Washington, États-Unis",
+      "quoi": "Dans ses Perspectives de l'économie mondiale d'avril, le FMI prévoit une croissance mondiale de **3,1 % en 2026**, puis **3,2 % en 2027**, si le conflit au Moyen-Orient reste limité. La prévision 2026 est révisée à la baisse de **0,2 point** par rapport à janvier. L'inflation mondiale remonterait à **4,4 %** en 2026 avant de redescendre.",
+      "pourquoi": "Le chiffre repère est 3,1 %, mais c'est une prévision, pas un résultat. Le concours aime tester cette différence, surtout avec le 3,2 % de l'année suivante à côté.",
+      "aRetenir": "14 avril 2026 · FMI · croissance mondiale prévue 3,1 % en 2026 · 3,2 % en 2027 · révision de -0,2 point.",
+      "piege": "Ne présente pas 3,1 % comme la croissance déjà réalisée, et ne le confonds pas avec les 3,2 % prévus pour 2027.",
+      "source": {
+        "nom": "Fonds monétaire international (FMI)",
+        "url": "https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026",
+        "mention": "Perspectives de l'économie mondiale, avril 2026 : prévision, pas résultat."
+      }
+    },
+    {
+      "id": "2026-04-f19",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Sommet One Health à Lyon : santé humaine, animale et environnement",
+      "date": "2026-04-07",
+      "lieu": "Lyon, France",
+      "quoi": "Du 5 au 7 avril, Lyon accueille le **Sommet One Health**, accueilli par la France dans le cadre de sa présidence du G7, avec l'OMS parmi les partenaires. L'idée « une seule santé » est simple : la santé des humains, celle des animaux et celle des écosystèmes sont liées. Le 7 avril est aussi la **Journée mondiale de la santé**, anniversaire de la fondation de l'OMS en **1948**, sur le thème « Ensemble pour la santé. Défendons la science ».",
+      "pourquoi": "One Health est un concept qui revient dans les questions de santé publique. Retiens le lien humains-animaux-écosystèmes et la date du 7 avril.",
+      "aRetenir": "5-7 avril 2026 · Lyon · One Health · Journée mondiale de la santé le 7 avril · OMS fondée en 1948.",
+      "piege": "Ce sommet de Lyon n'est pas le sommet des dirigeants du G7 : il est organisé dans le cadre de la présidence française du G7, ce n'est pas la même réunion.",
+      "source": {
+        "nom": "Organisation mondiale de la santé (OMS)",
+        "url": "https://www.who.int/fr/news-room/events/detail/2026/04/05/default-calendar/one-health-summit",
+        "mention": "Sommet One Health de Lyon, 5-7 avril 2026, sommet de haut niveau le 7 avril, Journée mondiale de la santé."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er avril 2026",
+          "verso": "An I de la RPP ; lancement d'Artemis II vers la Lune."
+        },
+        {
+          "recto": "7 avril 2026",
+          "verso": "Sortie de la 3e cohorte des VDP agricoles ; Journée mondiale de la santé."
+        },
+        {
+          "recto": "8 avril 2026",
+          "verso": "Cessez-le-feu de deux semaines entre les États-Unis et l'Iran."
+        },
+        {
+          "recto": "12 avril 2026",
+          "verso": "Présidentielle au Bénin, Romuald Wadagni en tête dès le premier tour."
+        },
+        {
+          "recto": "15 avril 2026",
+          "verso": "118 associations réputées dissoutes au Burkina Faso."
+        },
+        {
+          "recto": "16 avril 2026",
+          "verso": "Nationalisation de la SOFITEX ; réunion des chefs d'état-major de l'AES."
+        },
+        {
+          "recto": "17 avril 2026",
+          "verso": "Dialogue AES-CEDEAO à Lomé ; robot nettoyeur remis à Zagtouli."
+        },
+        {
+          "recto": "24 avril 2026",
+          "verso": "Projet de loi sur la réserve militaire examiné en Conseil des ministres."
+        },
+        {
+          "recto": "25 avril 2026",
+          "verso": "Ouverture de la SNC à Bobo-Dioulasso ; attaques coordonnées au Mali."
+        },
+        {
+          "recto": "26 avril 2026",
+          "verso": "Lancement du Manifeste de la RPP à Bobo-Dioulasso."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Célestin Simporé",
+          "verso": "Ministre de la Guerre et de la Défense patriotique, présente le projet de réserve militaire."
+        },
+        {
+          "recto": "Awa Bamogo",
+          "verso": "Vainqueure du premier Tour cycliste féminin Yennenga."
+        },
+        {
+          "recto": "Moumouni Zoungrana",
+          "verso": "Ministre de l'Enseignement secondaire, supervise la régularisation des carrières à Koudougou."
+        },
+        {
+          "recto": "Sadio Camara",
+          "verso": "Ministre malien de la Défense, tué le 25 avril 2026 à Kati."
+        },
+        {
+          "recto": "Omar Alieu Touray",
+          "verso": "Président de la Commission de la CEDEAO, dialogue avec l'AES à Lomé."
+        },
+        {
+          "recto": "Romuald Wadagni",
+          "verso": "Proclamé élu président du Bénin avec 94,27 %, mandat de sept ans."
+        },
+        {
+          "recto": "Mariam Chabi Talata",
+          "verso": "Colistière de Romuald Wadagni, proclamée vice-présidente du Bénin le 16 avril 2026."
+        },
+        {
+          "recto": "Jeremy Hansen",
+          "verso": "Astronaute canadien de la mission Artemis II."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "52 pages, 6 chapitres",
+          "verso": "Le Manifeste de la RPP lancé le 26 avril 2026."
+        },
+        {
+          "recto": "100 000",
+          "verso": "Objectif de réservistes burkinabè d'ici fin 2026, annoncé, pas encore atteint."
+        },
+        {
+          "recto": "118 / 359",
+          "verso": "Associations dissoutes le 15 avril / suspendues le 21 avril 2026."
+        },
+        {
+          "recto": "19,5 milliards FCFA",
+          "verso": "Capital social de la SOFITEX nationalisée."
+        },
+        {
+          "recto": "2 610 dont 376 femmes",
+          "verso": "3e cohorte des VDP agricoles, cumul déclaré de 8 000."
+        },
+        {
+          "recto": "4 730 actes",
+          "verso": "Actes de carrière traités à mi-parcours à Koudougou, objectif 5 700 dossiers."
+        },
+        {
+          "recto": "15 000 soldats",
+          "verso": "Effectif projeté de la Force unifiée de l'AES, pas encore déployé."
+        },
+        {
+          "recto": "94,27 %",
+          "verso": "Score de Romuald Wadagni proclamé par la Cour constitutionnelle du Bénin le 16 avril 2026."
+        },
+        {
+          "recto": "4 500 FCFA",
+          "verso": "Redevance de la carte d'identité biométrique AES au Niger."
+        },
+        {
+          "recto": "3,1 %",
+          "verso": "Croissance mondiale prévue par le FMI pour 2026, une prévision, pas un résultat."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Manifeste annoncé ≠ lancé",
+          "verso": "Annoncé le 1er avril à Ouagadougou, lancé le 26 avril à Bobo-Dioulasso."
+        },
+        {
+          "recto": "Projet de loi ≠ loi votée",
+          "verso": "La réserve militaire est un projet transmis à l'ALP en avril 2026."
+        },
+        {
+          "recto": "Dissoutes ≠ suspendues",
+          "verso": "118 dissoutes le 15 avril ; 359 suspendues et régularisables le 21 avril."
+        },
+        {
+          "recto": "Étape ≠ classement général",
+          "verso": "Godwin gagne la dernière étape du Tour Yennenga, Awa Bamogo gagne le Tour."
+        },
+        {
+          "recto": "Kidal revendiquée",
+          "verso": "Prise de Kidal revendiquée par le FLA, non confirmée par Bamako en avril."
+        },
+        {
+          "recto": "Dialogue ≠ réintégration",
+          "verso": "L'AES dialogue avec la CEDEAO à Lomé sans y revenir en avril."
+        },
+        {
+          "recto": "Artemis II n'alunit pas",
+          "verso": "Vol habité autour de la Lune, aucun pas sur le sol lunaire."
+        },
+        {
+          "recto": "Prévision ≠ résultat",
+          "verso": "Les 3,1 % du FMI sont une prévision pour 2026, révisable."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-04-q01",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la Révolution Progressiste Populaire sont vraies ?",
+      "propositions": [
+        "Le Manifeste de la RPP est lancé le 1er avril 2026 à Ouagadougou",
+        "La RPP a été proclamée le 1er avril 2025",
+        "La cérémonie de l'An I se tient à Bobo-Dioulasso",
+        "Son An I est marqué le 1er avril 2026"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : la RPP est proclamée le 1er avril 2025 et son An I est marqué le 1er avril 2026. A est fausse, car le Manifeste est seulement annoncé le 1er avril, puis lancé le 26 avril à Bobo-Dioulasso. C est fausse aussi : la cérémonie de l'An I se tient au Palais de Koulouba, à Ouagadougou."
+    },
+    {
+      "id": "2026-04-q02",
+      "zone": "burkina",
+      "question": "Le Manifeste de la RPP lancé le 26 avril 2026 compte :",
+      "propositions": [
+        "26 pages et 52 chapitres",
+        "6 pages et 52 chapitres",
+        "52 pages et 6 chapitres",
+        "100 pages et 10 chapitres"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le Manifeste compte 52 pages et 6 chapitres. A, B et D inversent ou gonflent ces deux chiffres."
+    },
+    {
+      "id": "2026-04-q03",
+      "zone": "burkina",
+      "question": "Dans quelle ville le Manifeste de la RPP a-t-il été lancé le 26 avril 2026 ?",
+      "propositions": [
+        "Ouagadougou",
+        "Koudougou",
+        "Kaya",
+        "Fada N'Gourma"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Le Manifeste a été lancé à Bobo-Dioulasso, en marge de la Semaine Nationale de la Culture."
+    },
+    {
+      "id": "2026-04-q04",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la réserve militaire examinée le 24 avril 2026 sont vraies ?",
+      "propositions": [
+        "Le projet est transmis à l'Assemblée législative du Peuple",
+        "La loi sur la réserve militaire est déjà votée en avril 2026",
+        "L'objectif annoncé est de 100 000 réservistes d'ici fin 2026",
+        "Les réservistes sont la même chose que les VDP"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : le projet est transmis à l'Assemblée législative du Peuple, avec un objectif annoncé de 100 000 réservistes d'ici fin 2026. B est fausse, car en avril c'est encore un projet, pas une loi votée. D est fausse aussi : réserve militaire et VDP sont deux dispositifs différents."
+    },
+    {
+      "id": "2026-04-q05",
+      "zone": "burkina",
+      "question": "Qui présente le projet de loi sur la réserve militaire au Conseil des ministres du 24 avril 2026 ?",
+      "propositions": [
+        "Émile Zerbo",
+        "Célestin Simporé",
+        "Serge Gnaniodem Poda",
+        "Moumouni Zoungrana"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le projet est présenté par le général de division Célestin Simporé, ministre de la Guerre et de la Défense patriotique. A, C et D sont d'autres ministres, pas celui qui présente ce texte."
+    },
+    {
+      "id": "2026-04-q06",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les associations en avril 2026 sont vraies ?",
+      "propositions": [
+        "118 associations sont réputées dissoutes le 15 avril",
+        "477 associations sont dissoutes en avril",
+        "359 associations sont suspendues le 21 avril",
+        "Les associations suspendues peuvent régulariser leur situation"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : 118 associations sont réputées dissoutes le 15 avril, 359 sont suspendues le 21 avril, et les suspendues peuvent régulariser leur situation. B est fausse : additionner les deux chiffres ne donne pas 477 dissolutions, car suspension et dissolution sont différentes."
+    },
+    {
+      "id": "2026-04-q07",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la nationalisation de la SOFITEX sont vraies ?",
+      "propositions": [
+        "Le capital social est de 19,5 milliards de FCFA",
+        "L'État ne détenait que 49 % du capital avant avril 2026",
+        "La SOFITEX est créée en avril 2026",
+        "Les privés détenaient la majorité du capital"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le capital social est de 19,5 milliards de FCFA. B et D sont fausses, car l'État détenait déjà 89 % du capital, ses démembrements 5 % et les privés seulement 6 %. C est fausse aussi : la SOFITEX existait déjà, elle est nationalisée, pas créée."
+    },
+    {
+      "id": "2026-04-q08",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la Semaine Nationale de la Culture 2026 sont vraies ?",
+      "propositions": [
+        "C'est la 22e édition",
+        "Elle s'ouvre le 25 avril 2026 à Bobo-Dioulasso",
+        "Le Ghana est le pays invité d'honneur",
+        "Le thème parle de culture, de jeunesse et de transmission des valeurs sociales"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : 22e édition, ouverture le 25 avril 2026 à Bobo-Dioulasso, Ghana pays invité d'honneur, et thème « Culture, jeunesse et transmission des valeurs sociales »."
+    },
+    {
+      "id": "2026-04-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les VDP agricoles sont vraies ?",
+      "propositions": [
+        "La 3e cohorte compte 2 610 entrepreneurs agricoles",
+        "Ce sont des volontaires combattants déployés au front",
+        "La 3e cohorte compte 8 000 personnes à elle seule",
+        "Parmi eux, 376 sont des femmes"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : la 3e cohorte compte 2 610 entrepreneurs agricoles, dont 376 femmes. C est fausse, car 8 000 est le cumul déclaré, pas la cohorte du mois. B est fausse aussi : ce sont des VDP agricoles, tournés vers la production, pas déployés au front."
+    },
+    {
+      "id": "2026-04-q10",
+      "zone": "burkina",
+      "question": "Qui remporte le classement général du premier Tour cycliste féminin Yennenga ?",
+      "propositions": [
+        "Osaretin Grace Godwin",
+        "Elvine Yaméogo",
+        "Awa Bamogo",
+        "Lamoussa Zoungrana"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Awa Bamogo remporte le classement général. A est fausse, car Godwin gagne la dernière étape, pas le Tour. D termine deuxième du général, et B n'est pas la vainqueure de cette épreuve."
+    },
+    {
+      "id": "2026-04-q11",
+      "zone": "burkina",
+      "question": "Combien d'actes de carrière ont été traités et validés à mi-parcours de l'opération de Koudougou ?",
+      "propositions": [
+        "5 700 actes",
+        "3 730 actes",
+        "5 730 actes",
+        "4 370 actes"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. À mi-parcours, 4 730 actes ont été traités et validés. Les 5 700 sont l'objectif en dossiers, pas le nombre d'actes traités, et les autres chiffres ne correspondent pas au bilan de mi-parcours."
+    },
+    {
+      "id": "2026-04-q12",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le robot de la centrale de Zagtouli sont vraies ?",
+      "propositions": [
+        "C'est un robot nettoyeur de panneaux solaires",
+        "C'est un achat de l'État burkinabè",
+        "La centrale produisait déjà 50 MW en avril 2026",
+        "Le robot nettoie 20 000 m² de panneaux par heure"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le SolarCleano L1 est un robot nettoyeur de panneaux solaires, en phase pilote. B est fausse, car c'est un don de WASCAL. C est fausse aussi : la centrale fait 33 MW en avril, l'extension est seulement annoncée. D est fausse : la capacité annoncée est de 2 000 m² par heure, pas 20 000."
+    },
+    {
+      "id": "2026-04-q13",
+      "zone": "burkina",
+      "question": "Dans quelle ville l'opération de régularisation des carrières des enseignants se tient-elle en avril 2026 ?",
+      "propositions": [
+        "Ouahigouya",
+        "Fada N'Gourma",
+        "Bobo-Dioulasso",
+        "Koudougou"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : l'atelier se tient à Koudougou, du 16 au 23 avril 2026. A, B et C ne sont pas la ville de cette opération."
+    },
+    {
+      "id": "2026-04-q14",
+      "zone": "region",
+      "question": "Quel ministre malien est tué lors des attaques coordonnées du 25 avril 2026 ?",
+      "propositions": [
+        "Abdoulaye Diop",
+        "Sadio Camara",
+        "Oumar Diarra",
+        "Abdoulaye Maïga"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le général Sadio Camara, ministre d'État chargé de la Défense du Mali, est mortellement blessé à Kati. A, C et D ne sont pas le ministre malien de la Défense tué lors de ces attaques."
+    },
+    {
+      "id": "2026-04-q15",
+      "zone": "region",
+      "question": "Le gouvernement malien confirme le décès de Sadio Camara le :",
+      "propositions": [
+        "24 avril 2026",
+        "27 avril 2026",
+        "28 avril 2026",
+        "30 avril 2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Le décès est confirmé le 26 avril 2026, au lendemain des attaques du 25 avril. Le deuil national commence le 27 avril."
+    },
+    {
+      "id": "2026-04-q16",
+      "zone": "region",
+      "question": "Quelles affirmations sur la rencontre de Lomé du 17 avril 2026 sont vraies ?",
+      "propositions": [
+        "L'AES réintègre la CEDEAO ce jour-là",
+        "La Stratégie Togo-Sahel couvre la période 2021-2023",
+        "Les ministres des Affaires étrangères de l'AES rencontrent le président de la Commission de la CEDEAO",
+        "Un cadre formel de concertation AES-CEDEAO est présenté comme nécessaire"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : les ministres de l'AES rencontrent Omar Alieu Touray, président de la Commission de la CEDEAO, et un cadre formel de concertation est présenté comme nécessaire. A est fausse, car il n'y a pas de réintégration en avril. B est fausse aussi : la Stratégie Togo-Sahel dévoilée le 18 avril couvre 2026-2028."
+    },
+    {
+      "id": "2026-04-q17",
+      "zone": "region",
+      "question": "Avec quel pourcentage la Cour constitutionnelle proclame-t-elle Romuald Wadagni élu le 16 avril 2026 ?",
+      "propositions": [
+        "94,05 %",
+        "63,57 %",
+        "5,73 %",
+        "94,27 %"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Romuald Wadagni obtient 94,27 % des suffrages exprimés selon la proclamation de la Cour constitutionnelle du 16 avril. A correspond au provisoire de la CENA, B à la participation établie par la Cour, et C au score de Paul Hounkpè."
+    },
+    {
+      "id": "2026-04-q18",
+      "zone": "region",
+      "question": "Quelles affirmations sur la présidentielle béninoise de 2026 sont vraies ?",
+      "propositions": [
+        "Paul Hounkpè remporte l'élection avec 94,27 %",
+        "Le mandat présidentiel dure sept ans",
+        "Mariam Chabi Talata est la colistière de Romuald Wadagni",
+        "La participation établie par la Cour constitutionnelle est de 63,57 %"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : mandat de sept ans, Mariam Chabi Talata colistière de Romuald Wadagni, et participation de 63,57 % établie par la Cour constitutionnelle. A est fausse : c'est Wadagni qui obtient 94,27 %, Hounkpè obtient 5,73 %."
+    },
+    {
+      "id": "2026-04-q19",
+      "zone": "region",
+      "question": "Quel effectif projeté est annoncé pour la Force unifiée de l'AES en avril 2026 ?",
+      "propositions": [
+        "5 000 soldats projetés",
+        "100 000 soldats projetés",
+        "15 000 soldats projetés",
+        "1 500 soldats projetés"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : l'effectif projeté est de 15 000 soldats des trois pays, pas encore déployés en avril. B correspond à l'objectif burkinabè de réservistes, pas à la Force unifiée. A et D donnent un effectif qui n'est pas celui annoncé."
+    },
+    {
+      "id": "2026-04-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur la carte d'identité biométrique AES au Niger sont vraies ?",
+      "propositions": [
+        "Le passeport AES est déjà délivré au Niger en avril 2026",
+        "L'enrôlement de masse commence dans les 50 commissariats de Niamey",
+        "La redevance est de 4 500 FCFA",
+        "Le président Tiani s'enrôle le 25 avril 2026"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : la redevance est de 4 500 FCFA. B est fausse, car l'enrôlement de masse commence dans les 20 commissariats de Niamey, pas 50. A est fausse, car le passeport commun reste un horizon annoncé. D est fausse aussi : le président Tiani s'était enrôlé le 27 mars, le 25 avril est le lancement de masse."
+    },
+    {
+      "id": "2026-04-q21",
+      "zone": "international",
+      "question": "Quelle est la durée du cessez-le-feu annoncé entre les États-Unis et l'Iran en avril 2026 ?",
+      "propositions": [
+        "Deux mois",
+        "Deux semaines",
+        "Six mois",
+        "Un an"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le cessez-le-feu est de deux semaines. A, C et D allongent une trêve qui reste temporaire."
+    },
+    {
+      "id": "2026-04-q22",
+      "zone": "international",
+      "question": "Quel pays joue le rôle de médiateur dans le cessez-le-feu entre les États-Unis et l'Iran ?",
+      "propositions": [
+        "Le Qatar",
+        "Oman",
+        "La Turquie",
+        "L'Égypte"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Le médiateur est le Pakistan, remercié par l'ONU pour avoir facilité l'accord."
+    },
+    {
+      "id": "2026-04-q23",
+      "zone": "international",
+      "question": "Quelles affirmations sur la mission Artemis II sont vraies ?",
+      "propositions": [
+        "Jeremy Hansen est un astronaute canadien",
+        "La capsule amerrit dans l'océan Pacifique le 10 avril 2026",
+        "Les astronautes marchent sur la Lune",
+        "L'équipage compte six astronautes"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : Jeremy Hansen est canadien, et la capsule amerrit dans le Pacifique le 10 avril 2026. C est fausse, car Artemis II survole la Lune sans s'y poser. D est fausse aussi : l'équipage compte quatre astronautes."
+    },
+    {
+      "id": "2026-04-q24",
+      "zone": "international",
+      "question": "Quel jour la capsule Orion de la mission Artemis II amerrit-elle ?",
+      "propositions": [
+        "Le 10 avril 2026",
+        "Le 1er avril 2026",
+        "Le 6 avril 2026",
+        "Le 20 avril 2026"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : l'amerrissage a lieu le 10 avril 2026. B est le jour du lancement et C celui du survol lunaire ; D ne correspond à aucune de ces étapes."
+    },
+    {
+      "id": "2026-04-q25",
+      "zone": "international",
+      "question": "Quelle croissance mondiale le FMI prévoit-il pour 2026 dans ses perspectives d'avril ?",
+      "propositions": [
+        "3,2 %",
+        "4,4 %",
+        "3,3 %",
+        "3,1 %"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le FMI prévoit 3,1 % de croissance mondiale en 2026. A est la prévision pour 2027, B l'inflation mondiale prévue en 2026, et C l'ancienne prévision de janvier, avant la révision à la baisse de 0,2 point."
+    },
+    {
+      "id": "2026-04-q26",
+      "zone": "international",
+      "question": "Quelles affirmations sur le Sommet One Health de Lyon sont vraies ?",
+      "propositions": [
+        "Il se tient du 5 au 7 avril 2026 à Lyon",
+        "C'est le sommet des dirigeants du G7",
+        "La Journée mondiale de la santé a lieu le 7 avril",
+        "L'OMS a été fondée en 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : le sommet se tient du 5 au 7 avril 2026 à Lyon, et la Journée mondiale de la santé a lieu le 7 avril. B est fausse, car ce n'est pas le sommet des dirigeants du G7. D est fausse aussi : l'OMS a été fondée en 1948."
+    }
+  ]
+}

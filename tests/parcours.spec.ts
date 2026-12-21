@@ -377,3 +377,65 @@ test('vague juin-septembre 2026 : six périodes précédentes, septembre, fiche,
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });
+
+test('vague février-mai 2026 : dix périodes précédentes, mai, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  for (const mois of ['Novembre 2026', 'Octobre 2026', 'Septembre 2026',
+    'Août 2026', 'Juillet 2026', 'Juin 2026', 'Mai 2026', 'Avril 2026',
+    'Mars 2026', 'Février 2026']) {
+    await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
+  }
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Février 2026/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop -= 180; });
+  await page.screenshot({ path: 'captures/vague2-01-periodes-precedentes.png' });
+  await page.getByRole('button', { name: /Mai 2026/ }).scrollIntoViewIfNeeded();
+
+  await page.getByRole('button', { name: /Mai 2026/ }).click();
+  await expect(page.getByText('Mai 2026').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await expect(page.getByText(/Économie et finances/).first()).toBeVisible();
+  await expect(page.getByText(/Culture et société/).first()).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/vague2-02-mai-domaines.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await expect(page.getByRole('heading', { name: 'Économie et finances' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sport' })).toBeVisible();
+  await page.getByRole('button', { name: /Diaspora Bonds/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague2-03-fiche-diaspora-bonds.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Mai 2026/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await page.getByRole('button', { name: /Test · Mai 2026/ }).click();
+  await expect(page.getByText('Question 1/31')).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  await cocher(page, bonnesDe('2026-05.json')[0]);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague2-04-qcm-multi.png' });
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Bonne réponse.')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});

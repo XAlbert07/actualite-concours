@@ -1,0 +1,1130 @@
+{
+  "id": "2026-05",
+  "type": "mois",
+  "titre": "Mai 2026",
+  "debut": "2026-05-01",
+  "fin": "2026-05-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Diaspora Bonds lancés le 6 mai : 125 milliards de FCFA visés en première phase, 240 milliards au total, pour industrialisation, agriculture, eau et assainissement.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Fonds souverain minier « Siniyan-Sigui » créé le 21 mai : l'excédent des recettes minières au-delà des cours de référence mis de côté pour investir.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Bénin : Romuald Wadagni investi président le 24 mai, il succède à Patrice Talon pour un mandat de sept ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Sénégal : Sonko limogé de la Primature le 22 mai, puis élu président de l'Assemblée nationale le 26 mai avec 132 voix.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO-AES : le médiateur Lansana Kouyaté reçu le 25 mai à Ouagadougou, dialogue et coopération sans retour dans la CEDEAO.",
+      "probabilite": 5
+    },
+    {
+      "texte": "ONU climat le 20 mai : résolution sur la responsabilité des États adoptée par 141 voix pour, le Burkina Faso parmi les rédacteurs de l'avant-projet.",
+      "probabilite": 4
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-05-f01",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Lancement réalisé, cible annoncée",
+      "titre": "Diaspora Bonds : l'État emprunte d'abord à ses propres enfants",
+      "date": "2026-05-06",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'idée simple : plutôt que d'aller chercher tout l'argent dehors, l'État demande d'abord à la diaspora et aux Burkinabè de prêter pour le développement du pays. Le ministre de l'Économie et des Finances, le **Dr Aboubakar Nacanabo**, a lancé l'opération **Diaspora Bonds**. La première phase vise **125 milliards de FCFA**, dans un objectif global de **240 milliards**. Deux tranches sont proposées : **45 milliards à 6,75 % sur 5 ans** et **80 milliards à 6,85 % sur 7 ans**, exonérées d'impôts. La souscription court du **6 mai au 6 juin 2026**, avec une obligation à **10 000 FCFA**. L'argent doit financer l'industrialisation, l'agriculture, l'eau et l'assainissement.",
+      "pourquoi": "C'est un sujet d'économie très questionnable : le nom, le ministre, les deux montants et les deux taux se prêtent bien aux QCM. Comprends surtout la logique : mobiliser l'épargne des Burkinabè, y compris ceux de l'extérieur, pour des projets du pays.",
+      "aRetenir": "6 mai 2026 · Ouagadougou · Aboubakar Nacanabo · 125 milliards FCFA en première phase, 240 milliards visés au total · 6,75 % sur 5 ans, 6,85 % sur 7 ans.",
+      "piege": "Ne confonds pas les deux montants : 125 milliards, c'est la première phase ; 240 milliards, c'est l'objectif global. Et au lancement, c'est un montant visé, pas encore un montant mobilisé.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/diaspora-bonds-plus-de-200-milliards-f-cfa-a-mobiliser-pour-le-developpement-endogene-du-burkina-faso/",
+        "mention": "Source officielle du lancement ; montants visés au lancement, pas encore mobilisés. Recoupé par Burkina24 et LeFaso.net."
+      }
+    },
+    {
+      "id": "2026-05-f02",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Recensement des entreprises : 389 172 unités, presque tout en informel",
+      "date": "2026-05-06",
+      "lieu": "Ouagadougou",
+      "quoi": "L'Institut national de la statistique et de la démographie, l'**INSD**, a présenté les résultats du **Recensement général des entreprises**. Le recensement, réalisé en **2024**, a identifié **389 172 unités économiques** dans le pays. Le chiffre qui frappe : **96,5 %** évoluent dans le secteur informel, donc seulement **3,5 %** sont formellement constituées. Le commerce domine avec **52,7 %** des unités, devant la fabrication. Quatre régions concentrent **76 %** des activités, le **Kadiogo** en tête avec **46,8 %**, suivi du **Guiriko** avec **18 %**. L'opération a coûté environ **2 milliards de FCFA**.",
+      "pourquoi": "Voilà une photographie chiffrée de l'économie réelle : beaucoup de petites activités, très peu de formalisation. Au concours, retiens le total, le pourcentage d'informel et la première branche d'activité.",
+      "aRetenir": "6 mai 2026 · Ouagadougou · INSD · 389 172 unités économiques · 96,5 % d'informel · commerce 52,7 % · Kadiogo 46,8 %.",
+      "piege": "Ne dis pas que 96,5 % des entreprises sont formelles : c'est l'inverse. Et les 18 % concernent le Guiriko, pas le Kadiogo, qui est à 46,8 %.",
+      "source": {
+        "nom": "Burkina24, d'après la DCRP du ministère de l'Économie et des Finances",
+        "url": "https://burkina24.com/2026/05/07/burkina-faso-pres-de-390-000-entreprises-recensees-leconomie-largement-dominee-par-linformel/",
+        "mention": "D'après la DCRP du ministère de l'Économie et des Finances ; recensement réalisé en 2024, résultats présentés le 6 mai 2026. Recoupé par LeFaso.net."
+      }
+    },
+    {
+      "id": "2026-05-f03",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Kundé d'Or 2026 : Miss Tanya rafle cinq distinctions",
+      "date": "2026-05-08",
+      "lieu": "Salle des Banquets de Ouaga 2000, Ouagadougou",
+      "quoi": "La nuit des **Kundé** a couronné **Miss Tanya**, qui succède à **Floby** au Kundé d'Or. Elle ne repart pas avec un seul trophée : **cinq distinctions** au total, un record en une édition selon Burkina24. En plus du Kundé d'Or, elle reçoit la meilleure artiste féminine, la meilleure chanson moderne d'inspiration traditionnelle, le meilleur clip et le meilleur featuring burkinabè, ces trois derniers pour **Rakiré**, avec Zoug-Nanzaguemda et Nana Bibata. Le Kundé du public, lui, va à **Reman**, aussi artiste le plus joué en discothèque.",
+      "pourquoi": "Les Kundé sont le grand rendez-vous de la musique burkinabè. Le nom de la lauréate, celui qu'elle remplace et le record de cinq distinctions sont les repères à garder.",
+      "aRetenir": "8 mai 2026 · Ouaga 2000 · Miss Tanya, Kundé d'Or · succède à Floby · cinq distinctions · Rakiré · Kundé du public à Reman.",
+      "piege": "Ne donne pas le Kundé du public à Miss Tanya : il revient à Reman. Et prudence sur le numéro d'édition : les sources parlent de 24e édition et de 25 ans d'existence, ne mélange pas les deux.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/05/09/kunde-dor-2026-miss-tanya-sacree-reine-de-la-musique-burkinabe/",
+        "mention": "Recoupé par Burkina24. Numéro d'édition divergent selon les sources (24e édition, 25 ans d'existence) : non affirmé dans la fiche."
+      }
+    },
+    {
+      "id": "2026-05-f04",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Exportation du bétail suspendue jusqu'à nouvel ordre",
+      "date": "2026-05-08",
+      "lieu": "Ouagadougou",
+      "quoi": "Le gouvernement a décidé de garder le bétail au pays : l'exportation est **suspendue jusqu'à nouvel ordre** sur tout le territoire. L'objectif officiel est simple, assurer la disponibilité du bétail sur le marché national. La délivrance des **Autorisations spéciales d'exportation**, les ASE, est aussi suspendue. Ceux qui détiennent encore une ASE valide ont **une semaine** pour achever leurs formalités. Le communiqué, signé le **8 mai 2026**, est interministériel : Commerce, Agriculture et Économie. Il a été rendu public le 11 mai.",
+      "pourquoi": "C'est une mesure qui touche éleveurs, commerçants et consommateurs. Au concours, on peut te demander le pourquoi : protéger l'approvisionnement du marché national.",
+      "aRetenir": "8 mai 2026, communiqué rendu public le 11 mai · suspension jusqu'à nouvel ordre · ASE suspendues · une semaine pour les ASE encore valides.",
+      "piege": "Deux pièges : la signature date du 8 mai, l'annonce publique du 11 mai ; et c'est une suspension jusqu'à nouvel ordre, pas une interdiction définitive annoncée comme telle.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/05/11/burkina-faso-le-gouvernement-suspend-lexportation-du-betail-jusqua-nouvel-ordre/",
+        "mention": "Communiqué interministériel signé le 8 mai 2026, rendu public le 11 mai. Recoupé par LeFaso.net."
+      }
+    },
+    {
+      "id": "2026-05-f05",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "« Alerte Laabal » : signaler l'incivisme depuis son téléphone",
+      "date": "2026-05-11",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de la Sécurité, le commissaire divisionnaire de police **Mahamadou Sana**, a lancé la plateforme numérique **« Alerte Laabal »**, l'outil de la brigade civique Laabal. L'idée : le citoyen qui voit un acte d'incivisme, indiscipline routière, insalubrité, nuisances, peut le signaler depuis son téléphone, en toute confidentialité. Trois options : **message écrit**, **message vocal**, ou **combiné**, avec photo ou vidéo et géolocalisation. L'application, téléchargeable sur le Play Store, permet aussi de suivre l'évolution de son signalement.",
+      "pourquoi": "C'est la sécurité de proximité à l'ère du téléphone : l'État associe directement le citoyen à l'ordre public. Retiens le nom de la brigade, le ministre et les trois options de signalement.",
+      "aRetenir": "11 mai 2026 · Ouagadougou · Mahamadou Sana · brigade Laabal · signalement écrit, vocal ou combiné · suivi en temps réel.",
+      "piege": "Ne confonds pas avec un numéro d'urgence classique : le cœur de l'outil, c'est le signalement de l'incivisme depuis le téléphone, avec suivi du signalement.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/05/12/lutte-contre-lincivisme-et-restauration-de-lordre-public-alerte-laabal-une-trouvaille-numerique-pour-interagir-avec-la-brigade/",
+        "mention": "Recoupé par Burkina24 et Minute.bf."
+      }
+    },
+    {
+      "id": "2026-05-f06",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Athlétisme : doublé burkinabè au saut en longueur à Accra",
+      "date": "2026-05-14",
+      "lieu": "Accra, Ghana",
+      "quoi": "Belle image pour le Burkina Faso aux Championnats d'Afrique d'athlétisme : deux Burkinabè sur les deux premières marches du podium du saut en longueur féminin. **Nemata Nikiema** prend l'or avec **6,76 m**, un saut aidé par un vent favorable. Juste derrière, **Marthe Koala** prend l'argent avec **6,75 m**. Un seul centimètre les sépare. Le bronze revient à l'Ivoirienne **Marie-Jeanne Ourega**. Le Burkina Faso termine la compétition avec ces deux médailles.",
+      "pourquoi": "Un doublé or-argent continental, c'est un fait sportif marquant pour le pays. Retiens l'ordre du podium et les deux performances, très proches.",
+      "aRetenir": "14 mai 2026 · Accra, Ghana · Nemata Nikiema, or, 6,76 m · Marthe Koala, argent, 6,75 m · bronze à Marie-Jeanne Ourega, Côte d'Ivoire.",
+      "piege": "Ne mets pas Marthe Koala en or : elle est deuxième, à un centimètre. Et le 6,76 m est noté avec vent favorable, ce qui compte pour l'homologation des records.",
+      "source": {
+        "nom": "World Athletics",
+        "url": "https://www.worldathletics.org/en/news/eseme-eppie-amusan-2026-african-championships-accra",
+        "mention": "Recoupé par le compte rendu du Conseil des ministres du 4 juin 2026 ; saut de 6,76 m avec vent favorable."
+      }
+    },
+    {
+      "id": "2026-05-f07",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Journée des coutumes et traditions : troisième édition",
+      "date": "2026-05-15",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **15 mai** est devenu le jour où le pays célèbre ses coutumes et ses traditions. Pour cette **troisième édition**, la célébration s'est tenue notamment au palais royal Panghin du **Moogho Naaba Baongo**, à Ouagadougou, dans le cadre du Mois du patrimoine burkinabè. Le thème rapporté par le service d'information du gouvernement : **« Justice traditionnelle et spiritualités dans le Moogho »**. Le Moogho Naaba a appelé à la transmission des valeurs culturelles aux jeunes générations.",
+      "pourquoi": "C'est une date récente du calendrier national, donc questionnable : le 15 mai, la coutume et la tradition à l'honneur. Retiens la date, l'édition et le thème.",
+      "aRetenir": "15 mai 2026 · troisième édition · Moogho Naaba Baongo · thème : justice traditionnelle et spiritualités dans le Moogho.",
+      "piege": "Ne la confonds pas avec une fête religieuse importée : c'est une journée nationale dédiée aux coutumes et traditions du pays.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/journee-des-coutumes-et-traditions-le-moogho-naaba-baongo-appelle-a-la-transmission-des-valeurs-culturelles/",
+        "mention": "Source officielle ; thème au pluriel « spiritualités » dans le compte rendu du SIG."
+      }
+    },
+    {
+      "id": "2026-05-f08",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Gaoua : l'université Faustin-Sié-Sib officiellement baptisée",
+      "date": "2026-05-18",
+      "lieu": "Gaoua",
+      "quoi": "Le Centre universitaire de Gaoua a changé de statut : il est devenu une université de plein exercice, baptisée **Université Faustin-Sié-Sib de Gaoua**, en abrégé **UF2S**. La cérémonie de baptême et d'inauguration, le **18 mai 2026**, était présidée par le ministre de l'Enseignement supérieur, **Adjima Thiombiano**. Le premier président de l'université, le **Pr Nâg-Tiéro Roland Meda**, a été installé à cette occasion. Le statut d'université avait été décidé en Conseil des ministres le **5 février 2026**.",
+      "pourquoi": "Une nouvelle université publique, c'est un repère de carte scolaire et universitaire du pays. Retiens le nom complet, le sigle UF2S et le premier président.",
+      "aRetenir": "18 mai 2026 · Gaoua · Université Faustin-Sié-Sib, UF2S · ministre Adjima Thiombiano · premier président Pr Nâg-Tiéro Roland Meda.",
+      "piege": "Ne date pas la création du statut au 18 mai : la décision date du Conseil des ministres du 5 février 2026, le 18 mai est le baptême officiel. Et Thiombiano est le ministre, pas le président de l'université.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/05/18/enseignement-superieur-le-centre-universitaire-de-gaoua-devient-luniversite-faustin-sie-sib/",
+        "mention": "Recoupé par La Tribune du Faso, d'après la DCRP du ministère de l'Enseignement supérieur."
+      }
+    },
+    {
+      "id": "2026-05-f09",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Création réalisée, projets annoncés",
+      "titre": "Fonds souverain minier « Siniyan-Sigui » : mettre l'or de côté",
+      "date": "2026-05-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Quand l'or rapporte plus que prévu, on ne dépense pas tout : on met l'excédent de côté. Le Conseil des ministres du **21 mai 2026** a créé le **Fonds souverain minier d'investissements du Burkina Faso**, le **FSMIB**, surnommé **« Siniyan-Sigui »**. Le principe : le supplément de ressources minières au-delà des cours de référence est reversé au fonds, sous forme de **compte d'affectation spécial**. Il doit financer des infrastructures stratégiques et la relance industrielle, avec de premiers projets annoncés à partir de **2027**. Le contexte officiel : un or au-delà de **4 000 dollars l'once**.",
+      "pourquoi": "C'est un mécanisme de souveraineté financière : transformer une richesse qui s'épuise, l'or, en investissements durables. Le nom du fonds et son principe d'alimentation sont très questionnables.",
+      "aRetenir": "21 mai 2026 · Conseil des ministres · FSMIB « Siniyan-Sigui » · alimenté par l'excédent minier au-delà des cours de référence · premiers projets annoncés en 2027.",
+      "piege": "Le fonds n'est pas alimenté par toutes les recettes minières, seulement par le supplément au-delà des cours de référence. Et les premiers projets sont annoncés pour 2027, pas déjà réalisés en 2026.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/conseil-des-ministres-n17-du-21-mai-2026/",
+        "mention": "Compte rendu officiel du Conseil des ministres n°17 ; mécanisme d'alimentation et premiers projets annoncés par le ministre, recoupés par la presse économique."
+      }
+    },
+    {
+      "id": "2026-05-f10",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Frais de scolarité privés encadrés, SOCIMAH et Grande Imprimerie créées",
+      "date": "2026-05-29",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres du **29 mai 2026** a adopté un décret de **réglementation des frais de scolarité dans les structures privées d'enseignement**, dans le préscolaire, le post-primaire, le secondaire et le supérieur privés. L'idée : encadrer des frais jugés en hausse et inégaux d'un établissement à l'autre, pour améliorer l'accès à l'éducation. Le même Conseil a créé deux structures : la **SOCIMAH**, Société industrielle burkinabè de matériels hydrauliques, société d'économie mixte au capital de **1 milliard de FCFA**, **70 % État et 30 % privé**, spécialisée notamment dans les compteurs d'eau intelligents à prépaiement ; et la **Grande Imprimerie du Faso**, la GIF, société d'État au capital de **5 milliards de FCFA** entièrement détenu par l'État, pour les documents officiels et les manuels scolaires.",
+      "pourquoi": "Trois décisions dans un même Conseil, toutes questionnables : l'encadrement des frais privés touche directement les familles, et les deux créations montrent la volonté de produire au pays.",
+      "aRetenir": "29 mai 2026 · décret sur les frais de scolarité privés (préscolaire, post-primaire, secondaire, supérieur) · SOCIMAH, capital 1 milliard FCFA, 70 % État · Grande Imprimerie du Faso, société d'État, capital 5 milliards FCFA.",
+      "piege": "Attention au piège : réglementer les frais privés, ce n'est pas les supprimer, ni déclarer toute la scolarité gratuite. Et la SOCIMAH n'est pas 100 % État : le privé détient 30 %.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/conseil-des-ministres-n18-du-29-mai-2026/",
+        "mention": "Compte rendu officiel du Conseil des ministres n°18 du 29 mai 2026."
+      }
+    },
+    {
+      "id": "2026-05-f11",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Coupe du Faso : premier sacre de Vitesse FC",
+      "date": "2026-05-31",
+      "lieu": "Stade du 4-Août, Ouagadougou",
+      "quoi": "**Vitesse FC** de Bobo-Dioulasso a remporté la **première Coupe du Faso** de son histoire, lors de la **39e édition**. En finale au stade du 4-Août, le club a battu le **Sporting Football des Cascades** : **1-1** à la fin du temps de jeu, puis **6-5 aux tirs au but**. Le Sporting avait ouvert le score, Vitesse a égalisé, puis tout s'est joué aux tirs au but. Le vainqueur reçoit une enveloppe de **20 millions de FCFA** et se qualifie pour la Coupe de la Confédération de la CAF. L'entraîneur et fondateur du club est **Mamadou Zongo**, dit Bébéto.",
+      "pourquoi": "Un premier titre national pour un club de Bobo-Dioulasso, avec qualification africaine à la clé : voilà le repère sportif de fin mai.",
+      "aRetenir": "31 mai 2026 · stade du 4-Août · Vitesse FC, premier titre · 1-1 puis 6-5 aux tirs au but contre le Sporting des Cascades · 20 millions FCFA.",
+      "piege": "Ne dis pas que Vitesse a gagné dans le temps de jeu : il a fallu les tirs au but. Et ce n'est pas un club de Ouagadougou, mais de Bobo-Dioulasso.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/05/31/coupe-du-faso-2026-vitesse-fc-remporte-son-premier-titre-face-a-sporting-football-des-cascades/",
+        "mention": "Recoupé par l'Assemblée législative du peuple et NetAfrique (finale le 31 mai) ; Sidwaya écrit « samedi 30 mai » dans son texte. Buteurs divergents selon les sources : non retenus."
+      }
+    },
+    {
+      "id": "2026-05-f12",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Cabo Verde : l'opposition PAICV gagne les législatives",
+      "date": "2026-05-17",
+      "lieu": "Praia, Cabo Verde",
+      "quoi": "Alternance au Cabo Verde : aux élections législatives du **17 mai 2026**, le **PAICV**, parti d'opposition conduit par **Francisco Carvalho**, remporte **37 sièges sur 72**, donc la majorité absolue. Le **MpD** d'Ulisses Correia e Silva, au pouvoir depuis **2016**, obtient **33 sièges**, et l'UCID **2 sièges**. En voix, le PAICV recueille **48,04 %** contre **44,75 %** au MpD. La participation est de **46,5 %**. Les résultats finaux sont proclamés le **29 mai 2026** ; Francisco Carvalho devient Premier ministre désigné.",
+      "pourquoi": "C'est un changement de majorité dans un pays de la CEDEAO, par les urnes. Retiens le parti vainqueur, son chef et le nombre de sièges.",
+      "aRetenir": "17 mai 2026 · Cabo Verde · PAICV de Francisco Carvalho, 37 sièges sur 72 · MpD 33 sièges · résultats finaux le 29 mai.",
+      "piege": "Ne confonds pas les deux partis : le PAICV était l'opposition, le MpD gouvernait depuis 2016. Et le nouveau gouvernement n'entre en fonction qu'en juin, pas en mai.",
+      "source": {
+        "nom": "Union interparlementaire (UIP)",
+        "url": "https://data.ipu.org/fr/parliament/CV/CV-LC01/election/CV-LC01-E20260517/",
+        "mention": "Résultats définitifs proclamés le 29 mai 2026 ; recoupé par les données de la Commission nationale des élections."
+      }
+    },
+    {
+      "id": "2026-05-f13",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Bénin : Romuald Wadagni investi président",
+      "date": "2026-05-24",
+      "lieu": "Palais des Congrès, Cotonou, Bénin",
+      "quoi": "Le Bénin a un nouveau président : **Romuald Wadagni** a été investi le **24 mai 2026** à Cotonou. Il succède à **Patrice Talon**, après dix ans de pouvoir. Élu le **12 avril 2026** avec **94,27 %** des voix selon les résultats définitifs de la Cour constitutionnelle, il entame un mandat de **sept ans** renouvelable : c'est le premier septennat, après la réforme qui a porté le mandat présidentiel de cinq à sept ans. Des délégations des pays de l'AES étaient présentes à Cotonou, signe d'ouverture entre le Bénin et ses voisins du Sahel.",
+      "pourquoi": "Un nouveau chef d'État chez un voisin, avec un mandat allongé : c'est un repère régional majeur. Retiens le nom, le prédécesseur, la date d'investiture et la durée du mandat.",
+      "aRetenir": "24 mai 2026 · Cotonou · Romuald Wadagni succède à Patrice Talon · élu le 12 avril 2026 · mandat de sept ans.",
+      "piege": "Ne dis pas cinq ans : le mandat béninois est passé à sept ans. Et l'élection date du 12 avril, l'investiture du 24 mai, ne mélange pas les deux dates.",
+      "source": {
+        "nom": "Le360 Afrique, d'après l'AFP",
+        "url": "https://afrique.le360.ma/politique/benin-romuald-wadagni-un-technocrate-discret-officiellement-investi-president_LS74J4GJ4NFB3FAPA7UKYF5PKU/",
+        "mention": "D'après l'AFP ; score de 94,27 % issu des résultats définitifs de la Cour constitutionnelle, recoupé par Xinhua."
+      }
+    },
+    {
+      "id": "2026-05-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "CEDEAO-AES : le médiateur Lansana Kouyaté reçu à Ouagadougou",
+      "date": "2026-05-25",
+      "lieu": "Ouagadougou",
+      "quoi": "Le dialogue continue entre la CEDEAO et l'AES. **Lansana Kouyaté**, médiateur et négociateur en chef de la CEDEAO auprès de l'AES, a été reçu le **25 mai 2026** par le président du Faso, **Ibrahim Traoré**, à Ouagadougou. Il a plaidé pour une **coopération exemplaire** entre les deux espaces : sécurité, stabilité, libre circulation des personnes et des biens. Une première séquence de dialogue avait eu lieu à Lomé le **17 avril 2026** avec les ministres des Affaires étrangères de l'AES.",
+      "pourquoi": "C'est la diplomatie régionale en mouvement après le retrait des trois pays de la CEDEAO. Retiens le nom du médiateur, sa fonction exacte et le lieu de la rencontre.",
+      "aRetenir": "25 mai 2026 · Ouagadougou · Lansana Kouyaté, médiateur de la CEDEAO auprès de l'AES · reçu par Ibrahim Traoré · coopération, sécurité, libre circulation.",
+      "piege": "Le piège est important : reprise du dialogue ne veut pas dire retour dans la CEDEAO. La séparation institutionnelle reste en place, on discute de coopération entre deux espaces.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/audience-du-president-du-faso-le-mediateur-de-la-cedeao-aupres-de-laes-plaide-pour-une-cooperation-exemplaire-entre-les-deux-espaces/",
+        "mention": "Source officielle ; dialogue de coopération, sans retour dans la CEDEAO."
+      }
+    },
+    {
+      "id": "2026-05-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Sénégal : Sonko limogé de la Primature, puis président de l'Assemblée",
+      "date": "2026-05-26",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Retournement rapide au Sénégal. Le **22 mai 2026**, le président **Bassirou Diomaye Faye** limoge son Premier ministre **Ousmane Sonko**, son ancien compagnon de lutte, après des mois de tensions. Le président de l'Assemblée nationale, El Malick Ndiaye, démissionne le **24 mai** pour libérer le poste. Quatre jours après son limogeage, le **26 mai 2026**, Sonko est élu **président de l'Assemblée nationale** avec **132 voix** sur 133 suffrages exprimés. Le nouveau Premier ministre, nommé par Faye le **25 mai**, est **Ahmadou Al Aminou Lô**. Le Pastef, parti de Sonko, détient **130 des 165 sièges** du Parlement.",
+      "pourquoi": "C'est une crise au sommet d'un grand pays de la région, entre le président et l'homme qui l'avait désigné comme candidat. Retiens la séquence : limogeage le 22, perchoir le 26.",
+      "aRetenir": "22 mai 2026, Sonko limogé de la Primature · 26 mai 2026, élu président de l'Assemblée nationale, 132 voix · nouveau Premier ministre Ahmadou Al Aminou Lô.",
+      "piege": "Ne dis pas que Sonko a quitté le pouvoir : il passe de la Primature au perchoir de l'Assemblée. Et ne confonds pas les deux hommes, Faye est président de la République, Sonko préside l'Assemblée.",
+      "source": {
+        "nom": "20 Minutes Suisse, d'après l'AFP",
+        "url": "https://www.20min.ch/fr/story/afrique-nouveau-coup-de-theatre-au-senegal-apres-le-limogeage-de-sonko-103570998",
+        "mention": "D'après l'AFP ; recoupé par Reuters, l'APS et la presse sénégalaise. Pas de source officielle sénégalaise directe retrouvée."
+      }
+    },
+    {
+      "id": "2026-05-f16",
+      "zone": "region",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Médias de l'AES : le Mali avance sur la ratification",
+      "date": "2026-05-29",
+      "lieu": "Bamako, Mali",
+      "quoi": "L'AES se donne ses propres médias confédéraux, étape par étape. Le Conseil des ministres malien du **29 mai 2026** a adopté les projets de texte de ratification de deux accords : celui créant la radio confédérale **« Daandè Liptako »**, signé à **Ouagadougou le 26 novembre 2025** entre le Burkina Faso, le Mali et le Niger ; et celui créant la télévision de la Confédération, **« TAFOUK TV »**, signé à **Bamako le 21 décembre 2025**.",
+      "pourquoi": "C'est la construction institutionnelle de l'AES dans le domaine des médias. Retiens les deux noms, et surtout quel accord a été signé où.",
+      "aRetenir": "29 mai 2026 · Bamako · radio « Daandè Liptako », accord signé à Ouagadougou le 26 novembre 2025 · « TAFOUK TV », accord signé à Bamako le 21 décembre 2025.",
+      "piege": "Ne mélange ni les médias ni les villes : la radio, c'est Ouagadougou ; la télévision, c'est Bamako. Et les accords datent de 2025, mai 2026 est l'étape malienne de ratification.",
+      "source": {
+        "nom": "Gouvernement du Mali",
+        "url": "https://gouvernement.ml/communique-du-conseil-des-ministres-cm-n2026-21-sgg/",
+        "mention": "Communiqué officiel du Conseil des ministres malien du 29 mai 2026 (CM n°2026-21/SGG) : adoption de projets de texte de ratification."
+      }
+    },
+    {
+      "id": "2026-05-f17",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Guinée : double scrutin législatif et communal",
+      "date": "2026-05-31",
+      "lieu": "Conakry, Guinée",
+      "quoi": "Les Guinéens ont voté deux fois le même jour, le **31 mai 2026** : élections législatives pour **147 sièges de députés**, et élections communales pour renouveler les conseils de **375 communes**. La participation législative est de **52,9 %** selon le ministère chargé des élections. Les résultats, proclamés en **juin 2026** et validés définitivement par la Cour suprême le **19 juin**, donnent **127 sièges sur 147** à la mouvance du président Mamadi Doumbouya et ses alliés. Le ministère chargé des élections rapporte plus de **32 % de femmes élues** au double scrutin.",
+      "pourquoi": "C'est une étape du retour aux institutions élues en Guinée. Retiens la date du scrutin, les deux nombres, 147 députés et 375 communes.",
+      "aRetenir": "31 mai 2026 · Guinée · 147 sièges de députés · 375 communes · résultats proclamés en juin, 127 sièges à la mouvance présidentielle et ses alliés.",
+      "piege": "Le piège de date : le scrutin est du 31 mai, mais les résultats définitifs sont de juin, validés le 19 juin par la Cour suprême. Ne date pas les 127 sièges au 31 mai sans le préciser.",
+      "source": {
+        "nom": "Koaci",
+        "url": "https://www.koaci.com/article/2026/06/05/guinee/politique/guinee-la-mouvance-de-mamadi-doumbouya-rafle-les-legislatives_197284.html",
+        "mention": "Scrutin du 31 mai 2026 ; résultats proclamés en juin, validation définitive de la Cour suprême le 19 juin 2026. Participation et femmes élues selon le ministère chargé des élections."
+      }
+    },
+    {
+      "id": "2026-05-f18",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "ONU : résolution sur la responsabilité climatique des États",
+      "date": "2026-05-20",
+      "lieu": "New York, États-Unis",
+      "quoi": "L'Assemblée générale des Nations Unies a adopté, le **20 mai 2026**, une résolution sur la **responsabilité climatique des États**, par **141 voix pour, 8 contre et 28 abstentions**. Elle donne corps à l'avis consultatif de la **Cour internationale de justice** de **2025** : protéger le climat est une obligation juridique des États, pas un simple choix politique. Le texte n'est pas juridiquement contraignant, mais il sert de feuille de route. Détail à retenir : le **Burkina Faso** faisait partie du petit groupe d'États, avec notamment Vanuatu, qui a contribué à rédiger l'avant-projet.",
+      "pourquoi": "C'est le droit international du climat qui avance, avec une participation burkinabè à la rédaction. Retiens la date, le vote et le rôle du Burkina Faso.",
+      "aRetenir": "20 mai 2026 · ONU, New York · 141 pour, 8 contre, 28 abstentions · avis de la CIJ de 2025 · Burkina Faso parmi les rédacteurs de l'avant-projet.",
+      "piege": "Ne dis pas que la résolution est juridiquement contraignante : elle ne l'est pas, elle structure le cadre de référence. Et l'avis de la CIJ date de 2025, la résolution de 2026.",
+      "source": {
+        "nom": "Amnesty International",
+        "url": "https://www.amnesty.org/fr/latest/news/2026/05/global-new-un-climate-accountability-resolution-an-important-step-in-advancing-climate-justice/",
+        "mention": "Vote de 141 pour, 8 contre et 28 abstentions confirmé par l'ONU ; résolution non juridiquement contraignante."
+      }
+    },
+    {
+      "id": "2026-05-f19",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Cannes 2026 : Palme d'or à « Fjord » de Cristian Mungiu",
+      "date": "2026-05-23",
+      "lieu": "Cannes, France",
+      "quoi": "Le **79e Festival de Cannes**, du 12 au 23 mai 2026, a décerné sa Palme d'or à **Fjord**, du réalisateur roumain **Cristian Mungiu**. C'est sa **deuxième Palme d'or**, après celle de **2007** pour 4 mois, 3 semaines, 2 jours. Le Grand Prix revient à **Minotaure** d'Andreï Zviaguintsev. Le jury était présidé par **Park Chan-wook**, et **22 films** étaient en compétition officielle.",
+      "pourquoi": "Cannes est le rendez-vous mondial du cinéma ; le nom du film, du réalisateur et le fait que c'est sa deuxième Palme sont les repères.",
+      "aRetenir": "23 mai 2026 · Cannes · Palme d'or à Fjord de Cristian Mungiu, sa deuxième après 2007 · Grand Prix à Minotaure.",
+      "piege": "Ne confonds pas Palme d'or et Grand Prix : Fjord prend la Palme, Minotaure le Grand Prix. Et Mungiu n'en est pas à sa première Palme.",
+      "source": {
+        "nom": "RTS",
+        "url": "https://www.rts.ch/info/culture/cinema/2026/minute-par-minute/29235263.html",
+        "mention": "Recoupé par Le Monde et le CNC ; palmarès du 23 mai 2026."
+      }
+    },
+    {
+      "id": "2026-05-f20",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "OMS : première résolution sur l'AVC à l'Assemblée mondiale de la Santé",
+      "date": "2026-05-22",
+      "lieu": "Genève, Suisse",
+      "quoi": "La **79e Assemblée mondiale de la Santé**, réunie à Genève en mai 2026, a approuvé le **22 mai** la **première résolution de l'Assemblée sur l'accident vasculaire cérébral**, l'AVC : prévention, soins aigus, réadaptation et préparation des systèmes de santé. Au total, la session a adopté plus de **20 décisions et 13 résolutions**. Les négociations sur l'annexe de l'**Accord sur les pandémies**, dite PABS, sont prolongées, avec des résultats attendus en mai 2027 ou lors d'une session extraordinaire. Le thème de la session : **« Redéfinir la santé mondiale : une responsabilité partagée »**.",
+      "pourquoi": "L'OMS fixe les grandes orientations de santé mondiale. La première résolution sur l'AVC et la prolongation des négociations sur les pandémies sont les deux points à garder.",
+      "aRetenir": "22 mai 2026 · Genève · 79e Assemblée mondiale de la Santé · première résolution sur l'AVC · négociations PABS prolongées.",
+      "piege": "Ne dis pas que l'Accord sur les pandémies est bouclé : son annexe PABS est encore en négociation. Et la nouveauté, c'est bien l'AVC, pas une maladie déjà couverte par une résolution.",
+      "source": {
+        "nom": "Organisation mondiale de la Santé (OMS)",
+        "url": "https://www.who.int/fr/news/item/22-05-2026-seventy-ninth-world-health-assembly-daily-update-22-may-2026",
+        "mention": "Bulletin officiel OMS du 22 mai 2026 pour la résolution AVC ; bilan de session du 23 mai et décision PABS du 19 mai recoupés dans les bulletins OMS."
+      }
+    },
+    {
+      "id": "2026-05-f21",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Ligue des champions : le PSG conserve son titre à Budapest",
+      "date": "2026-05-30",
+      "lieu": "Budapest, Hongrie",
+      "quoi": "Le **Paris Saint-Germain** a conservé son titre de champion d'Europe. En finale de la Ligue des champions, le **30 mai 2026** à la Puskás Aréna de **Budapest**, le PSG a battu **Arsenal** : **1-1** après prolongation, puis **4-3 aux tirs au but**. Kai Havertz avait ouvert le score dès la **6e minute** pour Arsenal, **Ousmane Dembélé** a égalisé sur penalty à la **65e minute**. C'est la **deuxième Ligue des champions consécutive** du PSG, après celle de 2025.",
+      "pourquoi": "La finale de la Ligue des champions est un repère sportif mondial. Retiens le lieu, l'adversaire, le score et le buteur parisien.",
+      "aRetenir": "30 mai 2026 · Budapest · PSG bat Arsenal 1-1, 4-3 aux tirs au but · Dembélé égalise sur penalty à la 65e · deuxième titre consécutif.",
+      "piege": "Ne dis pas que le PSG a gagné dans le jeu : il a fallu les tirs au but. Et la finale n'était pas à Paris, mais à Budapest.",
+      "source": {
+        "nom": "Fédération Française de Football (FFF)",
+        "url": "https://www.fff.fr/article/16895-un-double-pour-l-histoire.html",
+        "mention": "Recoupé par Le Monde et Reuters."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "6 mai 2026, deux lancements à Ouagadougou ?",
+          "verso": "Les Diaspora Bonds et la présentation des résultats du Recensement général des entreprises."
+        },
+        {
+          "recto": "8 mai 2026 ?",
+          "verso": "Miss Tanya Kundé d'Or ; signature du communiqué suspendant l'exportation du bétail."
+        },
+        {
+          "recto": "11 mai 2026 ?",
+          "verso": "Lancement de l'application « Alerte Laabal » ; annonce publique de la suspension de l'exportation du bétail."
+        },
+        {
+          "recto": "14 mai 2026 ?",
+          "verso": "Doublé burkinabè au saut en longueur aux Championnats d'Afrique d'athlétisme à Accra."
+        },
+        {
+          "recto": "15 mai 2026 ?",
+          "verso": "Troisième Journée des coutumes et traditions."
+        },
+        {
+          "recto": "17 mai 2026 ?",
+          "verso": "Élections législatives au Cabo Verde, victoire du PAICV."
+        },
+        {
+          "recto": "18 mai 2026 ?",
+          "verso": "Baptême de l'Université Faustin-Sié-Sib de Gaoua, UF2S."
+        },
+        {
+          "recto": "20 mai 2026 ?",
+          "verso": "Résolution de l'ONU sur la responsabilité climatique des États."
+        },
+        {
+          "recto": "21 mai 2026 ?",
+          "verso": "Création du Fonds souverain minier « Siniyan-Sigui »."
+        },
+        {
+          "recto": "22 puis 26 mai 2026 au Sénégal ?",
+          "verso": "Sonko limogé de la Primature le 22, élu président de l'Assemblée nationale le 26."
+        },
+        {
+          "recto": "22 mai 2026, à Genève ?",
+          "verso": "Première résolution de l'Assemblée mondiale de la Santé sur l'AVC, lors de sa 79e session."
+        },
+        {
+          "recto": "24 mai 2026 ?",
+          "verso": "Investiture de Romuald Wadagni comme président du Bénin."
+        },
+        {
+          "recto": "25 mai 2026 ?",
+          "verso": "Lansana Kouyaté, médiateur de la CEDEAO auprès de l'AES, reçu à Ouagadougou."
+        },
+        {
+          "recto": "29 mai 2026 ?",
+          "verso": "Conseil des ministres : frais de scolarité privés réglementés, SOCIMAH et Grande Imprimerie du Faso créées ; au Mali, ratification des médias de l'AES."
+        },
+        {
+          "recto": "30 mai 2026 ?",
+          "verso": "Le PSG conserve la Ligue des champions à Budapest contre Arsenal."
+        },
+        {
+          "recto": "31 mai 2026 ?",
+          "verso": "Vitesse FC remporte la Coupe du Faso ; double scrutin législatif et communal en Guinée."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Aboubakar Nacanabo ?",
+          "verso": "Ministre de l'Économie et des Finances, il lance les Diaspora Bonds le 6 mai 2026."
+        },
+        {
+          "recto": "Miss Tanya ?",
+          "verso": "Kundé d'Or 2026, cinq distinctions, elle succède à Floby."
+        },
+        {
+          "recto": "Mahamadou Sana ?",
+          "verso": "Ministre de la Sécurité, il lance l'application « Alerte Laabal » le 11 mai 2026."
+        },
+        {
+          "recto": "Nemata Nikiema et Marthe Koala ?",
+          "verso": "Or et argent du saut en longueur aux Championnats d'Afrique 2026 à Accra, 6,76 m et 6,75 m."
+        },
+        {
+          "recto": "Adjima Thiombiano ?",
+          "verso": "Ministre de l'Enseignement supérieur, il préside le baptême de l'université de Gaoua."
+        },
+        {
+          "recto": "Nâg-Tiéro Roland Meda ?",
+          "verso": "Premier président de l'Université Faustin-Sié-Sib de Gaoua, UF2S."
+        },
+        {
+          "recto": "Francisco Carvalho ?",
+          "verso": "Chef du PAICV, vainqueur des législatives du Cabo Verde, Premier ministre désigné."
+        },
+        {
+          "recto": "Romuald Wadagni ?",
+          "verso": "Président du Bénin investi le 24 mai 2026, successeur de Patrice Talon."
+        },
+        {
+          "recto": "Lansana Kouyaté ?",
+          "verso": "Médiateur et négociateur en chef de la CEDEAO auprès de l'AES."
+        },
+        {
+          "recto": "Ahmadou Al Aminou Lô ?",
+          "verso": "Nouveau Premier ministre du Sénégal nommé après le limogeage de Sonko."
+        },
+        {
+          "recto": "Cristian Mungiu ?",
+          "verso": "Réalisateur roumain, Palme d'or 2026 à Cannes pour Fjord, sa deuxième."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "125 et 240 milliards de FCFA ?",
+          "verso": "Première phase et objectif global des Diaspora Bonds."
+        },
+        {
+          "recto": "6,75 % et 6,85 % ?",
+          "verso": "Taux des deux tranches des Diaspora Bonds, sur 5 ans et 7 ans."
+        },
+        {
+          "recto": "389 172 et 96,5 % ?",
+          "verso": "Unités économiques recensées au Burkina Faso, dont 96,5 % dans l'informel."
+        },
+        {
+          "recto": "52,7 % ?",
+          "verso": "Part du commerce dans les unités économiques recensées."
+        },
+        {
+          "recto": "6,76 m et 6,75 m ?",
+          "verso": "Performances de Nemata Nikiema, or, et Marthe Koala, argent, à Accra."
+        },
+        {
+          "recto": "1 milliard de FCFA, 70 % et 30 % ?",
+          "verso": "Capital de la SOCIMAH, réparti entre l'État et le privé."
+        },
+        {
+          "recto": "37 sièges sur 72 ?",
+          "verso": "Majorité absolue du PAICV aux législatives du Cabo Verde."
+        },
+        {
+          "recto": "94,27 % et sept ans ?",
+          "verso": "Score définitif de Romuald Wadagni à la présidentielle béninoise et durée de son mandat."
+        },
+        {
+          "recto": "132 voix et 130 sièges sur 165 ?",
+          "verso": "Voix de Sonko au perchoir de l'Assemblée sénégalaise et sièges du Pastef."
+        },
+        {
+          "recto": "147 et 375 ?",
+          "verso": "Sièges de députés et communes concernés par le double scrutin guinéen du 31 mai 2026."
+        },
+        {
+          "recto": "141, 8 et 28 ?",
+          "verso": "Vote de la résolution climatique de l'ONU : 141 pour, 8 contre, 28 abstentions."
+        },
+        {
+          "recto": "1-1 puis 4-3 ?",
+          "verso": "Score de la finale PSG-Arsenal à Budapest, tranchée aux tirs au but."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "125 ou 240 milliards pour les Diaspora Bonds ?",
+          "verso": "125 milliards en première phase, 240 milliards d'objectif global ; montant visé, pas encore mobilisé au lancement."
+        },
+        {
+          "recto": "96,5 % formel ou informel ?",
+          "verso": "Informel. Seules 3,5 % des unités recensées sont formellement constituées."
+        },
+        {
+          "recto": "Kundé du public 2026 ?",
+          "verso": "Reman, pas Miss Tanya, qui prend le Kundé d'Or et quatre autres distinctions."
+        },
+        {
+          "recto": "Suspension du bétail : 8 ou 11 mai ?",
+          "verso": "Communiqué signé le 8 mai, rendu public le 11 mai ; suspension jusqu'à nouvel ordre, pas interdiction définitive."
+        },
+        {
+          "recto": "Or du saut en longueur à Accra ?",
+          "verso": "Nemata Nikiema, 6,76 m avec vent favorable ; Marthe Koala deuxième à 6,75 m."
+        },
+        {
+          "recto": "Gaoua université : février ou mai ?",
+          "verso": "Statut décidé le 5 février 2026, baptême officiel le 18 mai 2026."
+        },
+        {
+          "recto": "Frais de scolarité privés supprimés ?",
+          "verso": "Non, réglementés par décret le 29 mai 2026 ; ce n'est pas la gratuité totale."
+        },
+        {
+          "recto": "Dialogue CEDEAO-AES égale retour ?",
+          "verso": "Non : coopération entre deux espaces, séparation institutionnelle maintenue."
+        },
+        {
+          "recto": "Radio et télévision de l'AES, signées où ?",
+          "verso": "Radio « Daandè Liptako » à Ouagadougou en novembre 2025, « TAFOUK TV » à Bamako en décembre 2025."
+        },
+        {
+          "recto": "Guinée : scrutin et résultats ?",
+          "verso": "Scrutin le 31 mai 2026, résultats proclamés en juin 2026."
+        },
+        {
+          "recto": "Résolution climat de l'ONU contraignante ?",
+          "verso": "Non, elle sert de cadre de référence, sur la base de l'avis de la CIJ de 2025."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-05-q01",
+      "zone": "burkina",
+      "question": "Quel montant la première phase des Diaspora Bonds, lancée le 6 mai 2026, vise-t-elle à mobiliser ?",
+      "propositions": [
+        "240 milliards de FCFA",
+        "125 milliards de FCFA",
+        "45 milliards de FCFA",
+        "80 milliards de FCFA"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : la première phase vise 125 milliards de FCFA. A est fausse, car 240 milliards, c'est l'objectif global de l'opération. C et D sont fausses aussi : 45 et 80 milliards sont les montants des deux tranches, pas de la phase entière."
+    },
+    {
+      "id": "2026-05-q02",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les tranches des Diaspora Bonds sont vraies ?",
+      "propositions": [
+        "Une tranche de 45 milliards de FCFA à 6,75 % sur 5 ans",
+        "Une tranche de 80 milliards de FCFA à 6,85 % sur 5 ans",
+        "Les obligations sont exonérées d'impôts",
+        "La souscription court jusqu'au 31 décembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : 45 milliards à 6,75 % sur 5 ans, et des obligations exonérées d'impôts. B est fausse, car la tranche de 80 milliards à 6,85 % court sur 7 ans, pas 5. D est fausse aussi : la souscription va du 6 mai au 6 juin 2026."
+    },
+    {
+      "id": "2026-05-q03",
+      "zone": "burkina",
+      "question": "Quels secteurs l'argent des Diaspora Bonds doit-il financer ?",
+      "propositions": [
+        "Le tourisme et l'hôtellerie de luxe",
+        "Les mines d'or artisanales",
+        "Les infrastructures sportives",
+        "Les télécommunications mobiles"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Les secteurs visés sont l'industrialisation, l'agriculture, l'eau et l'assainissement. Le tourisme, les mines artisanales, le sport et les télécommunications ne figurent pas dans les secteurs annoncés."
+    },
+    {
+      "id": "2026-05-q04",
+      "zone": "burkina",
+      "question": "Combien d'unités économiques le Recensement général des entreprises a-t-il identifiées au Burkina Faso ?",
+      "propositions": [
+        "289 172",
+        "389 172 000",
+        "389 172",
+        "98 172"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 389 172 unités économiques identifiées. A et D sont fausses, ce ne sont pas les totaux du recensement. B est fausse aussi, elle multiplie le vrai chiffre par mille."
+    },
+    {
+      "id": "2026-05-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations tirées du Recensement général des entreprises sont vraies ?",
+      "propositions": [
+        "96,5 % des unités sont formellement constituées",
+        "96,5 % des unités évoluent dans l'informel",
+        "Le Kadiogo concentre 18 % des unités",
+        "Le commerce représente 52,7 % des unités"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : 96,5 % d'informel, et le commerce en tête avec 52,7 %. A est fausse, car c'est l'inverse, seules 3,5 % des unités sont formelles. C est fausse aussi : les 18 % concernent le Guiriko, le Kadiogo est à 46,8 %."
+    },
+    {
+      "id": "2026-05-q06",
+      "zone": "burkina",
+      "question": "Qui a remporté le Kundé d'Or 2026 ?",
+      "propositions": [
+        "Miss Tanya",
+        "Floby",
+        "Reman",
+        "Zoug-Nanzaguemda"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Miss Tanya remporte le Kundé d'Or 2026. B est fausse, car Floby est celui à qui elle succède. C est fausse aussi : Reman reçoit le Kundé du public. D est fausse, Zoug-Nanzaguemda est associé au titre Rakiré."
+    },
+    {
+      "id": "2026-05-q07",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les Kundé 2026 sont vraies ?",
+      "propositions": [
+        "Miss Tanya remporte cinq distinctions au total",
+        "Elle succède à Floby au Kundé d'Or",
+        "Elle reçoit aussi le Kundé du public",
+        "Rakiré lui vaut notamment le meilleur clip"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : cinq distinctions, succession de Floby, et Rakiré récompensé dont le meilleur clip. C est fausse : le Kundé du public revient à Reman, pas à Miss Tanya."
+    },
+    {
+      "id": "2026-05-q08",
+      "zone": "burkina",
+      "question": "Quelle mesure le gouvernement a-t-il prise en mai 2026 concernant l'exportation du bétail ?",
+      "propositions": [
+        "Une interdiction définitive et permanente",
+        "Une taxe de 50 % sur chaque animal exporté",
+        "Un quota mensuel d'exportation par région",
+        "Une suspension jusqu'à nouvel ordre"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : l'exportation du bétail est suspendue jusqu'à nouvel ordre, pour assurer la disponibilité sur le marché national. A est fausse, car ce n'est pas une interdiction définitive annoncée comme telle. B et C sont fausses aussi, aucune taxe ni quota de ce type n'a été annoncé."
+    },
+    {
+      "id": "2026-05-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la plateforme « Alerte Laabal » sont vraies ?",
+      "propositions": [
+        "Les signalements se font uniquement en se déplaçant au commissariat",
+        "L'application est réservée aux policiers",
+        "On peut signaler par message écrit, vocal, ou les deux combinés",
+        "L'utilisateur peut suivre l'évolution de son signalement"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : trois options de signalement, écrit, vocal ou combiné, et un suivi de l'évolution du signalement. A est fausse, car tout se fait depuis le téléphone. B est fausse aussi : l'outil est fait pour les citoyens, pas réservé aux policiers."
+    },
+    {
+      "id": "2026-05-q10",
+      "zone": "burkina",
+      "question": "Qui a remporté la médaille d'or du saut en longueur féminin aux Championnats d'Afrique d'athlétisme 2026, et avec quelle performance ?",
+      "propositions": [
+        "Marthe Koala, avec 6,76 m",
+        "Nemata Nikiema, avec 6,76 m",
+        "Marie-Jeanne Ourega, avec 6,75 m",
+        "Nemata Nikiema, avec 6,75 m"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : Nemata Nikiema prend l'or avec 6,76 m, vent favorable. A est fausse, car Marthe Koala est deuxième avec 6,75 m. C est fausse aussi : Marie-Jeanne Ourega prend le bronze. D mélange la bonne athlète et la performance de sa compatriote."
+    },
+    {
+      "id": "2026-05-q11",
+      "zone": "burkina",
+      "question": "Dans quelle ville se sont tenus les Championnats d'Afrique d'athlétisme 2026 ?",
+      "propositions": [
+        "Abidjan, en Côte d'Ivoire",
+        "Dakar, au Sénégal",
+        "Bamako, au Mali",
+        "Lagos, au Nigeria"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Les championnats se sont tenus à Accra, au Ghana, où les Burkinabè Nemata Nikiema et Marthe Koala ont pris l'or et l'argent du saut en longueur."
+    },
+    {
+      "id": "2026-05-q12",
+      "zone": "burkina",
+      "question": "Quel était le thème de la troisième Journée des coutumes et traditions, le 15 mai 2026 ?",
+      "propositions": [
+        "Agriculture et souveraineté alimentaire",
+        "Jeunesse et emploi",
+        "Justice traditionnelle et spiritualités dans le Moogho",
+        "Sport et cohésion sociale"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le thème rapporté par le service d'information du gouvernement est « Justice traditionnelle et spiritualités dans le Moogho ». A, B et D sont fausses, aucun de ces thèmes n'est celui de cette célébration au palais du Moogho Naaba Baongo."
+    },
+    {
+      "id": "2026-05-q13",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'Université Faustin-Sié-Sib de Gaoua sont vraies ?",
+      "propositions": [
+        "Son sigle est UF2S",
+        "Son premier président est Adjima Thiombiano",
+        "Elle a été créée de toutes pièces le 18 mai 2026",
+        "Son premier président est le Pr Nâg-Tiéro Roland Meda"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : sigle UF2S, et premier président le Pr Nâg-Tiéro Roland Meda. B est fausse, car Adjima Thiombiano est le ministre de l'Enseignement supérieur. C est fausse aussi : le statut d'université a été décidé le 5 février 2026, le 18 mai est le baptême officiel."
+    },
+    {
+      "id": "2026-05-q14",
+      "zone": "burkina",
+      "question": "Comment s'appelle le fonds souverain minier créé le 21 mai 2026 ?",
+      "propositions": [
+        "Siniyan-Sigui",
+        "Daandè Liptako",
+        "TAFOUK TV",
+        "Alerte Laabal"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le Fonds souverain minier d'investissements du Burkina Faso est surnommé « Siniyan-Sigui ». B et C sont fausses, ce sont la radio et la télévision confédérales de l'AES. D est fausse aussi, c'est l'application de signalement de l'incivisme."
+    },
+    {
+      "id": "2026-05-q15",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le fonds « Siniyan-Sigui » sont vraies ?",
+      "propositions": [
+        "Il est alimenté par toutes les recettes minières du pays",
+        "Il reçoit le supplément de ressources minières au-delà des cours de référence",
+        "Il prend la forme d'un compte d'affectation spécial",
+        "Ses premiers projets sont déjà réalisés en 2026"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : le fonds reçoit l'excédent au-delà des cours de référence, sous forme de compte d'affectation spécial. A est fausse, car toutes les recettes minières n'y vont pas, seulement le supplément. D est fausse aussi : les premiers projets sont annoncés à partir de 2027."
+    },
+    {
+      "id": "2026-05-q16",
+      "zone": "burkina",
+      "question": "Qu'a décidé le Conseil des ministres du 29 mai 2026 au sujet des frais de scolarité ?",
+      "propositions": [
+        "La suppression de tous les frais dans les écoles privées",
+        "La gratuité totale de l'université publique",
+        "L'interdiction des établissements privés d'enseignement",
+        "La réglementation des frais de scolarité dans les structures privées"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : un décret réglemente les frais de scolarité dans les structures privées du préscolaire, du post-primaire, du secondaire et du supérieur. A est fausse, car réglementer n'est pas supprimer. B et C sont fausses aussi, ni gratuité totale de l'université publique ni interdiction du privé n'ont été décidées."
+    },
+    {
+      "id": "2026-05-q17",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les structures créées le 29 mai 2026 sont vraies ?",
+      "propositions": [
+        "L'État détient 70 % du capital de la SOCIMAH",
+        "Le capital de la SOCIMAH est de 1 milliard de FCFA",
+        "La SOCIMAH vise notamment les compteurs d'eau intelligents à prépaiement",
+        "La Grande Imprimerie du Faso est une société privée étrangère"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : SOCIMAH au capital de 1 milliard de FCFA, 70 % État et 30 % privé, tournée notamment vers les compteurs d'eau intelligents à prépaiement. D est fausse : la Grande Imprimerie du Faso est une société d'État."
+    },
+    {
+      "id": "2026-05-q18",
+      "zone": "burkina",
+      "question": "Qui a remporté la Coupe du Faso 2026 de football masculin ?",
+      "propositions": [
+        "Le Sporting Football des Cascades",
+        "Vitesse FC, pour la première fois de son histoire",
+        "L'USFA",
+        "L'Étoile Filante de Ouagadougou"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : Vitesse FC de Bobo-Dioulasso remporte sa première Coupe du Faso, 1-1 puis 6-5 aux tirs au but. A est fausse, car le Sporting des Cascades est le finaliste battu. C et D sont fausses aussi, ce ne sont pas les vainqueurs de cette finale."
+    },
+    {
+      "id": "2026-05-q19",
+      "zone": "region",
+      "question": "Quel parti a remporté les élections législatives du 17 mai 2026 au Cabo Verde, et avec combien de sièges ?",
+      "propositions": [
+        "Le MpD, avec 37 sièges sur 72",
+        "L'UCID, avec 33 sièges sur 72",
+        "Le PAICV, avec 37 sièges sur 72",
+        "Le PAICV, avec 33 sièges sur 72"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le PAICV de Francisco Carvalho obtient 37 sièges sur 72, la majorité absolue. A est fausse, car le MpD, au pouvoir depuis 2016, tombe à 33 sièges. B est fausse aussi, l'UCID n'a que 2 sièges. D donne le bon parti mais le nombre de sièges du MpD."
+    },
+    {
+      "id": "2026-05-q20",
+      "zone": "region",
+      "question": "À qui Romuald Wadagni succède-t-il comme président du Bénin ?",
+      "propositions": [
+        "Patrice Talon",
+        "Bassirou Diomaye Faye",
+        "Mamadi Doumbouya",
+        "Ulisses Correia e Silva"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Romuald Wadagni succède à Patrice Talon, après dix ans de pouvoir. B est fausse, car Bassirou Diomaye Faye est président du Sénégal. C est fausse aussi, Mamadi Doumbouya dirige la Guinée. D est fausse, Ulisses Correia e Silva dirigeait le gouvernement du Cabo Verde."
+    },
+    {
+      "id": "2026-05-q21",
+      "zone": "region",
+      "question": "Quelles affirmations sur l'investiture de Romuald Wadagni sont vraies ?",
+      "propositions": [
+        "Son mandat est de cinq ans",
+        "Son mandat est de sept ans renouvelable",
+        "Il a été investi le 24 avril 2026",
+        "Il a été élu le 12 avril 2026"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : élu le 12 avril 2026, il entame un mandat de sept ans renouvelable, le premier septennat béninois. A est fausse, car le mandat est passé de cinq à sept ans. C est fausse aussi : l'investiture date du 24 mai 2026, pas du 24 avril."
+    },
+    {
+      "id": "2026-05-q22",
+      "zone": "region",
+      "question": "Qui est Lansana Kouyaté, reçu par le président du Faso le 25 mai 2026 ?",
+      "propositions": [
+        "Le président de la Commission de l'Union africaine",
+        "Le Premier ministre du Mali",
+        "Le secrétaire général de l'ONU",
+        "Le médiateur de la CEDEAO auprès de l'AES"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Lansana Kouyaté est le médiateur et négociateur en chef de la CEDEAO auprès de l'AES. A, B et C sont fausses, ce sont d'autres fonctions internationales ou régionales, pas la sienne."
+    },
+    {
+      "id": "2026-05-q23",
+      "zone": "region",
+      "question": "Que signifie la rencontre du 25 mai 2026 entre Lansana Kouyaté et le président du Faso ?",
+      "propositions": [
+        "Le retour immédiat du Burkina Faso dans la CEDEAO",
+        "La dissolution de la Confédération AES",
+        "L'adoption d'une monnaie commune CEDEAO-AES",
+        "La fermeture des frontières entre les deux espaces"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La rencontre marque la poursuite du dialogue et la recherche d'une coopération exemplaire entre la CEDEAO et l'AES, sans retour dans la CEDEAO : la séparation institutionnelle reste en place."
+    },
+    {
+      "id": "2026-05-q24",
+      "zone": "region",
+      "question": "Quand Ousmane Sonko a-t-il été limogé de la Primature du Sénégal ?",
+      "propositions": [
+        "Le 26 mai 2026",
+        "Le 22 mai 2026",
+        "Le 24 mai 2026",
+        "Le 12 avril 2026"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : Sonko est limogé le 22 mai 2026 par le président Bassirou Diomaye Faye. A est fausse, car le 26 mai est le jour de son élection à la présidence de l'Assemblée nationale. C est fausse aussi, le 24 mai est le jour de la démission d'El Malick Ndiaye. D est fausse, le 12 avril est la date de l'élection présidentielle au Bénin."
+    },
+    {
+      "id": "2026-05-q25",
+      "zone": "region",
+      "question": "Quelles affirmations sur la séquence politique sénégalaise de mai 2026 sont vraies ?",
+      "propositions": [
+        "Sonko est élu président de l'Assemblée nationale le 26 mai 2026",
+        "Sonko succède à Macky Sall à la présidence de la République",
+        "Sonko est élu au perchoir avec 132 voix",
+        "Le nouveau Premier ministre est Ousmane Sonko"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : élu président de l'Assemblée nationale le 26 mai 2026 avec 132 voix. B est fausse, car le président de la République est Bassirou Diomaye Faye. D est fausse aussi : le nouveau Premier ministre nommé est Ahmadou Al Aminou Lô."
+    },
+    {
+      "id": "2026-05-q26",
+      "zone": "region",
+      "question": "Quelles affirmations sur les médias confédéraux de l'AES sont vraies ?",
+      "propositions": [
+        "L'accord créant la radio « Daandè Liptako » a été signé à Bamako en 2025",
+        "L'accord créant « TAFOUK TV » a été signé à Ouagadougou en 2025",
+        "Les deux accords ont été signés en mai 2026",
+        "C'est le Burkina Faso qui a adopté les textes de ratification le 29 mai 2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La radio « Daandè Liptako » vient d'un accord signé à Ouagadougou le 26 novembre 2025, « TAFOUK TV » d'un accord signé à Bamako le 21 décembre 2025, et c'est le Mali qui a adopté les projets de ratification le 29 mai 2026."
+    },
+    {
+      "id": "2026-05-q27",
+      "zone": "region",
+      "question": "Que concernait le double scrutin organisé en Guinée le 31 mai 2026 ?",
+      "propositions": [
+        "L'élection présidentielle et les municipales",
+        "Le référendum constitutionnel et les régionales",
+        "147 sièges de députés et les conseils de 375 communes",
+        "147 communes et 375 sièges de députés"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 147 sièges de députés et le renouvellement des conseils de 375 communes. A et B sont fausses, ce n'étaient ni une présidentielle ni un référendum. D est fausse aussi, elle inverse les deux nombres."
+    },
+    {
+      "id": "2026-05-q28",
+      "zone": "international",
+      "question": "Quelles affirmations sur la résolution climatique adoptée à l'ONU le 20 mai 2026 sont vraies ?",
+      "propositions": [
+        "Elle a été adoptée par 141 voix pour, 8 contre et 28 abstentions",
+        "Elle est juridiquement contraignante pour tous les États",
+        "Le Burkina Faso a contribué à rédiger l'avant-projet",
+        "Elle donne corps à l'avis consultatif de la Cour internationale de justice de 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : vote de 141 pour, 8 contre, 28 abstentions, Burkina Faso parmi les rédacteurs de l'avant-projet, et appui sur l'avis de la CIJ de 2025. B est fausse : la résolution n'est pas juridiquement contraignante, elle sert de cadre de référence."
+    },
+    {
+      "id": "2026-05-q29",
+      "zone": "international",
+      "question": "Quel film a remporté la Palme d'or au Festival de Cannes 2026 ?",
+      "propositions": [
+        "Fjord, de Cristian Mungiu",
+        "Minotaure, d'Andreï Zviaguintsev",
+        "4 mois, 3 semaines, 2 jours, de Cristian Mungiu",
+        "Fjord, de Park Chan-wook"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Fjord de Cristian Mungiu remporte la Palme d'or, sa deuxième après 2007. B est fausse, car Minotaure reçoit le Grand Prix. C est fausse aussi, c'est le film de sa première Palme, en 2007. D est fausse, Park Chan-wook présidait le jury, il n'est pas le réalisateur de Fjord."
+    },
+    {
+      "id": "2026-05-q30",
+      "zone": "international",
+      "question": "Sur quelle maladie la 79e Assemblée mondiale de la Santé a-t-elle adopté sa première résolution en mai 2026 ?",
+      "propositions": [
+        "Le paludisme",
+        "Le diabète",
+        "La Covid-19",
+        "La grippe saisonnière"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La première résolution de l'Assemblée mondiale de la Santé adoptée en mai 2026 porte sur l'accident vasculaire cérébral, l'AVC."
+    },
+    {
+      "id": "2026-05-q31",
+      "zone": "international",
+      "question": "Quelles affirmations sur la finale de la Ligue des champions du 30 mai 2026 sont vraies ?",
+      "propositions": [
+        "Elle s'est jouée à Budapest, en Hongrie",
+        "Le PSG et Arsenal étaient à 1-1 après prolongation",
+        "Le PSG s'est imposé 4-3 aux tirs au but",
+        "Ousmane Dembélé a égalisé sur penalty à la 65e minute"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : finale à Budapest, 1-1 après prolongation, victoire du PSG 4-3 aux tirs au but, avec l'égalisation de Dembélé sur penalty à la 65e minute. C'est le deuxième titre européen consécutif du PSG."
+    }
+  ]
+}

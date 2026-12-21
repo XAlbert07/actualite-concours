@@ -1,0 +1,941 @@
+{
+  "id": "2026-03",
+  "type": "mois",
+  "titre": "Mars 2026",
+  "debut": "2026-03-01",
+  "fin": "2026-03-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "probabilite": 5,
+      "texte": "Charte de la Révolution adoptée le 27 mars : l'Assemblée législative de transition devient l'Assemblée législative du peuple (ALP)."
+    },
+    {
+      "probabilite": 5,
+      "texte": "Concours 2026 : 15 512 agents à recruter, 12 995 par concours directs et 2 517 par concours professionnels, 285 concours programmés."
+    },
+    {
+      "probabilite": 5,
+      "texte": "CEDEAO-AES : Lansana Kouyaté, ancien Premier ministre de Guinée, nommé le 23 mars négociateur en chef auprès des pays de l'AES."
+    },
+    {
+      "probabilite": 5,
+      "texte": "Iran : Mojtaba Khamenei devient Guide suprême dans la nuit du 8 au 9 mars, après la mort de son père Ali Khamenei le 28 février."
+    },
+    {
+      "probabilite": 4,
+      "texte": "BCEAO : taux directeur baissé de 3,25 % à 3,00 % le 4 mars, avec effet au 16 mars 2026."
+    },
+    {
+      "probabilite": 4,
+      "texte": "Étalons : Amir Abdou nouveau sélectionneur, puis victoire 5-0 contre la Guinée-Bissau le 28 mars à Ouagadougou."
+    }
+  ],
+  "faits": [
+    {
+      "aRetenir": "27 mars 2026 · Charte de la Révolution · ALT devient ALP · 70 députés présents sur 71 · unanimité · Ousmane Bougouma.",
+      "categorie": "Politique et institutions",
+      "date": "2026-03-27",
+      "id": "2026-03-f01",
+      "lieu": "Ouagadougou",
+      "piege": "Ne dis pas que tout est terminé au sens électoral : la Charte consacre la Révolution progressiste populaire, elle ne marque pas un retour immédiat aux élections, et son entrée en vigueur suit la promulgation par le chef de l'État.",
+      "pourquoi": "C'est le fait institutionnel majeur du mois : une institution change de nom et de nature. Au concours, ALT contre ALP et la date du 27 mars sont des repères sûrs.",
+      "probabilite": 5,
+      "quoi": "Retiens d'abord le changement de nom, c'est lui qu'on te demandera. Les députés ont adopté la **Charte de la Révolution**, qui remplace la Charte de la Transition de 2022. L'Assemblée législative de transition, l'**ALT**, devient l'**Assemblée législative du peuple**, l'**ALP**, et le gouvernement de transition devient simplement le gouvernement. Le vote a été sans appel : **70 députés présents sur 71**, adoption à l'unanimité, alors qu'il fallait les deux tiers, soit 47 voix. La séance était présidée par le Dr **Ousmane Bougouma**.",
+      "source": {
+        "mention": "",
+        "nom": "Assemblée législative du peuple",
+        "url": "https://www.an.bf/646"
+      },
+      "statut": "Réalisé",
+      "titre": "Charte de la Révolution : l'ALT devient l'Assemblée législative du peuple",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "5 mars 2026 · 15 512 agents · 12 995 directs · 2 517 professionnels · 285 concours · Mathias Traoré.",
+      "categorie": "Social, emploi et jeunesse",
+      "date": "2026-03-05",
+      "id": "2026-03-f02",
+      "lieu": "Ouagadougou",
+      "piege": "15 512, c'est le nombre de postes autorisés, pas le nombre de candidats ni d'admis. Et ne renverse pas les deux parts : les directs sont les plus nombreux.",
+      "pourquoi": "Ce sont les chiffres de ta propre préparation. Un examinateur peut très bien demander le total, la part des directs ou le nombre de concours.",
+      "probabilite": 5,
+      "quoi": "Ce fait te concerne directement, alors retiens les chiffres dans le bon ordre. Le Conseil des ministres a autorisé le recrutement de **15 512 agents** par concours en 2026 : **12 995 postes par concours directs** et **2 517 par concours professionnels**. Au total, **285 concours** sont programmés : 175 directs et 110 professionnels, certains de ces derniers déconcentrés à Bobo-Dioulasso. L'annonce vient du ministre des Serviteurs du Peuple, **Mathias Traoré**.",
+      "source": {
+        "mention": "",
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-du-conseil-des-ministres-du-jeudi-5-mars-2026/"
+      },
+      "statut": "Annonce officielle",
+      "titre": "Concours 2026 : 15 512 agents à recruter",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "3 mars 2026 · Code de l'urbanisme et de la construction · unanimité des 71 députés · PUD · permis d'occuper · Mikaïlou Sidibé.",
+      "categorie": "Médias, droit et justice",
+      "date": "2026-03-03",
+      "id": "2026-03-f03",
+      "lieu": "Ouagadougou",
+      "piege": "Le texte est adopté le 3 mars par l'ALT, donc avant le changement de nom en ALP du 27 mars. Ne le confonds pas avec les décrets fonciers du 5 mars.",
+      "pourquoi": "Les grandes lois sectorielles et leurs sigles sont une matière classique de concours. PUD contre ancien plan d'occupation des sols, c'est le contraste à connaître.",
+      "probabilite": 4,
+      "quoi": "Imagine un texte vieux d'environ vingt ans qu'on remplace enfin : c'est ce qui s'est passé pour l'urbanisme. Les **71 députés** ont adopté à l'unanimité le nouveau **Code de l'urbanisme et de la construction**, porté par le ministre **Mikaïlou Sidibé**. Deux nouveautés à retenir : le **Plan d'urbanisme de détail**, le PUD, remplace le plan d'occupation des sols, et un **permis d'occuper** permet d'utiliser une partie d'un bâtiment pas encore totalement achevé.",
+      "source": {
+        "nom": "Assemblée législative du peuple",
+        "url": "https://www.an.bf/601",
+        "mention": "Adoption à l'unanimité des 71 votants, le 3 mars 2026."
+      },
+      "statut": "Réalisé",
+      "titre": "Nouveau Code de l'urbanisme et de la construction adopté",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "19 mars 2026 · avant-projet de loi sur les libertés religieuses · Émile Zerbo · exceptions : santé, prisons, casernes.",
+      "categorie": "Médias, droit et justice",
+      "date": "2026-03-19",
+      "id": "2026-03-f04",
+      "lieu": "Ouagadougou",
+      "piege": "Ce n'est pas encore une loi votée : le 19 mars, c'est l'étape du gouvernement, puis la transmission au Parlement.",
+      "pourquoi": "Laïcité et cohésion nationale sont des thèmes de concours, et les trois exceptions précises font une très bonne question à réponses multiples.",
+      "probabilite": 4,
+      "quoi": "Comprends l'idée : encadrer les cultes sans toucher à la liberté de croire. Le gouvernement a adopté un avant-projet de loi sur les **libertés religieuses**, porté par le ministre d'État **Émile Zerbo**, après un dialogue engagé depuis 2015. La liberté de culte est réaffirmée, l'implantation des lieux de culte doit suivre les règles d'urbanisme, et les cultes sont interdits dans les services publics, **sauf** dans les établissements de santé, les prisons et les casernes. Le texte est transmis à l'Assemblée.",
+      "source": {
+        "mention": "",
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-19-mars-2026/"
+      },
+      "statut": "Annonce officielle",
+      "titre": "Libertés religieuses : un avant-projet de loi adopté en Conseil des ministres",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "26 mars 2026 · 3e édition des JEPPC · phase du 26 mars au 9 avril · slogan « Mon assiette, ma fierté ! » · créées en 2024.",
+      "categorie": "Culture et société",
+      "date": "2026-03-26",
+      "id": "2026-03-f05",
+      "lieu": "Ouagadougou et ensemble du territoire",
+      "piege": "La première phase commence en mars mais se termine le 9 avril : ne la range pas entièrement en mars.",
+      "pourquoi": "Événement national récurrent, édition numérotée, slogan mémorisable : c'est exactement le genre de fait qu'on transforme en question.",
+      "probabilite": 4,
+      "quoi": "Le slogan dit tout : manger burkinabè devient un acte de souveraineté. La **3e édition** des Journées nationales d'engagement patriotique et de participation citoyenne, les **JEPPC**, a été lancée avec la montée des couleurs, pour une première phase du **26 mars au 9 avril 2026**. Le slogan est « **Mon assiette, ma fierté !** », autour de la souveraineté alimentaire et de la consommation locale. Les JEPPC existent depuis un décret du 3 avril 2024, en deux phases de quinze jours par an.",
+      "source": {
+        "mention": "",
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/3%e1%b5%89-edition-des-journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-le-president-du-faso-appelle-a-faire-de-lassiette-un-acte-de-souverainete/"
+      },
+      "statut": "Réalisé",
+      "titre": "Journées d'engagement patriotique : « Mon assiette, ma fierté ! »",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "25 au 27 mars 2026 · FONAFIS, 1re édition · plus de 500 participants · RAMU · souveraineté sanitaire.",
+      "categorie": "Santé",
+      "date": "2026-03-25",
+      "id": "2026-03-f06",
+      "lieu": "Ouagadougou",
+      "piege": "Des recommandations ne sont pas des décisions appliquées. Et le forum tous les deux ans est une recommandation, pas encore un fait.",
+      "pourquoi": "Première édition, sigle nouveau, RAMU : trois repères que les examinateurs aiment. La santé est un thème régulier des concours.",
+      "probabilite": 4,
+      "quoi": "Retiens le sigle nouveau : **FONAFIS**, Forum national sur le financement de la santé, tenu pour la première fois du **25 au 27 mars**, avec plus de **500 participants**. L'idée simple : trouver comment payer les soins de façon juste et durable, pour une souveraineté sanitaire. Les recommandations parlent de digitaliser les flux financiers, d'accélérer le Régime d'assurance maladie universelle, le **RAMU**, et de produire les médicaments sur place.",
+      "source": {
+        "mention": "",
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=144522"
+      },
+      "statut": "Réalisé",
+      "titre": "FONAFIS 2026 : premier Forum national sur le financement de la santé",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "19 mars 2026 · 10 maladies prioritaires · poissons vaccinés pour la première fois · plus de 2,8 milliards FCFA · subvention d'environ 70 %.",
+      "categorie": "Agriculture et élevage",
+      "date": "2026-03-19",
+      "id": "2026-03-f07",
+      "lieu": "Ouagadougou",
+      "piege": "C'est le bilan de campagnes menées d'octobre 2025 à février 2026, présenté en mars. Ne date pas les vaccinations en mars.",
+      "pourquoi": "L'élevage est un pilier du pays, et « première vaccination des poissons » est le détail qu'un examinateur retient. Les grands chiffres arrondis suffisent.",
+      "probabilite": 4,
+      "quoi": "Le détail qui marque : pour la première fois au Burkina, on a vacciné des **poissons**, plus de **1,4 million**. Le bilan des campagnes 2025-2026, présenté en Conseil des ministres, montre un passage de **7 à 10 maladies animales prioritaires**, des millions de bovins et de petits ruminants vaccinés, et plus de **19 millions de volailles** contre la maladie de Newcastle. Au total, plus de **2,8 milliards FCFA** mobilisés, avec une subvention de l'État d'environ 70 %.",
+      "source": {
+        "mention": "Chiffres arrondis prudents : la synthèse officielle et le compte rendu détaillé n'arrondissent pas tous les effectifs de la même façon.",
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-19-mars-2026/"
+      },
+      "statut": "Réalisé",
+      "titre": "Vaccination du cheptel : bilan record, les poissons vaccinés pour la première fois",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "26 mars 2026 · ABIPEX créée · fusion ABI + APEX-Burkina · SN-BRAFASO à Silmissin, Komsilga.",
+      "categorie": "Économie et finances",
+      "date": "2026-03-26",
+      "id": "2026-03-f08",
+      "lieu": "Ouagadougou",
+      "piege": "L'usine SN-BRAFASO est un projet déclaré d'utilité publique, pas une usine inaugurée en mars.",
+      "pourquoi": "Nouvelle institution, sigle à connaître, logique de fusion : matière classique. Le nom complet de l'ABIPEX dit déjà sa mission.",
+      "probabilite": 4,
+      "quoi": "Deux agences deviennent une seule, retiens la fusion. Le Conseil des ministres a créé l'**ABIPEX**, Agence burkinabè de l'investissement et de promotion des exportations, en fusionnant l'Agence burkinabè des investissements, l'**ABI**, et l'Agence de promotion des exportations, **APEX-Burkina**. Le même jour, le projet d'usine de la **SN-BRAFASO** à Silmissin, dans la commune de Komsilga, a été déclaré d'utilité publique urgente.",
+      "source": {
+        "mention": "",
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/conseil-des-ministres-n11-du-26-mars-2026/"
+      },
+      "statut": "Annonce officielle",
+      "titre": "Création de l'ABIPEX, agence unique pour l'investissement et les exportations",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "5 mars 2026 · Amir Abdou, contrat de 2 ans · 28 mars : Burkina 5-0 Guinée-Bissau · triplé d'Elohim Moïse Kaboré.",
+      "categorie": "Sport",
+      "date": "2026-03-05",
+      "id": "2026-03-f09",
+      "lieu": "Ouagadougou",
+      "piege": "Présentation le 5 mars, mais contrat courant dès le 1er mars. Et les deux matchs amicaux ont eu lieu à Ouagadougou.",
+      "pourquoi": "Changement de sélectionneur et scores nets : le sport burkinabè est presque toujours présent dans les questions d'actualité.",
+      "probabilite": 4,
+      "quoi": "Un nouveau patron pour les Étalons : **Amir Abdou**, technicien franco-comorien, présenté le **5 mars** au siège de la Fédération, avec un contrat de **deux ans** du 1er mars 2026 au 28 février 2028. Il succède à Brama Traoré, avec la qualification à la CAN 2027 en ligne de mire. Le début est tonitruant : le **28 mars**, au Stade du 4-Août, les Étalons battent la Guinée-Bissau **5-0**, avec un triplé d'**Elohim Moïse Kaboré**, avant un nul 1-1 contre la même Guinée-Bissau le 31 mars, toujours à Ouagadougou.",
+      "source": {
+        "mention": "Présentation et contrat d'Amir Abdou ; les résultats des 28 et 31 mars sont rapportés par la presse sportive.",
+        "nom": "Minute.bf",
+        "url": "https://www.minute.bf/burkina-amir-abdou-le-nouveau-coach-des-etalons-a-officiellement-presente/"
+      },
+      "statut": "Réalisé",
+      "titre": "Étalons : Amir Abdou nouveau sélectionneur, puis un 5-0 contre la Guinée-Bissau",
+      "zone": "burkina"
+    },
+    {
+      "aRetenir": "23 mars 2026 · Lansana Kouyaté · négociateur en chef de la CEDEAO auprès de l'AES · ancien Premier ministre de Guinée.",
+      "categorie": "Diplomatie",
+      "date": "2026-03-23",
+      "id": "2026-03-f10",
+      "lieu": "CEDEAO",
+      "piege": "Négociateur de la CEDEAO, pas médiateur de l'Union africaine. Retiens la nomination datée du 23 mars : le communiqué officiel de la CEDEAO n'a été publié que le 29 mars, d'où des dates plus tardives dans la presse.",
+      "pourquoi": "C'est le fait diplomatique régional majeur du mois : un nom, une fonction, une date. Il structure toutes les questions CEDEAO-AES.",
+      "probabilite": 5,
+      "quoi": "Quand deux blocs se séparent, il faut quelqu'un pour discuter des conditions : ce sera **Lansana Kouyaté**. La CEDEAO l'a nommé **négociateur en chef** pour mener les discussions avec le Burkina Faso, le Mali et le Niger, les pays de l'AES, après leur retrait de l'organisation. Ancien Premier ministre de Guinée et ancien secrétaire exécutif de la CEDEAO, il connaît la maison de l'intérieur. La nomination est approuvée par **Julius Maada Bio**, président en exercice de la Conférence des chefs d'État.",
+      "source": {
+        "mention": "",
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/ecowas-appoints-h-e-dr-lansana-kouyate-as-chief-negotiator-to-lead-negotiations-with-the-countries-of-the-sahel-states-alliance-aes/"
+      },
+      "statut": "Réalisé",
+      "titre": "CEDEAO-AES : Lansana Kouyaté nommé négociateur en chef",
+      "zone": "region"
+    },
+    {
+      "aRetenir": "4 mars 2026, Dakar · baisse de 25 points de base · taux principal 3,00 % · guichet marginal 5,00 % · effet au 16 mars.",
+      "categorie": "Économie et finances",
+      "date": "2026-03-04",
+      "id": "2026-03-f11",
+      "lieu": "Dakar, Sénégal",
+      "piege": "Deux dates à ne pas confondre : décision le 4 mars, effet le 16 mars. Et c'est une baisse, pas une hausse.",
+      "pourquoi": "Le Burkina reste membre de l'UEMOA : les décisions de la BCEAO le concernent directement. Chiffres exacts et vocabulaire monétaire sont très testables.",
+      "probabilite": 5,
+      "quoi": "Comprends le geste : rendre l'argent un peu moins cher pour soutenir l'économie. Le Comité de politique monétaire de la **BCEAO** a baissé ses taux directeurs de **25 points de base** : le taux principal passe de 3,25 % à **3,00 %**, et le taux du guichet de prêt marginal de 5,25 % à **5,00 %**. Le coefficient de réserves obligatoires reste à 3,0 %. Décision le 4 mars à Dakar, **effet au 16 mars**.",
+      "source": {
+        "mention": "",
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/communique-presse/reunion-ordinaire-du-comite-de-politique-monetaire-de-la-bceao-tenue-le-4-mars"
+      },
+      "statut": "Réalisé",
+      "titre": "BCEAO : le taux directeur baisse à 3,00 %",
+      "zone": "region"
+    },
+    {
+      "aRetenir": "12 mars 2026 : résolution du Parlement européen pour libérer Bazoum · 19 mars : l'AES dénonce une ingérence · Bazoum détenu depuis le 26 juillet 2023.",
+      "categorie": "Diplomatie",
+      "date": "2026-03-12",
+      "id": "2026-03-f12",
+      "lieu": "Strasbourg, puis AES",
+      "piege": "La résolution européenne n'est pas contraignante et Bazoum n'a pas été libéré. Le Parlement condamne la détention, l'AES condamne la résolution.",
+      "pourquoi": "Souveraineté de l'AES et relations avec l'Europe : sujet d'actualité régionale par excellence, avec deux dates et un nom central.",
+      "probabilite": 4,
+      "quoi": "Deux camps, deux condamnations opposées, ne les inverse pas. Le **12 mars**, le Parlement européen adopte une résolution demandant la libération immédiate de **Mohamed Bazoum**, ancien président du Niger détenu depuis le coup d'État du 26 juillet 2023, et de son épouse. Le **19 mars**, l'AES répond en condamnant une « ingérence grave » dans les affaires intérieures d'un État souverain, dans un communiqué signé par **Ibrahim Traoré**, président en exercice de la Confédération.",
+      "source": {
+        "mention": "Texte officiel de la résolution européenne ; le communiqué de l'AES du 19 mars est rapporté par les agences et la presse, sans texte officiel AES direct retrouvé.",
+        "nom": "Parlement européen",
+        "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0082_FR.pdf"
+      },
+      "statut": "Réalisé",
+      "titre": "Affaire Bazoum : le Parlement européen demande sa libération, l'AES dénonce une ingérence",
+      "zone": "region"
+    },
+    {
+      "aRetenir": "27 mars 2026, Niamey · « Domol Leydi » · volontaires d'autodéfense auxiliaires des forces · Abdourahamane Tiani.",
+      "categorie": "Sécurité et défense",
+      "date": "2026-03-27",
+      "id": "2026-03-f13",
+      "lieu": "Niamey, Niger",
+      "piege": "C'est l'adoption d'un projet d'ordonnance, pas la preuve d'un déploiement déjà effectif. Et ne les appelle pas VDP : ce nom est burkinabè.",
+      "pourquoi": "Parallèle direct avec les VDP burkinabè : nom propre, date et cadre juridique font une belle question de comparaison entre pays de l'AES.",
+      "probabilite": 4,
+      "quoi": "Le Niger crée ses propres volontaires de défense, sur un modèle qui te rappellera les VDP. Le Conseil des ministres, présidé par **Abdourahamane Tiani**, a adopté le projet d'ordonnance instituant les organisations territoriales d'autodéfense **« Domol Leydi »** : des volontaires, anciens agents des forces ou habitants, chargés de sensibilisation, de renseignement et d'autodéfense de leurs terroirs, comme auxiliaires des Forces de défense et de sécurité.",
+      "source": {
+        "mention": "",
+        "nom": "Agence Nigérienne de Presse",
+        "url": "https://anp.ne/defense-de-la-patrie-institution-des-organisations-territoriales-dautodefense-denommees-domol-leydi/"
+      },
+      "statut": "Annonce officielle",
+      "titre": "Niger : création des organisations d'autodéfense « Domol Leydi »",
+      "zone": "region"
+    },
+    {
+      "aRetenir": "27 mars 2026, Niamey · CNIB-AES lancée · 4 500 FCFA · validité 5 ans · dès 15 ans · Tiani premier enrôlé.",
+      "categorie": "Science et technologie",
+      "date": "2026-03-27",
+      "id": "2026-03-f14",
+      "lieu": "Niamey, Niger",
+      "piege": "Mars, c'est le lancement et le premier enrôlement, pas la généralisation. Et carte d'identité AES ne veut pas dire passeport AES.",
+      "pourquoi": "Harmonisation des documents d'identité dans l'AES : fait concret d'intégration, avec prix et durée de validité faciles à questionner.",
+      "probabilite": 4,
+      "quoi": "L'intégration AES devient un objet qu'on tient dans la main : une carte d'identité commune. Le président **Abdourahamane Tiani** a été le premier enrôlé pour la **carte nationale d'identité biométrique AES**, la CNIB-AES, lancée au Palais de la Présidence. Elle coûte **4 500 FCFA**, est valable **5 ans** et accessible dès 15 ans, et avant avec une autorisation parentale. Une phase pilote de production est annoncée pour avril.",
+      "source": {
+        "mention": "",
+        "nom": "Le Sahel",
+        "url": "https://www.lesahel.org/billet-le-general-tiani-muni-de-sa-carte-nationale-didentite-biometrique-aes/"
+      },
+      "statut": "Réalisé",
+      "titre": "Niger : lancement de la carte d'identité biométrique AES",
+      "zone": "region"
+    },
+    {
+      "aRetenir": "Nuit du 8 au 9 mars 2026 · Mojtaba Khamenei, 56 ans · 3e Guide suprême · Assemblée des experts, 88 membres · père tué le 28 février.",
+      "categorie": "Politique et institutions",
+      "date": "2026-03-09",
+      "id": "2026-03-f15",
+      "lieu": "Téhéran, Iran",
+      "piege": "Guide suprême n'est pas président de la République. Et la mort d'Ali Khamenei date du 28 février, pas de mars.",
+      "pourquoi": "Qui dirige l'Iran est une question type de culture générale, et la distinction Guide suprême contre président est un piège classique.",
+      "probabilite": 5,
+      "quoi": "Une succession au sommet, en pleine guerre. Dans la nuit du **8 au 9 mars**, l'Assemblée des experts, un collège de **88 membres**, a désigné **Mojtaba Khamenei**, 56 ans, comme nouveau **Guide suprême** de l'Iran. Il succède à son père **Ali Khamenei**, tué le 28 février lors des frappes israélo-américaines, et devient le troisième Guide de la République islamique après Khomeini et son père. Le Guide, désigné à vie, a le dernier mot sur les grandes orientations du pays.",
+      "source": {
+        "mention": "",
+        "nom": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/03/09/mojtaba-khamenei-nouveau-guide-supreme-de-l-iran-une-figure-peu-connue-proche-des-gardiens-de-la-revolution_6670073_3210.html"
+      },
+      "statut": "Réalisé",
+      "titre": "Iran : Mojtaba Khamenei devient Guide suprême",
+      "zone": "international"
+    },
+    {
+      "aRetenir": "11 mars 2026 · AIE, 32 pays membres · 400 millions de barils libérés, record · 182 millions en 2022 · Fatih Birol.",
+      "categorie": "Économie et finances",
+      "date": "2026-03-11",
+      "id": "2026-03-f16",
+      "lieu": "Paris, France",
+      "piege": "Décision le 11 mars ne veut pas dire barils déjà sur le marché ce jour-là : la mise à disposition est échelonnée. Et AIE n'est pas OPEP.",
+      "pourquoi": "Chiffres ronds et record historique, avec un lien direct jusqu'au prix du carburant au Burkina. L'AIE contre l'OPEP est une confusion à éviter.",
+      "probabilite": 4,
+      "quoi": "Quand le pétrole flambe, les pays riches ouvrent leurs réserves. Les **32 pays membres** de l'Agence internationale de l'énergie, l'**AIE**, ont décidé à l'unanimité de libérer **400 millions de barils** de stocks d'urgence : la plus importante libération de l'histoire de l'agence, pour calmer les prix après les perturbations dans le détroit d'Ormuz. En comparaison, la libération de 2022, après l'invasion russe de l'Ukraine, était de **182 millions de barils**. Le directeur exécutif de l'AIE est **Fatih Birol**.",
+      "source": {
+        "mention": "Décision du 11 mars rapportée par la presse internationale ; mise à disposition échelonnée selon les pays.",
+        "nom": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/3/11/iea-proposes-release-of-400m-barrels-of-oil-from-strategic-reserves"
+      },
+      "statut": "Réalisé",
+      "titre": "Pétrole : l'AIE décide de libérer 400 millions de barils de réserves, un record",
+      "zone": "international"
+    },
+    {
+      "aRetenir": "25 mars 2026, ONU · résolution portée par le Ghana · 123 pour, 3 contre, 52 abstentions · appel à excuses et réparations.",
+      "categorie": "Médias, droit et justice",
+      "date": "2026-03-25",
+      "id": "2026-03-f17",
+      "lieu": "New York, ONU",
+      "piege": "C'est une résolution de l'Assemblée générale, sans obligation juridique contraignante à ce stade : ce n'est ni le Conseil de sécurité, ni un jugement.",
+      "pourquoi": "Mémoire de l'esclavage, positions des grandes puissances, chiffres de vote précis : sujet très probable en culture générale et en droit.",
+      "probabilite": 5,
+      "quoi": "Un vote historique pour la mémoire africaine. L'Assemblée générale de l'ONU a adopté une résolution, portée par le **Ghana** au nom du Groupe africain et défendue par le président **John Dramani Mahama**, qualifiant la traite des Africains réduits en esclavage de **plus grave crime contre l'humanité**. Le vote : **123 voix pour, 3 contre** (Argentine, Israël, États-Unis) et **52 abstentions**. Le texte appelle à des excuses et à des réparations pour les torts historiques.",
+      "source": {
+        "mention": "",
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/03/1158618"
+      },
+      "statut": "Réalisé",
+      "titre": "ONU : la traite des Africains réduits en esclavage qualifiée de plus grave crime contre l'humanité",
+      "zone": "international"
+    },
+    {
+      "aRetenir": "31 mars 2026 · RD Congo 1-0 Jamaïque après prolongation · retour au Mondial 52 ans après 1974 · Italie éliminée, 3e Mondial manqué de suite.",
+      "categorie": "Sport",
+      "date": "2026-03-31",
+      "id": "2026-03-f18",
+      "lieu": "Guadalajara, Mexique",
+      "piege": "Qualification en mars 2026, Mondial joué en juin-juillet 2026. Et en 1974, l'équipe s'appelait le Zaïre, pas la RD Congo.",
+      "pourquoi": "Retour africain historique et chute d'un géant : le sport international de mars tient en ces deux faits datés du 31 mars.",
+      "probabilite": 4,
+      "quoi": "Deux histoires opposées le même soir. La **RD Congo** bat la Jamaïque **1-0 après prolongation**, but d'**Axel Tuanzebe à la 100e minute**, et se qualifie pour la Coupe du monde 2026, **52 ans après** sa seule participation de 1974, quand le pays s'appelait le Zaïre. Le même jour, l'**Italie**, quadruple championne du monde, est éliminée par la Bosnie-Herzégovine aux tirs au but et manquera un **troisième Mondial consécutif**.",
+      "source": {
+        "mention": "",
+        "nom": "FIFA",
+        "url": "https://www.fifa.com/fr/tournaments/mens/worldcup/canadamexicousa2026/articles/rd-congo-qualifiee-mondial-2026"
+      },
+      "statut": "Réalisé",
+      "titre": "Mondial 2026 : la RD Congo qualifiée 52 ans après, l'Italie éliminée",
+      "zone": "international"
+    }
+  ],
+  "revision": [
+    {
+      "cartes": [
+        {
+          "recto": "27 mars 2026",
+          "verso": "Charte de la Révolution adoptée : l'ALT devient l'Assemblée législative du peuple (ALP)."
+        },
+        {
+          "recto": "5 mars 2026",
+          "verso": "15 512 agents à recruter par concours en 2026 ; Amir Abdou présenté comme sélectionneur des Étalons."
+        },
+        {
+          "recto": "3 mars 2026",
+          "verso": "Nouveau Code de l'urbanisme et de la construction adopté à l'unanimité."
+        },
+        {
+          "recto": "19 mars 2026",
+          "verso": "Avant-projet de loi sur les libertés religieuses ; bilan record de vaccination du cheptel."
+        },
+        {
+          "recto": "26 mars 2026",
+          "verso": "Lancement des JEPPC, 3e édition ; création de l'ABIPEX."
+        },
+        {
+          "recto": "23 mars 2026",
+          "verso": "Lansana Kouyaté nommé négociateur en chef de la CEDEAO auprès de l'AES."
+        },
+        {
+          "recto": "4 mars 2026",
+          "verso": "BCEAO : baisse des taux directeurs, effet au 16 mars."
+        },
+        {
+          "recto": "Nuit du 8 au 9 mars 2026",
+          "verso": "Mojtaba Khamenei devient Guide suprême de l'Iran."
+        },
+        {
+          "recto": "25 mars 2026",
+          "verso": "ONU : la traite des Africains réduits en esclavage qualifiée de plus grave crime contre l'humanité."
+        },
+        {
+          "recto": "31 mars 2026",
+          "verso": "RD Congo qualifiée pour le Mondial 2026 ; Italie éliminée."
+        }
+      ],
+      "type": "Dates à retenir"
+    },
+    {
+      "cartes": [
+        {
+          "recto": "Ousmane Bougouma",
+          "verso": "Président de l'Assemblée, séance d'adoption de la Charte de la Révolution le 27 mars 2026."
+        },
+        {
+          "recto": "Mathias Traoré",
+          "verso": "Ministre des Serviteurs du Peuple, annonce des 15 512 recrutements par concours."
+        },
+        {
+          "recto": "Émile Zerbo",
+          "verso": "Ministre d'État, porteur de l'avant-projet de loi sur les libertés religieuses."
+        },
+        {
+          "recto": "Amir Abdou",
+          "verso": "Nouveau sélectionneur des Étalons, contrat de deux ans dès le 1er mars 2026."
+        },
+        {
+          "recto": "Lansana Kouyaté",
+          "verso": "Négociateur en chef de la CEDEAO auprès des pays de l'AES, ancien Premier ministre de Guinée."
+        },
+        {
+          "recto": "Mojtaba Khamenei",
+          "verso": "Guide suprême de l'Iran depuis la nuit du 8 au 9 mars 2026, fils d'Ali Khamenei."
+        },
+        {
+          "recto": "Fatih Birol",
+          "verso": "Directeur exécutif de l'Agence internationale de l'énergie (AIE)."
+        },
+        {
+          "recto": "John Dramani Mahama",
+          "verso": "Président du Ghana, défenseur de la résolution ONU sur l'esclavage."
+        }
+      ],
+      "type": "Noms et fonctions"
+    },
+    {
+      "cartes": [
+        {
+          "recto": "15 512",
+          "verso": "Agents à recruter par concours en 2026 : 12 995 directs, 2 517 professionnels."
+        },
+        {
+          "recto": "285",
+          "verso": "Concours programmés en 2026 : 175 directs et 110 professionnels."
+        },
+        {
+          "recto": "70 sur 71",
+          "verso": "Députés présents lors de l'adoption de la Charte de la Révolution, à l'unanimité."
+        },
+        {
+          "recto": "10 maladies",
+          "verso": "Maladies animales prioritaires dans les campagnes de vaccination du cheptel, contre 7 avant."
+        },
+        {
+          "recto": "3,00 %",
+          "verso": "Nouveau taux directeur principal de la BCEAO après la baisse du 4 mars 2026."
+        },
+        {
+          "recto": "25 points de base",
+          "verso": "Ampleur de la baisse des taux directeurs de la BCEAO en mars 2026."
+        },
+        {
+          "recto": "4 500 FCFA, 5 ans",
+          "verso": "Prix et validité de la carte d'identité biométrique AES lancée au Niger."
+        },
+        {
+          "recto": "400 millions de barils",
+          "verso": "Réserves stratégiques libérées par l'AIE, record historique."
+        },
+        {
+          "recto": "123 pour, 3 contre, 52 abstentions",
+          "verso": "Vote de la résolution ONU sur la traite des Africains réduits en esclavage."
+        },
+        {
+          "recto": "52 ans",
+          "verso": "Écart entre les deux participations de la RD Congo au Mondial : 1974 et 2026."
+        }
+      ],
+      "type": "Chiffres à retenir"
+    },
+    {
+      "cartes": [
+        {
+          "recto": "ALT ou ALP ?",
+          "verso": "ALT avant le 27 mars 2026, Assemblée législative du peuple (ALP) après l'adoption de la Charte de la Révolution."
+        },
+        {
+          "recto": "15 512 admis ?",
+          "verso": "Non : 15 512 postes autorisés au recrutement, pas un nombre d'admis."
+        },
+        {
+          "recto": "Loi sur les libertés religieuses votée ?",
+          "verso": "Non : avant-projet adopté en Conseil des ministres le 19 mars, transmis à l'Assemblée."
+        },
+        {
+          "recto": "4 ou 16 mars pour la BCEAO ?",
+          "verso": "Décision de baisse des taux le 4 mars, effet au 16 mars 2026."
+        },
+        {
+          "recto": "Qui condamne qui, affaire Bazoum ?",
+          "verso": "Le Parlement européen condamne la détention de Bazoum ; l'AES condamne la résolution comme ingérence."
+        },
+        {
+          "recto": "Domol Leydi = VDP ?",
+          "verso": "Non : Domol Leydi est nigérien, VDP est burkinabè. Même idée, noms différents."
+        },
+        {
+          "recto": "Guide suprême ou président en Iran ?",
+          "verso": "Mojtaba Khamenei est Guide suprême, pas président de la République."
+        },
+        {
+          "recto": "Résolution ONU contraignante ?",
+          "verso": "Non : résolution de l'Assemblée générale, appel à excuses et réparations, sans obligation contraignante."
+        }
+      ],
+      "type": "Pièges et confusions"
+    }
+  ],
+  "qcm": [
+    {
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : l'ALT devient l'ALP et le gouvernement perd le mot « transition ». B est fausse, le Burkina reste dans l'AES. D est fausse, l'Assemblée compte 71 députés.",
+      "id": "2026-03-q01",
+      "propositions": [
+        "L'ALT devient l'Assemblée législative du peuple (ALP)",
+        "Le Burkina Faso quitte l'AES",
+        "Le gouvernement de transition devient simplement le gouvernement",
+        "Le nombre de députés passe à 127"
+      ],
+      "question": "Que change l'adoption de la Charte de la Révolution le 27 mars 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte : la Charte de la Révolution a été adoptée le 27 mars 2026. Le 14 octobre 2022 est la Charte de la Transition, modifiée le 25 mai 2024 ; le 1er avril 2025 est la proclamation de la Révolution progressiste populaire ; le 3 mars 2026 est l'adoption du Code de l'urbanisme.",
+      "id": "2026-03-q02",
+      "propositions": [
+        "Le 1er avril 2025",
+        "Le 14 octobre 2022",
+        "Le 25 mai 2024",
+        "Le 3 mars 2026"
+      ],
+      "question": "À quelle date la Charte de la Révolution a-t-elle été adoptée ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : 15 512 agents, dont 12 995 par concours directs. A est fausse, 2 517 est le nombre de postes professionnels. C est fausse, 175 est le nombre de concours directs, contre 110 professionnels.",
+      "id": "2026-03-q03",
+      "propositions": [
+        "2 517 postes par concours directs",
+        "15 512 agents au total",
+        "175 concours professionnels programmés",
+        "12 995 postes par concours directs"
+      ],
+      "question": "Quels chiffres correspondent aux recrutements par concours annoncés pour 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 285 concours programmés, 175 directs et 110 professionnels. A et B ne donnent qu'une partie. D est le nombre d'agents à recruter, pas de concours.",
+      "id": "2026-03-q04",
+      "propositions": [
+        "110",
+        "175",
+        "285",
+        "15 512"
+      ],
+      "question": "Combien de concours sont programmés en 2026 au Burkina Faso ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le Plan d'urbanisme de détail, le PUD, remplace le plan d'occupation des sols. A est une autre nouveauté du code, pour les bâtiments inachevés. B et C ne sont pas les remplaçants annoncés.",
+      "id": "2026-03-q05",
+      "propositions": [
+        "Le permis d'occuper",
+        "Le schéma directeur d'aménagement",
+        "Le plan cadastral national",
+        "Le Plan d'urbanisme de détail (PUD)"
+      ],
+      "question": "Dans le nouveau Code de l'urbanisme, qu'est-ce qui remplace le plan d'occupation des sols ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : les trois exceptions sont les établissements de santé, les casernes et les prisons. B est fausse, l'interdiction dans les services publics est justement la règle posée par le texte.",
+      "id": "2026-03-q06",
+      "propositions": [
+        "Dans les établissements de santé",
+        "Dans tous les services publics sans exception",
+        "Dans les casernes",
+        "Dans les prisons"
+      ],
+      "question": "Selon l'avant-projet de loi sur les libertés religieuses, où les cultes restent-ils permis malgré l'interdiction dans les services publics ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : « Mon assiette, ma fierté ! », autour de la souveraineté alimentaire. A, C et D ne sont pas le slogan de cette édition.",
+      "id": "2026-03-q07",
+      "propositions": [
+        "« Un Burkinabè, un arbre »",
+        "« Mon assiette, ma fierté ! »",
+        "« La patrie ou la mort »",
+        "« Consommons local, vivons mieux »"
+      ],
+      "question": "Quel est le slogan de la 3e édition des Journées nationales d'engagement patriotique ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte : le FONAFIS s'est tenu du 25 au 27 mars 2026 à Ouagadougou. La période du 26 mars au 9 avril est celle de la première phase des JEPPC.",
+      "id": "2026-03-q08",
+      "propositions": [
+        "Du 25 au 27 février 2026",
+        "Du 25 au 27 avril 2026",
+        "Le 8 mars 2026",
+        "Du 26 mars au 9 avril 2026"
+      ],
+      "question": "Quand s'est tenue la première édition du FONAFIS, Forum national sur le financement de la santé ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : 10 maladies prioritaires contre 7 avant, et les poissons vaccinés pour la première fois. B est fausse, 15 512 concerne les recrutements par concours. C est fausse, plus de 19 millions de volailles ont été vaccinées contre la maladie de Newcastle.",
+      "id": "2026-03-q09",
+      "propositions": [
+        "Le passage de 7 à 10 maladies animales prioritaires",
+        "La vaccination de 15 512 bovins",
+        "L'arrêt de la vaccination des volailles",
+        "La première vaccination des poissons au Burkina Faso"
+      ],
+      "question": "Qu'est-ce qui est nouveau dans le bilan des campagnes 2025-2026 de vaccination du cheptel ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : plus de 2,8 milliards FCFA mobilisés, avec une subvention de l'État d'environ 70 %. B et C déplacent la virgule. D ne correspond pas à ce bilan.",
+      "id": "2026-03-q10",
+      "propositions": [
+        "Plus de 2,8 milliards FCFA",
+        "Environ 288 millions FCFA",
+        "Près de 28,8 milliards FCFA",
+        "Plus de 104 milliards FCFA"
+      ],
+      "question": "Quel montant total a été mobilisé pour les campagnes de vaccination du cheptel ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : l'Agence burkinabè des investissements et l'Agence de promotion des exportations fusionnent dans l'ABIPEX. A, B et D nomment d'autres institutions, pas les deux agences de cette fusion.",
+      "id": "2026-03-q11",
+      "propositions": [
+        "La SONABEL et Faso Vêenem",
+        "L'ANSSEAT et l'ANRP",
+        "L'ABI et APEX-Burkina",
+        "La BCB et la Banque postale"
+      ],
+      "question": "L'ABIPEX, créée le 26 mars 2026, résulte de la fusion de quelles agences ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : victoire 5-0 avec triplé d'Elohim Moïse Kaboré. A est le résultat du 31 mars, contre la même Guinée-Bissau. D a eu lieu le 5 mars, au siège de la Fédération.",
+      "id": "2026-03-q12",
+      "propositions": [
+        "Les Étalons ont fait match nul 1-1",
+        "Les Étalons ont battu la Guinée-Bissau 5-0",
+        "Elohim Moïse Kaboré a marqué un triplé",
+        "Amir Abdou a été présenté comme sélectionneur"
+      ],
+      "question": "Que s'est-il passé le 28 mars 2026 au Stade du 4-Août ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : contrat de deux ans, du 1er mars 2026 au 28 février 2028. A, B et C ne correspondent pas au contrat annoncé.",
+      "id": "2026-03-q13",
+      "propositions": [
+        "Un an",
+        "Quatre ans",
+        "Cinq ans",
+        "Deux ans"
+      ],
+      "question": "Quelle est la durée du contrat d'Amir Abdou comme sélectionneur des Étalons ?",
+      "zone": "burkina"
+    },
+    {
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : Lansana Kouyaté, ancien Premier ministre de Guinée. A préside la Commission de la CEDEAO, C préside la Conférence des chefs d'État, D est le représentant spécial de l'Union africaine pour le Mali et le Sahel : aucun des trois n'est le négociateur en chef nommé.",
+      "id": "2026-03-q14",
+      "propositions": [
+        "Omar Alieu Touray",
+        "Lansana Kouyaté",
+        "Julius Maada Bio",
+        "Mamadou Tangara"
+      ],
+      "question": "Qui la CEDEAO a-t-elle nommé négociateur en chef auprès des pays de l'AES en mars 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte : il devient négociateur en chef de la CEDEAO auprès des pays de l'AES. Il a été Premier ministre de Guinée et secrétaire exécutif de la CEDEAO par le passé, mais ce ne sont pas ses fonctions de mars 2026.",
+      "id": "2026-03-q15",
+      "propositions": [
+        "Président de la Commission de la CEDEAO",
+        "Médiateur de l'Union africaine pour le Sahel",
+        "Secrétaire exécutif de l'AES",
+        "Premier ministre de Guinée"
+      ],
+      "question": "Quelle fonction Lansana Kouyaté a-t-il reçue le 23 mars 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : taux principal à 3,00 %, effet au 16 mars. A est fausse, c'est une baisse. B est fausse, les réserves obligatoires restent à 3,0 % ; 5,00 % est le taux du guichet de prêt marginal.",
+      "id": "2026-03-q16",
+      "propositions": [
+        "Les taux directeurs augmentent de 25 points de base",
+        "Le coefficient de réserves obligatoires passe à 5,00 %",
+        "Le taux directeur principal passe à 3,00 %",
+        "La décision prend effet au 16 mars 2026"
+      ],
+      "question": "Quelles affirmations sur la décision de la BCEAO du 4 mars 2026 sont justes ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : baisse de 25 points de base, le taux principal passant de 3,25 % à 3,00 %. B, C et D ne correspondent pas à la décision.",
+      "id": "2026-03-q17",
+      "propositions": [
+        "25 points de base",
+        "10 points de base",
+        "50 points de base",
+        "100 points de base"
+      ],
+      "question": "De combien la BCEAO a-t-elle baissé ses taux directeurs en mars 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : résolution européenne le 12 mars, réponse de l'AES le 19 mars, détention depuis le 26 juillet 2023. A est fausse, Bazoum n'a pas été libéré.",
+      "id": "2026-03-q18",
+      "propositions": [
+        "Mohamed Bazoum a été libéré fin mars 2026",
+        "Le Parlement européen a demandé la libération de Mohamed Bazoum le 12 mars",
+        "L'AES a dénoncé une ingérence grave le 19 mars",
+        "Mohamed Bazoum est détenu depuis le coup d'État du 26 juillet 2023"
+      ],
+      "question": "Quelles affirmations sur l'affaire Bazoum en mars 2026 sont justes ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : des volontaires auxiliaires des Forces de défense et de sécurité, pour la sensibilisation, le renseignement et l'autodéfense de leurs terroirs. A, B et C ne correspondent pas à cette création.",
+      "id": "2026-03-q19",
+      "propositions": [
+        "Une nouvelle monnaie de l'AES",
+        "Des unités de police des mines",
+        "Un parti politique nigérien",
+        "Des organisations territoriales d'autodéfense composées de volontaires"
+      ],
+      "question": "Que sont les « Domol Leydi » créés au Niger en mars 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 4 500 FCFA et 5 ans de validité. C est fausse, elle est accessible dès 15 ans. D est fausse, carte d'identité et passeport restent deux documents distincts.",
+      "id": "2026-03-q20",
+      "propositions": [
+        "Elle coûte 4 500 FCFA",
+        "Elle est valable 5 ans",
+        "Elle est réservée aux plus de 21 ans",
+        "Elle remplace le passeport AES"
+      ],
+      "question": "Quelles affirmations sur la carte d'identité biométrique AES lancée au Niger sont justes ?",
+      "zone": "region"
+    },
+    {
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Mojtaba Khamenei, fils d'Ali Khamenei tué le 28 février. A est son père décédé, B est le premier Guide, D confond Guide suprême et président.",
+      "id": "2026-03-q21",
+      "propositions": [
+        "Ali Khamenei",
+        "Khomeini",
+        "Mojtaba Khamenei",
+        "Le président de la République islamique"
+      ],
+      "question": "Qui est devenu Guide suprême de l'Iran dans la nuit du 8 au 9 mars 2026 ?",
+      "zone": "international"
+    },
+    {
+      "bonnesReponses": [],
+      "explication": "Aucune n'est correcte : Mojtaba Khamenei avait 56 ans lors de sa désignation par l'Assemblée des experts, dans la nuit du 8 au 9 mars 2026.",
+      "id": "2026-03-q22",
+      "propositions": [
+        "46 ans",
+        "66 ans",
+        "76 ans",
+        "86 ans"
+      ],
+      "question": "Quel âge avait Mojtaba Khamenei lors de sa désignation comme Guide suprême ?",
+      "zone": "international"
+    },
+    {
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 400 millions de barils, la plus importante libération de l'histoire de l'agence. A est le chiffre de 2022. B et D ne correspondent pas à la décision.",
+      "id": "2026-03-q23",
+      "propositions": [
+        "182 millions",
+        "1,2 milliard",
+        "400 millions",
+        "20 millions"
+      ],
+      "question": "Combien de barils de réserves stratégiques l'AIE a-t-elle décidé de libérer le 11 mars 2026 ?",
+      "zone": "international"
+    },
+    {
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Toutes sont justes : 32 pays membres, décision unanime, Fatih Birol directeur exécutif, et 182 millions de barils libérés en 2022 contre 400 millions en mars 2026.",
+      "id": "2026-03-q24",
+      "propositions": [
+        "L'AIE compte 32 pays membres",
+        "La décision a été prise à l'unanimité",
+        "Le directeur exécutif de l'AIE est Fatih Birol",
+        "La libération de 2022 était de 182 millions de barils"
+      ],
+      "question": "Quelles affirmations sur la libération de réserves de l'AIE sont justes ?",
+      "zone": "international"
+    },
+    {
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : 123 pour, 3 contre (Argentine, Israël, États-Unis), 52 abstentions. A et C inversent les chiffres, B est fausse puisqu'il y a eu des voix contre et des abstentions.",
+      "id": "2026-03-q25",
+      "propositions": [
+        "52 voix pour, 3 contre, 123 abstentions",
+        "Adoption à l'unanimité",
+        "3 voix pour, 123 contre, 52 abstentions",
+        "123 voix pour, 3 contre, 52 abstentions"
+      ],
+      "question": "Quel a été le vote de la résolution de l'ONU sur la traite des Africains réduits en esclavage ?",
+      "zone": "international"
+    },
+    {
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 52 ans, depuis sa seule participation de 1974, quand le pays s'appelait le Zaïre. B, C et D sous-estiment l'écart.",
+      "id": "2026-03-q26",
+      "propositions": [
+        "52 ans",
+        "22 ans",
+        "32 ans",
+        "42 ans"
+      ],
+      "question": "Depuis combien d'années la RD Congo n'avait-elle plus participé à une Coupe du monde avant sa qualification de mars 2026 ?",
+      "zone": "international"
+    }
+  ]
+}
