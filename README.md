@@ -5,6 +5,8 @@ interface. Elle reçoit chaque dimanche soir la Veille Actualité Concours
 (Burkina Faso 50 %, région AES/CEDEAO/UEMOA/UA 30 %, international 20 %),
 en plus du PDF envoyé sur WhatsApp.
 
+Application en ligne : https://actualite-concours.vercel.app
+
 PWA installable et hors ligne après la première visite. Progression
 locale sur le téléphone : faits lus, favoris, faits à revoir, résultats
 QCM, rappel espacé, reprise exacte d'un test en cours.
