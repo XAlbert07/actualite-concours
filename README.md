@@ -17,9 +17,13 @@ QCM, rappel espacé, reprise exacte d'un test en cours.
   principale, essentiel pas à pas (un fait à la fois), actions
   secondaires sobres. Aucun mot interne affiché (probabilité, note,
   prototype restent dans les données, jamais à l'écran).
-- **Actualités** : entrée par domaine (Burkina Faso, Région / AES,
-  International), puis faits du domaine choisi groupés par thème,
-  périodes datées, recherche discrète. On n'affiche jamais tout d'un coup.
+- **Actualités** : entrée par domaine géographique (Burkina Faso,
+  Région / AES, International), puis faits du domaine choisi groupés
+  par thème (taxonomie ci-dessous, seuls les thèmes présents dans la
+  période s'affichent), recherche discrète, et entrée sobre
+  « Périodes précédentes » vers les éditions mensuelles des mois
+  passés (ex. Novembre 2026). On n'affiche jamais tout d'un coup.
+  L'accueil reste centré sur la semaine en cours.
 - **Fiche fait** : page de lecture allégée, sans cartes empilées.
   Titre, date et lieu, Favori / À revoir en actions discrètes, sections
   séparées par l'espace, un seul bloc mis en valeur « À retenir »,
@@ -27,12 +31,44 @@ QCM, rappel espacé, reprise exacte d'un test en cours.
   précédent/suivant en liens sobres avec position.
 - **Réviser** : révision éclair en cartes dates / noms et fonctions /
   chiffres / pièges, révélation au toucher, mélange, faits marqués.
-- **QCM** : test de la semaine, test cumulatif toutes éditions (20
-  questions, dues et ratées d'abord), retravailler les ratées, rappel
+- **QCM** : test de la semaine, test de la période choisie pour une
+  édition mensuelle (ex. test de novembre 2026), test cumulatif
+  semaine + périodes précédentes (20 questions, dues et ratées
+  d'abord), retravailler les ratées, rappel
   espacé (ratée le lendemain, réussie après 1, 3, 7, 14 jours).
   Aucun score pendant la session, bilan graphique à la fin, comme Nebila.
 
-## Données : une édition JSON par semaine
+## Thèmes : taxonomie stable et complète (21/12/2026)
+
+Burkina Faso / Région-AES / International sont les **domaines
+géographiques**. À l'intérieur, les faits portent un thème de cette
+taxonomie, dans cet ordre fixe ; seuls les thèmes présents dans la
+période s'affichent, pour ne pas charger l'œil :
+
+Politique et institutions · Sécurité et défense · Diplomatie ·
+Économie et finances · Agriculture et élevage · Santé · Éducation ·
+Culture et société · Sport · Médias, droit et justice ·
+Environnement · Science et technologie · Social, emploi et jeunesse.
+
+La sélection hebdomadaire et mensuelle cherche activement dans **tous**
+ces thèmes, pas seulement institutions/économie/santé : politique,
+culture, société, sport, éducation, environnement et social comptent
+quand le fait peut tomber au concours. Le champ `categorie` d'un fait
+porte le thème exact. Les anciennes catégories libres de l'édition du
+14 au 20/12/2026 sont mappées vers cette taxonomie dans
+`src/domain/logic.ts` (`themeFait`), sans changer les faits ; une
+catégorie inconnue retombe proprement sur son nom nettoyé.
+
+## Données : une édition JSON par semaine, une par mois passé
+
+Édition hebdomadaire : `type: "semaine"`. Édition mensuelle d'une
+période précédente : `type: "mois"`, titre « Novembre 2026 »,
+12 à 15 faits, essentiel de 6 faits maximum, 15 QCM, même ton Nebila,
+même répartition Burkina 50 % / région 30 % / international 20 %,
+sélection dans tous les thèmes ci-dessus. Elle apparaît sous
+« Périodes précédentes » dans Actualités, avec son test de période,
+sa révision éclair, et elle entre dans le test cumulatif. La
+progression locale n'est jamais réinitialisée.
 
 Les éditions vivent dans `public/data/editions/AAAA-MM-JJ_JJ.json`.
 `public/data/index.json` est régénéré par `npm run data`, qui valide
@@ -52,7 +88,7 @@ Format d'une édition :
   "faits": [{
     "id": "2026-12-21_27-f01",
     "zone": "burkina",
-    "categorie": "Agriculture",
+    "categorie": "Agriculture et élevage",
     "probabilite": 5,
     "statut": "Confirmé",
     "titre": "…",

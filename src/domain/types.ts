@@ -34,8 +34,11 @@ export interface Qcm {
 export interface CarteRevision { recto: string; verso: string }
 export interface BlocRevision { type: string; cartes: CarteRevision[] }
 
+export type TypeEdition = 'semaine' | 'mois';
+
 export interface Edition {
   id: string;
+  type?: TypeEdition;
   titre: string;
   debut: string;
   fin: string;
@@ -50,6 +53,7 @@ export interface Edition {
 
 export interface EditionIndex {
   id: string;
+  type: TypeEdition;
   titre: string;
   debut: string;
   fin: string;
@@ -76,7 +80,7 @@ export interface QcmStat {
   prochaineRevision: string | null;
 }
 
-export type ModeTest = 'semaine' | 'cumulatif' | 'ratees' | 'rappel';
+export type ModeTest = 'semaine' | 'periode' | 'cumulatif' | 'ratees' | 'rappel';
 
 export interface SessionQcm {
   mode: ModeTest;

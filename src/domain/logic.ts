@@ -91,11 +91,12 @@ export function construireSession(
 ): SessionQcm | null {
   let ids: string[] = [];
   let titre = '';
-  if (mode === 'semaine') {
+  if (mode === 'semaine' || mode === 'periode') {
     const ed = editions.find((e) => e.id === editionId) ?? editions[0];
     if (!ed) return null;
     ids = ed.qcm.map((q) => q.id);
-    titre = `Test de la semaine · ${ed.titre}`;
+    titre = mode === 'semaine'
+      ? `Test de la semaine · ${ed.titre}` : `Test · ${ed.titre}`;
     editionId = ed.id;
   } else if (mode === 'cumulatif') {
     const toutes = editions.flatMap((e) => e.qcm);
@@ -109,7 +110,7 @@ export function construireSession(
       ...melanger(jamaisVues, rnd),
       ...melanger(dejaVues, rnd),
     ].slice(0, 20).map((q) => q.id);
-    titre = 'Test cumulatif · toutes les éditions';
+    titre = 'Test cumulatif · semaine et périodes précédentes';
   } else if (mode === 'ratees') {
     ids = melanger(questionsRatees(editions, etat), rnd).map((q) => q.id);
     titre = 'Retravailler les ratées';
@@ -163,10 +164,29 @@ export function progressionLecture(edition: Edition, etat: Etat): { lus: number;
    les faits par thème normalisé, sans changer le format JSON : une
    catégorie inconnue retombe sur son propre nom nettoyé. */
 
-const THEME_ORDER = [
-  'Institutions', 'Diplomatie', 'Économie et finances', 'Agriculture',
-  'Santé', 'Culture et société', 'Médias et droit',
-];
+/* Taxonomie stable et complète des thèmes (validée avec Albert le
+   21/12/2026) : Burkina Faso / Région-AES / International sont les
+   domaines géographiques ; à l'intérieur, ces thèmes couvrent toute
+   l'actualité concours. Seuls les thèmes présents dans la période
+   s'affichent, dans cet ordre fixe. Les anciennes catégories libres
+   sont mappées ici ; une catégorie inconnue retombe sur son nom nettoyé. */
+export const THEMES = [
+  'Politique et institutions',
+  'Sécurité et défense',
+  'Diplomatie',
+  'Économie et finances',
+  'Agriculture et élevage',
+  'Santé',
+  'Éducation',
+  'Culture et société',
+  'Sport',
+  'Médias, droit et justice',
+  'Environnement',
+  'Science et technologie',
+  'Social, emploi et jeunesse',
+] as const;
+
+const THEME_ORDER: string[] = [...THEMES];
 
 const ACRONYMES = new Set(['aes', 'cedeao', 'uemoa', 'onu', 'unesco', 'bce', 'g20', 'bceao', 'hcbe', 'chr', 'chru', 'chu']);
 
@@ -182,13 +202,22 @@ function nettoyerCategorie(categorie: string): string {
 
 export function themeFait(categorie: string): string {
   const c = sansAccents(categorie);
-  if (/sante|hopital|medical/.test(c)) return 'Santé';
-  if (/agriculture|rural|elevage|peche|environnement|climat/.test(c)) return 'Agriculture';
-  if (/culture|memoire|diaspora|unesco|societe|sport|education|religion/.test(c)) return 'Culture et société';
-  if (/medias|presse|droit|justice/.test(c)) return 'Médias et droit';
-  if (/diplomatie|onu|g20|maintien de la paix|international/.test(c)) return 'Diplomatie';
-  if (/finances|budget|monnaie|economie|bce|uemoa|commerce|industrie|energie|transport|mines/.test(c)) return 'Économie et finances';
-  if (/institutions|cedeao|aes|gouvernement|politique|securite|defense|armee/.test(c)) return 'Institutions';
+  if (THEMES.some((t) => sansAccents(t) === c)) {
+    return THEMES.find((t) => sansAccents(t) === c)!;
+  }
+  if (/securite(?! alimentaire)|defense|armee|militaire|maintien de la paix|terroris|gendarmerie|police/.test(c)) return 'Sécurité et défense';
+  if (/sante|hopital|medical|vaccin|epidemie|maladie/.test(c)) return 'Santé';
+  if (/education|ecole|universite|enseignement|formation|examen|concours|recherche/.test(c)) return 'Éducation';
+  if (/sport|football|athletisme|olympique|marathon|can\b|coupe/.test(c)) return 'Sport';
+  if (/environnement|climat|cop\d|foret|eau\b|energie renouvelable|pollution/.test(c)) return 'Environnement';
+  if (/science|technologie|numerique|espace|satellite|intelligence artificielle|innovation/.test(c)) return 'Science et technologie';
+  if (/social|emploi|jeunesse|travail|fonction publique|protection sociale|femmes|enfance/.test(c)) return 'Social, emploi et jeunesse';
+  if (/agriculture|rural|elevage|peche|agro|securite alimentaire|souverainete alimentaire/.test(c)) return 'Agriculture et élevage';
+  if (/culture|memoire|diaspora|unesco|societe|religion|cinema|musique|patrimoine|tourisme/.test(c)) return 'Culture et société';
+  if (/medias|presse|droit|justice|judiciaire|loi\b|code\b/.test(c)) return 'Médias, droit et justice';
+  if (/diplomatie|onu|g20|international|sommet|cooperation/.test(c)) return 'Diplomatie';
+  if (/finances|budget|monnaie|economie|bce|uemoa|commerce|industrie|energie|transport|mines|banque|fiscal/.test(c)) return 'Économie et finances';
+  if (/institutions|cedeao|aes|gouvernement|politique|election|constitution|assemblee|conseil des ministres/.test(c)) return 'Politique et institutions';
   return nettoyerCategorie(categorie);
 }
 
@@ -245,4 +274,12 @@ export function faitEssentiel(texte: string, faits: Fait[]): Fait | null {
     if (score > meilleurScore) { meilleurScore = score; meilleur = f; }
   }
   return meilleurScore >= 3 ? meilleur : null;
+}
+
+/** L'édition de la semaine en cours : la plus récente de type semaine,
+    sinon la plus récente tout court. Les éditions mensuelles des
+    périodes précédentes ne prennent jamais sa place à l'accueil. */
+export function editionSemaine(editions: Edition[]): Edition | null {
+  return editions.find((e) => (e.type ?? 'semaine') === 'semaine')
+    ?? editions[0] ?? null;
 }

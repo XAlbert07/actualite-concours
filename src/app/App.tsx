@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { ZONE_LABEL } from '../domain/types';
 import {
-  appliquerReponse, bilanSession, construireSession, faitEssentiel,
+  appliquerReponse, bilanSession, construireSession, editionSemaine, faitEssentiel,
   filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme, melanger,
   moisLabel, progressionLecture, questionsDues, questionsRatees, themeFait,
 } from '../domain/logic';
@@ -24,6 +24,7 @@ const ZONE_ICON: Record<Zone, string> = {
 };
 const MODE_LABEL: Record<ModeTest, string> = {
   semaine: 'Test de la semaine',
+  periode: 'Test de la période',
   cumulatif: 'Test cumulatif',
   ratees: 'Questions ratées',
   rappel: 'Rappel espacé',
@@ -65,9 +66,14 @@ export default function App() {
   }, []);
 
   const go = useCallback((v: View) => { setView(v); window.scrollTo(0, 0); }, []);
-  const goDomaines = useCallback(() => {
-    setDomaine(null); setRecherche(''); go('actus');
-  }, [go]);
+  const goDomaines = useCallback((retourSemaine = false) => {
+    setDomaine(null); setRecherche('');
+    if (retourSemaine && editions) {
+      const sem = editionSemaine(editions);
+      if (sem) setEditionId(sem.id);
+    }
+    go('actus');
+  }, [go, editions]);
   const changerEdition = useCallback((id: string) => {
     setEditionId(id); setDomaine(null); setRecherche('');
   }, []);
@@ -76,6 +82,8 @@ export default function App() {
     () => editions?.find((e) => e.id === editionId) ?? editions?.[0] ?? null,
     [editions, editionId],
   );
+  const semaine = useMemo(
+    () => (editions ? editionSemaine(editions) : null), [editions]);
   const fait = useMemo(() => {
     if (!editions || !faitId) return null;
     for (const e of editions) {
@@ -89,9 +97,10 @@ export default function App() {
     setFaitId(id); setFaitBack(back); setView('fait'); window.scrollTo(0, 0);
   }, []);
 
-  const startTest = useCallback((mode: ModeTest) => {
+  const startTest = useCallback((mode: ModeTest, cibleId?: string) => {
     if (!editions) return;
-    const session = construireSession(mode, editions, etat, edition?.id ?? null);
+    const session = construireSession(mode, editions, etat,
+      cibleId ?? edition?.id ?? null);
     if (!session) return;
     update((s) => { s.session = session; });
     go('test');
@@ -150,9 +159,9 @@ export default function App() {
           </section>
         )}
 
-        {editions && edition && view === 'home' && (
-          <Home editions={editions} edition={edition} etat={etat}
-            changerEdition={changerEdition} go={go} goDomaines={goDomaines}
+        {editions && semaine && view === 'home' && (
+          <Home editions={editions} edition={semaine} etat={etat}
+            go={go} goDomaines={() => goDomaines(true)}
             openFait={openFait} startTest={startTest} />
         )}
         {editions && edition && view === 'actus' && (
@@ -187,7 +196,7 @@ export default function App() {
       <nav className="bottom" aria-label="Navigation principale">
         {NAV.map(([v, label, ic]) => (
           <button key={v} className={active === v ? 'on' : ''} aria-label={label}
-            onClick={() => (v === 'actus' ? goDomaines() : go(v))}>
+            onClick={() => (v === 'actus' ? goDomaines(false) : go(v))}>
             <Icon name={ic} /><span>{label}</span>
           </button>
         ))}
@@ -244,18 +253,18 @@ function PeriodePicker({ editions, edition, changerEdition }: {
   return (
     <div className="periode-head">
       <div className="periode-text">
-        <div className="kicker">{moisLabel(edition.debut)}</div>
+        <div className="kicker">{(edition.type ?? 'semaine') === 'mois' ? 'Période précédente' : moisLabel(edition.debut)}</div>
         <div className="periode-title">{edition.titre}</div>
       </div>
       {editions.length > 1 && (
         <div className="periode-nav">
           <button className="round-btn" disabled={idx >= editions.length - 1}
-            aria-label="Semaine précédente"
+            aria-label="Période précédente"
             onClick={() => changerEdition(editions[idx + 1].id)}>
             <Icon name="back" />
           </button>
           <button className="round-btn" disabled={idx <= 0}
-            aria-label="Semaine suivante"
+            aria-label="Période suivante"
             onClick={() => changerEdition(editions[idx - 1].id)}>
             <Icon name="chev" />
           </button>
@@ -267,9 +276,9 @@ function PeriodePicker({ editions, edition, changerEdition }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, changerEdition, go, goDomaines, openFait, startTest }: {
+function Home({ editions, edition, etat, go, goDomaines, openFait, startTest }: {
   editions: Edition[]; edition: Edition; etat: Etat;
-  changerEdition: (id: string) => void; go: (v: View) => void;
+  go: (v: View) => void;
   goDomaines: () => void;
   openFait: (id: string, back: View) => void; startTest: (m: ModeTest) => void;
 }) {
@@ -369,24 +378,6 @@ function Home({ editions, edition, etat, changerEdition, go, goDomaines, openFai
           onClick={() => go('reviser')} />
       </section>
 
-      {editions.length > 1 && (
-        <>
-          <div className="section-label">Semaines précédentes</div>
-          <section className="card list-card">
-            {editions.filter((e) => e.id !== edition.id).map((e) => (
-              <button key={e.id} className="action-row"
-                onClick={() => { changerEdition(e.id); goDomaines(); }}>
-                <span className="action-main">
-                  <span className="action-title">{e.titre}</span>
-                  <span className="action-sub">{e.faits.length} faits · {e.qcm.length} QCM</span>
-                </span>
-                <Chev />
-              </button>
-            ))}
-          </section>
-        </>
-      )}
-
       {marques.length > 0 && (
         <>
           <div className="section-label">Tes faits marqués</div>
@@ -455,11 +446,15 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
           </section>
         </>
       ) : domaine == null ? (
+        <>
         <section className="domaines" aria-label="Choisir un domaine">
           {ZONES.map((z) => {
             const faits = edition.faits.filter((f) => f.zone === z);
             const lus = faits.filter((f) => etat.lus.includes(f.id)).length;
-            const themes = grouperParTheme(faits).map((g) => g.theme).join(' · ');
+            const themesList = grouperParTheme(faits).map((g) => g.theme);
+            const themes = themesList.length > 4
+              ? `${themesList.slice(0, 4).join(' · ')} · +${themesList.length - 4} thèmes`
+              : themesList.join(' · ');
             return (
               <button key={z} className="domaine-card" onClick={() => setDomaine(z)}>
                 <span className={`zone-ic zone-${z}`}><Icon name={ZONE_ICON[z]} /></span>
@@ -478,6 +473,33 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
             );
           })}
         </section>
+        {editions.filter((e) => e.id !== edition.id).length > 0 && (
+          <>
+            <div className="section-label">
+              {(edition.type ?? 'semaine') === 'semaine'
+                ? 'Périodes précédentes' : 'Autres périodes'}
+            </div>
+            <section className="card list-card">
+              {editions.filter((e) => e.id !== edition.id).map((e) => {
+                const lus = e.faits.filter((f) => etat.lus.includes(f.id)).length;
+                return (
+                  <button key={e.id} className="action-row"
+                    onClick={() => changerEdition(e.id)}>
+                    <span className="action-ic"><Icon name="calendar" /></span>
+                    <span className="action-main">
+                      <span className="action-title">{e.titre}</span>
+                      <span className="action-sub">
+                        {e.faits.length} faits · {e.qcm.length} QCM · {lus}/{e.faits.length} lus
+                      </span>
+                    </span>
+                    <Chev />
+                  </button>
+                );
+              })}
+            </section>
+          </>
+        )}
+        </>
       ) : (
         <>
           <button className="back-link" onClick={() => setDomaine(null)}>
@@ -695,11 +717,17 @@ function QcmHome({ editions, edition, etat, changerEdition, startTest, reprendre
         </button>
       )}
       <section className="card list-card">
-        <ActionRow icon="calendar" titre="Test de la semaine"
-          sub={`${edition.qcm.length} questions`}
-          onClick={() => startTest('semaine')} />
+        {(edition.type ?? 'semaine') === 'semaine' ? (
+          <ActionRow icon="calendar" titre="Test de la semaine"
+            sub={`${edition.qcm.length} questions`}
+            onClick={() => startTest('semaine')} />
+        ) : (
+          <ActionRow icon="calendar" titre={`Test · ${edition.titre}`}
+            sub={`${edition.qcm.length} questions`}
+            onClick={() => startTest('periode')} />
+        )}
         <ActionRow icon="layers" titre="Test cumulatif"
-          sub="Toutes les semaines, 20 questions"
+          sub="Semaine et périodes précédentes, 20 questions"
           onClick={() => startTest('cumulatif')} />
         {ratees > 0 && (
           <ActionRow icon="target" titre="Retravailler les ratées"
@@ -832,7 +860,7 @@ function Bilan({ editions, etat, go, startTest }: {
   return (
     <>
       <section className="card bilan-hero">
-        <div className="bilan-kicker">{MODE_LABEL[session.mode]}</div>
+        <div className="bilan-kicker">{session.titre}</div>
         <Ring pctVal={b.pct} size={150} label={`${b.pct} %`} sub={`${b.ok} sur ${b.total}`} tone={b.tone} />
         <p className="bilan-mention">{b.mention}</p>
         <p className="bilan-next">{b.suite}</p>

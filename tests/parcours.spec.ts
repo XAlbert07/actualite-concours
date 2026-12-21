@@ -10,7 +10,7 @@ async function pasDeDebordement(page: import('@playwright/test').Page) {
 
 async function aucunMotInterne(page: import('@playwright/test').Page) {
   const texte = await page.evaluate(() => document.body.innerText);
-  expect(texte).not.toMatch(/probabilit|prototype/i);
+  expect(texte).not.toMatch(/probabilit|prototype|rattrapage/i);
 }
 
 test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision, QCM', async ({ page }) => {
@@ -50,7 +50,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.screenshot({ path: 'captures/refonte-03-domaines.png' });
 
   await page.getByRole('button', { name: /Burkina Faso/ }).click();
-  await expect(page.getByRole('heading', { name: 'Agriculture' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Agriculture et élevage' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Santé' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Économie et finances' })).toBeVisible();
   await expect(page.getByText(/Monnaie ECO/)).toHaveCount(0);
@@ -164,4 +164,55 @@ test('fiche allégée ton Nebila : captures céréalière, AES, bas de fiche', a
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/fiche-02-aes.png' });
+});
+
+test('novembre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  // Accueil inchangé : semaine en cours, pas novembre
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await expect(page.getByText('Novembre 2026')).toHaveCount(0);
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Novembre 2026/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/nov-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Novembre 2026/ }).click();
+  await expect(page.getByText('Novembre 2026').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await expect(page.getByText(/Sport/)).toBeVisible();
+  await expect(page.getByText(/Culture et société/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/nov-02-domaines-themes.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await expect(page.getByRole('heading', { name: 'Sport' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Culture et société' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Science et technologie' })).toBeVisible();
+  await page.getByRole('button', { name: /Étalons qualifiés/ }).click();
+  await expect(page.getByText(/Les Étalons ont fait le travail/)).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/nov-03-fiche-etalons.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Novembre 2026/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/nov-04-qcm.png' });
+
+  await page.getByRole('button', { name: /Test · Novembre 2026/ }).click();
+  await expect(page.getByText('Question 1/15')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
 });

@@ -1,0 +1,700 @@
+{
+  "id": "2026-11",
+  "type": "mois",
+  "titre": "Novembre 2026",
+  "debut": "2026-11-01",
+  "fin": "2026-11-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Identifiant unique électronique : enrôlement lancé le 11 novembre, numéro de 12 chiffres, gratuit, 160 sites. Il ne remplace pas la CNIB.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Étalons qualifiés pour la CAN 2027 : victoire 3-1 en Mauritanie le 17 novembre, 15e phase finale, sélectionneur Amir Abdou.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Mine de Perkouan relancée le 27 novembre, détenue à 100 % par l'État via la SOPAMIB, 400 emplois directs annoncés.",
+      "probabilite": 5
+    },
+    {
+      "texte": "76 169 Burkinabè rapatriés de Guinée au 18 novembre après l'interdiction de l'orpaillage illégal du 2 novembre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Monnaie unique Eco : la CEDEAO prépare à Abidjan un lancement progressif dès 2027, Agenda 2027-2030, sans décision finale.",
+      "probabilite": 5
+    },
+    {
+      "texte": "COP31 d'Antalya, 9 au 22 novembre : échec sans accord final, blocage sur la sortie des énergies fossiles.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-11-f01",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Identifiant unique électronique : l'enrôlement de masse est lancé",
+      "date": "2026-11-11",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord l'idée : l'État veut donner à chaque personne un **numéro unique de 12 chiffres**, tiré au hasard, qui ne dit ni ton ethnie ni ta région. Le président du Faso, le capitaine Ibrahim Traoré, a lancé l'enrôlement le 11 novembre. On prend ta photo, tes empreintes digitales et oculaires, et les données restent hébergées au Burkina Faso. L'enrôlement est **gratuit** et se déploie progressivement, avec **160 sites** et des équipes mobiles. Le ministère de la Transition digitale, dirigé par Aminata Zerbo/Sabané, porte l'opération.",
+      "pourquoi": "C'est une réforme d'État majeure : un seul numéro pour reconnaître chaque citoyen dans les services publics. Au QCM, les chiffres sont simples : 12 chiffres, gratuité, 160 sites.",
+      "aRetenir": "11 novembre 2026 · numéro de 12 chiffres · enrôlement gratuit · 160 sites · Aminata Zerbo/Sabané.",
+      "piege": "Ne dis pas qu'il remplace la CNIB ou le passeport : c'est faux, et c'est dit clairement. Et le 11 novembre, c'est le lancement, pas la fin de l'enrôlement.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/operation-denregistrement-de-masse-de-lidentifiant-unique/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f02",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Académie technologique du Faso ouverte à Pabré",
+      "date": "2026-11-23",
+      "lieu": "Pabré",
+      "quoi": "Imagine une école construite en **moins d'une année** pour former les ingénieurs et chercheurs du pays : c'est l'Académie technologique du Faso, ouverte officiellement le 23 novembre à Pabré par le capitaine Ibrahim Traoré. On y formera aux domaines qui comptent pour la souveraineté : numérique, énergies, agriculture, industrie, mines, informatique, aéronautique. La presse rapporte un campus d'environ **60 hectares**, une première phase d'environ **37,37 milliards FCFA**, une première promotion de **250 étudiants** et **11 filières**, dont le nucléaire et la cybersécurité.",
+      "pourquoi": "Souveraineté scientifique : le Burkina veut former ses propres ingénieurs au lieu de dépendre de l'extérieur. Lieu, date et chiffres sont facilement questionnables.",
+      "aRetenir": "23 novembre 2026 · Pabré · moins d'un an de construction · 250 étudiants · 11 filières.",
+      "piege": "Ne confonds pas avec l'Université virtuelle et l'École polytechnique de Ouagadougou, inaugurées le 26 novembre. Pabré, c'est le 23.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/academie-de-technologique-du-faso-le-capitaine-ibrahim-traore-preside-la-ceremonie-douverture/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f03",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Les Étalons qualifiés pour la CAN 2027",
+      "date": "2026-11-17",
+      "lieu": "Nouakchott, Mauritanie",
+      "quoi": "Les Étalons ont fait le travail loin de la maison. Le 17 novembre à Nouakchott, le Burkina Faso bat la Mauritanie **3-1** et valide sa qualification pour la CAN 2027, à deux journées de la fin des éliminatoires. C'est la **15e phase finale** de CAN pour le Burkina. Le sélectionneur est **Amir Abdou**, et le Burkina compte **10 points** après quatre journées, comme le Bénin, dans le groupe F. La CAN 2027 se jouera au Kenya, en Tanzanie et en Ouganda.",
+      "pourquoi": "Le football des Étalons est un sujet de concours classique : score, adversaire, sélectionneur et nombre de participations se demandent facilement.",
+      "aRetenir": "17 novembre 2026 · Mauritanie battue 3-1 à Nouakchott · 15e CAN · Amir Abdou · 10 points.",
+      "piege": "La qualification s'est jouée en Mauritanie, pas à Ouagadougou. Le match aller du 13 novembre à Ouagadougou s'était terminé par 1-0.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/11/18/eliminatoires-can-2027-mauritanie-burkina-1-3-les-etalons-qualifies-avec-autorite/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f04",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Mine de Perkouan relancée, détenue à 100 % par l'État",
+      "date": "2026-11-27",
+      "lieu": "Perkouan, commune de Réo, Sanguié",
+      "quoi": "Après **quatre années d'arrêt**, la mine de zinc de Perkouan redémarre. Le permis d'exploitation a été accordé le 19 novembre en Conseil des ministres, et la cérémonie de relance a eu lieu le 27 novembre, en présence du président du Faso. Le point important : la mine est détenue à **100 % par l'État**, via la SOPAMIB. Le Conseil des ministres annonce **400 emplois directs et 850 emplois indirects**, et un peu plus de **96 milliards FCFA** pour le budget de l'État, selon le ministre des Mines, Yacouba Zabré Gouba.",
+      "pourquoi": "C'est un symbole de souveraineté minière : l'État reprend le contrôle de son sous-sol. Emplois et montants sont des chiffres de QCM.",
+      "aRetenir": "Permis le 19 novembre · relance le 27 novembre · 100 % État via la SOPAMIB · 400 emplois directs, 850 indirects.",
+      "piege": "Ne mélange pas les dates : permis le 19, cérémonie le 27. Et l'orthographe varie selon les sources : Perkoa ou Perkouan, c'est la même mine.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/burkina-aujourdhui-nous-reprenons-le-controle-de-notre-sous-sol-capitaine-ibrahim-traore/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f05",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "76 169 Burkinabè rapatriés de Guinée",
+      "date": "2026-11-20",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends la mécanique. Le 2 novembre, la Guinée interdit l'exploitation illégale de l'or. Des milliers d'orpailleurs étrangers doivent partir, en transitant notamment par le Mali. Le Burkina organise l'accueil, coordonné par le **CONASUR**, avec des sites à Bobo-Dioulasso et Koloko. Bilan annoncé le 20 novembre : **76 169 personnes rapatriées** au 18 novembre, dont 15 968 enfants, et le dernier convoi est arrivé dans la nuit du 18 au 19 novembre. On a aussi enregistré **1 994 ressortissants étrangers** de passage.",
+      "pourquoi": "C'est la grande crise sociale et diplomatique du mois. Le chiffre officiel, la cause et le rôle du CONASUR sont typiquement demandés.",
+      "aRetenir": "Interdiction guinéenne le 2 novembre · 76 169 rapatriés au 18 novembre · dernier convoi nuit du 18 au 19 · CONASUR.",
+      "piege": "Les 15 968 enfants sont inclus dans les 76 169, pas en plus. Et les 1 994 étrangers sont un autre chiffre, séparé.",
+      "source": {
+        "nom": "Communiqué du gouvernement, rapporté par Burkina24",
+        "url": "https://burkina24.com/2026/11/21/orpaillage-en-guinee-le-burkina-faso-a-rapatrie-76-169-compatriotes-et-1-994-etrangers-en-deux-semaines/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f06",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Loi sur les initiatives carbone adoptée par l'Assemblée",
+      "date": "2026-11-09",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 9 novembre, le jour même de l'ouverture de la COP31, l'Assemblée législative du peuple adopte la loi portant **initiatives carbone**. En clair : le Burkina se donne un cadre juridique pour le marché du carbone, avec un répertoire national des projets. Le texte compte **24 articles en sept chapitres**. Le ministre délégué Amadou Dicko évoque un potentiel de mobilisation estimé à **300 milliards FCFA par an**. Le même jour, l'Assemblée autorise aussi la ratification de l'accord de l'ONU sur la biodiversité en haute mer, dit BBNJ.",
+      "pourquoi": "Climat et finances vertes : le Burkina cherche de nouvelles ressources tout en défendant ses priorités à la COP31. Le montant de 300 milliards est mémorable.",
+      "aRetenir": "9 novembre 2026 · 24 articles, sept chapitres · potentiel estimé 300 milliards FCFA par an · ratification BBNJ le même jour.",
+      "piege": "300 milliards, c'est un potentiel estimé, pas de l'argent déjà encaissé. Et oui, le Burkina, pays enclavé, ratifie un accord sur la haute mer : c'est le piège classique, et c'est vrai.",
+      "source": {
+        "nom": "Actualité.bf, d'après l'Assemblée législative du peuple",
+        "url": "https://www.actualite.bf/lassemblee-legislative-du-peuple-a-adopte-un-projet-de-loi-relatif-a-linitiative-carbone/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f07",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Le BBDA célèbre ses 40 ans avec la 8e Rentrée du droit d'auteur",
+      "date": "2026-11-25",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Bureau burkinabè du droit d'auteur, le **BBDA**, a célébré ses **40 ans** du 23 au 27 novembre, avec la **8e édition de la Rentrée du droit d'auteur**, ouverte officiellement le 25 novembre. Le thème : la gestion collective du droit d'auteur et des droits voisins au Burkina Faso, 40 ans d'engagement au service de la propriété littéraire et artistique. Colloque international, journées portes ouvertes et Nuit du droit d'auteur le 27 novembre ont rythmé la semaine. Le directeur général cité est Zita Daniel Bonzi.",
+      "pourquoi": "Anniversaire rond et édition numérotée : c'est le genre de fait culturel qu'un QCM de culture générale aime demander.",
+      "aRetenir": "BBDA créé en 1985 · 40 ans célébrés en 2026 · 8e Rentrée du droit d'auteur · ouverture officielle le 25 novembre.",
+      "piege": "Créé en 1985, 40 ans célébrés en 2026 : ne déduis pas une création en 1986. Les activités commencent le 23, l'ouverture officielle est le 25.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/burkina-le-bbda-celebre-ses-40-ans-avec-la-8e-edition-de-la-rentree-du-droit-dauteur/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f08",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "21 mandats d'arrêt annoncés par le procureur général",
+      "date": "2026-11-13",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 13 novembre, le procureur général près la Cour d'appel de Ouagadougou, Désiré Sawadogo, annonce **21 mandats d'arrêt** : **14 avec demande d'extradition** et **7 mandats simples**. Ils visent des personnes poursuivies devant le pôle judiciaire antiterroriste, dans plus de six procédures concernant plus de 45 personnes, pour des faits présumés liés au terrorisme. Parmi les noms cités : le journaliste Newton Ahmed Barry et l'ancien ministre Djibril Bassolé. Des démarches d'extradition sont évoquées notamment vers la Côte d'Ivoire, la France et les États-Unis.",
+      "pourquoi": "Fait judiciaire et médiatique majeur du mois : les chiffres 14 + 7 = 21 et les noms connus sont facilement questionnables.",
+      "aRetenir": "13 novembre 2026 · 14 mandats avec extradition + 7 simples = 21 · procureur général Désiré Sawadogo.",
+      "piege": "Ce sont des faits présumés, pas des condamnations. Et certaines personnes citées dans les procédures n'ont pas de mandat d'arrêt contre elles.",
+      "source": {
+        "nom": "Seneweb, dépêche du point de presse",
+        "url": "https://seneweb.com/fr/news/Afrique/burkina-mandats-darret-contre-des-journalistes-et-activistes-en-exil-pour-faits-de-terrorisme_n_999003558.html",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f09",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Conseil des ministres extraordinaire de l'AES à Ouagadougou",
+      "date": "2026-11-12",
+      "lieu": "Ouagadougou",
+      "quoi": "Les ministres des trois pays de l'AES se sont réunis en session **extraordinaire** les 11 et 12 novembre à Ouagadougou. Objet : examiner la mise en œuvre de la **Feuille de route de l'An II** de la Confédération, adoptée en février 2026, après les travaux des hauts fonctionnaires des trois piliers : Défense et Sécurité, Diplomatie, Développement. La session était présidée par le général de division **Célestin Simporé**, ministre d'État burkinabè chargé de la Guerre et de la Défense patriotique. Le communiqué salue les grandes avancées de la feuille de route.",
+      "pourquoi": "C'est l'instance ministérielle confédérale du mois : lieu, présidence et objet précis, matière classique de QCM sur les institutions de l'AES.",
+      "aRetenir": "11-12 novembre 2026 · Ouagadougou · session extraordinaire · Feuille de route de l'An II · présidence Célestin Simporé.",
+      "piege": "Ne confonds pas avec la session ordinaire de décembre qui prépare le sommet du 23 décembre. Et la présidence revenait à un ministre, pas à un chef d'État.",
+      "source": {
+        "nom": "AIB, d'après le communiqué final de l'AES",
+        "url": "https://aib.bf/aes-le-conseil-des-ministres-extraordinaire-salue-les-grandes-avancees-de-la-feuille-de-route-de-lan-ii/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f10",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Monnaie unique Eco : la CEDEAO prépare un lancement progressif dès 2027",
+      "date": "2026-11-20",
+      "lieu": "Abidjan, Côte d'Ivoire",
+      "quoi": "Retiens le mot clé : **progressif**. Le 20 novembre à Abidjan, le Comité ministériel de la Task Force présidentielle sur la monnaie unique examine l'**Agenda 2027-2030**, le cadre d'introduction progressive de l'Eco. La réunion est présidée par Adama Coulibaly, ministre ivoirien de l'Économie, en présence du général Birame Diop, président de la Commission de la CEDEAO. On y discute du pays hôte de la future Banque centrale de l'Afrique de l'Ouest, du système de paiement régional et d'un fonds de solidarité, sans décision annoncée : les conclusions partent vers la Task Force présidentielle.",
+      "pourquoi": "L'Eco est un thème récurrent des concours. La réunion fixe le vocabulaire exact : lancement progressif dès 2027, Agenda 2027-2030.",
+      "aRetenir": "20 novembre 2026 · Abidjan · Agenda 2027-2030 · lancement progressif de l'Eco dès 2027.",
+      "piege": "L'Eco n'est ni lancé ni décidé en novembre 2026 : seulement des recommandations transmises. Ne confonds pas avec la BCEAO et l'UEMOA.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/monnaie-unique-la-cedeao-appelle-a-des-decisions-decisives-pour-un-lancement-progressif-de-leco-des-2027/?lang=fr",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f11",
+      "zone": "region",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Fonction publique AES : quatre textes communs adoptés",
+      "date": "2026-11-13",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 13 novembre à Ouagadougou, les ministres chargés de la Fonction publique, du Travail et de la Protection sociale des trois pays adoptent **quatre textes communs** : le guide de bonnes pratiques de la fonction publique dans l'espace AES, le guide d'harmonisation des pratiques d'embauche des travailleurs migrants, le guide du travailleur migrant, et l'accord sur la **portabilité des prestations sociales**. En clair : si tu travailles dans un autre pays de l'AES, tes droits sociaux doivent pouvoir te suivre. Les ministres, dont Mathias Traoré pour le Burkina, ont ensuite été reçus par le Premier ministre.",
+      "pourquoi": "Cela touche directement la fonction publique, le cœur de tes concours. Le nombre, quatre, et la portabilité des prestations se prêtent au QCM.",
+      "aRetenir": "13 novembre 2026 · Ouagadougou · quatre textes · portabilité des prestations sociales · Mathias Traoré.",
+      "piege": "Ce n'est pas une fonction publique confédérale unique ni un recrutement commun : ce sont des guides d'harmonisation et un accord de portabilité.",
+      "source": {
+        "nom": "Ministère nigérien de la Fonction publique, du Travail et de l'Emploi",
+        "url": "https://mfpte.gouv.ne/mfpte-%f0%9f%87%b3%f0%9f%87%aa-13-novembre-2026-ouagadougou-aes-les-ministres-charges-de-la-fonction-publique-du-travail-et-de-la-protection-sociale-recus-par-le-premier-ministre-du-burkina-f/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f12",
+      "zone": "region",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Santé AES : trois livrables adoptés par les ministres",
+      "date": "2026-11-25",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 25 novembre à Ouagadougou, les ministres de la Santé des trois pays adoptent **trois livrables** de la Feuille de route de l'An II : la stratégie confédérale de surveillance intégrée des maladies et de riposte, le projet de politique harmonisée de réglementation et d'approvisionnement en médicaments, et la plateforme confédérale d'**achats groupés** de produits de santé essentiels. L'idée des achats groupés est simple : acheter ensemble pour peser plus fort et payer moins cher. Les ministres sont Robert Lucien Jean-Claude Kargougou pour le Burkina, Assa Badiallo Touré pour le Mali et Garba Hakimi pour le Niger.",
+      "pourquoi": "Trois livrables nommés précisément, dans un secteur fréquent aux concours, avec les trois ministres identifiables.",
+      "aRetenir": "25 novembre 2026 · Ouagadougou · trois livrables · surveillance des maladies, médicaments, achats groupés.",
+      "piege": "L'étape de novembre est ministérielle : la validation finale par les chefs d'État reste annoncée pour leur prochain sommet. Les textes ne sont pas encore définitivement en vigueur.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/aes-les-etats-membres-harmonisent-leurs-strategies-de-sante/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f13",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "COP31 d'Antalya : échec sans accord final",
+      "date": "2026-11-22",
+      "lieu": "Antalya, Turquie",
+      "quoi": "La **31e conférence de l'ONU sur le climat** s'est tenue du 9 au 22 novembre à Antalya, en Turquie, prolongée de deux jours. Résultat : **aucun accord final**. Le blocage principal : l'absence de référence explicite à la sortie des énergies fossiles dans le projet de décision. Le président de la COP31, le ministre turc de l'Environnement **Murat Kurum**, a constaté l'absence de consensus, et le secrétaire général de l'ONU, António Guterres, a parlé de revers. L'ONU présente Antalya comme le plus long sommet climatique de son histoire.",
+      "pourquoi": "Le climat et le financement de l'adaptation concernent directement les pays sahéliens. Lieu, numéro de la COP, président et raison de l'échec sont questionnables.",
+      "aRetenir": "COP31 · Antalya, Turquie · 9 au 22 novembre 2026 · aucun accord final · président Murat Kurum.",
+      "piege": "Il n'y a pas d'accord d'Antalya, malgré un projet de texte. Et la Turquie présidait, pendant que l'Australie participait à la conduite des négociations.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/11/1159887",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f14",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Élections de mi-mandat aux États-Unis : les démocrates remportent les deux chambres",
+      "date": "2026-11-03",
+      "lieu": "États-Unis",
+      "quoi": "Le 3 novembre, les Américains votent pour renouveler le Congrès : les **435 sièges** de la Chambre des représentants et **35 sièges** du Sénat. Résultat : les **démocrates remportent les deux chambres**. Conséquence directe : le président républicain **Donald Trump** devra gouverner en cohabitation pour les deux dernières années de son mandat, car l'opposition contrôle le Parlement qui vote les lois et le budget.",
+      "pourquoi": "C'est l'élection étrangère la plus susceptible d'être demandée : parti vainqueur, institutions concernées et conséquence pour Donald Trump.",
+      "aRetenir": "3 novembre 2026 · démocrates vainqueurs à la Chambre et au Sénat · cohabitation pour Donald Trump.",
+      "piege": "Donald Trump n'est pas destitué, il reste président. Et ce n'est pas une élection présidentielle : ce sont les élections de mi-mandat.",
+      "source": {
+        "nom": "Le Monde, d'après les résultats du scrutin",
+        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/04/midterms-2026-visualisez-en-cartes-et-en-graphiques-les-premiers-enseignements-du-scrutin_6806235_4355770.html",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-11-f15",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Francophonie : élection du secrétaire général reportée d'un an",
+      "date": "2026-11-16",
+      "lieu": "Phnom Penh, Cambodge",
+      "quoi": "Le **20e Sommet de la Francophonie** se tient les 15 et 16 novembre à Phnom Penh, au Cambodge, sur le thème « Réinvestir dans la paix pour une prospérité partagée et une stabilité durable ». Faute de consensus, les États membres **reportent d'un an** l'élection du secrétaire général de l'OIF. La Rwandaise **Louise Mushikiwabo**, qui briguait un troisième mandat, reste donc en poste pendant cette année supplémentaire, en attendant le nouveau scrutin.",
+      "pourquoi": "L'OIF, son secrétaire général, le lieu et le thème du sommet sont des sujets classiques de culture générale dans l'espace francophone.",
+      "aRetenir": "20e Sommet · Phnom Penh · 15-16 novembre 2026 · élection reportée d'un an · Louise Mushikiwabo reste en poste.",
+      "piege": "Louise Mushikiwabo n'est pas réélue pour un troisième mandat complet : son maintien est temporaire, jusqu'au nouveau scrutin.",
+      "source": {
+        "nom": "OIF",
+        "url": "https://www.francophonie.org/cloture-du-20e-sommet-de-la-francophonie-a-phnom-penh-8781",
+        "mention": ""
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "3 nov. 2026",
+          "verso": "Élections de mi-mandat aux États-Unis : les démocrates remportent les deux chambres."
+        },
+        {
+          "recto": "9 nov. 2026",
+          "verso": "Loi sur les initiatives carbone adoptée par l'Assemblée législative du peuple ; ouverture de la COP31 à Antalya."
+        },
+        {
+          "recto": "11 nov. 2026",
+          "verso": "Lancement de l'enrôlement à l'identifiant unique électronique, Ouagadougou."
+        },
+        {
+          "recto": "11-12 nov. 2026",
+          "verso": "Conseil des ministres extraordinaire de l'AES à Ouagadougou, Feuille de route de l'An II."
+        },
+        {
+          "recto": "13 nov. 2026",
+          "verso": "Quatre textes fonction publique AES adoptés ; 21 mandats d'arrêt annoncés par le procureur général."
+        },
+        {
+          "recto": "17 nov. 2026",
+          "verso": "Étalons qualifiés pour la CAN 2027, victoire 3-1 en Mauritanie."
+        },
+        {
+          "recto": "20 nov. 2026",
+          "verso": "Bilan du rapatriement de Guinée : 76 169 personnes ; réunion Eco de la CEDEAO à Abidjan."
+        },
+        {
+          "recto": "23 nov. 2026",
+          "verso": "Ouverture de l'Académie technologique du Faso à Pabré."
+        },
+        {
+          "recto": "25 nov. 2026",
+          "verso": "Trois livrables santé AES adoptés à Ouagadougou ; ouverture de la 8e Rentrée du droit d'auteur."
+        },
+        {
+          "recto": "27 nov. 2026",
+          "verso": "Cérémonie de relance de la mine de Perkouan."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Aminata Zerbo/Sabané",
+          "verso": "Ministre de la Transition digitale, porte l'identifiant unique électronique."
+        },
+        {
+          "recto": "Amir Abdou",
+          "verso": "Sélectionneur des Étalons, qualifiés pour la CAN 2027."
+        },
+        {
+          "recto": "Yacouba Zabré Gouba",
+          "verso": "Ministre des Mines, relance de Perkouan."
+        },
+        {
+          "recto": "Célestin Simporé",
+          "verso": "Ministre d'État chargé de la Guerre, président du Conseil des ministres extraordinaire de l'AES."
+        },
+        {
+          "recto": "Mathias Traoré",
+          "verso": "Ministre burkinabè de la Fonction publique, textes communs AES."
+        },
+        {
+          "recto": "Robert Lucien Jean-Claude Kargougou",
+          "verso": "Ministre burkinabè de la Santé, livrables santé AES."
+        },
+        {
+          "recto": "Murat Kurum",
+          "verso": "Ministre turc de l'Environnement, président de la COP31 d'Antalya."
+        },
+        {
+          "recto": "Louise Mushikiwabo",
+          "verso": "Secrétaire générale de l'OIF, maintenue un an après le report de l'élection."
+        },
+        {
+          "recto": "Désiré Sawadogo",
+          "verso": "Procureur général près la Cour d'appel de Ouagadougou, 21 mandats d'arrêt annoncés."
+        },
+        {
+          "recto": "Birame Diop",
+          "verso": "Président de la Commission de la CEDEAO, présent à la réunion Eco d'Abidjan."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "12 chiffres",
+          "verso": "Longueur du numéro de l'identifiant unique électronique."
+        },
+        {
+          "recto": "160 sites",
+          "verso": "Sites d'enrôlement à l'identifiant unique, plus des équipes mobiles."
+        },
+        {
+          "recto": "250 étudiants, 11 filières",
+          "verso": "Première promotion et filières de l'Académie technologique du Faso."
+        },
+        {
+          "recto": "3-1, 15e CAN",
+          "verso": "Victoire des Étalons en Mauritanie et 15e phase finale de CAN."
+        },
+        {
+          "recto": "400 et 850",
+          "verso": "Emplois directs et indirects annoncés pour la mine de Perkouan."
+        },
+        {
+          "recto": "76 169",
+          "verso": "Burkinabè rapatriés de Guinée au 18 novembre 2026."
+        },
+        {
+          "recto": "24 articles, 300 milliards",
+          "verso": "Loi initiatives carbone : articles et potentiel annuel estimé en FCFA."
+        },
+        {
+          "recto": "14 + 7 = 21",
+          "verso": "Mandats d'arrêt avec extradition et mandats simples annoncés le 13 novembre."
+        },
+        {
+          "recto": "435 et 35",
+          "verso": "Sièges renouvelés à la Chambre des représentants et au Sénat américains."
+        },
+        {
+          "recto": "40 ans, 8e édition",
+          "verso": "Anniversaire du BBDA et Rentrée du droit d'auteur."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "L'identifiant unique remplace-t-il la CNIB ?",
+          "verso": "Non. Il ne remplace ni les pièces d'identité ni les identifiants sectoriels."
+        },
+        {
+          "recto": "Pabré le 23 ou le 26 novembre ?",
+          "verso": "Académie technologique de Pabré le 23 ; Université virtuelle et École polytechnique le 26."
+        },
+        {
+          "recto": "Qualification des Étalons : où ?",
+          "verso": "À Nouakchott, en Mauritanie, le 17 novembre. L'aller à Ouagadougou, c'était 1-0 le 13."
+        },
+        {
+          "recto": "Perkouan : 19 ou 27 novembre ?",
+          "verso": "Permis d'exploitation le 19, cérémonie de relance le 27."
+        },
+        {
+          "recto": "15 968 enfants en plus des 76 169 ?",
+          "verso": "Non, ils sont inclus dans le total des rapatriés de Guinée."
+        },
+        {
+          "recto": "300 milliards carbone encaissés ?",
+          "verso": "Non, c'est un potentiel annuel estimé, pas une recette."
+        },
+        {
+          "recto": "Session AES de novembre : ordinaire ?",
+          "verso": "Non, extraordinaire, les 11-12 novembre. L'ordinaire de décembre prépare le sommet du 23."
+        },
+        {
+          "recto": "Eco lancé en novembre 2026 ?",
+          "verso": "Non. Lancement progressif préparé pour 2027, aucune décision finale à Abidjan."
+        },
+        {
+          "recto": "Accord d'Antalya ?",
+          "verso": "Il n'existe pas : la COP31 s'est achevée sans accord final."
+        },
+        {
+          "recto": "Mushikiwabo réélue ?",
+          "verso": "Non. Élection reportée d'un an, maintien temporaire en poste."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-11-q01",
+      "zone": "burkina",
+      "question": "Combien de chiffres compte le numéro de l'identifiant unique électronique lancé le 11 novembre 2026 ?",
+      "propositions": [
+        "10 chiffres",
+        "12 chiffres",
+        "14 chiffres",
+        "16 chiffres"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Le numéro unique compte 12 chiffres, tirés au hasard : il ne révèle ni l'ethnie ni la région. L'enrôlement est gratuit et déployé via 160 sites."
+    },
+    {
+      "id": "2026-11-q02",
+      "zone": "burkina",
+      "question": "Où l'Académie technologique du Faso a-t-elle été ouverte le 23 novembre 2026 ?",
+      "propositions": [
+        "À Koudougou",
+        "À Bobo-Dioulasso",
+        "À Pabré",
+        "À Kaya"
+      ],
+      "bonneReponse": 2,
+      "explication": "C'est C, Pabré, dans le Grand Ouagadougou. Construite en moins d'une année, elle accueille une première promotion de 250 étudiants dans 11 filières."
+    },
+    {
+      "id": "2026-11-q03",
+      "zone": "burkina",
+      "question": "Comment les Étalons ont-ils validé leur qualification pour la CAN 2027 le 17 novembre 2026 ?",
+      "propositions": [
+        "Victoire 1-0 contre le Bénin à Ouagadougou",
+        "Victoire 3-1 en Mauritanie",
+        "Match nul 1-1 en Mauritanie",
+        "Victoire 2-0 contre la Mauritanie à Ouagadougou"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Victoire 3-1 à Nouakchott, qualification acquise à deux journées de la fin, pour la 15e phase finale de CAN du Burkina. Le sélectionneur est Amir Abdou."
+    },
+    {
+      "id": "2026-11-q04",
+      "zone": "burkina",
+      "question": "Qui détient la mine de Perkouan relancée le 27 novembre 2026 ?",
+      "propositions": [
+        "Une société étrangère majoritaire",
+        "L'État à 100 %, via la SOPAMIB",
+        "La commune de Réo",
+        "Un consortium privé burkinabè"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. La mine de zinc est détenue à 100 % par l'État, via la SOPAMIB. Le Conseil des ministres annonce 400 emplois directs et 850 indirects."
+    },
+    {
+      "id": "2026-11-q05",
+      "zone": "burkina",
+      "question": "Combien de Burkinabè avaient été rapatriés de Guinée au 18 novembre 2026 ?",
+      "propositions": [
+        "15 968",
+        "45 000 environ",
+        "76 169",
+        "1 994"
+      ],
+      "bonneReponse": 2,
+      "explication": "C'est C, 76 169 personnes, dont 15 968 enfants inclus dans le total. Les 1 994, ce sont les ressortissants étrangers enregistrés à Bobo-Dioulasso."
+    },
+    {
+      "id": "2026-11-q06",
+      "zone": "burkina",
+      "question": "Que prévoit la loi sur les initiatives carbone adoptée le 9 novembre 2026 ?",
+      "propositions": [
+        "Une taxe carbone immédiate de 300 milliards FCFA",
+        "Un cadre juridique du marché du carbone, 24 articles",
+        "L'interdiction des projets carbone",
+        "La création d'une monnaie carbone"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. La loi donne un cadre au marché du carbone, avec un répertoire national des projets. Les 300 milliards FCFA par an sont un potentiel estimé, pas une recette."
+    },
+    {
+      "id": "2026-11-q07",
+      "zone": "burkina",
+      "question": "En quelle année le BBDA, qui a célébré ses 40 ans en novembre 2026, a-t-il été créé ?",
+      "propositions": [
+        "1985",
+        "1986",
+        "1990",
+        "2000"
+      ],
+      "bonneReponse": 0,
+      "explication": "C'est A, 1985. Les 40 ans ont été célébrés en 2026 avec la 8e Rentrée du droit d'auteur : ne déduis pas une création en 1986."
+    },
+    {
+      "id": "2026-11-q08",
+      "zone": "burkina",
+      "question": "Combien de mandats d'arrêt le procureur général a-t-il annoncés le 13 novembre 2026 ?",
+      "propositions": [
+        "7",
+        "14",
+        "21",
+        "45"
+      ],
+      "bonneReponse": 2,
+      "explication": "C'est C, 21 mandats : 14 avec demande d'extradition et 7 mandats simples. Ce sont des faits présumés, pas des condamnations."
+    },
+    {
+      "id": "2026-11-q09",
+      "zone": "region",
+      "question": "Qui a présidé le Conseil des ministres extraordinaire de l'AES des 11 et 12 novembre 2026 ?",
+      "propositions": [
+        "Ibrahim Traoré",
+        "Célestin Simporé",
+        "Assimi Goïta",
+        "Rimtalba Jean Emmanuel Ouédraogo"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B, le général de division Célestin Simporé, ministre d'État chargé de la Guerre. La session examinait la Feuille de route de l'An II."
+    },
+    {
+      "id": "2026-11-q10",
+      "zone": "region",
+      "question": "Qu'a préparé la réunion de la CEDEAO du 20 novembre 2026 à Abidjan ?",
+      "propositions": [
+        "Le lancement immédiat de l'Eco",
+        "Un lancement progressif de l'Eco dès 2027, Agenda 2027-2030",
+        "La dissolution de la BCEAO",
+        "Le choix définitif du siège de la banque centrale"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Lancement progressif dès 2027, sans décision finale : les conclusions partent vers la Task Force présidentielle."
+    },
+    {
+      "id": "2026-11-q11",
+      "zone": "region",
+      "question": "Combien de textes communs les ministres de la Fonction publique de l'AES ont-ils adoptés le 13 novembre 2026 ?",
+      "propositions": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Sept"
+      ],
+      "bonneReponse": 2,
+      "explication": "C'est C, quatre textes, dont l'accord sur la portabilité des prestations sociales : tes droits te suivent si tu travailles dans un autre pays de l'AES."
+    },
+    {
+      "id": "2026-11-q12",
+      "zone": "region",
+      "question": "Lequel de ces livrables santé AES a été adopté le 25 novembre 2026 ?",
+      "propositions": [
+        "Un hôpital confédéral unique",
+        "Une plateforme d'achats groupés de produits de santé",
+        "Un passeport santé AES",
+        "Une faculté de médecine confédérale"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Trois livrables : surveillance des maladies, politique harmonisée des médicaments, et achats groupés. Validation finale par les chefs d'État encore à venir."
+    },
+    {
+      "id": "2026-11-q13",
+      "zone": "international",
+      "question": "Comment s'est achevée la COP31 d'Antalya en novembre 2026 ?",
+      "propositions": [
+        "Par un accord historique contraignant",
+        "Sans accord final",
+        "Par un report à 2027 sans réunion",
+        "Par la création d'un fonds de 300 milliards"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B, sans accord final, après deux jours de prolongation. Le blocage portait sur la sortie des énergies fossiles. Président : Murat Kurum."
+    },
+    {
+      "id": "2026-11-q14",
+      "zone": "international",
+      "question": "Quel a été le résultat des élections de mi-mandat américaines du 3 novembre 2026 ?",
+      "propositions": [
+        "Les républicains gardent les deux chambres",
+        "Les démocrates remportent les deux chambres",
+        "Donald Trump est destitué",
+        "Le Sénat seul bascule"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Les démocrates remportent la Chambre des représentants et le Sénat : Donald Trump gouverne en cohabitation, mais reste président."
+    },
+    {
+      "id": "2026-11-q15",
+      "zone": "international",
+      "question": "Qu'a décidé le 20e Sommet de la Francophonie à Phnom Penh en novembre 2026 ?",
+      "propositions": [
+        "Réélire Louise Mushikiwabo pour cinq ans",
+        "Reporter d'un an l'élection du secrétaire général",
+        "Supprimer le poste de secrétaire général",
+        "Déplacer le siège de l'OIF"
+      ],
+      "bonneReponse": 1,
+      "explication": "C'est B. Faute de consensus, l'élection est reportée d'un an et Louise Mushikiwabo reste en poste temporairement."
+    }
+  ]
+}

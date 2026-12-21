@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, bilanSession, construireSession, estDue, filtrerFaits,
-  faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
+  editionSemaine, faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
   questionsRatees, themeFait,
 } from './logic';
 import { ETAT_VIDE, type Edition } from './types';
@@ -100,17 +100,25 @@ describe('progressionLecture', () => {
 
 describe('themeFait', () => {
   it('normalise les catégories incohérentes en thèmes stables', () => {
-    expect(themeFait('Aes / Institutions')).toBe('Institutions');
+    expect(themeFait('Aes / Institutions')).toBe('Politique et institutions');
     expect(themeFait('Finances Publiques')).toBe('Économie et finances');
     expect(themeFait('Budget')).toBe('Économie et finances');
     expect(themeFait('Santé / Régions')).toBe('Santé');
     expect(themeFait('Mémoire / Culture')).toBe('Culture et société');
     expect(themeFait('Aes / Diplomatie')).toBe('Diplomatie');
-    expect(themeFait('Onu / Maintien De La Paix')).toBe('Diplomatie');
-    expect(themeFait('Médias / Droit')).toBe('Médias et droit');
+    expect(themeFait('Onu / Maintien De La Paix')).toBe('Sécurité et défense');
+    expect(themeFait('Médias / Droit')).toBe('Médias, droit et justice');
+    expect(themeFait('Agriculture')).toBe('Agriculture et élevage');
+    expect(themeFait('Sport')).toBe('Sport');
+    expect(themeFait('Éducation')).toBe('Éducation');
+    expect(themeFait('Environnement')).toBe('Environnement');
+    expect(themeFait('Science et technologie')).toBe('Science et technologie');
+    expect(themeFait('Social, emploi et jeunesse')).toBe('Social, emploi et jeunesse');
+    expect(themeFait('Politique et institutions')).toBe('Politique et institutions');
   });
   it('retombe proprement sur une catégorie inconnue', () => {
-    expect(themeFait('tourisme')).toBe('Tourisme');
+    expect(themeFait('tourisme')).toBe('Culture et société');
+    expect(themeFait('hôtellerie')).toBe('Hôtellerie');
     expect(themeFait('')).toBe('Autres faits');
   });
   it('groupe les faits par thème dans un ordre stable', () => {
@@ -119,7 +127,7 @@ describe('themeFait', () => {
       { ...ed1.faits[0], id: 'b', categorie: 'Agriculture' },
       { ...ed1.faits[0], id: 'c', categorie: 'Santé / Régions' },
     ]);
-    expect(groupes.map((g) => g.theme)).toEqual(['Agriculture', 'Santé']);
+    expect(groupes.map((g) => g.theme)).toEqual(['Agriculture et élevage', 'Santé']);
     expect(groupes[1].faits.map((f) => f.id)).toEqual(['a', 'c']);
   });
 });
@@ -133,5 +141,22 @@ describe('faitEssentiel', () => {
     expect(faitEssentiel('Manga : hôpital inauguré, 167 lits.', faits)?.id).toBe('manga');
     expect(faitEssentiel('Monnaie ECO : billets envisagés vers 2030.', faits)?.id).toBe('eco');
     expect(faitEssentiel('Sujet sans rapport aucun.', faits)).toBeNull();
+  });
+});
+
+describe('périodes précédentes', () => {
+  it('la semaine en cours reste l’édition de type semaine', () => {
+    const mois = { ...edition('2026-11', '2026-11-01', 15), type: 'mois' as const, titre: 'Novembre 2026' };
+    expect(editionSemaine([ed1, mois])?.id).toBe('e1');
+    expect(editionSemaine([mois])?.id).toBe('2026-11');
+  });
+  it('test de période : QCM du mois, cumulatif semaine + mois', () => {
+    const mois = { ...edition('2026-11', '2026-11-01', 15), type: 'mois' as const, titre: 'Novembre 2026' };
+    const s = construireSession('periode', [ed1, mois], ETAT_VIDE, '2026-11');
+    expect(s?.ids).toHaveLength(15);
+    expect(s?.titre).toContain('Novembre 2026');
+    const c = construireSession('cumulatif', [ed1, mois], ETAT_VIDE, null, () => 0.5);
+    expect(c?.ids).toHaveLength(20);
+    expect(new Set(c?.ids).size).toBe(20);
   });
 });

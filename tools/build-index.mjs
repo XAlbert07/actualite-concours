@@ -26,6 +26,9 @@ function checkEdition(ed, file) {
   }
   if (!Array.isArray(ed.faits) || ed.faits.length === 0) err(`${file} : aucun fait`);
   if (!Array.isArray(ed.qcm) || ed.qcm.length === 0) err(`${file} : aucun QCM`);
+  if (ed.type != null && !['semaine', 'mois'].includes(ed.type)) {
+    err(`${file} : type d'édition inconnu « ${ed.type} »`);
+  }
   const ids = new Set();
   for (const f of ed.faits ?? []) {
     if (ids.has(f.id)) err(`${file} : id de fait en double ${f.id}`);
@@ -70,7 +73,7 @@ const editions = files.map((file) => {
   const ed = JSON.parse(readFileSync(join(editionsDir, file), 'utf8'));
   checkEdition(ed, file);
   return {
-    id: ed.id, titre: ed.titre, debut: ed.debut, fin: ed.fin,
+    id: ed.id, type: ed.type ?? 'semaine', titre: ed.titre, debut: ed.debut, fin: ed.fin,
     numero: ed.numero ?? null, prototype: !!ed.prototype,
     faits: ed.faits?.length ?? 0, qcm: ed.qcm?.length ?? 0,
     fichier: `/data/editions/${file}`,
@@ -81,6 +84,16 @@ const seen = new Set();
 for (const e of editions) {
   if (seen.has(e.id)) err(`Édition en double : ${e.id}`);
   seen.add(e.id);
+}
+// Aucun id de fait ou de QCM en double entre éditions : la progression
+// locale et le test cumulatif reposent sur des ids uniques.
+const idsGlobaux = new Set();
+for (const file of files) {
+  const ed = JSON.parse(readFileSync(join(editionsDir, file), 'utf8'));
+  for (const item of [...(ed.faits ?? []), ...(ed.qcm ?? [])]) {
+    if (idsGlobaux.has(item.id)) err(`Id en double entre éditions : ${item.id}`);
+    idsGlobaux.add(item.id);
+  }
 }
 
 if (errors.length) {
