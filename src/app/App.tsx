@@ -5,13 +5,16 @@ import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
   construireSession, construireSessionCartes, dateJour, editionSemaine,
   faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
-  grouperParTheme, moisLabel, planDuJour, progressionLecture, questionsDues,
+  grouperParTheme, moisLabel, notificationsNonLues, planDuJour, progressionLecture, questionsDues,
   questionsRatees, themeFait, toutesCartes, type EtapePlan, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
 import QuestionCard, { Ring } from '../components/QuestionCard';
-import { registerPwa } from '../pwa';
+import {
+  demanderNotifications, notifierNouveauFait, permissionNotifications,
+  registerPwa, type PermissionNotifications,
+} from '../pwa';
 import type { HumeurCoach } from '../components/Coach3D';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from '../domain/coach';
 
@@ -50,6 +53,8 @@ export default function App() {
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const [installApp, setInstallApp] = useState<(() => Promise<boolean>) | null>(null);
   const [ouvrirCartes, setOuvrirCartes] = useState(0);
+  const [permissionNotif, setPermissionNotif] = useState<PermissionNotifications>(
+    () => permissionNotifications());
 
   useEffect(() => {
     registerPwa({
@@ -60,6 +65,12 @@ export default function App() {
       .then(({ editions: eds }) => {
         setEditions(eds);
         setEditionId((cur) => cur ?? eds[0]?.id ?? null);
+        // Clic sur une notification du téléphone : ouvrir la fiche.
+        const faitDemande = new URLSearchParams(window.location.search).get('fait');
+        if (faitDemande && eds.some((e) => e.faits.some((f) => f.id === faitDemande))) {
+          setFaitId(faitDemande); setFaitBack('home'); setView('fait');
+          window.history.replaceState(null, '', window.location.pathname);
+        }
       })
       .catch((e) => setError(e instanceof Error ? e.message : String(e)));
   }, []);
@@ -97,6 +108,35 @@ export default function App() {
   );
   const semaine = useMemo(
     () => (editions ? editionSemaine(editions) : null), [editions]);
+  const notifications = useMemo(
+    () => (editions ? notificationsNonLues(editions, etat) : []),
+    [editions, etat]);
+  // Notification du téléphone, une seule fois par fait majeur, quand
+  // l'app ouverte détecte la nouveauté et que l'autorisation est là.
+  const notifEnCours = useRef(false);
+  useEffect(() => {
+    if (permissionNotif !== 'granted' || notifEnCours.current) return;
+    const aNotifier = notifications.filter(
+      (n) => !etat.notificationsTelephone.includes(n.fait.id));
+    if (aNotifier.length === 0) return;
+    notifEnCours.current = true;
+    void (async () => {
+      const envoyees: string[] = [];
+      for (const n of aNotifier) {
+        if (await notifierNouveauFait(n.fait.id, n.fait.titre, fmtDate(n.fait.date))) {
+          envoyees.push(n.fait.id);
+        }
+      }
+      if (envoyees.length) {
+        update((s) => {
+          for (const id of envoyees) {
+            if (!s.notificationsTelephone.includes(id)) s.notificationsTelephone.push(id);
+          }
+        });
+      }
+      notifEnCours.current = false;
+    })();
+  }, [notifications, permissionNotif, etat.notificationsTelephone, update]);
   const fait = useMemo(() => {
     if (!editions || !faitId) return null;
     for (const e of editions) {
@@ -107,9 +147,13 @@ export default function App() {
   }, [editions, faitId]);
 
   const openFait = useCallback((id: string, back: View) => {
+    // Ouvrir la fiche marque sa notification comme vue.
+    update((s) => {
+      if (!s.notificationsVues.includes(id)) s.notificationsVues.push(id);
+    });
     if (back === 'actus') scrollActus.current = window.scrollY;
     setFaitId(id); setFaitBack(back); setView('fait'); window.scrollTo(0, 0);
-  }, []);
+  }, [update]);
   const retourFiche = useCallback(() => {
     setView(faitBack);
     if (faitBack === 'actus') {
@@ -205,6 +249,33 @@ export default function App() {
           </section>
         )}
 
+        {notifications.length > 0 && view !== 'fait' && (
+          <section className="notif-majeur" aria-label="Nouveaux faits majeurs">
+            {notifications.map(({ fait: f }) => (
+              <button key={f.id} className="notif-majeur-item"
+                onClick={() => openFait(f.id, view === 'actus' ? 'actus' : 'home')}>
+                <span className="notif-majeur-ic"><Icon name="bell" /></span>
+                <span className="notif-majeur-main">
+                  <span className="notif-majeur-kicker">
+                    Nouveau fait majeur · {fmtDate(f.date)}
+                  </span>
+                  <span className="notif-majeur-title">{f.titre}</span>
+                  <span className="notif-majeur-open">Lire la fiche <Chev /></span>
+                </span>
+                <span className="notif-majeur-dot" aria-label="Non lu" />
+              </button>
+            ))}
+            {permissionNotif === 'default' && (
+              <button className="btn ghost notif-majeur-permission"
+                onClick={() => {
+                  void demanderNotifications().then(setPermissionNotif);
+                }}>
+                Activer aussi les notifications du téléphone
+              </button>
+            )}
+          </section>
+        )}
+
         {editions && semaine && view === 'home' && (
           <Home editions={editions} edition={semaine} etat={etat} update={update}
             go={go} openFait={openFait} startTest={startTest}
@@ -250,7 +321,14 @@ export default function App() {
         {NAV.map(([v, label, ic]) => (
           <button key={v} className={active === v ? 'on' : ''} aria-label={label}
             onClick={() => (v === 'actus' ? goDomaines(false) : go(v))}>
-            <Icon name={ic} /><span>{label}</span>
+            <span className="nav-ic">
+              <Icon name={ic} />
+              {v === 'actus' && notifications.length > 0 && (
+                <span className="nav-badge" aria-label={`${notifications.length} nouveau fait majeur`}>
+                  {notifications.length}
+                </span>
+              )}
+            </span><span>{label}</span>
           </button>
         ))}
       </nav>

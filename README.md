@@ -227,6 +227,22 @@ ratées et rappels préservés, totaux signalés).
 Sans `PUBLIER=1`, le script ne fait que valider localement : aucun push,
 aucun déploiement.
 
+## Faits majeurs et notification dans l'app
+
+Règle d'Albert du 21/12/2026 au soir : un fait majeur est ajouté à
+l'application dès qu'il tombe, sans attendre le dimanche, avec
+notification WhatsApp et notification dans l'app. Dans les données,
+le fait porte `"majeur": true`. À l'ouverture ou à l'actualisation,
+l'app affiche un bandeau « Nouveau fait majeur » avec titre et date,
+un badge sur Actualités, et l'accès direct à la fiche ; l'ouverture
+de la fiche marque la notification comme vue, conservée localement,
+hors ligne compris. Si l'autorisation des notifications du téléphone
+est accordée, une notification locale part aussi quand l'app ouverte
+détecte la nouveauté, une seule fois par fait, et son clic ouvre la
+fiche. Limite honnête : sans serveur d'envoi push, aucune
+notification ne peut arriver app fermée ; le bandeau dans l'app, lui,
+attend toujours à l'ouverture.
+
 ## Commandes
 
 ```sh

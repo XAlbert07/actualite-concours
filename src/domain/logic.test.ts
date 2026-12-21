@@ -3,7 +3,7 @@ import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
   construireSession, construireSessionCartes, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
-  planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
+  notificationsNonLues, planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, verdictQcm, type Edition } from './types';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from './coach';
@@ -488,5 +488,29 @@ describe('coachs 3D et prénom', () => {
     const invalide = migrerEtat({ coachId: 'personne', nomUtilisateur: 12 });
     expect(invalide.coachId).toBe('robo');
     expect(invalide.nomUtilisateur).toBe('');
+  });
+});
+
+
+describe('notifications fait majeur', () => {
+  it('majeur non lu notifie, ordinaire non, vue ou lu éteint', () => {
+    const ed = structuredClone(ed2);
+    ed.faits[0].majeur = true;
+    const ordinaire = structuredClone(ed1);
+    const etat = structuredClone(ETAT_VIDE);
+    expect(notificationsNonLues([ed, ordinaire], etat).map((n) => n.fait.id))
+      .toEqual(['e2-f1']);
+    etat.notificationsVues = ['e2-f1'];
+    expect(notificationsNonLues([ed], etat)).toHaveLength(0);
+    etat.notificationsVues = [];
+    etat.lus = ['e2-f1'];
+    expect(notificationsNonLues([ed], etat)).toHaveLength(0);
+  });
+  it('migration : listes de notifications ajoutées, progression préservée', () => {
+    const migre = migrerEtat({ lus: ['x'] });
+    expect(migre.notificationsVues).toEqual([]);
+    expect(migre.notificationsTelephone).toEqual([]);
+    expect(migre.lus).toEqual(['x']);
+    expect(migrerEtat({ notificationsVues: 'non' }).notificationsVues).toEqual([]);
   });
 });

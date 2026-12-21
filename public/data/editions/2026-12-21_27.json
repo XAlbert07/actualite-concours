@@ -31,7 +31,8 @@
         "nom": "Le Figaro",
         "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
         "mention": "Sources recoupées : Le Figaro et Le Soleil de Dakar, 21/12/2026."
-      }
+      },
+      "majeur": true
     }
   ],
   "revision": [

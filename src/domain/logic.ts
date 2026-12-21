@@ -157,6 +157,21 @@ export function bilanSession(session: SessionQcm, editions: Edition[]): Bilan {
   return { total, ok, ko: total - ok, pct, mention, suite, tone, ratees };
 }
 
+export interface NotificationFait { fait: Fait; edition: Edition }
+
+/** Notifications dans l'app : faits majeurs pas encore ouverts.
+    Un fait déjà lu ne notifie plus, même sans passage par le bandeau.
+    Plus récent d'abord. */
+export function notificationsNonLues(editions: Edition[], etat: Etat): NotificationFait[] {
+  const vues = new Set(etat.notificationsVues ?? []);
+  const lus = new Set(etat.lus);
+  return editions
+    .flatMap((edition) => edition.faits
+      .filter((fait) => fait.majeur === true && !vues.has(fait.id) && !lus.has(fait.id))
+      .map((fait) => ({ fait, edition })))
+    .sort((a, b) => b.fait.date.localeCompare(a.fait.date));
+}
+
 export function progressionLecture(edition: Edition, etat: Etat): { lus: number; total: number; pct: number } {
   const lus = edition.faits.filter((f) => etat.lus.includes(f.id)).length;
   const total = edition.faits.length;
@@ -706,6 +721,8 @@ export function migrerEtat(brut: unknown): Etat {
   if (!etat.planJour || typeof etat.planJour !== 'object'
     || typeof etat.planJour.date !== 'string'
     || !Array.isArray(etat.planJour.faites)) etat.planJour = null;
+  if (!Array.isArray(etat.notificationsVues)) etat.notificationsVues = [];
+  if (!Array.isArray(etat.notificationsTelephone)) etat.notificationsTelephone = [];
   if (!COACHS.some((c) => c.id === etat.coachId)) etat.coachId = COACH_DEFAUT;
   etat.nomUtilisateur = nettoyerNom(etat.nomUtilisateur);
   if (etat.session?.reponses) {

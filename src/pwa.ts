@@ -78,3 +78,54 @@ export function registerPwa(hooks: PwaHooks): void {
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', start);
 }
+
+/* ---------- Notifications du téléphone (locales) ----------
+   Sans serveur d'envoi : la notification part quand l'app, ouverte ou
+   actualisée, détecte un nouveau fait majeur, si l'autorisation a été
+   accordée. App fermée, rien ne peut arriver tout seul : il faudrait
+   un serveur push, absent ici. La notification dans l'app, elle,
+   attend toujours à l'ouverture. */
+
+export type PermissionNotifications = 'granted' | 'denied' | 'default' | 'unsupported';
+
+export function permissionNotifications(): PermissionNotifications {
+  if (!('Notification' in window)) return 'unsupported';
+  return Notification.permission;
+}
+
+export async function demanderNotifications(): Promise<PermissionNotifications> {
+  if (!('Notification' in window)) return 'unsupported';
+  try {
+    return await Notification.requestPermission();
+  } catch {
+    return Notification.permission;
+  }
+}
+
+/** Notification locale d'un nouveau fait majeur. Le clic ouvre la fiche
+    (paramètre ?fait= lu par l'app, voir service worker). */
+export async function notifierNouveauFait(
+  faitId: string, titre: string, dateLabel: string,
+): Promise<boolean> {
+  if (permissionNotifications() !== 'granted') return false;
+  const options: NotificationOptions = {
+    body: `${titre} · ${dateLabel}`,
+    icon: '/icons/icon-192.png',
+    badge: '/icons/icon-192.png',
+    tag: `fait-majeur-${faitId}`,
+    data: { url: `/?fait=${encodeURIComponent(faitId)}` },
+  };
+  try {
+    if ('serviceWorker' in navigator) {
+      const reg = await navigator.serviceWorker.ready;
+      await reg.showNotification('Nouveau fait majeur', options);
+      return true;
+    }
+  } catch { /* repli ci-dessous */ }
+  try {
+    new Notification('Nouveau fait majeur', options);
+    return true;
+  } catch {
+    return false;
+  }
+}

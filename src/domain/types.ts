@@ -11,6 +11,9 @@ export interface Fait {
   zone: Zone;
   categorie: string;
   probabilite: number | null;
+  /** Fait majeur ajouté dès qu'il tombe : notification dans l'app
+      jusqu'à l'ouverture de la fiche. Absent = fait ordinaire. */
+  majeur?: boolean;
   statut: string;
   titre: string;
   date: string;
@@ -190,6 +193,11 @@ export interface Etat {
   testsTermines: number;
   derniereEditionVue: string | null;
   /** Personnage coach 3D choisi (catalogue domain/coach.ts). */
+  /** Faits majeurs dont la notification a été ouverte dans l'app. */
+  notificationsVues: string[];
+  /** Faits majeurs déjà signalés par une notification du téléphone,
+      pour ne jamais notifier deux fois le même fait. */
+  notificationsTelephone: string[];
   coachId: string;
   /** Nom que le coach utilise pour appeler l'utilisateur. Vide = neutre. */
   nomUtilisateur: string;
@@ -198,5 +206,6 @@ export interface Etat {
 export const ETAT_VIDE: Etat = {
   lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
   sessionCartes: null, planJour: null, testsTermines: 0, derniereEditionVue: null,
+  notificationsVues: [], notificationsTelephone: [],
   coachId: 'robo', nomUtilisateur: '',
 };

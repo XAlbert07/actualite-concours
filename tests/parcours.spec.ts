@@ -1147,3 +1147,29 @@ test('choix du coach : robot, femme, prénom, homme, persistance, Réviser', asy
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });
+
+test('notification fait majeur : bandeau ONU, badge, ouverture marque vu', async ({ page }) => {
+  await page.goto('/');
+  const bandeau = page.locator('.notif-majeur-item');
+  await expect(bandeau).toBeVisible();
+  await expect(bandeau).toContainText('Nouveau fait majeur');
+  await expect(bandeau).toContainText('21 décembre 2026');
+  await expect(bandeau).toContainText('Catherine Pollard');
+  await expect(page.locator('.nav-badge')).toHaveText('1');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/notification-majeur-avant.png' });
+
+  await bandeau.click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.getByText(/Catherine Pollard/).first()).toBeVisible();
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
+  await expect(page.locator('.nav-badge')).toHaveCount(0);
+  await page.screenshot({ path: 'captures/notification-majeur-apres.png' });
+
+  // Rechargement : la notification vue ne revient pas.
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
+  await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
+});

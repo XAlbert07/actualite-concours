@@ -38,6 +38,9 @@ function checkEdition(ed, file) {
       if (!f[k] || !String(f[k]).trim()) err(`${file} : fait ${f.id}, champ « ${k} » vide`);
     }
     if (!f.source?.nom) err(`${file} : fait ${f.id}, source sans nom`);
+    if (f.majeur != null && typeof f.majeur !== 'boolean') {
+      err(`${file} : fait ${f.id}, majeur doit être vrai ou faux`);
+    }
     if (f.probabilite != null && (f.probabilite < 1 || f.probabilite > 5)) {
       err(`${file} : fait ${f.id}, probabilité hors 1-5`);
     }

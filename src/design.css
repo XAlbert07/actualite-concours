@@ -906,3 +906,46 @@ main { padding: 16px 16px 24px; }
 }
 .coach-nom-btn { min-height: 52px; margin: 0; flex: none; width: auto; justify-content: center; }
 .coach-nom-note { margin: 12px 0 0; }
+
+/* notification fait majeur : bandeau sobre, même vert que l'essentiel */
+.notif-majeur { margin-bottom: 14px; display: grid; gap: 8px; }
+.notif-majeur-item {
+  display: flex; align-items: flex-start; gap: 12px; width: 100%;
+  text-align: left; cursor: pointer; font: inherit;
+  background: var(--brand); border: none; border-radius: 16px;
+  color: #f3efe4; padding: 16px;
+}
+.notif-majeur-item:active { background: var(--brand-2); }
+.notif-majeur-ic {
+  flex: none; width: 40px; height: 40px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(233, 201, 135, .18); color: #e9c987;
+}
+.notif-majeur-ic svg { width: 21px; height: 21px; }
+.notif-majeur-main { flex: 1; min-width: 0; }
+.notif-majeur-kicker {
+  display: block; font-size: 12px; font-weight: 720; letter-spacing: .8px;
+  text-transform: uppercase; color: #e9c987;
+}
+.notif-majeur-title {
+  display: block; font-size: 16.5px; font-weight: 720; line-height: 1.35;
+  margin-top: 3px; overflow-wrap: anywhere;
+}
+.notif-majeur-open {
+  display: flex; align-items: center; gap: 4px; font-size: 13.5px;
+  font-weight: 700; color: #e9c987; margin-top: 8px;
+}
+.notif-majeur-open .chev { color: #e9c987; }
+.notif-majeur-open .chev svg { width: 15px; height: 15px; }
+.notif-majeur-dot {
+  flex: none; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); margin-top: 6px;
+}
+.notif-majeur-permission { margin-bottom: 0; }
+.nav-ic { position: relative; display: inline-flex; }
+.nav-badge {
+  position: absolute; top: -6px; right: -12px; min-width: 18px; height: 18px;
+  padding: 0 5px; border-radius: 99px; background: var(--accent);
+  color: #fff; font-size: 11px; font-weight: 760; line-height: 18px;
+  text-align: center;
+}
