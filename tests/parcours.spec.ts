@@ -553,3 +553,116 @@ test('vague juin-septembre 2025 : dix-huit périodes précédentes, septembre, f
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });
+
+test('vague février-mai 2025 : vingt-deux périodes précédentes, mai, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  for (const mois of ['Novembre 2026', 'Juin 2025', 'Mai 2025',
+    'Avril 2025', 'Mars 2025', 'Février 2025']) {
+    await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
+  }
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Février 2025/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop -= 40; });
+  await page.screenshot({ path: 'captures/vague5-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Mai 2025/ }).scrollIntoViewIfNeeded();
+  await page.getByRole('button', { name: /Mai 2025/ }).click();
+  await expect(page.getByText('Mai 2025').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/vague5-02-mai-domaines.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await page.getByRole('button', { name: /Mausolée Thomas Sankara/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague5-03-fiche-mausolee-sankara.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Mai 2025/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await page.getByRole('button', { name: /Test · Mai 2025/ }).click();
+  await expect(page.getByText('Question 1/30')).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  await cocher(page, bonnesDe('2025-05.json')[0]);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague5-04-qcm-multi.png' });
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Bonne réponse.')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});
+
+test('janvier 2025, dernier mois : vingt-trois périodes précédentes, domaines, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  for (const mois of ['Novembre 2026', 'Février 2025', 'Janvier 2025']) {
+    await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
+  }
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Janvier 2025/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop -= 40; });
+  await page.screenshot({ path: 'captures/final-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Janvier 2025/ }).scrollIntoViewIfNeeded();
+  await page.getByRole('button', { name: /Janvier 2025/ }).click();
+  await expect(page.getByText('Janvier 2025').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/final-02-janvier-domaines.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await page.getByRole('button', { name: /Fièvre typhoïde/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/final-03-fiche-typhoide.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Janvier 2025/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await page.getByRole('button', { name: /Test · Janvier 2025/ }).click();
+  await expect(page.getByText('Question 1/30')).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  await cocher(page, bonnesDe('2025-01.json')[0]);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/final-04-qcm-multi.png' });
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Bonne réponse.')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+});

@@ -1,0 +1,999 @@
+{
+  "id": "2025-01",
+  "type": "mois",
+  "titre": "Janvier 2025",
+  "debut": "2025-01-01",
+  "fin": "2025-01-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "29 janvier : le retrait du Burkina, du Mali et du Niger de la CEDEAO devient effectif, mais passeports et libre circulation restent reconnus jusqu'à nouvel ordre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "29 janvier aussi : le passeport biométrique de l'AES entre en circulation dans les trois pays ; les anciens passeports restent valables jusqu'à expiration.",
+      "probabilite": 5
+    },
+    {
+      "texte": "23-29 janvier : première campagne nationale contre la fièvre typhoïde, environ 10,2 millions d'enfants de 9 mois à 14 ans visés, puis entrée en routine.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Concours 2025 : 11 404 postes autorisés au recrutement, contre 11 320 en 2024.",
+      "probabilite": 5
+    },
+    {
+      "texte": "10 janvier : sélection du 29e FESPACO dévoilée, 235 films sur 1 351, Tchad invité d'honneur, festival du 22 février au 1er mars.",
+      "probabilite": 4
+    },
+    {
+      "texte": "20 janvier : Donald Trump investi 47e président des États-Unis ; la veille, le cessez-le-feu à Gaza entre en vigueur pour une première phase de 42 jours.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-01-f01",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Vœux 2025 : redécoupage du territoire et tribunaux coutumiers annoncés",
+      "date": "2025-01-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord ceci : dans son message de nouvel an prononcé le **31 décembre 2024** et rapporté le 1er janvier, le capitaine **Ibrahim Traoré** annonce pour 2025 un projet de **redécoupage du territoire**, la création de **tribunaux coutumiers** et au moins **cinq bataillons d'intervention rapide** supplémentaires. Il annonce aussi l'initiative **Faso Mêbo**, pour doter à terme chaque région d'une brigade de construction de routes, et rappelle que plus de **15 000 hommes** ont été recrutés en 2024 et sont en formation.",
+      "pourquoi": "C'est la feuille de route de l'année : territoire, justice de proximité, sécurité et routes. Plusieurs de ces annonces reviennent ensuite dans les décisions de 2025, donc les dater juste aide à ne pas mélanger annonce et réalisation.",
+      "aRetenir": "31 déc. 2024 : message de nouvel an ; redécoupage, tribunaux coutumiers, 5 BIR, Faso Mêbo annoncés pour 2025.",
+      "piege": "Ce sont des annonces pour 2025, pas des réalisations de janvier. Et le discours date du 31 décembre 2024, même s'il est rapporté le 1er janvier.",
+      "source": {
+        "nom": "Koaci",
+        "url": "https://www.koaci.com/article/2025/01/01/afrique/culture/burkina-faso-voeux-2025-le-capitaine-ibrahim-traore-annonce-un-redecoupage-du-territoire_183463.html",
+        "mention": "Message de nouvel an du chef de l'État rapporté le 1er janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f02",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 3,
+      "statut": "Annonce officielle",
+      "titre": "Environnement : 20 forêts classées à immatriculer et « bataille de l'eau » en 2025",
+      "date": "2025-01-06",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de l'Environnement, de l'Eau et de l'Assainissement, **Roger Baro**, présente les actions majeures de 2025 : immatriculer **20 forêts classées**, poursuivre l'**Opération 4A** (apurement des forêts, accès à l'eau et à l'assainissement, aménagement paysager) et lancer l'initiative **« La bataille de l'eau »**, avec une amélioration du service d'eau potable attendue pour **5 800 000 personnes**. Il annonce aussi **45 bosquets** de plantes médicinales.",
+      "pourquoi": "Forêts, eau et réinstallation des déplacés internes sont liés : sécuriser les massifs forestiers et l'eau, c'est aussi préparer le retour des populations dans leurs localités.",
+      "aRetenir": "6 jan. 2025 ; Roger Baro ; 20 forêts classées ; bataille de l'eau, 5,8 millions de personnes visées.",
+      "piege": "Ce sont des perspectives annoncées pour 2025, pas des résultats déjà obtenus en janvier.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/01/07/ministere-en-charge-de-lenvironnement-limmatriculation-de-20-forets-classees-prevue-en-2025/",
+        "mention": "Montée des couleurs du ministère, 6 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f03",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "FESPACO 2025 : 235 films sélectionnés, le Tchad invité d'honneur",
+      "date": "2025-01-10",
+      "lieu": "Ouagadougou",
+      "quoi": "La sélection officielle de la **29e édition du FESPACO** est dévoilée : **235 films** retenus sur **1 351** visionnés, venus de **48 pays**. Le festival est prévu du **22 février au 1er mars 2025**, avec le **Tchad** comme pays invité d'honneur. En fiction long métrage, le Burkina est représenté par **Katanga, la danse des scorpions** de **Dani Kouyaté** et **Les Invertueuses** de **Chloé Aïcha Boro**.",
+      "pourquoi": "Le FESPACO est le grand rendez-vous du cinéma africain à Ouagadougou. La sélection de janvier prépare le festival de février-mars : retiens les deux temps séparément.",
+      "aRetenir": "10 jan. 2025 : sélection ; 235 films sur 1 351 ; 48 pays ; 29e édition, Tchad invité d'honneur.",
+      "piege": "Janvier, c'est la sélection. Le festival lui-même se tient du 22 février au 1er mars 2025.",
+      "source": {
+        "nom": "APS",
+        "url": "https://aps.sn/fespaco-2025-235-films-en-competition-dans-toutes-les-categories-comite-dorganisation/",
+        "mention": "Sélection officielle dévoilée le 10 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f04",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 3,
+      "statut": "Confirmé",
+      "titre": "Centre universitaire de Dori : environ 400 étudiants, enseignement à distance depuis 2023",
+      "date": "2025-01-13",
+      "lieu": "Dori",
+      "quoi": "Le ministre chargé de l'Enseignement supérieur, **Adjima Thiombiano**, visite le centre universitaire de **Dori**, créé en **2018**. Il compte environ **400 étudiants** dans **5 filières**. Depuis **2023**, l'enseignement à distance y est mis en place pour éviter la fermeture du centre malgré le contexte sécuritaire, et son éligibilité à l'Initiative présidentielle pour une éducation de qualité pour tous est annoncée.",
+      "pourquoi": "Garder un centre universitaire ouvert au Sahel, même à distance, c'est maintenir l'accès aux études supérieures hors de la capitale.",
+      "aRetenir": "Dori : créé en 2018 ; environ 400 étudiants ; 5 filières ; distance depuis 2023.",
+      "piege": "Le centre n'a pas été créé en 2025 : il existe depuis 2018, la visite de janvier 2025 fait le point.",
+      "source": {
+        "nom": "Ministère de l'Enseignement supérieur (MESRSI)",
+        "url": "https://www.mesrsi.gov.bf/informations/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1245&cHash=0d198462323417c9f880d407a72683c9",
+        "mention": "Visite ministérielle du 13 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f05",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 5,
+      "statut": "Décision annoncée",
+      "titre": "Concours 2025 : 11 404 postes autorisés au recrutement",
+      "date": "2025-01-22",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres autorise les recrutements sur concours pour 2025 : **11 404 postes**, contre **11 320** en 2024, soit une hausse de **0,74 %**. Le même Conseil décide aussi la domiciliation des salaires des militaires et paramilitaires à la **COMIPEC** et un plan d'épargne retraite complémentaire.",
+      "pourquoi": "Pour toi qui prépares les concours, c'est le chiffre de l'année : le nombre de postes ouverts dit la taille réelle du recrutement 2025.",
+      "aRetenir": "22 jan. 2025 ; 11 404 postes en 2025 contre 11 320 en 2024 (+0,74 %).",
+      "piege": "Ne confonds pas les deux chiffres : 11 404, c'est 2025 ; 11 320, c'est 2024.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/IMG/pdf/conseil_des_ministres_no003_du_22_janvier_2025.pdf",
+        "mention": "Compte rendu du Conseil des ministres n°003 du 22 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f06",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Fièvre typhoïde : première campagne nationale de vaccination, 10,2 millions d'enfants visés",
+      "date": "2025-01-23",
+      "lieu": "Tanghin-Dassouri",
+      "quoi": "Première du genre au Burkina : une campagne nationale de vaccination contre la **fièvre typhoïde** se tient du **23 au 29 janvier 2025**. Elle vise environ **10,2 millions d'enfants** de **9 mois à 14 ans** dans **70 districts sanitaires**, avec le vaccin conjugué **Typhibar** en dose unique. Le ministre de la Santé, **Robert Kargougou**, lance la campagne à Tanghin-Dassouri. À partir du **30 janvier**, le vaccin entre dans la vaccination de routine à 9 mois.",
+      "pourquoi": "La typhoïde se transmet par l'eau et les aliments contaminés et frappe surtout les enfants. Une campagne de cette taille, puis l'entrée en routine, change durablement la prévention.",
+      "aRetenir": "23-29 jan. 2025 ; 9 mois-14 ans ; 10,2 millions visés ; 70 districts ; Typhibar dose unique ; routine dès le 30 janvier.",
+      "piege": "10,2 millions, c'est la cible de la campagne. Les bilans publiés ensuite donnent des chiffres voisins mais différents : ne les mélange pas avec la cible.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/?page=impression&id_article=135634",
+        "mention": "Lancement de la campagne le 23 janvier 2025 ; recoupé par Gavi."
+      }
+    },
+    {
+      "id": "2025-01-f07",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "CAN Maroc 2025 : les Étalons dans le groupe E avec l'Algérie",
+      "date": "2025-01-27",
+      "lieu": "Rabat",
+      "quoi": "Le tirage au sort de la CAN 2025 place le Burkina Faso dans le **groupe E**, avec l'**Algérie**, la **Guinée équatoriale** et le **Soudan**. Le tournoi, à **24 équipes** en **6 groupes de 4**, est prévu au Maroc du **21 décembre 2025 au 18 janvier 2026**.",
+      "pourquoi": "Le tirage dit contre qui les Étalons joueront presque un an plus tard. Retiens le groupe entier, pas seulement l'Algérie.",
+      "aRetenir": "27 jan. 2025, Rabat ; groupe E : Burkina, Algérie, Guinée équatoriale, Soudan ; CAN du 21 déc. 2025 au 18 jan. 2026.",
+      "piege": "La CAN appelée « 2025 » se joue en fait à cheval sur décembre 2025 et janvier 2026.",
+      "source": {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/fr/can2025/infos/le-tirage-au-sort-final-de-la-coupe-dafrique-des-nations-caf-totalenergies-maroc-2025-produit-des-groupes-releves-pour-le-plus-grand-spectacle-du-continent/",
+        "mention": "Tirage au sort final, 27 janvier 2025 ; recoupé par Burkina24."
+      }
+    },
+    {
+      "id": "2025-01-f08",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Décision annoncée",
+      "titre": "Offensive agropastorale : des projets spécifiques de 37,2 milliards de FCFA adoptés",
+      "date": "2025-01-29",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte des projets spécifiques de l'**Offensive agropastorale et halieutique** pour **37 239 424 985 FCFA**, soit environ **37,2 milliards**. Retiens l'ordre de grandeur : c'est de l'argent public dirigé vers la production agricole, l'élevage et la pêche.",
+      "pourquoi": "L'agriculture et l'élevage font vivre la majorité des Burkinabè : le montant dit l'effort que l'État met sur la souveraineté alimentaire.",
+      "aRetenir": "29 jan. 2025 ; 37 239 424 985 FCFA pour l'Offensive agropastorale et halieutique.",
+      "piege": "C'est un montant de projets adoptés, pas encore des récoltes : décision en janvier, effets plus tard.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-29-janvier-2025",
+        "mention": "Compte rendu du Conseil des ministres du 29 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f09",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Décision annoncée",
+      "titre": "Fonds de soutien patriotique prorogé d'un an, Faso Mêbo démarre sur 30 km de routes",
+      "date": "2025-01-29",
+      "lieu": "Ouagadougou",
+      "quoi": "Deux décisions le même jour. D'abord, le **Fonds de soutien patriotique (FSP)** est prorogé pour **une année supplémentaire à compter du 1er janvier 2025** : ce fonds, alimenté par des prélèvements, finance l'effort de sécurité. Ensuite, la phase pilote de **Faso Mêbo** prévoit l'aménagement et la stabilisation de **30 km de routes urbaines** à **Ouagadougou, Bobo-Dioulasso et Koudougou**.",
+      "pourquoi": "Le FSP dit comment l'effort de guerre est financé dans la durée ; Faso Mêbo, annoncé aux vœux, passe de l'annonce au premier chantier chiffré.",
+      "aRetenir": "29 jan. 2025 ; FSP prorogé un an dès le 1er janvier ; Faso Mêbo : 30 km, Ouagadougou, Bobo-Dioulasso, Koudougou.",
+      "piege": "La prorogation vaut à compter du 1er janvier 2025, même si la décision est prise le 29 janvier.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-29-janvier-2025",
+        "mention": "Compte rendu du Conseil des ministres du 29 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f10",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Offensives de fin janvier : les forces combattantes annoncent de lourdes pertes terroristes",
+      "date": "2025-01-31",
+      "lieu": "Plusieurs régions",
+      "quoi": "Entre le **20 et le 31 janvier**, les forces combattantes mènent des offensives terrestres et aériennes dans le **Nord, le Sahel, l'Est et la Boucle du Mouhoun**. Selon le bilan officiel rapporté par la RTB et Sidwaya, des dizaines de terroristes sont neutralisés, par exemple autour de **Goulmani, Ouori et Gorombolé** par le **23e BIR**, près de **Kantchari** le 27 janvier et à **Kelbo** les 29 et 31 janvier.",
+      "pourquoi": "Ces opérations montrent le rythme de la reconquête du territoire en début 2025, sur plusieurs fronts en même temps.",
+      "aRetenir": "20-31 jan. 2025 ; Nord, Sahel, Est, Boucle du Mouhoun ; 23e BIR, Kantchari, Kelbo.",
+      "piege": "C'est un bilan officiel annoncé, non confirmé de façon indépendante : retiens les lieux et les dates, pas de bilan humain précis.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/02/03/burkina-les-forces-combattantes-infligent-de-lourdes-pertes-aux-terroristes-dans-plusieurs-regions/",
+        "mention": "Bilan officiel des opérations du 20 au 31 janvier 2025, publié le 3 février."
+      }
+    },
+    {
+      "id": "2025-01-f11",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Ghana : John Dramani Mahama investi pour un deuxième mandat",
+      "date": "2025-01-07",
+      "lieu": "Accra",
+      "quoi": "**John Dramani Mahama** est investi président du Ghana à **Black Star Square**, à Accra. Il revient au pouvoir après un premier mandat de **2012 à 2017** et succède à **Nana Akufo-Addo**. Sa vice-présidente, **Jane Naana Opoku-Agyemang**, est la **première femme** à occuper ce poste au Ghana. Le capitaine Ibrahim Traoré assiste à la cérémonie.",
+      "pourquoi": "Le Ghana est un voisin et un poids lourd de la sous-région : un retour d'ancien président, avec une première vice-présidente, c'est un fait de concours classique.",
+      "aRetenir": "7 jan. 2025, Accra ; Mahama, 2e mandat après 2012-2017 ; Jane Naana Opoku-Agyemang, première vice-présidente.",
+      "piege": "Mahama n'est pas un nouveau venu : il a déjà été président de 2012 à 2017.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/republique-du-ghana-john-dramani-mahama-investi-pour-un-deuxieme-mandat/",
+        "mention": "Investiture du 7 janvier 2025 ; recoupée par la source officielle ghanéenne."
+      }
+    },
+    {
+      "id": "2025-01-f12",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Mozambique : Daniel Chapo investi après une élection contestée",
+      "date": "2025-01-15",
+      "lieu": "Maputo",
+      "quoi": "**Daniel Francisco Chapo** est investi **cinquième président** du Mozambique. Les résultats officiels lui donnent **65,17 %** des voix contre environ **24 %** pour **Venâncio Mondlane**, mais l'opposition conteste l'élection et des manifestations meurtrières ont précédé l'investiture. Il succède à **Filipe Nyusi**.",
+      "pourquoi": "Investiture et contestation en même temps : retiens les deux, car le chiffre officiel ne dit pas tout de la crise politique.",
+      "aRetenir": "15 jan. 2025, Maputo ; Daniel Chapo, 5e président ; 65,17 % officiels, élection contestée.",
+      "piege": "65,17 %, c'est le résultat officiel ; l'opposition le conteste, ce n'est pas un résultat accepté par tous.",
+      "source": {
+        "nom": "Xinhua",
+        "url": "https://english.news.cn/20250116/694f1ba8e8c74074a3126c996803508a/c.html",
+        "mention": "Investiture du 15 janvier 2025 ; contestation recoupée par Al Jazeera."
+      }
+    },
+    {
+      "id": "2025-01-f13",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "AES : le passeport de la Confédération mis en circulation le 29 janvier",
+      "date": "2025-01-29",
+      "lieu": "Burkina Faso, Mali, Niger",
+      "quoi": "Annoncé le **23 janvier** par le président en exercice de la Confédération, **Assimi Goïta**, le **passeport de l'AES** est mis en circulation à partir du **29 janvier 2025** dans les trois pays. C'est un passeport **biométrique** conforme aux normes de l'**OACI**, valable **5 ans**, de **34 pages** : vert pour l'ordinaire, bleu pour le service, rouge pour le diplomatique. Les anciens passeports restent valables jusqu'à leur expiration. Au Burkina, il est présenté le 25 janvier par **Arzouma Daouda Parfait Louré**, directeur général de l'ONI.",
+      "pourquoi": "Le passeport commun est le signe visible de la Confédération pour les citoyens : même document, trois pays, au moment où ils quittent la CEDEAO.",
+      "aRetenir": "Annonce 23 jan. ; circulation dès le 29 jan. 2025 ; biométrique OACI, 5 ans, 34 pages.",
+      "piege": "Ne confonds pas ce passeport AES de janvier 2025 avec la carte d'identité biométrique AES venue plus tard. Et les anciens passeports ne deviennent pas invalides d'un coup.",
+      "source": {
+        "nom": "Agence nigérienne de presse / Burkina24",
+        "url": "https://anp.ne/aes-mise-en-circulation-du-passeport-de-la-confederation-des-le-29-janvier-prochain/",
+        "mention": "Annonce du 23 janvier 2025 ; présentation burkinabè recoupée par Burkina24."
+      }
+    },
+    {
+      "id": "2025-01-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Retrait de la CEDEAO effectif le 29 janvier, droits des citoyens maintenus",
+      "date": "2025-01-29",
+      "lieu": "Abuja",
+      "quoi": "Le retrait du **Burkina Faso, du Mali et du Niger** de la CEDEAO prend effet le **29 janvier 2025**, selon le communiqué officiel de la CEDEAO. Mais des mesures transitoires s'appliquent jusqu'à nouvel ordre : les passeports et cartes portant le logo CEDEAO restent reconnus, la circulation, la résidence et l'établissement sans visa continuent, et le traitement commercial préférentiel est maintenu. Les ministres des Affaires étrangères de l'AES, réunis à Ouagadougou, rendent compte de leurs travaux au capitaine Traoré le 27 janvier.",
+      "pourquoi": "C'est le tournant institutionnel de l'année : sortie effective d'un côté, continuité pratique pour les populations de l'autre. Les deux moitiés comptent.",
+      "aRetenir": "29 jan. 2025 : retrait effectif ; passeports reconnus, libre circulation maintenue jusqu'à nouvel ordre.",
+      "piege": "Sortie effective ne veut pas dire rupture immédiate pour les citoyens : les droits pratiques sont maintenus. L'annonce de sortie, elle, datait du 28 janvier 2024.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Communique-de-Presse_CEDEAO_Retrait-BURKINA_MALI_NIGER.pdf",
+        "mention": "Communiqué officiel sur le retrait, janvier 2025 ; recoupé par Burkina24."
+      }
+    },
+    {
+      "id": "2025-01-f15",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "RDC : le M23 s'empare de Goma, rupture diplomatique avec le Rwanda",
+      "date": "2025-01-29",
+      "lieu": "Goma",
+      "quoi": "Après une offensive lancée le **23 janvier**, le groupe armé **M23** entre dans **Goma**, grande ville de l'est de la RDC, les **26-27 janvier**, prend l'aéroport le **28** et contrôle la majeure partie de la ville le **29**. La RDC accuse le **Rwanda** de soutenir le M23 ; Kigali nie, malgré les rapports d'experts de l'ONU. Fin janvier, Kinshasa rompt ses relations diplomatiques avec Kigali. Des Casques bleus sont tués dans les combats.",
+      "pourquoi": "La chute de Goma fait craindre une guerre régionale dans les Grands Lacs : c'est un des faits africains majeurs du mois.",
+      "aRetenir": "23-29 jan. 2025 ; M23 prend Goma ; RDC accuse le Rwanda, qui nie ; rupture diplomatique.",
+      "piege": "La prise de Goma s'étale sur plusieurs jours, du 26 au 29 janvier : ce n'est pas un seul instant. Et le soutien rwandais est accusé par Kinshasa et des experts de l'ONU, nié par Kigali.",
+      "source": {
+        "nom": "International Crisis Group",
+        "url": "https://www.crisisgroup.org/fr/stm/africa/great-lakes/democratic-republic-congo/fall-drcs-goma-urgent-action-needed-avert-regional-war",
+        "mention": "Chute de Goma, fin janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f16",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Tchad : la France rétrocède sa dernière base, fin de sa présence au Sahel",
+      "date": "2025-01-30",
+      "lieu": "N'Djamena",
+      "quoi": "L'armée française rétrocède le **30 janvier** la base **Sergent Adji Kosseï** de N'Djamena, sa dernière au Tchad, après **Faya-Largeau** le 26 décembre et **Abéché** le 11 janvier. Le président **Mahamat Idriss Déby Itno** salue le 31 janvier un départ « définitif et complet », avant l'échéance du **31 janvier** qu'il avait fixée. Le Tchad avait rompu ses accords militaires avec la France fin novembre 2024.",
+      "pourquoi": "Après le Mali, le Burkina et le Niger, le départ du Tchad ferme le dernier ancrage militaire français au Sahel.",
+      "aRetenir": "30 jan. 2025 : base Adji Kosseï rétrocédée ; échéance du 31 janvier ; rupture annoncée fin novembre 2024.",
+      "piege": "La rétrocession de la dernière base a lieu le 30 janvier ; le 31 janvier est l'échéance fixée et le jour de la cérémonie officielle.",
+      "source": {
+        "nom": "Boursorama (AFP)",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/l-armee-francaise-retrocede-sa-derniere-base-au-tchad-et-quitte-ainsi-son-ultime-ancrage-au-sahel-9a4b9d49f9a182ed1740f51dd288917f",
+        "mention": "Rétrocession du 30 janvier 2025, états-majors des deux pays."
+      }
+    },
+    {
+      "id": "2025-01-f17",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Los Angeles : les incendies Palisades et Eaton contenus le 31 janvier, 31 morts confirmés",
+      "date": "2025-01-31",
+      "lieu": "Los Angeles",
+      "quoi": "Deux incendies géants, **Palisades** et **Eaton**, commencent le **7 janvier 2025** autour de Los Angeles et ne sont contenus que le **31 janvier**. Le bilan officiel du comté compte, pour Eaton, **14 021 acres** brûlés, **9 414 structures détruites** et **19 morts confirmés** ; pour Palisades, **23 448 acres**, **6 837 structures** et **12 morts confirmés**. Total des deux : **31 morts confirmés**.",
+      "pourquoi": "C'est une catastrophe climatique et urbaine majeure, dans une des plus grandes villes des États-Unis : dates et bilan officiel sont questionnables.",
+      "aRetenir": "7-31 jan. 2025 ; Palisades et Eaton ; 31 morts confirmés au total.",
+      "piege": "31, ce sont les morts confirmés directs. Des études ultérieures estiment une mortalité indirecte bien plus élevée : ne mélange pas les deux.",
+      "source": {
+        "nom": "Comté de Los Angeles",
+        "url": "https://file.lacounty.gov/SDSInter/lac/1199046_Eaton_Palisades_Fires_Anniversary_Fact_Sheet.pdf",
+        "mention": "Bilan officiel du comté sur les incendies Eaton et Palisades."
+      }
+    },
+    {
+      "id": "2025-01-f18",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Gaza : cessez-le-feu en vigueur le 19 janvier, première phase de 42 jours",
+      "date": "2025-01-19",
+      "lieu": "Gaza",
+      "quoi": "Un cessez-le-feu entre en vigueur à Gaza le **19 janvier 2025 à 11h15**, heure locale, après un accord annoncé le **15 janvier** sous médiation de l'**Égypte, du Qatar et des États-Unis**. La première phase dure **42 jours**. Le 19 janvier, **trois otages israéliennes** sont libérées et **90 détenus palestiniens** sont libérés, dont 69 femmes et 21 enfants selon l'OCHA.",
+      "pourquoi": "C'est la première pause durable après plus d'un an de guerre : la structure en phases explique pourquoi tout n'est pas réglé en janvier.",
+      "aRetenir": "Accord annoncé le 15 jan. ; cessez-le-feu le 19 jan. à 11h15 ; phase 1 de 42 jours ; 3 otages et 90 détenus libérés le premier jour.",
+      "piege": "C'est un cessez-le-feu en phases, pas la fin définitive de la guerre en janvier.",
+      "source": {
+        "nom": "OCHA (ONU)",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-update-257-gaza-strip",
+        "mention": "Point humanitaire n°257 sur Gaza, janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f19",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "États-Unis : Donald Trump investi 47e président, décrets dès le premier jour",
+      "date": "2025-01-20",
+      "lieu": "Washington",
+      "quoi": "**Donald Trump** est investi **47e président** des États-Unis pour un second mandat non consécutif ; la cérémonie se tient à l'intérieur du Capitole à cause du froid. Dès le premier jour, il signe des décrets : urgence nationale à la frontière mexicaine, urgence énergétique, retrait de l'**Accord de Paris** sur le climat et de l'**OMS**, et grâces pour plus de **1 500** participants à l'assaut du Capitole du 6 janvier 2021.",
+      "pourquoi": "Le retour de Trump change la politique américaine sur le climat, la santé mondiale et le commerce : effets directs sur le reste du monde, Afrique comprise.",
+      "aRetenir": "20 jan. 2025 ; Trump 47e président, 2e mandat non consécutif ; Paris et OMS quittés par décret.",
+      "piege": "Les décrets sont signés en janvier, mais certains effets sont différés : le retrait de l'Accord de Paris, notifié le 27 janvier 2025, ne devient effectif qu'un an plus tard, le 27 janvier 2026.",
+      "source": {
+        "nom": "RTS",
+        "url": "https://www.rts.ch/info/monde/2025/article/trump-promet-de-sauver-l-amerique-avec-des-decrets-controverses-28762719.html",
+        "mention": "Investiture et premiers décrets, 20 janvier 2025."
+      }
+    },
+    {
+      "id": "2025-01-f20",
+      "zone": "international",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "DeepSeek : le modèle chinois R1 secoue la Bourse américaine le 27 janvier",
+      "date": "2025-01-27",
+      "lieu": "Chine / États-Unis",
+      "quoi": "La start-up chinoise **DeepSeek** publie le **20 janvier** son modèle de raisonnement **DeepSeek-R1**. Le **27 janvier**, son application passe en tête de l'App Store américain devant ChatGPT et l'action **Nvidia** chute d'environ **17 %** en une séance, soit une perte de capitalisation d'environ **589 milliards de dollars**. DeepSeek annonce un coût d'entraînement d'environ **5,6 millions de dollars** pour son modèle de base V3.",
+      "pourquoi": "Un modèle chinois performant et bien moins cher annoncé remet en cause la domination américaine de l'IA : c'est le choc technologique du mois.",
+      "aRetenir": "R1 publié le 20 jan. ; choc boursier le 27 jan. ; Nvidia environ -17 % ; coût V3 annoncé : 5,6 millions de dollars.",
+      "piege": "Ne confonds pas les dates : publication le 20, choc en Bourse le 27. Et les 5,6 millions sont un coût annoncé par l'entreprise, au périmètre discuté, pas un coût total vérifié.",
+      "source": {
+        "nom": "Orange Tech",
+        "url": "https://tech.orange.fr/innovation/sciences/nvidia-et-les-geants-americains-de-l-ia-s-effondrent-en-bourse-a-cause-de-deepseek-CNT000002i9YqI.html",
+        "mention": "Chute des géants américains de l'IA, 27 janvier 2025."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "7 janvier 2025",
+          "verso": "John Dramani Mahama investi président du Ghana à Accra, deuxième mandat."
+        },
+        {
+          "recto": "10 janvier 2025",
+          "verso": "Sélection officielle du 29e FESPACO dévoilée : 235 films, Tchad invité d'honneur."
+        },
+        {
+          "recto": "19 janvier 2025",
+          "verso": "Cessez-le-feu à Gaza en vigueur à 11h15, première phase de 42 jours."
+        },
+        {
+          "recto": "20 janvier 2025",
+          "verso": "Donald Trump investi 47e président des États-Unis ; DeepSeek publie R1."
+        },
+        {
+          "recto": "23-29 janvier 2025",
+          "verso": "Première campagne nationale de vaccination contre la fièvre typhoïde au Burkina."
+        },
+        {
+          "recto": "29 janvier 2025",
+          "verso": "Retrait de la CEDEAO effectif pour l'AES et mise en circulation du passeport AES."
+        },
+        {
+          "recto": "30 janvier 2025",
+          "verso": "La France rétrocède sa dernière base au Tchad, à N'Djamena."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Jane Naana Opoku-Agyemang",
+          "verso": "Première femme vice-présidente du Ghana, aux côtés de Mahama."
+        },
+        {
+          "recto": "Daniel Francisco Chapo",
+          "verso": "Cinquième président du Mozambique, investi le 15 janvier 2025."
+        },
+        {
+          "recto": "Robert Kargougou",
+          "verso": "Ministre burkinabè de la Santé, lance la campagne typhoïde."
+        },
+        {
+          "recto": "Roger Baro",
+          "verso": "Ministre de l'Environnement, de l'Eau et de l'Assainissement."
+        },
+        {
+          "recto": "Adjima Thiombiano",
+          "verso": "Ministre chargé de l'Enseignement supérieur, visite le centre de Dori."
+        },
+        {
+          "recto": "Arzouma Daouda Parfait Louré",
+          "verso": "Directeur général de l'ONI, présente le passeport AES au Burkina."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "11 404",
+          "verso": "Postes de recrutement sur concours autorisés pour 2025 (11 320 en 2024)."
+        },
+        {
+          "recto": "10,2 millions",
+          "verso": "Enfants visés par la campagne contre la fièvre typhoïde, 9 mois à 14 ans."
+        },
+        {
+          "recto": "235 sur 1 351",
+          "verso": "Films sélectionnés pour le FESPACO 2025, venus de 48 pays."
+        },
+        {
+          "recto": "37,2 milliards de FCFA",
+          "verso": "Projets spécifiques de l'Offensive agropastorale et halieutique adoptés le 29 janvier."
+        },
+        {
+          "recto": "30 km",
+          "verso": "Routes urbaines de la phase pilote Faso Mêbo : Ouagadougou, Bobo-Dioulasso, Koudougou."
+        },
+        {
+          "recto": "65,17 %",
+          "verso": "Score officiel de Daniel Chapo à la présidentielle mozambicaine, contesté."
+        },
+        {
+          "recto": "31",
+          "verso": "Morts confirmés des incendies Palisades et Eaton à Los Angeles."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Retrait CEDEAO effectif = rupture immédiate pour les citoyens ?",
+          "verso": "Non : passeports reconnus et libre circulation maintenue jusqu'à nouvel ordre."
+        },
+        {
+          "recto": "Passeport AES de janvier 2025 ou carte d'identité AES ?",
+          "verso": "Janvier 2025, c'est le passeport ; la carte d'identité biométrique vient plus tard."
+        },
+        {
+          "recto": "FESPACO en janvier ?",
+          "verso": "Janvier, c'est la sélection ; le festival se tient du 22 février au 1er mars."
+        },
+        {
+          "recto": "CAN 2025 jouée en 2025 ?",
+          "verso": "Elle se joue du 21 décembre 2025 au 18 janvier 2026, au Maroc."
+        },
+        {
+          "recto": "DeepSeek : 20 ou 27 janvier ?",
+          "verso": "R1 publié le 20 ; choc boursier et Nvidia à environ -17 % le 27."
+        },
+        {
+          "recto": "Cessez-le-feu à Gaza = fin de la guerre ?",
+          "verso": "Non : première phase de 42 jours, accord en phases."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-01-q01",
+      "zone": "burkina",
+      "question": "Quand le message de nouvel an du capitaine Ibrahim Traoré a-t-il été prononcé ?",
+      "propositions": [
+        "Le 1er janvier 2025",
+        "Le 9 janvier 2025",
+        "Le 29 janvier 2025",
+        "Le 31 décembre 2024"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le discours est prononcé le 31 décembre 2024 et rapporté le 1er janvier. A, B et C sont fausses : aucune de ces dates n'est celle du discours."
+    },
+    {
+      "id": "2025-01-q02",
+      "zone": "burkina",
+      "question": "Combien de films ont été sélectionnés pour le FESPACO 2025 ?",
+      "propositions": [
+        "235 films",
+        "1 351 films",
+        "48 films",
+        "29 films"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 235 films retenus. B est fausse : 1 351, c'est le nombre de films visionnés. C est fausse : 48, c'est le nombre de pays. D est fausse : 29, c'est le numéro de l'édition."
+    },
+    {
+      "id": "2025-01-q03",
+      "zone": "burkina",
+      "question": "Quel pays est l'invité d'honneur de la 29e édition du FESPACO ?",
+      "propositions": [
+        "Le Mali",
+        "Le Niger",
+        "Le Tchad",
+        "Le Sénégal"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le Tchad est le pays invité d'honneur. A, B et D sont fausses : ni le Mali, ni le Niger, ni le Sénégal n'ont ce rôle en 2025."
+    },
+    {
+      "id": "2025-01-q04",
+      "zone": "burkina",
+      "question": "En quelle année le centre universitaire de Dori a-t-il été créé ?",
+      "propositions": [
+        "En 2018",
+        "En 2023",
+        "En 2025",
+        "En 2012"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le centre existe depuis 2018. B est fausse : 2023, c'est le début de l'enseignement à distance. C et D sont fausses."
+    },
+    {
+      "id": "2025-01-q05",
+      "zone": "burkina",
+      "question": "Combien de postes de recrutement sur concours ont été autorisés pour 2025 au Burkina Faso ?",
+      "propositions": [
+        "11 320 postes",
+        "11 404 postes",
+        "15 000 postes",
+        "10 200 postes"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 11 404 postes pour 2025. A est fausse : 11 320, c'est le chiffre de 2024. C est fausse : plus de 15 000, ce sont les hommes recrutés en 2024 pour la sécurité. D est fausse."
+    },
+    {
+      "id": "2025-01-q06",
+      "zone": "burkina",
+      "question": "Quelle tranche d'âge la campagne de vaccination contre la fièvre typhoïde de janvier 2025 visait-elle ?",
+      "propositions": [
+        "De 0 à 5 ans",
+        "De 15 à 25 ans",
+        "De 9 mois à 14 ans",
+        "De 6 à 59 mois"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : les enfants de 9 mois à 14 ans. A, B et D sont fausses : aucune ne correspond à la cible de la campagne."
+    },
+    {
+      "id": "2025-01-q07",
+      "zone": "burkina",
+      "question": "Dans quel groupe le tirage au sort de la CAN 2025 a-t-il placé le Burkina Faso ?",
+      "propositions": [
+        "Groupe A",
+        "Groupe C",
+        "Groupe F",
+        "Groupe E"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : les Étalons sont dans le groupe E. A, B et C sont fausses."
+    },
+    {
+      "id": "2025-01-q08",
+      "zone": "burkina",
+      "question": "Quel montant de projets de l'Offensive agropastorale et halieutique a été adopté le 29 janvier 2025 ?",
+      "propositions": [
+        "Environ 37,2 milliards de FCFA",
+        "Environ 3,7 milliards de FCFA",
+        "Environ 372 milliards de FCFA",
+        "Environ 1,5 milliard de FCFA"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 37 239 424 985 FCFA, soit environ 37,2 milliards. B et C sont fausses : ce sont des erreurs d'ordre de grandeur. D est fausse."
+    },
+    {
+      "id": "2025-01-q09",
+      "zone": "region",
+      "question": "Qui a été investi président du Ghana le 7 janvier 2025 ?",
+      "propositions": [
+        "Nana Akufo-Addo",
+        "Mahamudu Bawumia",
+        "John Dramani Mahama",
+        "Jane Naana Opoku-Agyemang"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : John Dramani Mahama, pour un deuxième mandat. A est fausse : Akufo-Addo est son prédécesseur. B est fausse : Bawumia était le candidat battu. D est fausse : Jane Naana Opoku-Agyemang devient vice-présidente."
+    },
+    {
+      "id": "2025-01-q10",
+      "zone": "region",
+      "question": "Quel pourcentage officiel Daniel Chapo a-t-il obtenu à la présidentielle mozambicaine ?",
+      "propositions": [
+        "Environ 24 %",
+        "65,17 %",
+        "56,55 %",
+        "50,1 %"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 65,17 % selon les résultats officiels, contestés par l'opposition. A est fausse : environ 24 %, c'est le score officiel de Venâncio Mondlane. C et D sont fausses."
+    },
+    {
+      "id": "2025-01-q11",
+      "zone": "region",
+      "question": "À partir de quelle date le passeport de l'AES est-il mis en circulation ?",
+      "propositions": [
+        "Le 23 janvier 2025",
+        "Le 29 janvier 2025",
+        "Le 25 janvier 2025",
+        "Le 1er janvier 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : circulation à partir du 29 janvier 2025. A est fausse : le 23 janvier, c'est l'annonce. C est fausse : le 25 janvier, c'est la présentation au Burkina. D est fausse."
+    },
+    {
+      "id": "2025-01-q12",
+      "zone": "region",
+      "question": "Quel groupe armé s'est emparé de Goma fin janvier 2025 ?",
+      "propositions": [
+        "Les ADF",
+        "Le M23",
+        "Boko Haram",
+        "Le JNIM"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le M23 prend Goma entre le 26 et le 29 janvier. A, C et D sont fausses : ces groupes ne sont pas ceux de la chute de Goma."
+    },
+    {
+      "id": "2025-01-q13",
+      "zone": "international",
+      "question": "Combien de jours dure la première phase du cessez-le-feu à Gaza entré en vigueur le 19 janvier 2025 ?",
+      "propositions": [
+        "30 jours",
+        "60 jours",
+        "90 jours",
+        "42 jours"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : la première phase dure 42 jours. A, B et C sont fausses."
+    },
+    {
+      "id": "2025-01-q14",
+      "zone": "international",
+      "question": "Quel numéro de président des États-Unis Donald Trump devient-il le 20 janvier 2025 ?",
+      "propositions": [
+        "Le 45e",
+        "Le 46e",
+        "Le 47e",
+        "Le 48e"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Trump est investi 47e président, pour un second mandat non consécutif. A est fausse : 45e, c'était son premier mandat. B est fausse : le 46e était Joe Biden. D est fausse."
+    },
+    {
+      "id": "2025-01-q15",
+      "zone": "burkina",
+      "question": "Qui est le ministre burkinabè de la Santé qui a lancé la campagne contre la fièvre typhoïde ?",
+      "propositions": [
+        "Robert Kargougou",
+        "Roger Baro",
+        "Adjima Thiombiano",
+        "Gilbert Ouédraogo"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Robert Kargougou lance la campagne à Tanghin-Dassouri. B est fausse : Roger Baro est ministre de l'Environnement. C est fausse : Adjima Thiombiano s'occupe de l'Enseignement supérieur. D est fausse."
+    },
+    {
+      "id": "2025-01-q16",
+      "zone": "burkina",
+      "question": "Quelles annonces le capitaine Ibrahim Traoré a-t-il faites dans son message de nouvel an pour 2025 ?",
+      "propositions": [
+        "Un projet de redécoupage du territoire",
+        "La création de tribunaux coutumiers",
+        "La dissolution de l'Assemblée législative",
+        "Le retour immédiat du Burkina dans la CEDEAO"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : redécoupage du territoire et tribunaux coutumiers sont annoncés pour 2025. C est fausse : aucune dissolution n'est annoncée. D est fausse : c'est l'inverse, le retrait de la CEDEAO devient effectif en janvier."
+    },
+    {
+      "id": "2025-01-q17",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la campagne de vaccination contre la fièvre typhoïde sont justes ?",
+      "propositions": [
+        "Elle concerne les adultes de plus de 60 ans",
+        "Le vaccin exige trois doses",
+        "Elle se tient du 23 au 29 janvier 2025",
+        "Elle vise environ 10,2 millions d'enfants"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : campagne du 23 au 29 janvier, cible d'environ 10,2 millions d'enfants de 9 mois à 14 ans. A est fausse : ce sont les enfants qui sont visés. B est fausse : le Typhibar est en dose unique."
+    },
+    {
+      "id": "2025-01-q18",
+      "zone": "burkina",
+      "question": "Quelles équipes sont dans le groupe E de la CAN 2025 avec le Burkina Faso ?",
+      "propositions": [
+        "La Côte d'Ivoire",
+        "L'Algérie",
+        "Le Maroc",
+        "Le Soudan"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : l'Algérie et le Soudan sont dans le groupe E, avec aussi la Guinée équatoriale. A et C sont fausses : ni la Côte d'Ivoire ni le Maroc ne sont dans ce groupe."
+    },
+    {
+      "id": "2025-01-q19",
+      "zone": "region",
+      "question": "Quelles affirmations sur le retrait de la CEDEAO sont justes ?",
+      "propositions": [
+        "Il prend effet le 29 janvier 2025 pour le Burkina, le Mali et le Niger",
+        "La libre circulation est supprimée dès le 29 janvier 2025",
+        "Il ne concerne que le Burkina Faso",
+        "Les passeports portant le logo CEDEAO restent reconnus jusqu'à nouvel ordre"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : retrait effectif le 29 janvier 2025 et reconnaissance maintenue des documents CEDEAO. B est fausse : circulation, résidence et établissement sans visa continuent à titre transitoire. C est fausse : trois pays sont concernés."
+    },
+    {
+      "id": "2025-01-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur le passeport de l'AES sont justes ?",
+      "propositions": [
+        "Il est biométrique et conforme aux normes de l'OACI",
+        "Il est valable 10 ans",
+        "Les anciens passeports restent valables jusqu'à leur expiration",
+        "Il ne concerne que le Mali"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : passeport biométrique conforme à l'OACI, et anciens passeports valables jusqu'à expiration. B est fausse : la validité est de 5 ans. D est fausse : les trois pays de l'AES sont concernés."
+    },
+    {
+      "id": "2025-01-q21",
+      "zone": "international",
+      "question": "Quels décrets Donald Trump signe-t-il dès son premier jour, le 20 janvier 2025 ?",
+      "propositions": [
+        "L'adhésion des États-Unis à l'Union européenne",
+        "Le retrait de l'Accord de Paris sur le climat",
+        "Le retrait de l'OMS",
+        "La suppression du dollar"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : retraits de l'Accord de Paris et de l'OMS signés dès le premier jour. A et D sont fausses : rien de tel n'est signé."
+    },
+    {
+      "id": "2025-01-q22",
+      "zone": "burkina",
+      "question": "Quelles villes sont concernées par la phase pilote de Faso Mêbo adoptée le 29 janvier 2025 ?",
+      "propositions": [
+        "Ouagadougou",
+        "Bobo-Dioulasso",
+        "Koudougou",
+        "Gaoua"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : 30 km de routes urbaines à Ouagadougou, Bobo-Dioulasso et Koudougou. D est fausse : Gaoua n'est pas dans cette phase pilote."
+    },
+    {
+      "id": "2025-01-q23",
+      "zone": "region",
+      "question": "Quels pays quittent la CEDEAO avec effet le 29 janvier 2025 ?",
+      "propositions": [
+        "Le Burkina Faso",
+        "Le Mali",
+        "Le Tchad",
+        "Le Niger"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : ce sont les trois pays de l'AES. C est fausse : le Tchad n'est pas membre de la CEDEAO et ne la quitte donc pas."
+    },
+    {
+      "id": "2025-01-q24",
+      "zone": "international",
+      "question": "Quels pays ont assuré la médiation du cessez-le-feu à Gaza de janvier 2025 ?",
+      "propositions": [
+        "L'Égypte",
+        "La France",
+        "Le Qatar",
+        "Les États-Unis"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : médiation de l'Égypte, du Qatar et des États-Unis. B est fausse : la France n'est pas médiatrice de cet accord."
+    },
+    {
+      "id": "2025-01-q25",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le FESPACO 2025 sont justes ?",
+      "propositions": [
+        "C'est la 29e édition",
+        "235 films sont sélectionnés sur 1 351 visionnés",
+        "48 pays sont représentés dans la sélection",
+        "Le festival est prévu du 22 février au 1er mars 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : 29e édition, 235 films sur 1 351 visionnés, 48 pays, festival du 22 février au 1er mars 2025, avec le Tchad invité d'honneur."
+    },
+    {
+      "id": "2025-01-q26",
+      "zone": "burkina",
+      "question": "Quel film burkinabè a remporté l'Étalon d'or du FESPACO en janvier 2025 ?",
+      "propositions": [
+        "Katanga, la danse des scorpions",
+        "Les Invertueuses",
+        "Diya",
+        "Timbuktu"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : en janvier 2025, seule la sélection officielle est dévoilée ; le festival et ses prix viennent en février-mars. A et B sont les films burkinabè sélectionnés en fiction long métrage, C est un film tchadien sélectionné, D n'est pas de cette édition."
+    },
+    {
+      "id": "2025-01-q27",
+      "zone": "burkina",
+      "question": "Combien de bataillons d'intervention rapide le Burkina Faso comptait-il déjà exactement fin janvier 2025 selon le message de nouvel an ?",
+      "propositions": [
+        "5 bataillons",
+        "10 bataillons",
+        "15 bataillons",
+        "25 bataillons"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le message annonce au moins cinq bataillons supplémentaires en 2025, sans donner le total exact existant. A confond l'annonce avec un total ; B, C et D ne figurent pas dans le message."
+    },
+    {
+      "id": "2025-01-q28",
+      "zone": "region",
+      "question": "Quel pays a été suspendu de la CEDEAO le 29 janvier 2025 ?",
+      "propositions": [
+        "Le Burkina Faso",
+        "Le Mali",
+        "Le Niger",
+        "Le Sénégal"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le 29 janvier 2025, le Burkina, le Mali et le Niger voient leur retrait volontaire prendre effet, ce n'est pas une suspension. D est fausse aussi : le Sénégal reste membre."
+    },
+    {
+      "id": "2025-01-q29",
+      "zone": "international",
+      "question": "À quelle date le retrait des États-Unis de l'Accord de Paris, ordonné par décret le 20 janvier 2025, devient-il effectif ?",
+      "propositions": [
+        "Le 21 janvier 2025",
+        "Le 1er février 2025",
+        "Le 20 janvier 2025 au soir",
+        "Le 31 janvier 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le décret est signé le 20 janvier 2025 et la notification transmise le 27 janvier, mais le retrait ne devient effectif qu'un an après la notification, le 27 janvier 2026. A, B, C et D donnent toutes une effectivité immédiate fausse."
+    },
+    {
+      "id": "2025-01-q30",
+      "zone": "international",
+      "question": "Quel coût total vérifié et complet de développement de DeepSeek-R1 a été établi en janvier 2025 ?",
+      "propositions": [
+        "5,6 millions de dollars",
+        "56 millions de dollars",
+        "589 milliards de dollars",
+        "17 milliards de dollars"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : les 5,6 millions de dollars sont le coût d'entraînement annoncé par DeepSeek pour son modèle de base V3, au périmètre discuté, pas un coût total vérifié de R1. C confond avec la perte de capitalisation de Nvidia, D avec sa chute d'environ 17 %, B est inventée."
+    }
+  ]
+}

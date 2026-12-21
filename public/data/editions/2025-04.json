@@ -1,0 +1,1172 @@
+{
+  "id": "2025-04",
+  "type": "mois",
+  "titre": "Avril 2025",
+  "debut": "2025-04-01",
+  "fin": "2025-04-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "1er avril : Ibrahim Traoré proclame la révolution progressiste populaire à Koulouba — « Nous ne sommes pas dans une démocratie. »",
+      "probabilite": 5
+    },
+    {
+      "texte": "Fonds de soutien patriotique : 33,03 milliards FCFA au premier trimestre 2025, +6,55 %, objectif annuel de 150 milliards.",
+      "probabilite": 5
+    },
+    {
+      "texte": "AES : première consultation avec la Russie à Moscou le 3 avril ; le 6 avril, l'AES rappelle ses ambassadeurs en Algérie après le drone malien abattu.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Gabon : Oligui Nguema élu président le 12 avril avec 94,85 % des voix, pour un mandat de sept ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "21 avril : mort du pape François à 88 ans, le lundi de Pâques, après douze ans de pontificat.",
+      "probabilite": 5
+    },
+    {
+      "texte": "30 avril : journée mondiale de soutien au capitaine Ibrahim Traoré, en réponse aux propos du général américain Langley.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-04-f01",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "« Nous sommes bien en révolution progressiste populaire »",
+      "date": "2025-04-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens la phrase, elle résume tout : lors de la montée des couleurs au palais de **Koulouba**, le président **Ibrahim Traoré** déclare : « Nous ne sommes pas dans une démocratie. Nous sommes bien en **révolution progressiste populaire**. » Pour lui, la démocratie n'est pas un point de départ, c'est l'aboutissement d'un processus, et le passage par une révolution est inévitable.",
+      "pourquoi": "C'est la formule politique centrale du mois, très questionnable : la date, le lieu, la citation exacte et l'idée que la démocratie vient après le processus révolutionnaire.",
+      "aRetenir": "**1er avril 2025**, Koulouba : proclamation de la **révolution progressiste populaire (RPP)** par Ibrahim Traoré.",
+      "piege": "Ne confonds pas la RPP de 2025 avec la **Révolution démocratique et populaire** de Thomas Sankara en 1983 : les noms se ressemblent, ce ne sont pas les mêmes.",
+      "source": {
+        "nom": "Service d'Information du Gouvernement",
+        "url": "https://gouvernement.gov.bf/actualites/montee-des-couleurs-a-koulouba/",
+        "mention": "Compte rendu officiel de la montée des couleurs à Koulouba ; citation de la démocratie comme aboutissement rapportée par la presse burkinabè."
+      }
+    },
+    {
+      "id": "2025-04-f02",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Bilan officiel annoncé",
+      "titre": "Fonds de soutien patriotique : plus de 33 milliards au premier trimestre",
+      "date": "2025-04-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Fonds de soutien patriotique, c'est la cagnotte nationale qui finance l'effort de guerre et de développement. Le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** préside la première session de l'année de son Conseil d'orientation. Bilan du premier trimestre : **33 031 991 476 FCFA** encaissés entre le 1er janvier et le 23 mars, soit **+6,55 %** par rapport à la même période en 2024 et **22,02 %** de l'objectif annuel de **150 milliards de FCFA**. Pour situer : le fonds avait mobilisé environ **99 milliards en 2023**, puis **175,685 milliards en 2024**, soit une progression de **77,39 %** cette année-là.",
+      "pourquoi": "Les chiffres du FSP reviennent souvent dans les questions d'économie : le montant du trimestre, la progression et l'objectif annuel sont trois réponses possibles.",
+      "aRetenir": "Premier trimestre 2025 : **33,03 milliards FCFA**, **+6,55 %**, objectif annuel **150 milliards**.",
+      "piege": "Les 33 milliards couvrent la période du **1er janvier au 23 mars**, pas tout le trimestre jusqu'au 31 mars.",
+      "source": {
+        "nom": "Burkina24, d'après la DCRP/Primature",
+        "url": "https://burkina24.com/2025/04/01/fonds-de-soutien-patriotique-plus-de-33-milliards-de-fcfa-mobilises-au-premier-trimestre-2025/",
+        "mention": "Chiffres officiels présentés au Conseil d'orientation du FSP."
+      }
+    },
+    {
+      "id": "2025-04-f03",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Inauguration réalisée",
+      "titre": "KoJUS : un complexe éducatif scientifique inauguré à Ouagadougou",
+      "date": "2025-04-04",
+      "lieu": "Nagrin, Ouagadougou",
+      "quoi": "Le Premier ministre inaugure le complexe éducatif de la fondation **Kosyam Jesuit University of Science (KoJUS)**, au quartier Nagrin. L'idée est simple : former des scientifiques dès le lycée. Le complexe réunit un **lycée scientifique**, de la 6e à la terminale C, et un **centre universitaire** qui forme notamment à l'entrepreneuriat, à l'informatique, à la physique, à la chimie et à la biologie. Le projet a été réalisé avec l'État, avec l'appui financier de la **Banque mondiale**.",
+      "pourquoi": "C'est le fait éducation du mois : le nom KoJUS, la date d'inauguration et le couple lycée scientifique-université se retiennent facilement.",
+      "aRetenir": "**4 avril 2025** : inauguration du complexe **KoJUS**, lycée scientifique + université des sciences.",
+      "piege": "KoJUS n'est pas qu'une université : le complexe commence dès la **6e** avec le lycée scientifique.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Le-Premier-ministre-inaugure-le-complexe-educatif-de-la-fondation-KoJUS",
+        "mention": "Inauguration par le Premier ministre le 4 avril 2025 à Nagrin, Ouagadougou."
+      }
+    },
+    {
+      "id": "2025-04-f04",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Lancement réalisé, travaux annoncés",
+      "titre": "Assainissement : de grands ouvrages lancés à Bobo, Kaya et Ouahigouya",
+      "date": "2025-04-05",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Quand la pluie tombe fort, les villes secondaires débordent. Le Premier ministre lance à **Bobo-Dioulasso** les travaux d'assainissement et de drainage des eaux pluviales pour trois villes : **Bobo-Dioulasso, Kaya et Ouahigouya**. Le projet, financé par l'État et la **Banque mondiale**, coûte environ **33 milliards de FCFA**. À Bobo, on prévoit plus de **15 km** de collecteurs et caniveaux en béton armé, un bassin de rétention et de l'éclairage solaire.",
+      "pourquoi": "C'est le fait environnement du mois : trois villes, un financeur et un coût global, voilà de quoi construire une question nette.",
+      "aRetenir": "Lancement le **5 avril 2025** : drainage à **Bobo, Kaya, Ouahigouya**, environ **33 milliards FCFA**.",
+      "piege": "Le lancement des travaux ne veut pas dire ouvrages terminés : en avril, le chantier démarre seulement.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/?page=impression&id_article=137224",
+        "mention": "Lancement officiel par le Premier ministre à Bobo-Dioulasso."
+      }
+    },
+    {
+      "id": "2025-04-f05",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Décisions annoncées en Conseil des ministres",
+      "titre": "Grands projets : 27 projets validés sur 28 en partenariat public-privé",
+      "date": "2025-04-07",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **Bureau national des grands projets** tient la première session ordinaire de l'année de son Conseil présidentiel d'orientation et de suivi, présidée par **Ibrahim Traoré**. Résultat : **27 projets validés sur 28** présentés, en partenariat public-privé. Sur ces 27, **23 seront payés par les usagers**, pas par le budget de l'État. Le directeur exécutif, **Wendpanga Bruno Compaoré**, annonce que **90,26 %** de ces projets n'endettent pas forcément l'État.",
+      "pourquoi": "Le couple 27 sur 28 et les 23 projets payés par les usagers sont des chiffres très questionnables.",
+      "aRetenir": "**27 projets PPP validés sur 28**, dont **23 à paiement par les usagers**.",
+      "piege": "Projets validés ne veut pas dire projets réalisés : en avril, on adopte le programme, les chantiers viennent après.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/04/08/bureau-national-des-grands-projets-du-burkina-27-projets-sur-28-valides/",
+        "mention": "Première session du Conseil présidentiel d'orientation et de suivi."
+      }
+    },
+    {
+      "id": "2025-04-f06",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Décret de création adopté",
+      "titre": "Faso Yaar : une société d'État pour les produits de grande consommation",
+      "date": "2025-04-09",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres crée **Faso Yaar**, une société d'État chargée d'approvisionner et de distribuer les **produits de grande consommation**, ceux que chaque famille achète. Son capital est de **2 milliards de FCFA**, entièrement détenu par l'État et ses démembrements. Le ministre du Commerce, **Serges Gnaniodem Poda**, explique le but : rendre ces produits disponibles partout et assainir les circuits de distribution du marché intérieur.",
+      "pourquoi": "Un nom nouveau, une mission claire, un capital précis : Faso Yaar est un classique des questions sur les sociétés d'État.",
+      "aRetenir": "**Faso Yaar**, créée le **9 avril 2025**, capital de **2 milliards FCFA**, produits de grande consommation.",
+      "piege": "Faso Yaar distribue les produits de grande consommation ; ce n'est ni une banque ni une société minière.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-9-avril-2025/",
+        "mention": "Compte rendu officiel du Conseil des ministres du 9 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f07",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Décision annoncée en Conseil des ministres",
+      "titre": "Coton 2025-2026 : objectif de 550 000 tonnes et 5 milliards de subvention",
+      "date": "2025-04-09",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres fixe le cap pour la campagne cotonnière **2025-2026** : produire **550 000 tonnes de coton graine**. Pour encourager les producteurs, l'État consent une subvention de **5 milliards de FCFA** pour l'achat des intrants agricoles. L'objectif s'appuie, dit le gouvernement, sur les avancées de la reconquête du territoire et la relance de la filière.",
+      "pourquoi": "Deux chiffres ronds à retenir ensemble : 550 000 tonnes visées, 5 milliards pour les intrants.",
+      "aRetenir": "Coton 2025-2026 : **550 000 tonnes** visées, **5 milliards FCFA** de subvention aux intrants.",
+      "piege": "550 000 tonnes, c'est l'objectif de la campagne à venir, pas la production déjà récoltée.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-9-avril-2025/",
+        "mention": "Compte rendu officiel du Conseil des ministres du 9 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f08",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Résultats confirmés",
+      "titre": "CAN U17 : les Étalons cadets terminent quatrièmes au Maroc",
+      "date": "2025-04-18",
+      "lieu": "Casablanca (Maroc)",
+      "quoi": "Les Étalons U17 font un beau parcours à la **CAN U17 au Maroc**, mais la fin est cruelle. En demi-finale, le **15 avril**, ils perdent **0-2 contre le Mali**. En petite finale, le **18 avril**, ils mènent contre la Côte d'Ivoire grâce à **Halidou Diakité**, puis encaissent l'égalisation en fin de match : **1-1**, puis défaite aux tirs au but. Le Burkina termine **quatrième**, avec une qualification pour la **Coupe du monde U17 2025 au Qatar**. Le sélectionneur est **Oscar Barro**.",
+      "pourquoi": "Le parcours des cadets est le fait sport du mois : adversaires, scores et classement final sont très questionnables.",
+      "aRetenir": "CAN U17 2025 : défaite **0-2 contre le Mali** en demi, **1-1 puis tirs au but** contre la Côte d'Ivoire, **4e place**.",
+      "piege": "Le Burkina n'a pas pris le bronze : c'est la **Côte d'Ivoire** qui remporte la petite finale aux tirs au but.",
+      "source": {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/fr/coupe-dafrique-des-nations-u-17/news/can-u-17-la-cote-d-ivoire-arrache-le-bronze-au-bout-du-suspense",
+        "mention": "Compte rendu officiel de la petite finale par la CAF ; score exact de la séance de tirs au but variable selon les sources, non questionné."
+      }
+    },
+    {
+      "id": "2025-04-f09",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Annonce officielle, accusations du gouvernement",
+      "titre": "Un assaut contre la Présidence annoncé comme déjoué",
+      "date": "2025-04-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de la Sécurité, **Mahamadou Sana**, annonce à la RTB qu'un assaut contre la Présidence, prévu le **16 avril 2025**, a été déjoué. Selon le gouvernement, des soldats avaient été recrutés, des attaques simultanées étaient envisagées, des communications ont été interceptées, et des dénonciations poursuivies jusqu'au 15 avril ont permis des arrestations à Ouagadougou. Le gouvernement accuse un centre d'opérations situé à **Abidjan** ; ces accusations sont celles des autorités burkinabè.",
+      "pourquoi": "C'est l'annonce sécurité du mois : retiens qui annonce, la date de l'assaut présumé et le fait qu'il s'agit d'accusations officielles.",
+      "aRetenir": "Annonce du **21 avril 2025** : assaut présumé du **16 avril** contre la Présidence, déjoué selon le gouvernement.",
+      "piege": "Présente toujours ce fait comme une **annonce du gouvernement** : les accusations contre la Côte d'Ivoire ne sont pas un fait établi par une source indépendante.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/04/22/burkina-faso-un-coup-detat-prevu-le-16-avril-2025-a-ete-dejoue-officiel/",
+        "mention": "Reprise de l'annonce officielle du ministre de la Sécurité."
+      }
+    },
+    {
+      "id": "2025-04-f10",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Palmarès officiel",
+      "titre": "Kundé 2025 : Floby remporte son troisième Kundé d'or",
+      "date": "2025-04-25",
+      "lieu": "Ouagadougou",
+      "quoi": "À la salle des Banquets de **Ouaga 2000**, la 23e édition des **Kundé** couronne **Floby**, de son vrai nom **Florent Bélemgnègré**. Il remporte son **troisième Kundé d'or**, après 2010 et 2019, avec l'album « Burkina Faso ». Il gagne aussi la meilleure chanson moderne d'inspiration traditionnelle. **Miss Tanya** repart avec le Kundé du public et le titre de meilleure artiste féminine. Floby dédie son trophée aux **FDS et aux VDP**.",
+      "pourquoi": "Le Kundé d'or est un classique culturel : l'artiste, le nombre de trophées et l'album sont à retenir.",
+      "aRetenir": "**25 avril 2025** : **Floby**, troisième **Kundé d'or**, album « Burkina Faso ».",
+      "piege": "Floby n'en est pas à son premier Kundé d'or : celui de 2025 est son **troisième**, après 2010 et 2019.",
+      "source": {
+        "nom": "Agence d'Information du Burkina",
+        "url": "https://www.aib.media/?p=113827",
+        "mention": "Palmarès de la 23e édition des Kundé."
+      }
+    },
+    {
+      "id": "2025-04-f11",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Décret adopté en Conseil des ministres",
+      "titre": "158 enfants adoptés comme pupilles de la Nation",
+      "date": "2025-04-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres accorde le statut de **pupille de la Nation** à **158 enfants mineurs**. Ce sont les enfants de membres des forces de défense et de sécurité et d'agents publics tombés sur le champ d'honneur ou blessés lors d'opérations de sécurisation du territoire. Le ministre de la Justice, **Edasso Rodrigue Bayala**, présente le décret. Concrètement, l'État prend ces enfants sous sa protection.",
+      "pourquoi": "C'est le fait social du mois : le chiffre 158 et la définition des bénéficiaires sont questionnables.",
+      "aRetenir": "**24 avril 2025** : **158 enfants** deviennent pupilles de la Nation.",
+      "piege": "Les pupilles de la Nation sont des **enfants mineurs**, pas les agents eux-mêmes.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-24-avril-2025/",
+        "mention": "Compte rendu officiel du Conseil des ministres du 24 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f12",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Mobilisation réalisée",
+      "titre": "Journée mondiale de soutien au capitaine Ibrahim Traoré",
+      "date": "2025-04-30",
+      "lieu": "Place de la Révolution, Ouagadougou",
+      "quoi": "Des foules se rassemblent à la **place de la Révolution, à Ouagadougou**, et dans d'autres localités du pays, pour la **journée mondiale de soutien** au président **Ibrahim Traoré**, à l'appel de la Coordination nationale des associations de veille citoyenne, la **CNAVC**. La mobilisation répond aux propos du général américain **Michael Langley**, commandant de l'US AFRICOM, qui avait accusé Traoré d'utiliser les réserves d'or pour sa protection personnelle. Le Premier ministre, présent, lance la formule : « **1987 n'est pas 2025**. »",
+      "pourquoi": "La date du 30 avril, l'organisateur et la formule du Premier ministre font de cette journée un fait très questionnable.",
+      "aRetenir": "**30 avril 2025** : journée de soutien à Traoré, appel de la **CNAVC**, réponse aux propos du général **Langley**.",
+      "piege": "La mobilisation répond à des accusations américaines ; elle ne prouve ni ne réfute ces accusations.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/04/30/journee-mondiale-de-soutien-au-capitaine-ibrahim-traore-ce-qui-se-passe-ce-30-avril-2025-fait-trembler-limperialiste-premier-ministre/",
+        "mention": "Compte rendu de la mobilisation du 30 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f13",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réunion réalisée, engagements annoncés",
+      "titre": "AES-Russie : première consultation des ministres à Moscou",
+      "date": "2025-04-03",
+      "lieu": "Moscou (Russie)",
+      "quoi": "Les ministres des Affaires étrangères de l'**AES** rencontrent leur homologue russe **Sergueï Lavrov** à **Moscou** : **Abdoulaye Diop** pour le Mali, **Karamoko Jean Marie Traoré** pour le Burkina Faso et **Bakary Yaou Sangaré** pour le Niger. C'est la **première consultation** AES-Russie. La Russie promet de soutenir l'opérationnalisation de la **Force unifiée de l'AES**, avec équipements et formations. Ces consultations auront lieu chaque année, en alternance.",
+      "pourquoi": "C'est un fait diplomatique majeur pour l'AES : le lieu, les quatre ministres et la Force unifiée sont à retenir.",
+      "aRetenir": "**3 avril 2025**, Moscou : première consultation **AES-Russie**, soutien russe à la **Force unifiée**.",
+      "piege": "Le Mali assure alors la présidence de la Confédération AES : c'est Abdoulaye Diop qui copréside avec Lavrov.",
+      "source": {
+        "nom": "Malijet, communiqué conjoint AES-Russie reproduit",
+        "url": "https://malijet.com/a_la_une_du_mali/300905-communique-conjoint-sur-la-premiere-session-des-consultations-de.html",
+        "mention": "Communiqué conjoint de la première consultation AES-Russie, Moscou, 3 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé, versions opposées",
+      "titre": "Drone malien abattu : l'AES rappelle ses ambassadeurs en Algérie",
+      "date": "2025-04-06",
+      "lieu": "Tinzaouatine, frontière Mali-Algérie",
+      "quoi": "Dans la nuit du **31 mars au 1er avril**, l'armée algérienne abat un **drone malien** près de **Tinzaouatine**, à la frontière. Dans son premier communiqué, Alger affirme que l'appareil avait pénétré son espace aérien de **deux kilomètres** ; Bamako dénonce une action hostile et nie toute intrusion. Le **6 avril**, le Collège des chefs d'État de l'**AES** rappelle pour consultations les ambassadeurs du Mali, du Burkina Faso et du Niger accrédités à Alger. Le lendemain, Mali et Algérie ferment chacun leur espace aérien à l'autre.",
+      "pourquoi": "C'est la crise diplomatique régionale du mois : le drone, Tinzaouatine et le rappel des trois ambassadeurs sont très questionnables.",
+      "aRetenir": "Drone malien abattu près de **Tinzaouatine** ; le **6 avril 2025**, l'AES rappelle ses ambassadeurs en Algérie.",
+      "piege": "Chaque camp donne sa version : l'Algérie parle d'abord d'une intrusion de deux kilomètres, puis de 1,6 km le 7 avril ; le Mali parle d'agression. Retiens les deux versions.",
+      "source": {
+        "nom": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/fr/afrique/tensions-entre-le-mali-et-lalg%C3%A9rie-la-c%C3%A9d%C3%A9ao-appelle-au-dialogue-/3533238",
+        "mention": "Tensions Mali-Algérie et réaction de la CEDEAO."
+      }
+    },
+    {
+      "id": "2025-04-f15",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réunion réalisée",
+      "titre": "UEMOA à Dakar : croissance de 6,2 % en 2024 dans l'Union",
+      "date": "2025-04-03",
+      "lieu": "Dakar (Sénégal)",
+      "quoi": "Le Conseil des ministres de l'**UEMOA** tient sa première session ordinaire de l'année au siège de la **BCEAO** à **Dakar**, sous la présidence de l'Ivoirien **Adama Coulibaly**. Les chiffres présentés : croissance estimée à **6,2 % en 2024** dans l'Union, inflation en baisse à **2,9 %** au quatrième trimestre 2024, et une prévision de **6,3 %** de croissance pour 2025. Le Conseil adopte aussi un document-cadre sur l'**inclusion financière** pour 2025-2030.",
+      "pourquoi": "Les chiffres de l'UEMOA reviennent dans les questions d'économie régionale : 6,2 % en 2024, 6,3 % prévus en 2025.",
+      "aRetenir": "**3 avril 2025**, Dakar : UEMOA, croissance **6,2 % en 2024**, prévision **6,3 % en 2025**.",
+      "piege": "Le Burkina Faso, le Mali et le Niger ont quitté la CEDEAO, mais ils restent membres de l'**UEMOA** et de la BCEAO.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/communique-presse/communique-de-presse-de-la-session-ordinaire-du-conseil-des-ministres-de-11",
+        "mention": "Communiqué officiel de la session du 3 avril 2025 à Dakar."
+      }
+    },
+    {
+      "id": "2025-04-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Résultats définitifs proclamés",
+      "titre": "Gabon : Oligui Nguema élu président avec 94,85 % des voix",
+      "date": "2025-04-12",
+      "lieu": "Libreville (Gabon)",
+      "quoi": "Le Gabon vote le **12 avril 2025** pour élire son président, moins de deux ans après le coup d'État qui avait renversé **Ali Bongo**. Le général **Brice Clotaire Oligui Nguema**, président de la transition, remporte largement le scrutin. Le **25 avril**, la Cour constitutionnelle proclame les résultats définitifs : **588 074 voix**, soit **94,85 %** des suffrages, contre **3,11 %** pour Alain-Claude Bilie-By-Nze. La participation atteint **70,11 %**. Selon la Constitution de 2024, le mandat présidentiel gabonais dure **sept ans, renouvelable une seule fois**.",
+      "pourquoi": "C'est l'élection africaine du mois : le vainqueur, le pourcentage et la durée du mandat sont des réponses classiques.",
+      "aRetenir": "**12 avril 2025** : **Oligui Nguema** élu au Gabon avec **94,85 %**, mandat de **sept ans renouvelable une seule fois**.",
+      "piege": "Les 94,85 % sont les résultats **définitifs** de la Cour constitutionnelle, proclamés le 25 avril ; les résultats provisoires du lendemain du vote donnaient 90,35 %.",
+      "source": {
+        "nom": "Gabon Review",
+        "url": "https://www.gabonreview.com/presidentielle-du-12-avril-la-cour-constitutionnelle-valide-les-resultats-sans-contestation/",
+        "mention": "Proclamation des résultats définitifs le 25 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f17",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Ordonnance signée",
+      "titre": "Niger : une ordonnance fixe le fonctionnement du Conseil consultatif de la Refondation",
+      "date": "2025-04-18",
+      "lieu": "Niamey (Niger)",
+      "quoi": "Le président nigérien, le général d'armée **Abdourahamane Tiani**, signe une ordonnance qui fixe les missions, la composition et le fonctionnement du **Conseil consultatif de la Refondation (CCR)**. Prévu par l'article 68 de la **Charte de la Refondation**, ce conseil donne son avis au CNSP et au gouvernement sur les questions qui intéressent la vie de la Nation. La veille, le **17 avril**, un réaménagement avait porté le gouvernement à **26 portefeuilles**, le Premier ministre **Ali Mahaman Lamine Zeine** gardant son poste.",
+      "pourquoi": "C'est l'étape institutionnelle du Niger en avril : le sigle CCR, la Charte de la Refondation et le rôle consultatif sont à retenir.",
+      "aRetenir": "**18 avril 2025** : ordonnance fixant les missions et le fonctionnement du **CCR** au Niger.",
+      "piege": "Le CCR est un organe **consultatif** : il donne des avis, il ne vote pas les lois comme une assemblée élue.",
+      "source": {
+        "nom": "Le Sahel, communiqué du Secrétariat général du gouvernement",
+        "url": "https://www.lesahel.org/communiques-du-secretariat-general-du-gouvernement-le-chef-de-letat-signe-une-ordonnance-portant-missions-composition-et-modalites-de-fonctionnement-du-conseil-consultatif-de-la-refon/",
+        "mention": "Communiqué officiel du 18 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f18",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réunion réalisée",
+      "titre": "CEDEAO à Accra : préparer l'après-retrait des pays de l'AES",
+      "date": "2025-04-22",
+      "lieu": "Accra (Ghana)",
+      "quoi": "Les ministres de la **CEDEAO** se réunissent en session extraordinaire à **Accra**, au Ghana, les **22 et 23 avril 2025**. À l'ordre du jour : le **plan de contingence** et les modalités du retrait du Burkina Faso, du Mali et du Niger, effectif depuis le **29 janvier 2025**. Il faut décider du sort des programmes en cours, de la relocalisation des institutions et de l'avenir de la **libre circulation** des personnes et des biens. Le président de la Commission est **Omar Alieu Touray**.",
+      "pourquoi": "C'est la réunion qui organise concrètement la séparation CEDEAO-AES : le lieu, les dates et les sujets sont questionnables.",
+      "aRetenir": "**22-23 avril 2025**, Accra : la CEDEAO prépare les modalités du retrait de l'AES.",
+      "piege": "La réunion d'Accra ne réintègre pas les trois pays : elle prépare les conséquences de leur retrait déjà effectif.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/session-extraordinaire-du-conseil-des-ministres-de-la-cedeao-sur-le-plan-de-contingence-et-les-modalites-de-retrait-du-burkina-faso-du-mali-et-du-niger-de-la-cedeao/?lang=fr",
+        "mention": "Communiqué officiel de la session extraordinaire d'Accra."
+      }
+    },
+    {
+      "id": "2025-04-f19",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Recommandations adoptées, décision à venir",
+      "titre": "Mali : les concertations recommandent de dissoudre les partis",
+      "date": "2025-04-28",
+      "lieu": "Bamako (Mali)",
+      "quoi": "La phase nationale des concertations des **forces vives de la Nation** se tient à **Bamako** les **28 et 29 avril 2025**, après des sessions régionales les 16 et 17 avril. La plupart des partis politiques boycottent le processus. Parmi les recommandations adoptées : dissoudre les partis politiques et les réorganiser par une nouvelle loi, supprimer leur financement public, et réviser la Charte de la Transition pour installer le général **Assimi Goïta** comme président de la République pour un mandat de **cinq ans renouvelable** à partir de 2025.",
+      "pourquoi": "C'est le tournant politique malien du mois : dissolution des partis recommandée et mandat de cinq ans pour Goïta.",
+      "aRetenir": "**28-29 avril 2025**, Bamako : les concertations recommandent la **dissolution des partis** et **cinq ans renouvelables** pour Goïta.",
+      "piege": "En avril, ce sont des **recommandations** : la dissolution effective des partis n'intervient qu'en mai 2025.",
+      "source": {
+        "nom": "L'Essor (Mali)",
+        "url": "https://www.lessor.ml/posts/fin-des-concertations-nationales-sur-la-relecture-de-la-charte-des-partis-politiques-les-forces-vives-de-la-nation-recommandent-la-dissolution-de-tous-les-partis-politiques-68114e571a9b3",
+        "mention": "Compte rendu de la phase nationale des concertations, publié le 29 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f20",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Décisions annoncées et appliquées",
+      "titre": "Droits de douane américains : pause de 90 jours, sauf pour la Chine",
+      "date": "2025-04-09",
+      "lieu": "Washington (États-Unis)",
+      "quoi": "Le président américain **Donald Trump** avait annoncé le **2 avril** de nouveaux droits de douane sur presque tous les pays. Le **9 avril**, jour de leur entrée en vigueur, il change de cap : **pause de 90 jours** pour la plupart des pays, ramenés à un taux de **10 %**, le temps de négocier. Une seule exception, la **Chine**, dont les produits sont taxés à **125 %** avec effet immédiat, après des ripostes des deux côtés. Plus de **75 pays** avaient demandé à négocier.",
+      "pourquoi": "C'est le choc économique mondial du mois : 90 jours de pause, 10 % pour la plupart, 125 % pour la Chine.",
+      "aRetenir": "**9 avril 2025** : pause de **90 jours**, taux ramené à **10 %**, Chine taxée à **125 %**.",
+      "piege": "La pause ne supprime pas les droits de douane : le taux de **10 %** reste appliqué pendant les négociations.",
+      "source": {
+        "nom": "Boursorama, d'après l'AFP",
+        "url": "https://www.boursorama.com/bourse/actualites/trump-annonce-une-pause-dans-la-guerre-commerciale-sauf-avec-la-chine-e5bc2f16798a405a9a85ac2a5690275b",
+        "mention": "Annonce de la pause de 90 jours et du taux de 125 % pour la Chine, le 9 avril 2025."
+      }
+    },
+    {
+      "id": "2025-04-f21",
+      "zone": "international",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Événement réalisé",
+      "titre": "Expo 2025 d'Osaka : concevoir la société du futur",
+      "date": "2025-04-13",
+      "lieu": "Osaka (Japon)",
+      "quoi": "L'**Exposition universelle 2025** ouvre ses portes le **13 avril** sur l'île artificielle de **Yumeshima**, à **Osaka**, au Japon. Elle dure **184 jours**, jusqu'au 13 octobre. Son thème : « **Concevoir la société du futur, imaginer notre vie de demain** ». **158 pays et régions** et 7 organisations internationales y participent, un record pour une exposition organisée au Japon.",
+      "pourquoi": "C'est le fait science et technologie du mois : la ville, le thème et la durée sont des réponses nettes.",
+      "aRetenir": "**13 avril 2025** : ouverture de l'**Expo d'Osaka**, 184 jours, thème de la société du futur.",
+      "piege": "Osaka avait déjà accueilli une exposition universelle en **1970** ; celle de 2025 n'est pas la première.",
+      "source": {
+        "nom": "Bureau International des Expositions",
+        "url": "https://www.bie-paris.org/site/fr/2025-osaka",
+        "mention": "Fiche officielle de l'Expo 2025 Osaka."
+      }
+    },
+    {
+      "id": "2025-04-f22",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Mort du pape François, le lundi de Pâques, à 88 ans",
+      "date": "2025-04-21",
+      "lieu": "Cité du Vatican",
+      "quoi": "Le **pape François** meurt le **21 avril 2025**, jour du **lundi de Pâques**, à **7 h 35**, dans sa résidence de la Maison Sainte-Marthe, au Vatican. Il avait **88 ans**. Né **Jorge Mario Bergoglio** le 17 décembre 1936 à Buenos Aires, en Argentine, il était pape depuis **2013**, soit douze ans de pontificat. C'est le cardinal **Kevin Farrell**, camerlingue, qui annonce la nouvelle. Le certificat de décès indique un accident vasculaire cérébral, suivi d'un coma et d'une défaillance cardiovasculaire irréversible.",
+      "pourquoi": "C'est l'événement mondial du mois : la date, l'âge, le nom de naissance et la durée du pontificat sont très questionnables.",
+      "aRetenir": "**21 avril 2025** : mort du **pape François** à **88 ans**, après douze ans de pontificat.",
+      "piege": "François est mort le **lundi de Pâques**, pas le dimanche de Pâques.",
+      "source": {
+        "nom": "Vatican",
+        "url": "https://www.vatican.va/content/vatican/fr/special/sede-vacante/sede-vacante-2025/20250421-denuncia-morte-francesco.html",
+        "mention": "Certificat de décès officiel publié par le Vatican."
+      }
+    },
+    {
+      "id": "2025-04-f23",
+      "zone": "international",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Confirmé, accusations attribuées",
+      "titre": "Attentat de Pahalgam : 26 personnes tuées au Cachemire",
+      "date": "2025-04-22",
+      "lieu": "Pahalgam, Jammu-et-Cachemire (Inde)",
+      "quoi": "Des hommes armés ouvrent le feu sur des touristes dans la vallée de **Baisaran**, près de **Pahalgam**, au **Jammu-et-Cachemire**, territoire administré par l'Inde. **26 personnes** sont tuées — **25 touristes** et un guide local — et une vingtaine sont blessées. Le groupe **Front de résistance**, lié au Lashkar-e-Taiba, revendique d'abord l'attaque selon les médias, puis dément son implication le **26 avril**. L'Inde accuse le Pakistan de soutenir les terroristes, ce qu'Islamabad nie, et suspend le **23 avril** le **traité des eaux de l'Indus**.",
+      "pourquoi": "Cet attentat relance la crise entre l'Inde et le Pakistan, deux puissances nucléaires : le lieu, le bilan et le traité suspendu sont à retenir.",
+      "aRetenir": "**22 avril 2025**, Pahalgam : **26 morts**, crise Inde-Pakistan, traité de l'**Indus** suspendu.",
+      "piege": "Le Cachemire est revendiqué par l'Inde et le Pakistan depuis 1947 ; Pahalgam se trouve dans la partie administrée par l'Inde.",
+      "source": {
+        "nom": "Watson, d'après l'AFP",
+        "url": "https://www.watson.ch/fr/international/tourisme/178102913-inde-le-point-sur-l-attentat-au-cachemire-et-ses-consequences",
+        "mention": "Point sur l'attentat et ses conséquences diplomatiques ; revendication du Front de résistance ensuite démentie le 26 avril 2025."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er avril 2025",
+          "verso": "Proclamation de la révolution progressiste populaire à Koulouba ; bilan du FSP : 33,03 milliards FCFA au premier trimestre."
+        },
+        {
+          "recto": "3 avril 2025",
+          "verso": "Première consultation AES-Russie à Moscou ; Conseil des ministres de l'UEMOA à Dakar."
+        },
+        {
+          "recto": "6 avril 2025",
+          "verso": "L'AES rappelle ses ambassadeurs en Algérie après la destruction du drone malien près de Tinzaouatine."
+        },
+        {
+          "recto": "9 avril 2025",
+          "verso": "Faso Yaar créée, objectif coton de 550 000 tonnes ; Trump suspend les droits de douane 90 jours, sauf la Chine taxée à 125 %."
+        },
+        {
+          "recto": "12 avril 2025",
+          "verso": "Élection présidentielle au Gabon : Oligui Nguema élu avec 94,85 % des voix."
+        },
+        {
+          "recto": "13 avril 2025",
+          "verso": "Ouverture de l'Expo 2025 d'Osaka, pour 184 jours."
+        },
+        {
+          "recto": "18 avril 2025",
+          "verso": "Petite finale de la CAN U17 : le Burkina termine quatrième ; au Niger, ordonnance sur le Conseil consultatif de la Refondation."
+        },
+        {
+          "recto": "21 avril 2025",
+          "verso": "Mort du pape François à 88 ans ; annonce d'un assaut déjoué contre la Présidence du Faso."
+        },
+        {
+          "recto": "22 avril 2025",
+          "verso": "Attentat de Pahalgam au Cachemire, 26 morts ; début de la session extraordinaire de la CEDEAO à Accra."
+        },
+        {
+          "recto": "25 avril 2025",
+          "verso": "Floby remporte son troisième Kundé d'or à Ouaga 2000."
+        },
+        {
+          "recto": "28-29 avril 2025",
+          "verso": "Concertations des forces vives au Mali : dissolution des partis recommandée."
+        },
+        {
+          "recto": "30 avril 2025",
+          "verso": "Journée mondiale de soutien au capitaine Ibrahim Traoré."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Wendpanga Bruno Compaoré",
+          "verso": "Directeur exécutif du Bureau national des grands projets."
+        },
+        {
+          "recto": "Serges Gnaniodem Poda",
+          "verso": "Ministre burkinabè de l'Industrie, du Commerce et de l'Artisanat, présente Faso Yaar."
+        },
+        {
+          "recto": "Oscar Barro",
+          "verso": "Sélectionneur des Étalons U17 à la CAN U17 2025."
+        },
+        {
+          "recto": "Mahamadou Sana",
+          "verso": "Ministre burkinabè de la Sécurité, annonce l'assaut déjoué contre la Présidence."
+        },
+        {
+          "recto": "Florent Bélemgnègré",
+          "verso": "Vrai nom de Floby, Kundé d'or 2025."
+        },
+        {
+          "recto": "Edasso Rodrigue Bayala",
+          "verso": "Ministre burkinabè de la Justice, présente le décret des 158 pupilles de la Nation."
+        },
+        {
+          "recto": "Michael Langley",
+          "verso": "Général américain, commandant de l'US AFRICOM, dont les propos déclenchent la journée de soutien du 30 avril."
+        },
+        {
+          "recto": "Sergueï Lavrov",
+          "verso": "Ministre russe des Affaires étrangères, copréside la consultation AES-Russie à Moscou."
+        },
+        {
+          "recto": "Brice Clotaire Oligui Nguema",
+          "verso": "Élu président du Gabon le 12 avril 2025 avec 94,85 % des voix."
+        },
+        {
+          "recto": "Abdourahamane Tiani",
+          "verso": "Président du Niger, signe l'ordonnance sur le Conseil consultatif de la Refondation."
+        },
+        {
+          "recto": "Omar Alieu Touray",
+          "verso": "Président de la Commission de la CEDEAO lors de la session d'Accra."
+        },
+        {
+          "recto": "Jorge Mario Bergoglio",
+          "verso": "Nom de naissance du pape François, né à Buenos Aires en 1936."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "33 031 991 476 FCFA",
+          "verso": "Encaissements du Fonds de soutien patriotique au premier trimestre 2025, +6,55 %."
+        },
+        {
+          "recto": "27 sur 28, dont 23",
+          "verso": "Projets PPP validés par le Bureau national des grands projets, dont 23 payés par les usagers."
+        },
+        {
+          "recto": "2 milliards FCFA",
+          "verso": "Capital de Faso Yaar, société d'État des produits de grande consommation."
+        },
+        {
+          "recto": "550 000 tonnes et 5 milliards FCFA",
+          "verso": "Objectif coton 2025-2026 et subvention pour les intrants."
+        },
+        {
+          "recto": "158",
+          "verso": "Enfants adoptés comme pupilles de la Nation le 24 avril 2025."
+        },
+        {
+          "recto": "6,2 % et 6,3 %",
+          "verso": "Croissance de l'UEMOA en 2024 et prévision pour 2025, présentées à Dakar."
+        },
+        {
+          "recto": "94,85 % et 70,11 %",
+          "verso": "Score d'Oligui Nguema et participation à la présidentielle gabonaise."
+        },
+        {
+          "recto": "90 jours, 10 %, 125 %",
+          "verso": "Pause des droits de douane américains, taux ramené pour la plupart des pays, taux pour la Chine."
+        },
+        {
+          "recto": "184 jours et 158 pays",
+          "verso": "Durée et participants de l'Expo 2025 d'Osaka."
+        },
+        {
+          "recto": "88 ans et 12 ans",
+          "verso": "Âge du pape François à sa mort et durée de son pontificat."
+        },
+        {
+          "recto": "26",
+          "verso": "Personnes tuées dans l'attentat de Pahalgam au Cachemire (25 touristes et un guide local)."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "RPP ou RDP ?",
+          "verso": "Révolution progressiste populaire en 2025 ; Révolution démocratique et populaire de Sankara en 1983. Ne pas confondre."
+        },
+        {
+          "recto": "Les 33 milliards du FSP couvrent-ils tout le trimestre ?",
+          "verso": "Non : du 1er janvier au 23 mars 2025."
+        },
+        {
+          "recto": "Projets PPP validés = projets réalisés ?",
+          "verso": "Non : programme adopté le 7 avril, chantiers à venir."
+        },
+        {
+          "recto": "550 000 tonnes de coton : récolte ou objectif ?",
+          "verso": "Objectif de la campagne 2025-2026, pas une récolte déjà faite."
+        },
+        {
+          "recto": "Le Burkina a-t-il pris le bronze à la CAN U17 ?",
+          "verso": "Non : quatrième, battu aux tirs au but par la Côte d'Ivoire en petite finale."
+        },
+        {
+          "recto": "L'assaut contre la Présidence est-il un fait établi ?",
+          "verso": "C'est une annonce du gouvernement burkinabè, avec ses accusations ; à présenter comme telle."
+        },
+        {
+          "recto": "Premier Kundé d'or de Floby en 2025 ?",
+          "verso": "Non : le troisième, après 2010 et 2019."
+        },
+        {
+          "recto": "AES hors CEDEAO, donc hors UEMOA ?",
+          "verso": "Non : les trois pays restent membres de l'UEMOA et de la BCEAO."
+        },
+        {
+          "recto": "94,85 % au Gabon : provisoire ou définitif ?",
+          "verso": "Résultats définitifs proclamés par la Cour constitutionnelle le 25 avril."
+        },
+        {
+          "recto": "Partis maliens dissous en avril 2025 ?",
+          "verso": "Non : dissolution recommandée les 28-29 avril, effective en mai."
+        },
+        {
+          "recto": "Pause douanière américaine = suppression ?",
+          "verso": "Non : le taux de 10 % reste appliqué pendant les 90 jours de négociation."
+        },
+        {
+          "recto": "Pape François mort le dimanche de Pâques ?",
+          "verso": "Non : le lundi de Pâques, 21 avril 2025."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-04-q01",
+      "zone": "burkina",
+      "question": "Le 1er avril 2025, à Koulouba, comment Ibrahim Traoré qualifie-t-il la période que traverse le Burkina Faso ?",
+      "propositions": [
+        "Une révolution progressiste populaire",
+        "Une démocratie consolidée",
+        "Une transition démocratique classique",
+        "Un régime parlementaire"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : « Nous ne sommes pas dans une démocratie. Nous sommes bien en révolution progressiste populaire. » B, C et D sont fausses : Traoré dit justement que le pays n'est pas encore en démocratie, celle-ci étant l'aboutissement d'un processus."
+    },
+    {
+      "id": "2025-04-q02",
+      "zone": "burkina",
+      "question": "Que faut-il retenir de la proclamation du 1er avril 2025 à Koulouba ?",
+      "propositions": [
+        "La démocratie est présentée comme l'aboutissement d'un processus",
+        "Le pays adopte un régime parlementaire",
+        "La révolution progressiste populaire est proclamée",
+        "La Révolution démocratique et populaire de 1983 est restaurée"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : la révolution progressiste populaire est proclamée, et la démocratie est présentée comme l'aboutissement d'un processus. B est fausse, aucun régime parlementaire n'est annoncé. D est fausse : la RPP de 2025 ne doit pas être confondue avec la Révolution démocratique et populaire de Sankara en 1983."
+    },
+    {
+      "id": "2025-04-q03",
+      "zone": "burkina",
+      "question": "Combien le Fonds de soutien patriotique a-t-il encaissé au premier trimestre 2025 ?",
+      "propositions": [
+        "150 milliards de FCFA",
+        "99 milliards de FCFA",
+        "33 031 991 476 FCFA",
+        "175 milliards de FCFA"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 33 031 991 476 FCFA encaissés entre le 1er janvier et le 23 mars 2025. A est fausse, 150 milliards est l'objectif de toute l'année 2025. B et D sont fausses : ce sont les montants collectés en 2023 et en 2024."
+    },
+    {
+      "id": "2025-04-q04",
+      "zone": "burkina",
+      "question": "Quelle progression les encaissements du Fonds de soutien patriotique ont-ils connue au premier trimestre 2025 par rapport à la même période en 2024 ?",
+      "propositions": [
+        "-6,55 %",
+        "+22,02 %",
+        "Aucune progression, les montants sont identiques",
+        "+77,39 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse est +6,55 %. A inverse le sens de la variation. B est fausse : 22,02 % est la part de l'objectif annuel de 150 milliards déjà atteinte. C est fausse car les encaissements ont bien augmenté. D est fausse : 77,39 % est la progression de l'année 2024 par rapport à 2023."
+    },
+    {
+      "id": "2025-04-q05",
+      "zone": "burkina",
+      "question": "Que réunit le complexe éducatif KoJUS, inauguré le 4 avril 2025 à Ouagadougou ?",
+      "propositions": [
+        "Une école militaire",
+        "Un lycée scientifique de la 6e à la terminale C",
+        "Un centre hospitalier universitaire",
+        "Un centre universitaire (entrepreneuriat, informatique, physique, chimie, biologie)"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : KoJUS réunit un lycée scientifique, de la 6e à la terminale C, et un centre universitaire tourné vers les sciences et la technologie. A est fausse, ce n'est pas une école militaire. C est fausse : le complexe ne comprend pas de centre hospitalier universitaire."
+    },
+    {
+      "id": "2025-04-q06",
+      "zone": "burkina",
+      "question": "Dans quelles villes les travaux d'assainissement et de drainage lancés le 5 avril 2025 doivent-ils être réalisés ?",
+      "propositions": [
+        "Ouagadougou, Bobo-Dioulasso et Koudougou",
+        "Bobo-Dioulasso, Banfora et Gaoua",
+        "Kaya, Ouahigouya et Dori",
+        "Bobo-Dioulasso, Kaya et Ouahigouya"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Bobo-Dioulasso, Kaya et Ouahigouya, trois villes secondaires. A, B et C sont fausses : Ouagadougou, Koudougou, Banfora, Gaoua et Dori ne font pas partie de ce projet d'environ 33 milliards de FCFA financé avec la Banque mondiale."
+    },
+    {
+      "id": "2025-04-q07",
+      "zone": "burkina",
+      "question": "Combien de projets le Bureau national des grands projets a-t-il validés le 7 avril 2025 ?",
+      "propositions": [
+        "28 projets sur 28",
+        "23 projets sur 28",
+        "27 projets sur 28",
+        "90 projets sur 100"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 27 projets validés sur 28 présentés. A est fausse, un projet n'a pas été validé. B est fausse : 23 est le nombre de projets payés par les usagers parmi les 27 validés. D est fausse : 90,26 % est la part des projets qui, selon le directeur exécutif, n'endettent pas forcément l'État."
+    },
+    {
+      "id": "2025-04-q08",
+      "zone": "burkina",
+      "question": "Que faut-il retenir de la session du Bureau national des grands projets du 7 avril 2025 ?",
+      "propositions": [
+        "Tous les projets validés sont déjà réalisés",
+        "27 projets sont validés sur 28 présentés",
+        "23 projets validés seront payés par les usagers",
+        "90,26 % des projets validés n'endettent pas forcément l'État, selon le directeur exécutif"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : 27 projets validés sur 28, dont 23 à paiement par les usagers, et 90,26 % qui n'endettent pas forcément l'État selon le directeur exécutif. A est fausse : les projets sont validés et le programme adopté, mais les chantiers restent à réaliser."
+    },
+    {
+      "id": "2025-04-q09",
+      "zone": "burkina",
+      "question": "Quelle est la mission de Faso Yaar, société d'État créée le 9 avril 2025 ?",
+      "propositions": [
+        "Exploiter les mines d'or de l'État",
+        "Gérer les aéroports du Burkina Faso",
+        "Approvisionner et distribuer les produits de grande consommation",
+        "Produire de l'électricité"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Faso Yaar approvisionne et distribue les produits de grande consommation, avec un capital de 2 milliards de FCFA. A, B et D sont fausses : ce sont les missions d'autres structures, pas celle de Faso Yaar."
+    },
+    {
+      "id": "2025-04-q10",
+      "zone": "burkina",
+      "question": "Quels chiffres le Conseil des ministres du 9 avril 2025 fixe-t-il pour le coton ?",
+      "propositions": [
+        "Objectif de 550 000 tonnes de coton graine pour 2025-2026",
+        "Subvention de 5 milliards de FCFA pour les intrants",
+        "Objectif de 1 million de tonnes de coton graine",
+        "Subvention de 50 milliards de FCFA pour les intrants"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 550 000 tonnes visées pour la campagne 2025-2026 et 5 milliards de FCFA de subvention pour les intrants. C et D sont fausses : elles multiplient les vrais chiffres, 550 000 tonnes et 5 milliards, par environ deux et par dix."
+    },
+    {
+      "id": "2025-04-q11",
+      "zone": "burkina",
+      "question": "Comment la CAN U17 2025 s'est-elle terminée pour les Étalons cadets ?",
+      "propositions": [
+        "Champions d'Afrique",
+        "Finalistes battus par le Mali",
+        "Troisièmes, médaillés de bronze",
+        "Quatrièmes, battus aux tirs au but en petite finale"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : battus 0-2 par le Mali en demi-finale, puis 1-1 et défaite aux tirs au but contre la Côte d'Ivoire en petite finale, les cadets terminent quatrièmes. A et B sont fausses, ils n'ont pas atteint la finale. C est fausse : le bronze revient à la Côte d'Ivoire."
+    },
+    {
+      "id": "2025-04-q12",
+      "zone": "burkina",
+      "question": "Qui était le sélectionneur des Étalons U17 à la CAN U17 2025 au Maroc ?",
+      "propositions": [
+        "Paulo Duarte",
+        "Hubert Velud",
+        "Brama Traoré",
+        "Kamou Malo"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. Le sélectionneur des cadets était Oscar Barro. A, B, C et D sont fausses : ce sont des noms liés à la sélection senior des Étalons, pas à l'équipe U17 de 2025."
+    },
+    {
+      "id": "2025-04-q13",
+      "zone": "burkina",
+      "question": "Comment faut-il présenter l'assaut contre la Présidence annoncé le 21 avril 2025 ?",
+      "propositions": [
+        "Comme un fait établi par une enquête internationale",
+        "Comme une annonce du gouvernement burkinabè, avec ses accusations",
+        "Comme un coup d'État réussi le 16 avril 2025",
+        "Comme une rumeur démentie par le ministre de la Sécurité"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le ministre Mahamadou Sana annonce un assaut prévu le 16 avril et déjoué, avec des accusations contre un centre d'opérations à Abidjan. A est fausse, aucune enquête internationale n'établit ces accusations. C est fausse, l'assaut est annoncé comme déjoué. D est fausse, c'est le ministre lui-même qui fait l'annonce."
+    },
+    {
+      "id": "2025-04-q14",
+      "zone": "burkina",
+      "question": "Qui remporte le Kundé d'or 2025, le 25 avril à Ouaga 2000 ?",
+      "propositions": [
+        "Floby",
+        "Miss Tanya",
+        "Kayawoto",
+        "Smarty"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Floby, de son vrai nom Florent Bélemgnègré, remporte le Kundé d'or avec l'album « Burkina Faso ». B est fausse : Miss Tanya remporte le Kundé du public et le titre de meilleure artiste féminine. C était finaliste mais pas vainqueur, et D n'a pas remporté le trophée en 2025."
+    },
+    {
+      "id": "2025-04-q15",
+      "zone": "burkina",
+      "question": "Que faut-il retenir des Kundé 2025 ?",
+      "propositions": [
+        "Floby remporte son premier Kundé d'or",
+        "Floby remporte son troisième Kundé d'or, après 2010 et 2019",
+        "Miss Tanya remporte le Kundé du public",
+        "La cérémonie a lieu à Bobo-Dioulasso"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : troisième Kundé d'or pour Floby après 2010 et 2019, et Kundé du public pour Miss Tanya. A est fausse, ce n'est pas son premier trophée. D est fausse : la cérémonie se tient à la salle des Banquets de Ouaga 2000, à Ouagadougou."
+    },
+    {
+      "id": "2025-04-q16",
+      "zone": "burkina",
+      "question": "Que décide le Conseil des ministres du 24 avril 2025 pour 158 enfants ?",
+      "propositions": [
+        "Ils deviennent pupilles de la Nation",
+        "Ce sont des enfants mineurs de membres des FDS et d'agents publics tombés ou blessés en opération",
+        "Le décret est présenté par le ministre de la Justice, Edasso Rodrigue Bayala",
+        "L'État prend ces enfants sous sa protection"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Toutes les propositions sont justes : le 24 avril 2025, 158 enfants mineurs de membres des forces de défense et de sécurité et d'agents publics deviennent pupilles de la Nation, par un décret présenté par le ministre de la Justice Edasso Rodrigue Bayala, et l'État les prend sous sa protection."
+    },
+    {
+      "id": "2025-04-q17",
+      "zone": "burkina",
+      "question": "À quoi répond la journée mondiale de soutien au capitaine Ibrahim Traoré, le 30 avril 2025 ?",
+      "propositions": [
+        "Aux propos du général américain Michael Langley sur les réserves d'or",
+        "À la visite du président américain à Ouagadougou",
+        "À un appel officiel du gouvernement burkinabè",
+        "À une décision de la CEDEAO de sanctionner le Burkina Faso"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : la mobilisation répond aux propos du général Langley, commandant de l'US AFRICOM, sur l'usage des réserves d'or. B est fausse, aucune visite présidentielle américaine n'a lieu. C est fausse : l'appel vient de la CNAVC, la Coordination nationale des associations de veille citoyenne, pas du gouvernement. D est fausse : ce n'est pas une sanction de la CEDEAO qui déclenche la journée."
+    },
+    {
+      "id": "2025-04-q18",
+      "zone": "region",
+      "question": "Où et quand a lieu la première consultation entre l'AES et la Russie ?",
+      "propositions": [
+        "À Bamako, le 3 avril 2025",
+        "À Moscou, le 3 avril 2025",
+        "À Ouagadougou, le 10 avril 2025",
+        "À Niamey, le 18 avril 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : première consultation AES-Russie à Moscou, le 3 avril 2025, avec Sergueï Lavrov. A, C et D sont fausses : Bamako, Ouagadougou et Niamey ne sont pas le lieu de cette première consultation, même si les trois ministres de l'AES y participent."
+    },
+    {
+      "id": "2025-04-q19",
+      "zone": "region",
+      "question": "Que décide la première consultation AES-Russie de Moscou ?",
+      "propositions": [
+        "La Russie soutient l'opérationnalisation de la Force unifiée de l'AES",
+        "Le Burkina Faso quitte l'AES pour rejoindre la Russie",
+        "La CEDEAO est dissoute",
+        "Les consultations AES-Russie auront lieu chaque année, en alternance"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : soutien russe à la Force unifiée de l'AES, équipements et formations, et consultations annuelles en alternance. B est fausse, le Burkina Faso reste dans l'AES. C est fausse : la CEDEAO n'est pas dissoute à Moscou."
+    },
+    {
+      "id": "2025-04-q20",
+      "zone": "region",
+      "question": "Que se passe-t-il le 6 avril 2025 après la destruction du drone malien près de Tinzaouatine ?",
+      "propositions": [
+        "Le Mali déclare la guerre à l'Algérie",
+        "L'Algérie rejoint l'AES",
+        "L'AES rappelle pour consultations ses ambassadeurs accrédités à Alger",
+        "La CEDEAO envoie des troupes à la frontière"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le Collège des chefs d'État de l'AES rappelle les ambassadeurs du Mali, du Burkina Faso et du Niger accrédités à Alger. A est fausse, il n'y a pas de déclaration de guerre. B est fausse, l'Algérie ne rejoint pas l'AES. D est fausse : la CEDEAO appelle au dialogue, elle n'envoie pas de troupes."
+    },
+    {
+      "id": "2025-04-q21",
+      "zone": "region",
+      "question": "Que faut-il retenir de la crise du drone entre le Mali et l'Algérie, début avril 2025 ?",
+      "propositions": [
+        "L'Algérie affirme d'abord que le drone avait pénétré son espace aérien de deux kilomètres",
+        "Le Mali dénonce une action hostile",
+        "Les deux pays signent un accord de paix le 6 avril",
+        "Mali et Algérie ferment chacun leur espace aérien à l'autre"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : l'Algérie parle d'abord d'une intrusion de deux kilomètres, le Mali dénonce une action hostile, et les deux pays ferment réciproquement leur espace aérien. C est fausse : aucun accord de paix n'est signé le 6 avril, jour du rappel des ambassadeurs de l'AES."
+    },
+    {
+      "id": "2025-04-q22",
+      "zone": "region",
+      "question": "Quels chiffres le Conseil des ministres de l'UEMOA présente-t-il à Dakar le 3 avril 2025 ?",
+      "propositions": [
+        "Croissance de 6,2 % en 2024 dans l'Union",
+        "Inflation de 4,1 % au quatrième trimestre 2024",
+        "Prévision de croissance de 6,3 % pour 2025",
+        "Croissance de 2,8 % en 2024 dans l'Union"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : croissance de 6,2 % en 2024 et prévision de 6,3 % pour 2025. B est fausse : l'inflation est de 2,9 % au quatrième trimestre 2024 ; 4,1 % était le chiffre du trimestre précédent. D est fausse : 2,8 % est la prévision de croissance mondiale du FMI pour 2025, pas celle de l'UEMOA en 2024."
+    },
+    {
+      "id": "2025-04-q23",
+      "zone": "region",
+      "question": "Avec quel pourcentage Brice Clotaire Oligui Nguema est-il élu président du Gabon le 12 avril 2025 ?",
+      "propositions": [
+        "53,66 %",
+        "94,85 %",
+        "86,72 %",
+        "89,77 %"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 94,85 % des suffrages, soit 588 074 voix, selon les résultats définitifs proclamés le 25 avril par la Cour constitutionnelle. A, C et D sont fausses : aucun de ces pourcentages ne correspond au score d'Oligui Nguema ; les résultats provisoires du lendemain du vote donnaient d'ailleurs 90,35 %."
+    },
+    {
+      "id": "2025-04-q24",
+      "zone": "region",
+      "question": "Quelle est la durée du mandat du président de la République au Gabon selon la Constitution de 2024 ?",
+      "propositions": [
+        "Sept ans, sans renouvellement",
+        "Cinq ans, renouvelable une fois",
+        "Dix ans, renouvelable une fois",
+        "Quatre ans, sans renouvellement"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse est : sept ans, renouvelable une seule fois. A donne la bonne durée mais se trompe sur le renouvellement. B, C et D donnent de mauvaises durées. Retiens le chiffre : sept ans au Gabon, contre cinq ans dans la plupart des pays de la région."
+    },
+    {
+      "id": "2025-04-q25",
+      "zone": "region",
+      "question": "Quel organe le président nigérien Abdourahamane Tiani organise-t-il par ordonnance le 18 avril 2025 ?",
+      "propositions": [
+        "Le Conseil consultatif de la Refondation (CCR)",
+        "L'Assemblée nationale élue",
+        "La Cour constitutionnelle",
+        "Le Conseil économique et social"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : l'ordonnance fixe les missions, la composition et le fonctionnement du Conseil consultatif de la Refondation, prévu par l'article 68 de la Charte de la Refondation. B est fausse, le CCR n'est pas une assemblée élue. C et D sont fausses : ce ne sont pas les organes visés par l'ordonnance du 18 avril."
+    },
+    {
+      "id": "2025-04-q26",
+      "zone": "region",
+      "question": "Pourquoi les ministres de la CEDEAO se réunissent-ils à Accra les 22 et 23 avril 2025 ?",
+      "propositions": [
+        "Pour réintégrer immédiatement le Burkina Faso, le Mali et le Niger",
+        "Pour examiner le plan de contingence et les modalités du retrait des trois pays de l'AES",
+        "Pour élire un nouveau président de la Commission",
+        "Pour lancer la monnaie unique Eco"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : session extraordinaire sur le plan de contingence et les modalités de retrait du Burkina Faso, du Mali et du Niger, effectif depuis le 29 janvier 2025. A est fausse, il ne s'agit pas d'une réintégration. C et D sont fausses : ni élection à la Commission ni lancement de l'Eco ne sont à l'ordre du jour d'Accra."
+    },
+    {
+      "id": "2025-04-q27",
+      "zone": "region",
+      "question": "Que recommandent les concertations des forces vives au Mali, les 28 et 29 avril 2025 ?",
+      "propositions": [
+        "Dissoudre les partis politiques et les réorganiser par une nouvelle loi",
+        "Supprimer le financement public des partis politiques",
+        "Installer Assimi Goïta comme président pour cinq ans renouvelables à partir de 2025",
+        "Organiser une élection présidentielle dans les trois mois"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : dissolution et réorganisation des partis, suppression de leur financement public, et mandat de cinq ans renouvelable pour Assimi Goïta. D est fausse : les concertations ne fixent pas d'élection présidentielle sous trois mois. Et retiens le piège : en avril, ce sont des recommandations, la dissolution effective vient en mai."
+    },
+    {
+      "id": "2025-04-q28",
+      "zone": "international",
+      "question": "Que décide Donald Trump le 9 avril 2025 au sujet des droits de douane ?",
+      "propositions": [
+        "Il supprime tous les droits de douane",
+        "Il quitte l'Organisation mondiale du commerce",
+        "Il suspend pour 90 jours les taux élevés pour la plupart des pays, ramenés à 10 %",
+        "Il taxe la Chine à 125 % avec effet immédiat"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : pause de 90 jours et taux ramené à 10 % pour la plupart des pays, mais 125 % pour la Chine. A est fausse : le taux de 10 % reste appliqué pendant les négociations. B est fausse, les États-Unis ne quittent pas l'OMC le 9 avril."
+    },
+    {
+      "id": "2025-04-q29",
+      "zone": "international",
+      "question": "Quel taux de droits de douane les États-Unis appliquent-ils aux produits chinois à partir du 9 avril 2025 ?",
+      "propositions": [
+        "104 %",
+        "10 %",
+        "84 %",
+        "34 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse est 125 %. A est fausse : 104 % était le taux atteint avant la nouvelle hausse du 9 avril. B est fausse : 10 % est le taux ramené pour la plupart des autres pays pendant la pause. C est fausse : 84 % était la riposte chinoise sur les produits américains. D est fausse : 34 % était le taux réciproque annoncé le 2 avril pour la Chine, avant l'escalade."
+    },
+    {
+      "id": "2025-04-q30",
+      "zone": "international",
+      "question": "Quel est le thème de l'Exposition universelle 2025 d'Osaka ?",
+      "propositions": [
+        "Progrès et harmonie pour l'humanité",
+        "La sagesse de la nature",
+        "Nourrir la planète, énergie pour la vie",
+        "Concevoir la société du futur, imaginer notre vie de demain"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : « Concevoir la société du futur, imaginer notre vie de demain », du 13 avril au 13 octobre 2025 sur l'île de Yumeshima. A est fausse : c'était le thème d'Osaka 1970. B est fausse : c'était celui de l'Expo 2005 à Aichi. C est fausse : c'était le thème de Milan 2015."
+    },
+    {
+      "id": "2025-04-q31",
+      "zone": "international",
+      "question": "Que faut-il retenir de la mort du pape François ?",
+      "propositions": [
+        "Il meurt le 21 avril 2025, jour du lundi de Pâques",
+        "Il avait 88 ans et douze ans de pontificat",
+        "Il était né Jorge Mario Bergoglio à Rome",
+        "Il meurt le dimanche de Pâques à Rome"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : mort le lundi de Pâques 21 avril 2025, à 88 ans, après douze ans de pontificat. C est fausse : Jorge Mario Bergoglio est né à Buenos Aires, en Argentine, pas à Rome. D est fausse : il meurt le lundi de Pâques, pas le dimanche, dans sa résidence de la Maison Sainte-Marthe au Vatican."
+    },
+    {
+      "id": "2025-04-q32",
+      "zone": "international",
+      "question": "Quel traité l'Inde suspend-elle après l'attentat de Pahalgam du 22 avril 2025 ?",
+      "propositions": [
+        "La déclaration de Tachkent",
+        "Le traité de Shimla",
+        "L'accord de Karachi",
+        "Les accords de Lahore"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte. La vraie réponse est le traité des eaux de l'Indus, qui partage les eaux du fleuve Indus entre l'Inde et le Pakistan. A, B, C et D sont fausses : ce sont d'autres accords indo-pakistanais, mais pas celui suspendu le 23 avril, après l'attentat qui a tué 26 personnes à Pahalgam."
+    }
+  ]
+}

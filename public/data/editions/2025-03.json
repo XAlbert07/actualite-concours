@@ -1,0 +1,1200 @@
+{
+  "id": "2025-03",
+  "type": "mois",
+  "titre": "Mars 2025",
+  "debut": "2025-03-01",
+  "fin": "2025-03-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "FESPACO 2025 : Dani Kouyaté remporte l'Étalon d'or de Yennenga pour « Katanga, la danse des scorpions », premier Burkinabè couronné depuis 1997.",
+      "probabilite": 5
+    },
+    {
+      "texte": "AES : retrait des trois pays de l'OIF annoncé le 18 mars, et prélèvement confédéral de 0,5 % sur les importations de pays tiers institué le 28 mars.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Niger : Charte de la refondation promulguée le 26 mars, Tiani président de la République, refondation de 60 mois modulables, haoussa langue nationale.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Économie burkinabè : croissance de 5,1 % en 2024 présentée le 19 mars, retour des Faso Yaar annoncé ; Faso Mêbo reçoit plus de 900 engins le 27 mars.",
+      "probabilite": 4
+    },
+    {
+      "texte": "Kirsty Coventry élue le 20 mars première femme et première Africaine présidente du CIO, 10e présidente, mandat de 8 ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Climat : l'OMM confirme 2024 année la plus chaude en 175 ans, à 1,55 °C au-dessus de 1850-1900, probablement la première année au-dessus de 1,5 °C.",
+      "probabilite": 4
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-03-f01",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Palmarès officiel proclamé",
+      "titre": "FESPACO 2025 : l'Étalon d'or reste au Burkina après 28 ans",
+      "date": "2025-03-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'image : après **28 ans** d'attente, le plus grand prix du cinéma africain revient à un Burkinabè. À la clôture de la **29e édition** du FESPACO, **Dani Kouyaté** remporte l'**Étalon d'or de Yennenga**, doté de **20 millions de FCFA**, pour **« Katanga, la danse des scorpions »**. Le dernier Burkinabè couronné était Gaston Kaboré en **1997**. L'Étalon d'argent va au Somalien Mo Harawe, le bronze à la Zambienne Rungano Nyoni. **235 films** étaient en compétition.",
+      "pourquoi": "Le FESPACO est un classique des concours : édition, lauréat, film et les 28 ans d'attente sont des questions toutes faites. C'est aussi une fierté culturelle burkinabè à connaître.",
+      "aRetenir": "1er mars 2025 · 29e édition · Dani Kouyaté, « Katanga, la danse des scorpions » · Étalon d'or 20 millions FCFA · premier Burkinabè depuis Gaston Kaboré en 1997.",
+      "piege": "Ne confonds pas le Grand Prix fiction avec les autres Étalons d'or des catégories, comme le documentaire. Et le festival est biennal : la 30e édition est annoncée en 2027.",
+      "source": {
+        "nom": "Service d'information du gouvernement",
+        "url": "https://gouvernement.gov.bf/actualites/fespaco2025-katanga-la-danse-des-scorpions-de-dani-kouyate-remporte-letalon-dor-de-yennenga/",
+        "mention": "Source officielle ; recoupé par Sidwaya et LeFaso.net."
+      }
+    },
+    {
+      "id": "2025-03-f02",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé ; chiffres présentés par le gouvernement",
+      "titre": "Le Premier ministre présente la situation de la Nation à l'ALT",
+      "date": "2025-03-14",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends d'abord l'exercice : le Premier ministre vient rendre compte devant les députés. **Rimtalba Jean Emmanuel Ouédraogo** présente le bilan 2024 autour de **sept axes**, de la lutte contre le terrorisme à la souveraineté alimentaire. Il annonce **28 Bataillons d'intervention rapide (BIR)**, **13 Groupements d'unités mobiles d'intervention (GUMI)**, plus de **71 % du territoire reconquis** selon le gouvernement, **212 villages réinstallés** et plus d'**un million de personnes déplacées réinstallées**.",
+      "pourquoi": "C'est le rendez-vous institutionnel de l'année : nom du Premier ministre, lieu, date et grands chiffres annoncés peuvent tomber. Retiens que ce sont des chiffres du gouvernement, présentés comme tels.",
+      "aRetenir": "14 mars 2025 · ALT, Ouagadougou · Rimtalba Jean Emmanuel Ouédraogo · 7 axes · 28 BIR, 13 GUMI · plus de 71 % du territoire reconquis selon le gouvernement.",
+      "piege": "Ne confonds pas cet exposé du 14 mars avec la Déclaration de politique générale, prononcée environ trois mois plus tôt. Les pourcentages sont des annonces gouvernementales, pas des mesures indépendantes.",
+      "source": {
+        "nom": "Assemblée législative de Transition",
+        "url": "https://www.an.bf/130",
+        "mention": "Source officielle de l'ALT ; recoupé par Burkina24. Chiffres = déclarations du gouvernement."
+      }
+    },
+    {
+      "id": "2025-03-f03",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Fait rapporté et contesté",
+      "titre": "Solenzo : tueries de civils rapportées, gouvernement dément",
+      "date": "2025-03-10",
+      "lieu": "Solenzo, Boucle du Mouhoun",
+      "quoi": "Retiens surtout qu'il y a deux versions, et qu'aucune n'est tranchée dans les sources de mars. **Human Rights Watch** dit avoir examiné **11 vidéos** circulant à partir du 11 mars et compté **au moins 58 personnes mortes ou mourantes** autour de **Solenzo**, en estimant des milices pro-gouvernementales impliquées. Le **15 mars**, le gouvernement rejette l'implication de ses forces, dénonce une campagne de désinformation et parle de civils utilisés comme boucliers humains après des combats contre des terroristes.",
+      "pourquoi": "Un fait contesté peut tomber au concours sous forme de dates et de positions des acteurs. La bonne attitude : savoir qui dit quoi, sans transformer un bilan partiel en vérité officielle.",
+      "aRetenir": "10-11 mars 2025 · Solenzo · alerte de Human Rights Watch le 14 mars · démenti du gouvernement le 15 mars · bilan et responsabilités contestés.",
+      "piege": "Piège majeur : aucun bilan exact n'est établi. 58, c'est le comptage prudent des vidéos par HRW en mars, pas un chiffre officiel définitif.",
+      "source": {
+        "nom": "Human Rights Watch",
+        "url": "https://www.HRW.org/fr/news/2025/03/14/burkina-faso-des-milices-pro-gouvernementales-impliquees-dans-un-massacre",
+        "mention": "Version HRW ; démenti gouvernemental rapporté par Reuters. Fait contesté, bilan non établi."
+      }
+    },
+    {
+      "id": "2025-03-f04",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Lancé, réalisé",
+      "titre": "Sucre SN-SOSUCO : vente encadrée dans des boutiques témoins",
+      "date": "2025-03-10",
+      "lieu": "Ouagadougou",
+      "quoi": "L'idée est simple : quand le sucre devient trop cher en boutique, l'État vend directement au juste prix. Le ministre du Commerce **Serge Poda** lance la vente au détail du sucre de la **SN-SOSUCO** dans des points de vente dédiés. À Ouagadougou, Bobo-Dioulasso et Banfora, le kilo de sucre en morceaux coûte **800 FCFA**, le granulé **650 FCFA**, avec un plafond de **10 kg par personne** sur présentation d'une pièce d'identité. L'opération tombe pendant le jeûne musulman et le carême chrétien.",
+      "pourquoi": "C'est la vie chère et la réponse de l'État, un thème social très questionnable : prix, plafond et nom de la société sucrière se retiennent facilement.",
+      "aRetenir": "10 mars 2025 · Serge Poda · SN-SOSUCO · 800 FCFA le kilo en morceaux, 650 FCFA le granulé à Ouagadougou, Bobo-Dioulasso et Banfora · plafond 10 kg par personne.",
+      "piege": "Dans la plupart des autres localités, ajoute 25 FCFA de transport : 825 et 675 FCFA (Banfora reste au prix de base). Ne confonds pas le lancement national du 10 mars avec les lancements régionaux des 18-19 mars.",
+      "source": {
+        "nom": "LibreInfo",
+        "url": "https://libreinfo.net/burkina-letat-ouvre-des-points-de-vente-du-sucre-de-la-sn-sosuco/",
+        "mention": "Recoupé par l'AIB pour les déclinaisons régionales à Koudougou et dans le Gourma."
+      }
+    },
+    {
+      "id": "2025-03-f05",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réforme annoncée, en cours de mise en œuvre",
+      "titre": "Gratuité des soins : les formations sanitaires payées chaque mois",
+      "date": "2025-03-14",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends le problème : quand l'État rembourse les soins gratuits avec retard, les formations sanitaires manquent d'argent pour fonctionner. Devant l'ALT, le Premier ministre annonce le passage d'un virement **trimestriel** à un virement **mensuel**, grâce à la feuille individuelle de gratuité. Il cite aussi la disponibilité des médicaments essentiels traceurs, passée selon lui de **27 % en avril 2024 à 72 % en février 2025** après la transformation de la CAMEG en société d'État.",
+      "pourquoi": "La gratuité des soins est un acquis social connu des concours ; le changement de rythme de paiement et les deux pourcentages sont la nouveauté à retenir.",
+      "aRetenir": "14 mars 2025 · annonce devant l'ALT · virement trimestriel → mensuel · médicaments traceurs : 27 % (avril 2024) → 72 % (février 2025) selon le Premier ministre.",
+      "piege": "Ce n'est pas la création de la gratuité des soins, elle existait déjà : c'est la réforme de son paiement. Date le fait du 14 mars, pas du 15, jour de la dépêche.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=109932",
+        "mention": "Virement mensuel rapporté par l'AIB le 15 mars 2025 ; disponibilité des médicaments traceurs citée par le Premier ministre dans ses réponses aux députés. Chiffres présentés par le gouvernement."
+      }
+    },
+    {
+      "id": "2025-03-f06",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Bilan présenté ; prévisions et annonce",
+      "titre": "Croissance de 5,1 % en 2024 et retour annoncé des Faso Yaar",
+      "date": "2025-03-19",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le chiffre central : la croissance a atteint **5,1 % en 2024**, avec une inflation de **4,2 %** en fin d'année, selon le ministre de l'Économie **Aboubakar Nacanabo** en Conseil des ministres. Les recettes fiscales ont progressé de **205 milliards de FCFA** entre 2023 et 2024. Pour 2025, le gouvernement vise au moins **5,6 %**. Le président du Faso ordonne aussi de recréer des unités de distribution inspirées des **« Faso Yaar »** pour maîtriser les prix.",
+      "pourquoi": "Économie et vie chère ensemble : le 5,1 %, le ministre et les Faso Yaar forment un beau trio de questions. Distingue bien le bilan 2024 des prévisions 2025.",
+      "aRetenir": "19 mars 2025 · Aboubakar Nacanabo · croissance 2024 : 5,1 % · inflation 4,2 % · prévision 2025 : au moins 5,6 % · retour annoncé des Faso Yaar.",
+      "piege": "Les Faso Yaar n'étaient pas rouverts le 19 mars : c'est une instruction et une annonce. Et le taux de croissance 2023 diverge selon les textes officiels, ne le retiens pas.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-19-mars-2025/",
+        "mention": "Source officielle ; compte rendu repris par Burkina24. Divergence interne sur le taux 2023, écarté."
+      }
+    },
+    {
+      "id": "2025-03-f07",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Étalons : six points sur six en éliminatoires du Mondial 2026",
+      "date": "2025-03-24",
+      "lieu": "Bissau, Guinée-Bissau",
+      "quoi": "Deux matchs, deux victoires, six points : voilà le résumé. Le Burkina Faso bat **Djibouti 4-1 le 21 mars**, puis la **Guinée-Bissau 2-1 le 24 mars à Bissau**, grâce à un doublé de **Lassina Traoré**. Les Étalons de **Brama Traoré** atteignent **11 points** et la deuxième place du groupe A, derrière l'Égypte, dans les éliminatoires de la Coupe du monde 2026.",
+      "pourquoi": "Le sport burkinabè tombe régulièrement : scores, buteur et sélectionneur sont les éléments à mémoriser, avec le groupe et le classement provisoire.",
+      "aRetenir": "21 mars : Burkina 4-1 Djibouti · 24 mars à Bissau : Guinée-Bissau 1-2 Burkina, doublé de Lassina Traoré · 11 points, 2e du groupe A derrière l'Égypte.",
+      "piege": "Le classement du 24 mars était provisoire, l'Égypte avait un match en moins. La minute du second but varie selon les sources : ne la retiens pas.",
+      "source": {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/fr/infos/coupe-du-monde-2026-le-burkina-faso-bat-la-guinee-bissau-et-garde-espoir-le-mali-tenu-en-echec-par-la-republique-centrafricaine/",
+        "mention": "Source CAF ; recoupé par Minute.bf et Sport News Africa."
+      }
+    },
+    {
+      "id": "2025-03-f08",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Décret adopté ; mise en place à suivre",
+      "titre": "Conseil de l'école : APE, AME et COGES remplacés",
+      "date": "2025-03-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le changement d'organisation : une seule structure pour accompagner l'école. Le Conseil des ministres adopte le décret créant le **Conseil de l'école**, qui doit remplacer les **Associations de parents d'élèves (APE)**, les **Associations de mères éducatrices (AME)** et les **Comités de gestion d'écoles (COGES)**. La réforme fait partie de l'Initiative présidentielle pour une éducation de qualité pour tous, l'**IPEQ**.",
+      "pourquoi": "C'est une réforme d'éducation concrète, avec trois sigles connus à relier à la nouvelle structure : parfait pour un QCM de sigles et de dates.",
+      "aRetenir": "26 mars 2025 · Conseil des ministres · Conseil de l'école remplace APE, AME et COGES · dans le cadre de l'IPEQ.",
+      "piege": "Décret adopté ne veut pas dire anciens organes déjà disparus partout en mars. Le même jour, la Société de transit et de logistique du Burkina Faso est aussi créée : ne la mets pas à l'Éducation.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-26-mars-2025/",
+        "mention": "Source officielle ; compte rendu du Conseil des ministres repris par Burkina24."
+      }
+    },
+    {
+      "id": "2025-03-f09",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Lancé, réalisé",
+      "titre": "Journées d'engagement patriotique : « Pour l'ordre et la discipline »",
+      "date": "2025-03-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Deux fois par an, quinze jours pour rappeler le civisme : voilà les **Journées nationales d'engagement patriotique et de participation citoyenne**, les JEPPC. La première phase de la **deuxième édition** est lancée le 26 mars, jusqu'au **9 avril**, sous le thème **« Pour l'ordre et la discipline, je m'engage »**. Montées des couleurs, conférences dans les écoles et universités, actions de salubrité : le message du président du Faso est lu à la Primature par le Premier ministre.",
+      "pourquoi": "Thème, dates et édition sont mémorisables et typiques des questions de culture civique. Retiens aussi que les JEPPC reviennent chaque année aux mêmes dates.",
+      "aRetenir": "26 mars au 9 avril 2025 · 2e édition, première phase · thème : « Pour l'ordre et la discipline, je m'engage » · lancements fixés au 26 mars et au 2 octobre.",
+      "piege": "Première phase de la deuxième édition, pas première édition. Et ne confonds pas la conférence d'annonce du 18 mars avec le lancement du 26 mars.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/journees-nationales-dengagement-patriotique-et-de-la-participation-citoyenne-une-montee-solennelle-des-couleurs-pour-lancer-la-iie-edition/",
+        "mention": "Rapporté par Sidwaya et l'AIB ; annonce des dates par Burkina24."
+      }
+    },
+    {
+      "id": "2025-03-f10",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Remise réalisée ; objectif annoncé",
+      "titre": "Faso Mêbo reçoit plus de 900 engins pour les routes",
+      "date": "2025-03-27",
+      "lieu": "Ouagadougou",
+      "quoi": "Imagine une armée de machines pour désenclaver le pays : le président du Faso remet un premier lot de **plus de 900 engins** à l'Initiative présidentielle **Faso Mêbo**, coordonnée par le commandant **Zoodnoma Ahmed Sakandé**. Bulldozers, niveleuses, camions-bennes, bétonnières : la première phase d'acquisition est estimée à environ **200 milliards de FCFA**. L'objectif annoncé : bitumer **3 000 à 5 000 km de routes chaque année**.",
+      "pourquoi": "Faso Mêbo est une initiative présidentielle emblématique : coordonnateur, nombre d'engins et objectif routier sont très questionnables.",
+      "aRetenir": "27 mars 2025 · plus de 900 engins remis · coordonnateur Zoodnoma Ahmed Sakandé · environ 200 milliards FCFA · objectif 3 000 à 5 000 km bitumés par an.",
+      "piege": "« Plus de 900 », pas « un millier » comme certains titres. Et les kilomètres sont un objectif annoncé, pas un résultat de mars 2025.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/remise-dequipements-a-linitiative-presidentielle-faso-mebo/",
+        "mention": "Source officielle ; recoupé par Sidwaya."
+      }
+    },
+    {
+      "id": "2025-03-f11",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Réalisé ; bilan divergent selon les sources",
+      "titre": "Attaque du camp militaire de Diapaga",
+      "date": "2025-03-28",
+      "lieu": "Diapaga, Tapoa",
+      "quoi": "Le camp militaire de **Diapaga**, dans la Tapoa, est attaqué en fin d'après-midi par des combattants du **Groupe de soutien à l'islam et aux musulmans (GSIM)**. Le camp était tenu notamment par des soldats du **27e Bataillon d'intervention rapide** et des VDP en formation. RFI rapporte une cinquantaine de morts parmi les soldats et les VDP, avec des disparus, et des armes emportées ou incendiées. L'état-major n'avait pas encore communiqué au moment du reportage.",
+      "pourquoi": "C'est un fait de sécurité majeur du mois : date, lieu, unité et attaquant sont les éléments sûrs. Le bilan exact, lui, diverge selon les sources.",
+      "aRetenir": "28 mars 2025 · Diapaga, Tapoa · attaque du GSIM contre le camp du 27e BIR et des VDP · bilan rapporté d'une cinquantaine de morts, divergent selon les sources.",
+      "piege": "Ne confonds pas avec une autre attaque de Diapaga en mai 2025. Et ne présente aucun bilan comme officiel définitif : les sources donnent des chiffres différents.",
+      "source": {
+        "nom": "RFI via Le Matin d'Algérie",
+        "url": "https://lematindalgerie.com/burkina-faso-une-cinquantaine-de-soldats-et-de-vdp-tues/",
+        "mention": "Reportage RFI repris par Le Matin d'Algérie ; 27e BIR et attribution au GSIM recoupés par la presse. Bilans divergents selon les sources, aucun bilan officiel définitif."
+      }
+    },
+    {
+      "id": "2025-03-f12",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Première levée simultanée du drapeau de la Confédération AES",
+      "date": "2025-03-03",
+      "lieu": "Ouagadougou, Bamako et Niamey",
+      "quoi": "Le même matin, dans les trois capitales, le même drapeau monte : c'est la première levée simultanée des couleurs de la **Confédération des États du Sahel**. À Ouagadougou, le capitaine **Ibrahim Traoré** préside la cérémonie au palais de Koulouba, le drapeau confédéral, fond vert, hissé aux côtés du drapeau burkinabè. Le drapeau avait été dévoilé le **22 février 2025 à Bamako** lors d'une réunion ministérielle.",
+      "pourquoi": "Un symbole confédéral daté, c'est une question d'institutions toute faite : date, simultanéité dans les trois capitales et dévoilement en février.",
+      "aRetenir": "3 mars 2025 · levée simultanée à Ouagadougou, Bamako et Niamey · drapeau dévoilé le 22 février 2025 à Bamako · fond vert.",
+      "piege": "Dévoilement le 22 février ≠ première levée le 3 mars. Et Koulouba existe à Ouagadougou comme à Bamako : précise la capitale.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/ceremonie-de-montee-des-couleurs-a-la-presidence-du-faso-le-drapeau-de-la-confederation-des-etats-du-sahel-flotte-desormais-au-palais-presidentiel-de-koulouba/",
+        "mention": "Source officielle burkinabè ; simultanéité recoupée par les médias des trois pays."
+      }
+    },
+    {
+      "id": "2025-03-f13",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Décision en vigueur",
+      "titre": "BCEAO : taux directeurs maintenus pour l'UEMOA",
+      "date": "2025-03-05",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Retiens la décision : pas de baisse, pas de hausse. Le Comité de politique monétaire de la **BCEAO**, présidé par le gouverneur **Jean-Claude Kassi Brou**, maintient le principal taux directeur à **3,50 %** et le taux du guichet de prêt marginal à **5,50 %**, niveaux en vigueur depuis décembre 2023. La Banque estime la croissance de l'UEMOA à **6,2 % en 2024** et attend **6,3 % en 2025**, avec une inflation prévue en baisse à **2,7 %**.",
+      "pourquoi": "La BCEAO et ses taux sont des classiques d'économie : les deux taux, le gouverneur et le maintien sont à connaître, d'autant que le Burkina reste dans l'UEMOA.",
+      "aRetenir": "5 mars 2025 · Dakar · Jean-Claude Kassi Brou · taux directeur 3,50 % maintenu · prêt marginal 5,50 % · croissance UEMOA estimée 6,2 % en 2024.",
+      "piege": "3,50 % = taux directeur, 5,50 % = prêt marginal, ne les inverse pas. Et sortie de la CEDEAO ne veut pas dire sortie de l'UEMOA : les pays de l'AES y restent.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceaobissau.net/fr/communique-presse/reunion-ordinaire-du-comite-de-politique-monetaire-de-la-bceao-tenue-le-5-mars.html",
+        "mention": "Communiqué officiel ; repris par l'Agence de Presse Sénégalaise. Croissance/inflation = estimations et prévisions."
+      }
+    },
+    {
+      "id": "2025-03-f14",
+      "zone": "region",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 3,
+      "statut": "Accord signé ; lancement ultérieur",
+      "titre": "REWARD : un programme régional pour le riz ouest-africain",
+      "date": "2025-03-10",
+      "lieu": "Afrique de l'Ouest",
+      "quoi": "L'idée : produire assez de riz en Afrique de l'Ouest pour ne plus dépendre des importations. La **CEDEAO**, la **Banque africaine de développement** et **AfricaRice** signent l'accord du programme **REWARD**, une enveloppe globale d'environ **850 millions de dollars** répartie entre les pays participants, dont le Burkina Faso, le Mali et le Niger. L'objectif : l'**autosuffisance en riz d'ici 2035**, avec plus d'un million d'agriculteurs visés.",
+      "pourquoi": "Agriculture et intégration régionale ensemble : sigle REWARD, trois signataires et horizon 2035 sont les repères à retenir.",
+      "aRetenir": "10 mars 2025 · signature CEDEAO, BAD et AfricaRice · environ 850 millions de dollars d'enveloppe globale · autosuffisance en riz visée en 2035.",
+      "piege": "Mars 2025, c'est la signature, pas le lancement officiel, venu plus tard. Les 850 millions sont une enveloppe multi-pays, pas un don de la CEDEAO.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/la-cedeao-et-le-groupe-de-la-banque-africaine-de-developpement-lancent-le-projet-regional-multinational-de-la-cedeao-pour-le-developpement-de-chaines-de-valeur-resilientes-du-riz-reward-en-afrique-d/?lang=fr",
+        "mention": "Communiqué officiel de la CEDEAO ; date de signature selon la CEDEAO."
+      }
+    },
+    {
+      "id": "2025-03-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Direction en fonction",
+      "titre": "Mahmoud Ali Youssouf prend la tête de la Commission de l'UA",
+      "date": "2025-03-13",
+      "lieu": "Addis-Abeba, Éthiopie",
+      "quoi": "Retiens le passage de témoin : le Djiboutien **Mahmoud Ali Youssouf** prend officiellement ses fonctions de **président de la Commission de l'Union africaine**, succédant au Tchadien **Moussa Faki Mahamat** après huit ans. Il avait été élu le **15 février 2025** lors du 38e sommet ordinaire. L'Algérienne **Selma Malika Haddadi** devient vice-présidente. Le mandat est de **quatre ans, renouvelable une fois**.",
+      "pourquoi": "Les dirigeants des institutions africaines tombent souvent : nom, pays, prédécesseur et distinction élection/prise de fonction sont les points clés.",
+      "aRetenir": "13 mars 2025 · Addis-Abeba · Mahmoud Ali Youssouf (Djibouti) · succède à Moussa Faki Mahamat · vice-présidente Selma Malika Haddadi · mandat 4 ans renouvelable une fois.",
+      "piege": "Élection le 15 février ≠ prise de fonction le 13 mars. Et président de la Commission (Youssouf) ≠ président en exercice de l'Union (João Lourenço en 2025).",
+      "source": {
+        "nom": "Union africaine",
+        "url": "https://au.int/en/pressreleases/20250313/new-senior-leadership-african-union-commission-assumes-office",
+        "mention": "Communiqué officiel de l'Union africaine."
+      }
+    },
+    {
+      "id": "2025-03-f16",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Décision notifiée ; effet différé",
+      "titre": "Les trois pays de l'AES se retirent de la Francophonie",
+      "date": "2025-03-18",
+      "lieu": "Ouagadougou, Bamako et Niamey",
+      "quoi": "Décision commune et symbolique : les ministres des Affaires étrangères de la Confédération AES annoncent le retrait du Burkina Faso, du Mali et du Niger de l'**Organisation internationale de la Francophonie (OIF)**. Motif invoqué : des sanctions jugées sélectives et un mépris de leur souveraineté depuis les transitions. Les trois pays rappellent être **membres fondateurs**, via le sommet de Niamey du **20 mars 1970** qui avait créé l'ACCT, devenue OIF.",
+      "pourquoi": "Diplomatie et souveraineté, au cœur de l'actualité AES : date, motif et rappel de 1970 sont très questionnables, avec le piège de l'effet différé.",
+      "aRetenir": "18 mars 2025 · communiqué commun des trois ministres · retrait de l'OIF notifié · membres fondateurs via Niamey, 20 mars 1970.",
+      "piege": "Annonce le 18 mars, effet différé de six mois : pas une sortie immédiate. Et quitter l'OIF ne veut pas dire interdire la langue française.",
+      "source": {
+        "nom": "Le Sahel (communiqué AES)",
+        "url": "https://www.lesahel.org/communique-de-presse-des-ministres-des-affaires-etrangeres-de-la-confederation-des-etats-du-sahel-aes-le-burkina-faso-le-mali-et-le-niger-se-retirent-de-loif/",
+        "mention": "Communiqué officiel commun reproduit ; effet différé rapporté par RFI."
+      }
+    },
+    {
+      "id": "2025-03-f17",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Charte promulguée et en vigueur",
+      "titre": "Niger : Charte de la refondation et Tiani président de la République",
+      "date": "2025-03-26",
+      "lieu": "Niamey, Niger",
+      "quoi": "Retiens le changement de titre et de cadre : **Abdourahamane Tiani** promulgue la **Charte de la refondation**, à valeur constitutionnelle, issue des Assises nationales de février 2025. Il prend le titre de **président de la République**, est promu **général d'armée**, et la période de refondation est fixée à **60 mois modulables** selon la situation sécuritaire. La dissolution des partis politiques est annoncée le même jour. Le **haoussa** devient langue nationale, le français et l'anglais langues de travail.",
+      "pourquoi": "Un voisin de l'AES qui change de cadre institutionnel : 60 mois, titre de président et haoussa langue nationale sont des questions évidentes.",
+      "aRetenir": "26 mars 2025 · Niamey · Abdourahamane Tiani président de la République, général d'armée · refondation de 60 mois modulables · haoussa langue nationale.",
+      "piege": "« 60 mois modulables », pas un mandat électif : Tiani n'est pas élu, il change de titre. Haoussa = langue nationale, pas « langue officielle ».",
+      "source": {
+        "nom": "Agence Nigérienne de Presse",
+        "url": "https://anp.ne/le-general-tiani-desormais-president-de-la-republique-pour-5-ans-modulables-charte/",
+        "mention": "Agence officielle nigérienne ; recoupé par Anadolu."
+      }
+    },
+    {
+      "id": "2025-03-f18",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Entré en vigueur dès la signature",
+      "titre": "Prélèvement confédéral AES de 0,5 % sur les importations",
+      "date": "2025-03-28",
+      "lieu": "Bamako, Mali",
+      "quoi": "Comment financer la Confédération ? Par une petite taxe à la frontière. Le Collège des chefs d'État de l'AES institue le **Prélèvement Confédéral AES** : **0,5 %** de la valeur en douane des marchandises importées de **pays tiers**, collecté par les douanes nationales et reversé sous **15 jours** sur un compte spécial de la Confédération. Les produits originaires de l'AES, les dons humanitaires et les biens diplomatiques sont notamment exonérés. La décision est signée par **Assimi Goïta**, président en exercice de la Confédération.",
+      "pourquoi": "C'est la première ressource propre de la Confédération : taux, assiette et exemptions forment un QCM parfait, à distinguer des prélèvements CEDEAO et UEMOA.",
+      "aRetenir": "28 mars 2025 · Bamako · Prélèvement Confédéral AES de 0,5 % · importations de pays tiers seulement · reversement sous 15 jours · signé Assimi Goïta.",
+      "piege": "0,5 %, pas 5 %. Pays tiers uniquement, pas le commerce intra-AES. Décision signée le 28 mars et entrée en vigueur dès la signature.",
+      "source": {
+        "nom": "Ici Mali (texte de la décision)",
+        "url": "https://icimali.com/aes-decision-instituant-un-prelevement-confederal/",
+        "mention": "Texte de la décision reproduit ; recoupé par Agence Ecofin."
+      }
+    },
+    {
+      "id": "2025-03-f19",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Acceptation conditionnelle ; cessez-le-feu non appliqué",
+      "titre": "Ukraine : accord de Djeddah sur un cessez-le-feu de 30 jours",
+      "date": "2025-03-11",
+      "lieu": "Djeddah, Arabie saoudite",
+      "quoi": "Retiens la nuance : l'Ukraine dit oui, mais sous condition. À **Djeddah**, dans une déclaration conjointe avec les États-Unis, l'Ukraine se dit prête à accepter un **cessez-le-feu immédiat et temporaire de 30 jours**, prolongeable d'un commun accord, si la Russie l'accepte et l'applique en même temps. Les États-Unis annoncent reprendre l'aide sécuritaire et le partage de renseignements. Un accord sur les **ressources minérales critiques** ukrainiennes doit être conclu au plus vite.",
+      "pourquoi": "La guerre en Ukraine reste un sujet d'actualité internationale majeur : lieu, durée de 30 jours et condition russe sont les repères.",
+      "aRetenir": "11 mars 2025 · Djeddah · cessez-le-feu proposé de 30 jours · acceptation ukrainienne conditionnée à celle de la Russie · aide américaine reprise.",
+      "piege": "La Russie n'était pas à Djeddah : « prêt à accepter » ne veut pas dire cessez-le-feu appliqué. L'accord sur les minerais n'était pas encore signé.",
+      "source": {
+        "nom": "Département d'État américain",
+        "url": "https://www.state.gov/joint-statement-on-the-united-states-ukraine-meeting-in-jeddah",
+        "mention": "Déclaration conjointe officielle États-Unis-Ukraine."
+      }
+    },
+    {
+      "id": "2025-03-f20",
+      "zone": "international",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Procédure en cours ; présomption d'innocence",
+      "titre": "Rodrigo Duterte remis à la Cour pénale internationale",
+      "date": "2025-03-12",
+      "lieu": "La Haye, Pays-Bas",
+      "quoi": "Un ancien président devant la justice internationale : le Philippin **Rodrigo Duterte** est remis à la **Cour pénale internationale** après son arrestation par les autorités de son pays. Le mandat d'arrêt, d'abord secret le **7 mars**, est rendu public le **11 mars**. Il est soupçonné de **crimes contre l'humanité**, meurtre et tentative de meurtre, entre **2011 et 2019**, dans le contexte de la « guerre contre la drogue ». Première comparution le **14 mars** à La Haye.",
+      "pourquoi": "La CPI et ses procédures tombent en droit international : enchaînement des dates de mars et chefs de suspicion sont à retenir, sans parler de condamnation.",
+      "aRetenir": "Mandat secret 7 mars, public 11 mars · remise à la CPI le 12 mars 2025 · première comparution 14 mars · soupçonné de crimes contre l'humanité (2011-2019).",
+      "piege": "Arrestation et remise ne valent pas condamnation : présomption d'innocence. Distingue bien les quatre dates de mars.",
+      "source": {
+        "nom": "Cour pénale internationale",
+        "url": "https://www.icc-cpi.int/philippines",
+        "mention": "Source officielle de la CPI : dates et chefs de suspicion."
+      }
+    },
+    {
+      "id": "2025-03-f21",
+      "zone": "international",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Rapport officiel publié",
+      "titre": "Climat : 2024, première année au-dessus de 1,5 °C selon l'OMM",
+      "date": "2025-03-19",
+      "lieu": "Publication mondiale de l'OMM",
+      "quoi": "Le chiffre à retenir : **1,55 °C**. Dans son rapport sur l'état du climat mondial 2024, l'**Organisation météorologique mondiale** confirme que 2024 a été l'année la plus chaude des **175 ans d'observations**, à **1,55 °C au-dessus de la moyenne 1850-1900**. C'est probablement la **première année civile** à dépasser le seuil de **1,5 °C** de l'Accord de Paris.",
+      "pourquoi": "Climat et seuil de Paris : organisation, chiffre exact et année record sont des questions classiques d'environnement.",
+      "aRetenir": "Rapport publié le 19 mars 2025 · OMM · 2024 année la plus chaude en 175 ans d'observations · 1,55 °C au-dessus de 1850-1900 · probablement la première année au-dessus de 1,5 °C.",
+      "piege": "Rapport 2024 publié en mars 2025, ne mélange pas les années. Une seule année au-dessus de 1,5 °C ne signifie pas que l'objectif de long terme de Paris est définitivement franchi.",
+      "source": {
+        "nom": "Organisation météorologique mondiale",
+        "url": "https://wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2024",
+        "mention": "Rapport officiel de l'OMM ; chiffres et date de publication officiels."
+      }
+    },
+    {
+      "id": "2025-03-f22",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Élection confirmée ; prise de fonction le 23 juin 2025",
+      "titre": "Kirsty Coventry, première femme et première Africaine présidente du CIO",
+      "date": "2025-03-20",
+      "lieu": "Costa Navarino, Grèce",
+      "quoi": "Double première historique : la Zimbabwéenne **Kirsty Coventry**, ancienne nageuse de **41 ans**, est élue **10e présidente du Comité international olympique**, parmi 7 candidats, pour un mandat de **8 ans**. Elle devient la **première femme** et la **première Africaine** à diriger le CIO. Elle succède à **Thomas Bach**, président depuis 2013, avec une passation le **23 juin 2025**.",
+      "pourquoi": "Sport et institutions internationales, avec une Africaine au sommet : nom, pays, rang et double première sont très questionnables.",
+      "aRetenir": "20 mars 2025 · Costa Navarino, Grèce · Kirsty Coventry (Zimbabwe), 10e présidente du CIO · mandat de 8 ans · succède à Thomas Bach, passation le 23 juin 2025.",
+      "piege": "Élue le 20 mars, en fonction le 23 juin : distingue les deux dates. 10e présidente, pas 9e : Bach était le 9e.",
+      "source": {
+        "nom": "CIO",
+        "url": "https://www.olympics.com/ioc/news/kirsty-coventry-elected-ioc-president-the-first-female-president-in-ioc-history",
+        "mention": "Source officielle du CIO."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er mars 2025 ?",
+          "verso": "Clôture du 29e FESPACO : Étalon d'or pour Dani Kouyaté."
+        },
+        {
+          "recto": "3 mars 2025 ?",
+          "verso": "Première levée simultanée du drapeau de la Confédération AES dans les trois capitales."
+        },
+        {
+          "recto": "5 mars 2025 ?",
+          "verso": "BCEAO : taux directeur maintenu à 3,50 % pour l'UEMOA."
+        },
+        {
+          "recto": "10 mars 2025 ?",
+          "verso": "Lancement de la vente encadrée du sucre SN-SOSUCO ; signature du programme rizicole REWARD."
+        },
+        {
+          "recto": "11 mars 2025 ?",
+          "verso": "Djeddah : l'Ukraine accepte sous condition un cessez-le-feu de 30 jours."
+        },
+        {
+          "recto": "12 mars 2025 ?",
+          "verso": "Rodrigo Duterte remis à la Cour pénale internationale."
+        },
+        {
+          "recto": "13 mars 2025 ?",
+          "verso": "Mahmoud Ali Youssouf prend la tête de la Commission de l'Union africaine."
+        },
+        {
+          "recto": "14 mars 2025 ?",
+          "verso": "Exposé du Premier ministre sur la situation de la Nation devant l'ALT."
+        },
+        {
+          "recto": "18 mars 2025 ?",
+          "verso": "Les trois pays de l'AES annoncent leur retrait de l'OIF."
+        },
+        {
+          "recto": "19 mars 2025 ?",
+          "verso": "Croissance burkinabè de 5,1 % en 2024 présentée ; rapport OMM sur le climat 2024."
+        },
+        {
+          "recto": "20 mars 2025 ?",
+          "verso": "Kirsty Coventry élue présidente du CIO."
+        },
+        {
+          "recto": "26 mars 2025 ?",
+          "verso": "Conseil de l'école créé ; Charte de la refondation promulguée au Niger ; lancement des JEPPC."
+        },
+        {
+          "recto": "27 mars 2025 ?",
+          "verso": "Plus de 900 engins remis à Faso Mêbo."
+        },
+        {
+          "recto": "28 mars 2025 ?",
+          "verso": "Prélèvement confédéral AES institué ; attaque du camp de Diapaga."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Dani Kouyaté ?",
+          "verso": "Cinéaste burkinabè, Étalon d'or de Yennenga 2025 pour « Katanga, la danse des scorpions »."
+        },
+        {
+          "recto": "Rimtalba Jean Emmanuel Ouédraogo ?",
+          "verso": "Premier ministre du Burkina Faso, exposé sur la situation de la Nation le 14 mars 2025."
+        },
+        {
+          "recto": "Aboubakar Nacanabo ?",
+          "verso": "Ministre de l'Économie et des Finances, croissance de 5,1 % en 2024 présentée le 19 mars."
+        },
+        {
+          "recto": "Serge Poda ?",
+          "verso": "Ministre du Commerce, lancement de la vente encadrée du sucre SN-SOSUCO."
+        },
+        {
+          "recto": "Zoodnoma Ahmed Sakandé ?",
+          "verso": "Coordonnateur national de l'Initiative présidentielle Faso Mêbo."
+        },
+        {
+          "recto": "Lassina Traoré ?",
+          "verso": "Attaquant des Étalons, doublé à Bissau le 24 mars 2025."
+        },
+        {
+          "recto": "Jean-Claude Kassi Brou ?",
+          "verso": "Gouverneur de la BCEAO."
+        },
+        {
+          "recto": "Mahmoud Ali Youssouf ?",
+          "verso": "Djiboutien, président de la Commission de l'UA depuis le 13 mars 2025."
+        },
+        {
+          "recto": "Abdourahamane Tiani ?",
+          "verso": "Président de la République du Niger depuis la Charte de la refondation du 26 mars 2025."
+        },
+        {
+          "recto": "Kirsty Coventry ?",
+          "verso": "Zimbabwéenne, première femme et première Africaine présidente du CIO."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "28 ans ?",
+          "verso": "Attente du Burkina Faso pour un nouvel Étalon d'or, de 1997 à 2025."
+        },
+        {
+          "recto": "5,1 % ?",
+          "verso": "Croissance du Burkina Faso en 2024."
+        },
+        {
+          "recto": "800 et 650 FCFA ?",
+          "verso": "Prix du kilo de sucre en morceaux et granulé SN-SOSUCO à Ouagadougou."
+        },
+        {
+          "recto": "Plus de 900 ?",
+          "verso": "Engins remis à Faso Mêbo le 27 mars 2025."
+        },
+        {
+          "recto": "3,50 % et 5,50 % ?",
+          "verso": "Taux directeur et prêt marginal de la BCEAO, maintenus le 5 mars 2025."
+        },
+        {
+          "recto": "0,5 % ?",
+          "verso": "Prélèvement Confédéral AES sur les importations de pays tiers."
+        },
+        {
+          "recto": "60 mois ?",
+          "verso": "Durée modulable de la refondation au Niger selon la Charte du 26 mars 2025."
+        },
+        {
+          "recto": "850 millions de dollars ?",
+          "verso": "Enveloppe globale du programme rizicole régional REWARD."
+        },
+        {
+          "recto": "1,55 °C ?",
+          "verso": "Température moyenne 2024 au-dessus de 1850-1900 selon l'OMM."
+        },
+        {
+          "recto": "11 points ?",
+          "verso": "Total des Étalons après leurs deux victoires de mars 2025, deuxièmes du groupe A."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Drapeau AES : 22 février ou 3 mars ?",
+          "verso": "Dévoilé le 22 février à Bamako, levé simultanément le 3 mars dans les trois capitales."
+        },
+        {
+          "recto": "Retrait de l'OIF : effet immédiat ?",
+          "verso": "Non : annonce le 18 mars, effet différé de six mois."
+        },
+        {
+          "recto": "Prélèvement AES : 0,5 % ou 5 % ?",
+          "verso": "0,5 %, sur les importations de pays tiers seulement."
+        },
+        {
+          "recto": "Haoussa au Niger : langue officielle ?",
+          "verso": "Non : langue nationale ; français et anglais sont langues de travail."
+        },
+        {
+          "recto": "Faso Yaar rouverts le 19 mars ?",
+          "verso": "Non : retour ordonné et annoncé, pas encore réalisé."
+        },
+        {
+          "recto": "Gratuité des soins créée en mars 2025 ?",
+          "verso": "Non : elle existait ; mars réforme son paiement, de trimestriel à mensuel."
+        },
+        {
+          "recto": "Coventry présidente dès le 20 mars ?",
+          "verso": "Élue le 20 mars, entrée en fonction le 23 juin 2025."
+        },
+        {
+          "recto": "Duterte condamné par la CPI ?",
+          "verso": "Non : arrêté, remis et soupçonné ; présomption d'innocence."
+        },
+        {
+          "recto": "Solenzo : bilan définitif ?",
+          "verso": "Non : fait contesté, aucun bilan officiel définitif en mars 2025."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-03-q01",
+      "zone": "burkina",
+      "question": "Qui a remporté l'Étalon d'or de Yennenga au FESPACO 2025, et pour quel film ?",
+      "propositions": [
+        "Dani Kouyaté, pour « Katanga, la danse des scorpions »",
+        "Gaston Kaboré, pour « Buud Yam »",
+        "Mo Harawe, pour « The Village Next to Paradise »",
+        "Rungano Nyoni, pour « On Becoming a Guinea Fowl »"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Dani Kouyaté remporte l'Étalon d'or pour « Katanga, la danse des scorpions ». B est fausse : Gaston Kaboré l'avait gagné en 1997. C et D sont fausses : Mo Harawe reçoit l'argent, Rungano Nyoni le bronze."
+    },
+    {
+      "id": "2025-03-q02",
+      "zone": "burkina",
+      "question": "Que peut-on dire du FESPACO 2025 ?",
+      "propositions": [
+        "C'était la 29e édition",
+        "235 films étaient en compétition",
+        "L'Étalon d'or était doté de 20 millions de FCFA",
+        "Le Burkina attendait ce prix depuis 28 ans"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : 29e édition, 235 films en compétition, Étalon d'or doté de 20 millions de FCFA, et premier lauréat burkinabè depuis Gaston Kaboré en 1997, soit 28 ans."
+    },
+    {
+      "id": "2025-03-q03",
+      "zone": "burkina",
+      "question": "Lors de son exposé du 14 mars 2025 devant l'ALT, quels chiffres le Premier ministre a-t-il annoncés ?",
+      "propositions": [
+        "Un territoire entièrement reconquis à 100 %",
+        "28 Bataillons d'intervention rapide",
+        "13 Groupements d'unités mobiles d'intervention",
+        "Plus de 71 % du territoire reconquis selon le gouvernement"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : 28 BIR, 13 GUMI et plus de 71 % du territoire reconquis selon le gouvernement. A est fausse : le Premier ministre n'a jamais annoncé 100 %."
+    },
+    {
+      "id": "2025-03-q04",
+      "zone": "burkina",
+      "question": "Qui a présenté l'exposé sur la situation de la Nation le 14 mars 2025, et où ?",
+      "propositions": [
+        "Serge Poda, au site du SIAO",
+        "Aboubakar Nacanabo, en Conseil des ministres",
+        "Ibrahim Traoré, au palais de Koulouba",
+        "Rimtalba Jean Emmanuel Ouédraogo, devant l'ALT"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le Premier ministre Rimtalba Jean Emmanuel Ouédraogo présente l'exposé devant l'Assemblée législative de Transition. A est fausse : Serge Poda lance la vente du sucre au SIAO. B est fausse : Aboubakar Nacanabo présente les chiffres économiques en Conseil des ministres. C est fausse : Ibrahim Traoré ne prononce pas cet exposé."
+    },
+    {
+      "id": "2025-03-q05",
+      "zone": "burkina",
+      "question": "Que sait-on des tueries rapportées autour de Solenzo en mars 2025 ?",
+      "propositions": [
+        "La responsabilité des tueries a été établie par une enquête en mars",
+        "Le gouvernement a démenti l'implication de ses forces le 20 mars",
+        "Un bilan officiel définitif a été publié en mars",
+        "Human Rights Watch a compté au moins 58 morts ou mourants dans 11 vidéos"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : HRW compte au moins 58 morts ou mourants dans 11 vidéos. B est fausse sur la date : le démenti du gouvernement date du 15 mars, pas du 20. C et A sont fausses : ni bilan définitif ni responsabilité établie dans les sources de mars, le fait est contesté."
+    },
+    {
+      "id": "2025-03-q06",
+      "zone": "burkina",
+      "question": "À quel prix le kilo de sucre SN-SOSUCO en morceaux était-il vendu à Ouagadougou lors du lancement du 10 mars 2025 ?",
+      "propositions": [
+        "650 FCFA",
+        "1 000 FCFA",
+        "800 FCFA",
+        "825 FCFA"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 800 FCFA le kilo de sucre en morceaux à Ouagadougou, Bobo-Dioulasso et Banfora. A est fausse : 650 FCFA, c'est le granulé. B est fausse : 1 000 FCFA n'est pas le prix réglementaire annoncé. D est fausse : 825 FCFA, c'est le prix avec transport dans la plupart des autres localités."
+    },
+    {
+      "id": "2025-03-q07",
+      "zone": "burkina",
+      "question": "Quelles règles encadraient la vente du sucre SN-SOSUCO lancée le 10 mars 2025 ?",
+      "propositions": [
+        "Vente réservée aux commerçants grossistes",
+        "Plafond de 10 kg par personne",
+        "Sucre granulé à 800 FCFA le kilo à Ouagadougou",
+        "Présentation d'une pièce d'identité"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : plafond de 10 kg par personne et pièce d'identité exigée. C est fausse : le granulé coûtait 650 FCFA, 800 FCFA c'est le sucre en morceaux. A est fausse : la vente visait les consommateurs au détail, pas les grossistes."
+    },
+    {
+      "id": "2025-03-q08",
+      "zone": "burkina",
+      "question": "Qu'a annoncé le Premier ministre en mars 2025 sur le paiement de la gratuité des soins ?",
+      "propositions": [
+        "La création de la gratuité des soins",
+        "Le passage d'un virement trimestriel à un virement mensuel",
+        "La suppression de la gratuité des soins",
+        "Le paiement direct des patients par l'État"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : passage d'un virement trimestriel à un virement mensuel aux formations sanitaires. A est fausse : la gratuité existait déjà. C et D sont fausses : ni suppression, ni paiement direct des patients annoncés."
+    },
+    {
+      "id": "2025-03-q09",
+      "zone": "burkina",
+      "question": "Selon le Premier ministre en mars 2025, comment la disponibilité des médicaments essentiels traceurs a-t-elle évolué ?",
+      "propositions": [
+        "De 72 % en avril 2024 à 27 % en février 2025",
+        "Elle est restée stable à 50 %",
+        "De 27 % en avril 2024 à 72 % en février 2025",
+        "Elle a atteint 100 % en février 2025"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : de 27 % en avril 2024 à 72 % en février 2025, après la transformation de la CAMEG en société d'État. A inverse les chiffres, B et D inventent des niveaux jamais annoncés."
+    },
+    {
+      "id": "2025-03-q10",
+      "zone": "burkina",
+      "question": "Quels chiffres économiques ont été présentés au Conseil des ministres du 19 mars 2025 ?",
+      "propositions": [
+        "Croissance de 6,2 % en 2024 au Burkina Faso",
+        "Prévision d'au moins 6,5 % de croissance en 2025",
+        "Croissance de 5,1 % en 2024",
+        "Inflation de 4,2 % fin 2024"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : 5,1 % de croissance en 2024 et 4,2 % d'inflation fin 2024. B est fausse : la prévision 2025 est d'au moins 5,6 %, pas 6,5 %. A est fausse : 6,2 %, c'est l'estimation de croissance de l'UEMOA en 2024 selon la BCEAO, pas celle du Burkina."
+    },
+    {
+      "id": "2025-03-q11",
+      "zone": "burkina",
+      "question": "Qu'a ordonné le président du Faso le 19 mars 2025 pour maîtriser les prix ?",
+      "propositions": [
+        "Le blocage de toutes les importations alimentaires",
+        "La recréation d'unités de distribution inspirées des Faso Yaar",
+        "La fermeture des boutiques témoins de sucre",
+        "La suppression de la SONAGESS"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : recréer des unités de distribution inspirées du modèle des Faso Yaar. C, D et A sont fausses : aucune de ces mesures n'a été annoncée ce jour-là."
+    },
+    {
+      "id": "2025-03-q12",
+      "zone": "burkina",
+      "question": "Quels ont été les résultats des Étalons en mars 2025 en éliminatoires du Mondial 2026 ?",
+      "propositions": [
+        "Qualification directe pour la Coupe du monde obtenue en mars",
+        "Victoire 4-1 contre Djibouti le 21 mars",
+        "Victoire 2-1 en Guinée-Bissau le 24 mars",
+        "Doublé de Brama Traoré à Bissau"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : 4-1 contre Djibouti le 21 mars et 2-1 à Bissau le 24 mars. D est fausse : le doublé est de Lassina Traoré, Brama Traoré est le sélectionneur. A est fausse : les Étalons sont deuxièmes du groupe A derrière l'Égypte, pas qualifiés en mars."
+    },
+    {
+      "id": "2025-03-q13",
+      "zone": "burkina",
+      "question": "Combien de points les Étalons comptaient-ils après leurs deux matchs de mars 2025, et à quelle place du groupe A ?",
+      "propositions": [
+        "11 points, deuxièmes derrière l'Égypte",
+        "6 points, premiers du groupe",
+        "11 points, premiers devant l'Égypte",
+        "9 points, troisièmes du groupe"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 11 points et la deuxième place du groupe A, derrière l'Égypte. B, C et D sont fausses : ni 6 points, ni première place, ni 9 points après ces deux victoires."
+    },
+    {
+      "id": "2025-03-q14",
+      "zone": "burkina",
+      "question": "Le Conseil de l'école créé le 26 mars 2025 doit remplacer quelles structures ?",
+      "propositions": [
+        "Les Associations de parents d'élèves (APE)",
+        "Les conseils municipaux",
+        "Les Associations de mères éducatrices (AME)",
+        "Les Comités de gestion d'écoles (COGES)"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : APE, AME et COGES sont les trois structures remplacées par le Conseil de l'école. B est fausse : les conseils municipaux ne sont pas concernés par ce décret."
+    },
+    {
+      "id": "2025-03-q15",
+      "zone": "burkina",
+      "question": "Quel était le thème des Journées d'engagement patriotique lancées le 26 mars 2025 ?",
+      "propositions": [
+        "« Investir au Burkina Faso »",
+        "« Mon assiette, ma fierté ! »",
+        "« Pour toutes les femmes et les filles »",
+        "« Pour l'ordre et la discipline, je m'engage »"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : « Pour l'ordre et la discipline, je m'engage ». B, C et A sont fausses : ce sont d'autres thèmes ou événements, pas celui des JEPPC de mars 2025."
+    },
+    {
+      "id": "2025-03-q16",
+      "zone": "burkina",
+      "question": "Que peut-on dire de la remise d'engins à Faso Mêbo le 27 mars 2025 ?",
+      "propositions": [
+        "5 000 km de routes déjà bitumés en mars 2025",
+        "Plus de 900 engins remis en premier lot",
+        "Première phase estimée à environ 200 milliards de FCFA",
+        "Coordonnateur : Serge Poda"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : plus de 900 engins et environ 200 milliards de FCFA pour la première phase. D est fausse : le coordonnateur est Zoodnoma Ahmed Sakandé, Serge Poda est ministre du Commerce. A est fausse : 3 000 à 5 000 km par an, c'est l'objectif annoncé, pas un résultat de mars."
+    },
+    {
+      "id": "2025-03-q17",
+      "zone": "burkina",
+      "question": "Quel objectif routier annuel est annoncé pour l'Initiative Faso Mêbo ?",
+      "propositions": [
+        "3 000 à 5 000 km bitumés par an",
+        "Aucun objectif chiffré n'a été annoncé",
+        "500 à 1 000 km bitumés par an",
+        "10 000 km bitumés par an"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : bitumer 3 000 à 5 000 km de routes chaque année. C et D donnent des fourchettes jamais annoncées, B est fausse car l'objectif chiffré existe bien."
+    },
+    {
+      "id": "2025-03-q18",
+      "zone": "burkina",
+      "question": "Que sait-on de l'attaque du camp militaire de Diapaga le 28 mars 2025 ?",
+      "propositions": [
+        "Elle a eu lieu dans la province du Soum",
+        "L'état-major avait publié un bilan officiel définitif dès le 28 mars",
+        "Elle a été menée par des combattants du GSIM",
+        "Le camp abritait des soldats du 27e BIR et des VDP en formation"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : attaque du GSIM contre le camp du 27e BIR et des VDP en formation. B est fausse : l'état-major n'avait pas encore communiqué au moment du reportage de RFI, et les bilans divergent. A est fausse : Diapaga est dans la Tapoa, pas le Soum."
+    },
+    {
+      "id": "2025-03-q19",
+      "zone": "burkina",
+      "question": "Quel prix le kilo de sucre granulé SN-SOSUCO coûtait-il à Ouagadougou au lancement du 10 mars 2025 ?",
+      "propositions": [
+        "800 FCFA",
+        "825 FCFA",
+        "675 FCFA",
+        "1 000 FCFA"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : le granulé coûtait 650 FCFA le kilo à Ouagadougou. A est fausse : 800 FCFA, c'est le sucre en morceaux. B et C sont fausses : 825 et 675 FCFA, ce sont les prix avec transport dans la plupart des autres localités. D est fausse : 1 000 FCFA n'est pas le prix réglementaire annoncé."
+    },
+    {
+      "id": "2025-03-q20",
+      "zone": "burkina",
+      "question": "En quelle année le Burkina Faso avait-il remporté son précédent Étalon d'or de Yennenga avant 2025 ?",
+      "propositions": [
+        "1995",
+        "1999",
+        "2001",
+        "2013"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : le précédent Étalon d'or burkinabè datait de 1997, avec « Buud Yam » de Gaston Kaboré. A, B, C et D donnent des années qui ne correspondent pas à cette victoire, d'où les 28 ans d'attente jusqu'en 2025."
+    },
+    {
+      "id": "2025-03-q21",
+      "zone": "region",
+      "question": "Quand le drapeau de la Confédération AES a-t-il été levé simultanément dans les trois capitales ?",
+      "propositions": [
+        "Le 28 mars 2025",
+        "Le 3 mars 2025",
+        "Le 22 février 2025",
+        "Le 18 mars 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : première levée simultanée le 3 mars 2025 à Ouagadougou, Bamako et Niamey. C est fausse : le 22 février, c'est le dévoilement à Bamako. D et A sont fausses : ce sont les dates du retrait de l'OIF et du prélèvement confédéral."
+    },
+    {
+      "id": "2025-03-q22",
+      "zone": "region",
+      "question": "Quelle décision la BCEAO a-t-elle prise le 5 mars 2025 ?",
+      "propositions": [
+        "Maintenir le taux directeur à 3,50 %",
+        "Hausser le taux directeur à 4,00 %",
+        "Baisser le taux directeur à 3,00 %",
+        "Maintenir le prêt marginal à 5,50 %"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : taux directeur maintenu à 3,50 % et prêt marginal à 5,50 %. C et B sont fausses : ni baisse ni hausse, la BCEAO a maintenu ses taux."
+    },
+    {
+      "id": "2025-03-q23",
+      "zone": "region",
+      "question": "Que vise le programme REWARD signé le 10 mars 2025 ?",
+      "propositions": [
+        "L'autosuffisance en riz de l'Afrique de l'Ouest d'ici 2035",
+        "Une enveloppe globale d'environ 85 millions de dollars",
+        "La participation du Burkina Faso, du Mali et du Niger",
+        "La construction d'une raffinerie d'or régionale"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : autosuffisance en riz visée en 2035 et participation des trois pays de l'AES. B est fausse : l'enveloppe globale est d'environ 850 millions de dollars, pas 85. D est fausse : REWARD concerne le riz, pas l'or."
+    },
+    {
+      "id": "2025-03-q24",
+      "zone": "region",
+      "question": "Qui a pris la tête de la Commission de l'Union africaine le 13 mars 2025 ?",
+      "propositions": [
+        "Moussa Faki Mahamat, du Tchad",
+        "João Lourenço, d'Angola",
+        "Mahmoud Ali Youssouf, de Djibouti",
+        "Selma Malika Haddadi, d'Algérie"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Mahmoud Ali Youssouf, de Djibouti. A est fausse : Moussa Faki Mahamat est le prédécesseur. B est fausse : João Lourenço est président en exercice de l'Union en 2025. D est fausse : Selma Malika Haddadi devient vice-présidente."
+    },
+    {
+      "id": "2025-03-q25",
+      "zone": "region",
+      "question": "Pourquoi les trois pays de l'AES ont-ils annoncé leur retrait de l'OIF le 18 mars 2025 ?",
+      "propositions": [
+        "En dénonçant des sanctions jugées sélectives et un mépris de leur souveraineté",
+        "Pour rejoindre une autre organisation de la Francophonie",
+        "Parce que le français y a été interdit",
+        "Parce que l'OIF a été dissoute"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : sanctions jugées sélectives et mépris de leur souveraineté depuis les transitions. C, D et B sont fausses : ni interdiction du français, ni dissolution de l'OIF, ni organisation de remplacement annoncée."
+    },
+    {
+      "id": "2025-03-q26",
+      "zone": "region",
+      "question": "Que prévoit la Charte de la refondation promulguée au Niger le 26 mars 2025 ?",
+      "propositions": [
+        "Des élections présidentielles immédiates en avril 2025",
+        "Une période de refondation de 60 mois modulables",
+        "Le haoussa comme langue nationale",
+        "Abdourahamane Tiani président de la République"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : 60 mois modulables, haoussa langue nationale, Tiani président de la République et général d'armée. A est fausse : aucune élection immédiate n'est prévue par la Charte."
+    },
+    {
+      "id": "2025-03-q27",
+      "zone": "region",
+      "question": "Comment fonctionne le Prélèvement Confédéral AES institué le 28 mars 2025 ?",
+      "propositions": [
+        "0,5 % de la valeur en douane des importations de pays tiers",
+        "Reversement sous 30 jours sur un compte spécial de la Confédération",
+        "Exonération des produits originaires de l'AES",
+        "Taxe de 5 % sur tout le commerce intra-AES"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : 0,5 % sur les importations de pays tiers et produits de l'AES exonérés. B est fausse : le reversement se fait sous 15 jours, pas 30. D est fausse : ni 5 %, ni taxation du commerce intra-AES."
+    },
+    {
+      "id": "2025-03-q28",
+      "zone": "region",
+      "question": "Qui a signé la décision instituant le Prélèvement Confédéral AES ?",
+      "propositions": [
+        "Ibrahim Traoré",
+        "Abdourahamane Tiani",
+        "Assimi Goïta",
+        "Jean-Claude Kassi Brou"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Assimi Goïta, président en exercice de la Confédération. A et B sont fausses : ce sont les deux autres chefs d'État de l'AES. D est fausse : Jean-Claude Kassi Brou est gouverneur de la BCEAO."
+    },
+    {
+      "id": "2025-03-q29",
+      "zone": "region",
+      "question": "Quel taux directeur principal la BCEAO appliquait-elle après sa réunion du 5 mars 2025 ?",
+      "propositions": [
+        "3,00 %",
+        "3,25 %",
+        "5,50 %",
+        "4,50 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : le taux directeur principal maintenu est de 3,50 %. A, B et D donnent des taux jamais décidés ce jour-là. C est fausse : 5,50 %, c'est le taux du guichet de prêt marginal, pas le taux directeur."
+    },
+    {
+      "id": "2025-03-q30",
+      "zone": "region",
+      "question": "En quelle année les trois pays de l'AES ont-ils participé à la fondation de l'ancêtre de l'OIF ?",
+      "propositions": [
+        "2005",
+        "1960",
+        "1965",
+        "1975"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : c'est en 1970, au sommet de Niamey du 20 mars, qu'est créée l'ACCT, devenue OIF. B, C et D sont des années voisines mais fausses. A est fausse : 2005 correspond à la transformation en OIF, pas à la fondation."
+    },
+    {
+      "id": "2025-03-q31",
+      "zone": "international",
+      "question": "Qu'a accepté l'Ukraine à Djeddah le 11 mars 2025 ?",
+      "propositions": [
+        "Le retrait immédiat de toutes ses troupes",
+        "Une proposition de cessez-le-feu de 30 jours, si la Russie l'accepte aussi",
+        "Un cessez-le-feu définitif signé avec la Russie",
+        "La cession de ses ressources minérales déjà signée"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : proposition de cessez-le-feu de 30 jours, conditionnée à l'acceptation et à l'application par la Russie. C, D et A sont fausses : ni accord définitif avec la Russie, ni accord minier signé, ni retrait de troupes."
+    },
+    {
+      "id": "2025-03-q32",
+      "zone": "international",
+      "question": "De quoi Rodrigo Duterte est-il soupçonné devant la CPI ?",
+      "propositions": [
+        "De crimes contre l'humanité entre 2011 et 2019",
+        "D'avoir été condamné en mars 2025",
+        "De fraude électorale aux Philippines",
+        "De crimes de guerre en Ukraine"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : soupçonné de crimes contre l'humanité, meurtre et tentative de meurtre, entre 2011 et 2019, dans la « guerre contre la drogue ». B est fausse : aucune condamnation en mars 2025. C et D sont fausses : ce ne sont pas les chefs retenus."
+    },
+    {
+      "id": "2025-03-q33",
+      "zone": "international",
+      "question": "Que dit le rapport de l'OMM publié le 19 mars 2025 ?",
+      "propositions": [
+        "2024 a été l'année la plus chaude en 175 ans d'observations",
+        "La température 2024 atteint 1,55 °C au-dessus de 1850-1900",
+        "Le réchauffement s'est arrêté en 2024",
+        "2024 est probablement la première année au-dessus de 1,5 °C"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : année la plus chaude en 175 ans, 1,55 °C au-dessus de la moyenne 1850-1900, première année au-dessus de 1,5 °C. C est fausse : le rapport confirme au contraire un record de chaleur."
+    },
+    {
+      "id": "2025-03-q34",
+      "zone": "international",
+      "question": "Qui est Kirsty Coventry, élue le 20 mars 2025 ?",
+      "propositions": [
+        "La 9e présidente du CIO",
+        "La première femme présidente du CIO",
+        "Une ancienne sprinteuse kényane",
+        "La première Africaine présidente du CIO"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : première femme et première Africaine présidente du CIO. C est fausse : Kirsty Coventry est une ancienne nageuse zimbabwéenne. A est fausse : elle est la 10e présidente, Thomas Bach était le 9e."
+    },
+    {
+      "id": "2025-03-q35",
+      "zone": "international",
+      "question": "À qui Kirsty Coventry succède-t-elle à la tête du CIO, et quand ?",
+      "propositions": [
+        "À Kirsty Coventry elle-même, réélue",
+        "À Thomas Bach, avec passation le 23 juin 2025",
+        "À Thomas Bach, dès le 20 mars 2025",
+        "À Moussa Faki Mahamat, le 13 mars 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : elle succède à Thomas Bach, président depuis 2013, avec passation le 23 juin 2025. A est fausse : Kirsty Coventry n'était pas présidente avant son élection. C est fausse : le 20 mars, c'est l'élection, pas l'entrée en fonction. D est fausse : Moussa Faki Mahamat dirigeait la Commission de l'Union africaine, pas le CIO."
+    },
+    {
+      "id": "2025-03-q36",
+      "zone": "international",
+      "question": "Quelle température moyenne l'OMM attribue-t-elle à l'année 2024 ?",
+      "propositions": [
+        "1,50 °C exactement au-dessus de 1850-1900",
+        "1,45 °C au-dessus de 1850-1900",
+        "1,75 °C au-dessus de 1850-1900",
+        "2,00 °C au-dessus de 1850-1900"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : l'OMM donne 1,55 °C au-dessus de la moyenne 1850-1900. A est fausse car ce n'est pas 1,50 °C exact, et B, C et D donnent des valeurs qui ne figurent pas dans le rapport."
+    }
+  ]
+}

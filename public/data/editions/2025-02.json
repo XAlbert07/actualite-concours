@@ -1,0 +1,1121 @@
+{
+  "id": "2025-02",
+  "type": "mois",
+  "titre": "Février 2025",
+  "debut": "2025-02-01",
+  "fin": "2025-02-28",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Projet foncier du 5 février : la terre à l'État, bail de 18 à 99 ans, pas de propriété rurale pour les étrangers.",
+      "probabilite": 5
+    },
+    {
+      "texte": "29e FESPACO ouvert le 22 février : thème « Cinémas d'Afrique et identités culturelles », Tchad invité d'honneur, 235 films.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Drapeau de la Confédération AES lancé le 22 février à Bamako : fond vert, logo au centre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Union africaine, 15 février : João Lourenço préside l'Union un an, Mahmoud Ali Youssouf la Commission quatre ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Élections allemandes du 23 février : CDU/CSU 28,5 % en tête, AfD deuxième à 20,8 %, participation 82,5 %.",
+      "probabilite": 5
+    },
+    {
+      "texte": "28 février à Washington : affrontement Trump-Zelensky, accord sur les minerais non signé.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-02-f01",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Lancement réalisé, ouvrages en projet",
+      "titre": "Forages profonds de 500 à 1 000 mètres lancés dans l'Ouest",
+      "date": "2025-02-01",
+      "lieu": "Souroukoudougou (Bama)",
+      "quoi": "Retiens l'idée : aller chercher l'eau très profond là où les forages ordinaires ne suffisent plus. Les travaux de **forages profonds de 500 à 1 000 mètres** sont lancés à Souroukoudougou, dans la commune de Bama. Le programme prévoit **16 ouvrages : 8 forages profonds et 8 piézomètres**, dans les Cascades et les Hauts-Bassins, avec un débit minimal attendu de **500 m³/h**. Le Président du Faso était représenté par son directeur de cabinet, le capitaine **Martha Céleste Anderson Dekomwin Medah**.",
+      "pourquoi": "C'est un fait d'eau et d'environnement très questionnable : la profondeur, le nombre d'ouvrages et les deux régions se prêtent bien aux QCM. Les piézomètres serviront aussi à mieux connaître l'eau souterraine de l'Ouest.",
+      "aRetenir": "1er février 2025 · Souroukoudougou (Bama) · 500 à 1 000 m · 16 ouvrages (8 forages + 8 piézomètres) · Cascades et Hauts-Bassins.",
+      "piege": "Ne confonds pas lancement et achèvement : en février, les travaux commencent, les 16 ouvrages ne sont pas encore réalisés. Et 16, c'est le total, pas le nombre de forages.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/assainissement-et-acces-a-leau-potable-a-louest-realiser-des-forages-profonds-et-stimuler-la-recherche/",
+        "mention": "Source officielle du lancement ; recoupée par LeFaso.net. Ouvrages annoncés, pas achevés."
+      }
+    },
+    {
+      "id": "2025-02-f02",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 5,
+      "statut": "Projet de loi adopté en Conseil des ministres",
+      "titre": "Réorganisation agraire et foncière : la terre à l'État dans le projet",
+      "date": "2025-02-05",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends d'abord le changement : dans le projet adopté en Conseil des ministres, **la terre appartient à l'État**. Le projet de loi de réorganisation agraire et foncière (RAF), présenté par le ministre **Aboubakar Nacanabo**, prévoit un bail de longue durée de **18 à 99 ans** pour la production agricole, la reconnaissance des droits coutumiers, et l'impossibilité pour un étranger de posséder un titre de propriété sur la terre rurale.",
+      "pourquoi": "C'est un sujet majeur de concours : foncier, souveraineté et agriculture se rejoignent. Retiens surtout le trio : terre à l'État, bail de 18 à 99 ans, pas de propriété rurale pour les étrangers.",
+      "aRetenir": "5 février 2025 · Conseil des ministres · terre à l'État · bail 18 à 99 ans · droits coutumiers reconnus.",
+      "piege": "Attention au statut : le 5 février, c'est un projet de loi adopté en Conseil des ministres, pas encore une loi en vigueur. Et un bail, même de 99 ans, ne transfère pas la propriété.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/reorganisation-agraire-et-fonciere-vers-une-reprise-en-main-par-letat/",
+        "mention": "Source officielle ; recoupée par Burkina24 et LeFaso.net. Projet, pas loi promulguée à cette date."
+      }
+    },
+    {
+      "id": "2025-02-f03",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Décret adopté, réalisé",
+      "titre": "255 enfants adoptés comme pupilles de la Nation",
+      "date": "2025-02-05",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte un décret qui fait de **255 enfants** des **pupilles de la Nation**. Le ministre de la Justice, **Edasso Rodrigue Bayala**, précise que c'est le **troisième décret du genre** : deux décrets précédents avaient déjà concerné **330 enfants en 2024**. L'État prend ainsi ces enfants sous sa protection particulière.",
+      "pourquoi": "C'est le volet social du mois, avec des chiffres nets à retenir : 255 en février 2025, 330 en 2024, troisième décret.",
+      "aRetenir": "5 février 2025 · 255 pupilles de la Nation · troisième décret · 330 enfants en 2024.",
+      "piege": "Ne mélange pas les chiffres : 255, c'est février 2025 ; 330, c'est le total des deux décrets de 2024. Et pupille de la Nation ne veut pas dire adoption par une famille.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/reorganisation-agraire-et-fonciere-vers-une-reprise-en-main-par-letat/",
+        "mention": "Compte rendu officiel du Conseil des ministres du 5 février ; recoupé par LeFaso.net et Burkina24."
+      }
+    },
+    {
+      "id": "2025-02-f04",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Lancement réalisé",
+      "titre": "« Alerte-BCLCC » : signaler la cybercriminalité en ligne",
+      "date": "2025-02-11",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le nom : **Alerte-BCLCC**. Le ministre de la Sécurité, **Mahamadou Sana**, lance cette plateforme de la Brigade centrale de lutte contre la cybercriminalité, commandée par **Bantida Samire Yoni**. Accessible sur **alerte.bclcc.gov.bf** et en application mobile, elle permet de signaler de manière confidentielle les escroqueries en ligne, les fausses informations et l'apologie du terrorisme.",
+      "pourquoi": "C'est le fait technologie du mois : un nom, une adresse, un ministre, une brigade. Il s'inscrit dans la stratégie nationale 2025-2029 contre la cybercriminalité.",
+      "aRetenir": "11 février 2025 · Alerte-BCLCC · alerte.bclcc.gov.bf · Mahamadou Sana · Bantida Samire Yoni.",
+      "piege": "Ne confonds pas la BCLCC, brigade de police contre la cybercriminalité, avec le CSC, régulateur des médias, ni avec la CIL, chargée des données personnelles. Et la plateforme existe aussi en version web, pas seulement en application.",
+      "source": {
+        "nom": "Ministère de la Sécurité",
+        "url": "https://www.securite.gov.bf/default-title?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=950&cHash=8dfe9d8c890085e02332cb820418ffbf",
+        "mention": "Source officielle du lancement ; recoupée par Wakat Séra, Studio Yafa et We Are Tech Africa."
+      }
+    },
+    {
+      "id": "2025-02-f05",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Projet de loi adopté, transmission à l'ALT accordée",
+      "titre": "Statut de la chefferie coutumière : projet adopté, sans rémunération",
+      "date": "2025-02-12",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte un projet de loi portant **statut de la chefferie coutumière et traditionnelle**, présenté par le ministre d'État **Émile Zerbo**. Le texte fixe le rôle des chefs, leurs modes de dévolution et interdit l'autoproclamation. Deux points à bien retenir : **aucune rémunération** n'est prévue pour les chefs, et un chef qui veut s'engager en politique doit **démissionner**. Le Conseil marque son accord pour transmettre le projet à l'Assemblée législative de transition.",
+      "pourquoi": "C'est un sujet institutions et société très questionnable, parce qu'il touche à la place des autorités coutumières dans l'État. Les deux pièges sont justement la rémunération et la politique.",
+      "aRetenir": "12 février 2025 · Émile Zerbo · transmission à l'ALT accordée · aucune rémunération · démission si engagement politique.",
+      "piege": "Ne dis pas que les chefs deviennent des fonctionnaires payés : le projet prévoit expressément l'absence de rémunération. Et au 12 février, le texte n'est pas encore voté par l'ALT.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=106828",
+        "mention": "Agence d'information du Burkina ; recoupée par Sidwaya, le ministère de l'Administration territoriale et Burkina24."
+      }
+    },
+    {
+      "id": "2025-02-f06",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Campagne réalisée en janvier, bilan en février",
+      "titre": "Vaccination contre la fièvre typhoïde : bilan du Centre-Est",
+      "date": "2025-02-13",
+      "lieu": "Tenkodogo",
+      "quoi": "Attention aux dates : la campagne de vaccination contre la fièvre typhoïde a eu lieu du **23 au 29 janvier 2025** ; le 13 février, c'est la **rencontre-bilan** dans le Centre-Est. Pour une cible de **814 353 enfants de 9 mois à 14 ans** dans les **sept districts** de la région, **842 427 enfants** ont été vaccinés, soit plus que la cible estimée.",
+      "pourquoi": "C'est le fait santé du mois, avec une cible d'âge précise et des effectifs nets. Le piège de date janvier/février est exactement le genre de détail que le concours aime.",
+      "aRetenir": "Campagne 23-29 janvier 2025 · bilan 13 février à Tenkodogo · 9 mois à 14 ans · 842 427 vaccinés pour 814 353 ciblés.",
+      "piege": "Ne date pas la campagne de février : février, c'est le bilan. Et méfie-toi du taux de 106 % publié : rapporté aux deux effectifs cités, on obtient environ 103,4 % ; retiens les effectifs plutôt que le pourcentage.",
+      "source": {
+        "nom": "AIB via BurkinaInfo",
+        "url": "https://burkinainfo.com/2025/02/14/vaccination-contre-la-fievre-typhoide-un-taux-de-couverture-de-106-dans-la-region-du-centre-est/",
+        "mention": "Effectifs rapportés par l'AIB ; taux publié de 106 % incohérent avec les effectifs (environ 103,4 %), signalé dans le piège. Contexte national Gavi et OMS Afrique."
+      }
+    },
+    {
+      "id": "2025-02-f07",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Des écoles rouvrent à Kalabo, Zelassé et Tandou",
+      "date": "2025-02-17",
+      "lieu": "Kalabo, Zelassé et Tandou (Boucle du Mouhoun)",
+      "quoi": "Les cours reprennent le **17 février 2025** dans trois villages de la Boucle du Mouhoun : **Kalabo, Zelassé et Tandou**. Les écoles étaient fermées à cause de l'insécurité ; la reprise est rendue possible par l'accompagnement du **GUMI-10**, le 10e Groupement des unités mobiles d'intervention de la Police nationale.",
+      "pourquoi": "C'est un fait éducation et reconquête du territoire à la fois : trois noms de villages, une unité, une date. Il montre concrètement le lien entre sécurité et retour de l'école.",
+      "aRetenir": "17 février 2025 · Kalabo, Zelassé, Tandou · Boucle du Mouhoun · GUMI-10 (Police nationale).",
+      "piege": "Ne généralise pas : ce sont trois villages précis, pas toutes les écoles fermées du pays. Et le GUMI-10 est une unité de police, pas un bataillon de l'armée.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/02/18/reconquete-du-territoire-reouverture-de-plusieurs-ecoles-dans-la-boucle-du-mouhoun-grace-a-lengagement-du-gumi-10/",
+        "mention": "Information d'origine Police nationale, reprise par Sidwaya et Burkina24."
+      }
+    },
+    {
+      "id": "2025-02-f08",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Bilan provisoire à fin janvier, présenté le 19 février",
+      "titre": "Coton 2024-2025 : production en baisse de 26 %",
+      "date": "2025-02-19",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre **Serge Gnaniodem Poda** présente le bilan à mi-parcours de la campagne cotonnière. À fin janvier 2025, le coton conventionnel atteint **286 623 tonnes**, contre **386 794 tonnes** la campagne précédente : une baisse de **26 %**. Paradoxalement, le rendement moyen doit s'améliorer à **827 kg/ha**. La subvention aux intrants s'élève à **39,512 milliards de FCFA** au total : 10,979 milliards pour l'État, 27,077 milliards pour les sociétés cotonnières et 1,456 milliard pour l'interprofession.",
+      "pourquoi": "Le coton reste un pilier de l'économie burkinabè : production, baisse, rendement et subvention sont des chiffres classiques de concours. Le contraste baisse de production et hausse de rendement est le point à comprendre.",
+      "aRetenir": "19 février 2025 · 286 623 t contre 386 794 t · baisse de 26 % · rendement 827 kg/ha · subvention 39,512 milliards FCFA.",
+      "piege": "286 623 tonnes, c'est un résultat provisoire à fin janvier, pas le bilan définitif de la campagne. Et production en baisse ne veut pas dire rendement en baisse : ici, il s'améliore.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-19-fevrier-2025",
+        "mention": "Chiffres officiels provisoires ; recoupés par Xinhua."
+      }
+    },
+    {
+      "id": "2025-02-f09",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Inauguration réalisée, emplois annoncés",
+      "titre": "Minoterie Moulin Double Star inaugurée à Saaba",
+      "date": "2025-02-20",
+      "lieu": "Gampéla (Saaba)",
+      "quoi": "Le Président du Faso inaugure la minoterie **Moulin Double Star (M2S)** à Gampéla, dans la commune de Saaba. Investissement : **15 milliards de FCFA**, sur **5 hectares**, avec une capacité de **220 tonnes de farine** et **80 tonnes de son par jour**. L'usine doit générer près de **300 emplois directs** et plus de **10 000 emplois saisonniers**. Le promoteur est **El Hadj Souleymane Zidnaba**.",
+      "pourquoi": "C'est le fait industrialisation du mois : un nom d'usine, un lieu, un investissement et des capacités journalières, tout ce qu'un QCM peut demander.",
+      "aRetenir": "20 février 2025 · Gampéla, Saaba · M2S · 15 milliards FCFA · 220 t de farine et 80 t de son par jour.",
+      "piege": "Les emplois sont annoncés au futur : ils ne sont pas déjà occupés le jour de l'inauguration. Et 220 tonnes, c'est une capacité par jour, pas une production déjà réalisée.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/industrialisation-le-president-du-faso-inaugure-une-minoterie-a-saaba/",
+        "mention": "Source officielle ; recoupée par LeFaso.net. Emplois au futur dans les sources."
+      }
+    },
+    {
+      "id": "2025-02-f10",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Ouverture réalisée, festival jusqu'au 1er mars",
+      "titre": "29e FESPACO : ouverture à Ouagadougou, Tchad invité d'honneur",
+      "date": "2025-02-22",
+      "lieu": "Ouagadougou",
+      "quoi": "La **29e édition du FESPACO** s'ouvre le 22 février 2025 au Palais des sports de Ouaga 2000, sur le thème **« Cinémas d'Afrique et identités culturelles »**. Le **Tchad** est le pays invité d'honneur, et **235 films** sont sélectionnés. Le clap d'ouverture est donné par le Président **Ibrahim Traoré** et son homologue tchadien, le maréchal **Mahamat Idriss Déby Itno**, qui tiennent aussi un tête-à-tête à Koulouba.",
+      "pourquoi": "Le FESPACO est le rendez-vous culturel burkinabè par excellence : numéro d'édition, thème, invité d'honneur et nombre de films sont des questions toutes faites pour le concours.",
+      "aRetenir": "22 février 2025 · 29e édition · thème « Cinémas d'Afrique et identités culturelles » · Tchad invité d'honneur · 235 films.",
+      "piege": "Le palmarès et l'Étalon d'or relèvent de la clôture du 1er mars, pas de février. Et le Tchad, invité d'honneur, n'est pas membre de l'AES.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/29e-edition-du-fespaco-faire-du-cinema-le-reflet-de-lidentite-africaine/",
+        "mention": "Source officielle de l'ouverture ; tête-à-tête de Koulouba confirmé par la Présidence du Faso, lieu de la cérémonie recoupé par la presse."
+      }
+    },
+    {
+      "id": "2025-02-f11",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Étalons dames : le Burundi éliminé, cap sur le dernier tour",
+      "date": "2025-02-26",
+      "lieu": "Bamako (Mali)",
+      "quoi": "Les **Étalons dames**, entraînées par **Pascal Sawadogo**, éliminent le Burundi au premier tour des éliminatoires de la **CAN féminine Maroc 2026** : victoire **1-0** à l'aller le 23 février, puis **4-1** au retour le 26 février au stade du 26-Mars de Bamako, soit **5-1** sur l'ensemble des deux matchs. **Adèle Kabré** inscrit un triplé au retour, **Charlotte Millogo** marque l'autre but. Le Burkina Faso affrontera le Togo au dernier tour qualificatif.",
+      "pourquoi": "C'est le fait sport du mois, avec scores, buteuse et lieu inhabituel : les deux matchs se jouent à Bamako. Parfait pour tester l'attention aux détails.",
+      "aRetenir": "23 et 26 février 2025 · Bamako · 1-0 puis 4-1, cumul 5-1 · triplé d'Adèle Kabré · prochain adversaire : le Togo.",
+      "piege": "Le Burkina Faso n'est pas encore qualifié pour la CAN : il atteint seulement le dernier tour qualificatif. Et les matchs ont lieu à Bamako, ni au Burkina Faso ni au Burundi.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/sport/2025/03/04/eliminatoires-can-feminine-2026-les-etalons-dames-au-dernier-tour/",
+        "mention": "Recoupé par la fiche FIFA du match retour."
+      }
+    },
+    {
+      "id": "2025-02-f12",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Appel de sommet, cessez-le-feu non obtenu",
+      "titre": "Sommet EAC-SADC : cessez-le-feu immédiat demandé pour l'est de la RDC",
+      "date": "2025-02-08",
+      "lieu": "Dar es Salaam (Tanzanie)",
+      "quoi": "Deux blocs régionaux se réunissent ensemble, c'est inédit : la Communauté de l'Afrique de l'Est (EAC) et la SADC tiennent un sommet conjoint sur la crise dans l'est de la RDC. Coprésidé par **William Ruto** (Kenya) et **Emmerson Mnangagwa** (Zimbabwe), il demande un **cessez-le-feu immédiat et inconditionnel**, des négociations directes avec toutes les parties, y compris le **M23**, et l'**intégration des processus de Luanda et de Nairobi en un seul cadre**. Le président congolais Félix Tshisekedi participe par visioconférence.",
+      "pourquoi": "C'est un fait de diplomatie africaine majeur : deux organisations, deux coprésidents, deux processus de paix à intégrer. Les noms Luanda et Nairobi sont à distinguer.",
+      "aRetenir": "8 février 2025 · Dar es Salaam · EAC + SADC · Ruto et Mnangagwa coprésidents · cadre intégré Luanda-Nairobi.",
+      "piege": "C'est un appel au cessez-le-feu, pas un cessez-le-feu obtenu. Et Tshisekedi n'était pas physiquement à Dar es Salaam : il participait par visioconférence.",
+      "source": {
+        "nom": "SADC",
+        "url": "https://www.sadc.int/sites/default/files/2025-02/COMMUNIQU%C3%89%20DE%20LA%20R%C3%89UNION%20CONJOINTE%20DU%20SOMMET%20DES%20CHEFS%20D%E2%80%99%C3%89TAT%20ET%20DE%20GOUVERNEMENT%20DE%20L%E2%80%99EAC%20ET%20DE%20LA%20SADC.pdf",
+        "mention": "Communiqué officiel du sommet conjoint ; recoupé par Reuters."
+      }
+    },
+    {
+      "id": "2025-02-f13",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Prise de fonction effective",
+      "titre": "João Lourenço prend la présidence tournante de l'Union africaine",
+      "date": "2025-02-15",
+      "lieu": "Addis-Abeba (Éthiopie)",
+      "quoi": "À l'ouverture du **38e sommet** de l'Union africaine, le président angolais **João Lourenço** succède au Mauritanien **Mohamed Ould Cheikh Ghazouani** comme président en exercice de l'UA, pour **un an**. L'Angola assume cette présidence tournante pour la première fois. Le thème de l'UA pour 2025 est : **« Justice pour les Africains et les personnes d'ascendance africaine grâce aux réparations »**.",
+      "pourquoi": "C'est un classique de concours : qui préside l'UA, pour combien de temps, avec quel thème annuel. La confusion avec la présidence de la Commission est le piège principal.",
+      "aRetenir": "15 février 2025 · Addis-Abeba · 38e sommet · João Lourenço (Angola) après Ghazouani (Mauritanie) · mandat d'un an · thème des réparations.",
+      "piege": "João Lourenço préside l'Union pour un an ; Mahmoud Ali Youssouf préside la Commission pour quatre ans. Deux fonctions différentes, pourvues au même sommet.",
+      "source": {
+        "nom": "Ethiopian News Agency",
+        "url": "https://www.ena.et/web/eng/w/eng_5977669",
+        "mention": "Recoupé par Le360 et un communiqué de la présidence du Timor-Leste."
+      }
+    },
+    {
+      "id": "2025-02-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Élu en février, entrée en fonction le 13 mars",
+      "titre": "Mahmoud Ali Youssouf élu président de la Commission de l'UA",
+      "date": "2025-02-15",
+      "lieu": "Addis-Abeba (Éthiopie)",
+      "quoi": "Le Djiboutien **Mahmoud Ali Youssouf**, ministre des Affaires étrangères de son pays, est élu président de la **Commission de l'Union africaine** pour **quatre ans renouvelables une fois**. Il succède au Tchadien **Moussa Faki Mahamat**, qui a fait deux mandats. L'Algérienne **Selma Malika Haddadi** devient vice-présidente. Selon les médias, il obtient **33 voix sur 49 votants au septième tour**, la majorité des deux tiers requise.",
+      "pourquoi": "C'est l'autre grande élection du sommet d'Addis-Abeba : un nom, un pays, un mandat, un prédécesseur. À ne pas mélanger avec la présidence tournante de l'Union.",
+      "aRetenir": "15 février 2025 · Mahmoud Ali Youssouf (Djibouti) · 4 ans renouvelables une fois · succède à Moussa Faki Mahamat · vice-présidente Selma Malika Haddadi.",
+      "piege": "49 votants, pas 55 : six États sous sanctions ne votent pas. Et élu le 15 février, il n'entre effectivement en fonction que lors de la passation du 13 mars.",
+      "source": {
+        "nom": "Union africaine",
+        "url": "https://au.int/fr/pressreleases/20250216/se-mahmoud-se-haddadi-4-commissaires-elus-des-postes-supreme",
+        "mention": "Communiqué officiel de l'UA daté du 16 février pour l'élection du 15 : 49 États votants, six sous sanctions ; détail des 33 voix et des sept tours par recoupement médiatique."
+      }
+    },
+    {
+      "id": "2025-02-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Résultats définitifs le 24 février, Sénat incomplet",
+      "titre": "Premières élections sénatoriales du Togo : l'UNIR prend 34 sièges",
+      "date": "2025-02-15",
+      "lieu": "Togo",
+      "quoi": "Le Togo organise ses **premières élections sénatoriales**, au suffrage indirect : les grands électeurs choisissent **41 des 61 sénateurs**, les 20 autres devant être nommés par le président de la République. Sur **1 706 grands électeurs**, 1 561 votent. L'**UNIR** remporte **34 sièges**. La Cour constitutionnelle proclame les résultats définitifs le **24 février**.",
+      "pourquoi": "C'est un fait institutions régional net : premier Sénat, suffrage indirect, partage 41 élus et 20 nommés. Le calcul 41 + 20 = 61 est le cœur de la question.",
+      "aRetenir": "Scrutin 15 février 2025 · résultats définitifs 24 février · 41 élus sur 61, 20 nommés · UNIR 34 sièges · suffrage indirect.",
+      "piege": "Ce n'est pas un vote au suffrage universel direct : seuls les grands électeurs votent. Et le 24 février, le Sénat est encore incomplet, en attente des 20 nominations.",
+      "source": {
+        "nom": "Ministère togolais de l'Administration territoriale",
+        "url": "https://territoire.gouv.tg/togo-les-resultats-definitifs-des-elections-senatoriales-proclames-par-la-cour-constitutionnelle-de-la-republique/",
+        "mention": "Résultats définitifs officiels ; recoupés par Togo-Presse et l'Union interparlementaire. Participation définitive 91,50 %, contre 90,20 % annoncés au provisoire."
+      }
+    },
+    {
+      "id": "2025-02-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Recommandations des Assises, mise en œuvre en mars",
+      "titre": "Assises du Niger : cinq ans de transition recommandés pour Tiani",
+      "date": "2025-02-20",
+      "lieu": "Niamey (Niger)",
+      "quoi": "Les Assises nationales pour la refondation réunissent **716 délégués** à Niamey du 15 au 20 février. Elles recommandent une transition de **cinq ans renouvelable**, à partir de la signature de la **Charte de la refondation**, d'élever **Abdourahamane Tiani** au grade de **général d'armée** avec le titre de président de la République, et de dissoudre les partis politiques existants avant une nouvelle charte prévoyant un multipartisme contrôlé de **deux à cinq partis**.",
+      "pourquoi": "Le Niger est un pays de l'AES : sa transition concerne directement le Burkina Faso. Durée, point de départ du délai et sort des partis sont les trois points questionnables.",
+      "aRetenir": "15-20 février 2025 · Niamey · 716 délégués · transition de 5 ans renouvelable dès la signature de la Charte · Tiani général d'armée proposé.",
+      "piege": "Cinq ans à partir de la signature de la Charte, pas à partir du coup d'État de 2023 ni du 20 février. Et en février, ce sont des recommandations : la mise en œuvre vient en mars.",
+      "source": {
+        "nom": "ANEC Niger",
+        "url": "https://anec-niger.ne/fin-en-apotheose-des-assises-nationales-pour-la-refondation-du-niger/",
+        "mention": "Clôture officielle du 20 février ; recoupée par l'Agence nigérienne de presse et une dépêche AIB. Grade de général d'armée selon la synthèse officielle, une partie de la presse écrivant général de corps d'armée ; non questionné au-delà du grade de colonel, faux dans les deux cas."
+      }
+    },
+    {
+      "id": "2025-02-f17",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Lancement officiel du drapeau, levée des couleurs le 3 mars",
+      "titre": "L'AES lance son drapeau confédéral à Bamako",
+      "date": "2025-02-22",
+      "lieu": "Bamako (Mali)",
+      "quoi": "Les ministres de la Défense, de la Diplomatie et du Développement du Burkina Faso, du Mali et du Niger se réunissent à Bamako les **22 et 23 février**, sous la présidence du Premier ministre malien **Abdoulaye Maïga**. Le **drapeau de la Confédération AES** y est officiellement lancé : forme rectangulaire, **fond vert**, logo de la Confédération au centre, le vert symbolisant l'espoir et le renouveau. La réunion prépare aussi les futures discussions avec la CEDEAO.",
+      "pourquoi": "C'est le fait AES du mois, directement lié au Burkina Faso : une date, une ville, une couleur et un logo au centre du drapeau.",
+      "aRetenir": "22 février 2025 · Bamako · drapeau AES à fond vert, logo au centre · réunion présidée par Abdoulaye Maïga.",
+      "piege": "Ne confonds pas le logo dévoilé fin décembre 2024, le drapeau lancé le 22 février 2025 à Bamako, et la première levée simultanée des couleurs le 3 mars dans les trois capitales.",
+      "source": {
+        "nom": "AES",
+        "url": "https://aes.ml/aes-image-lancement-du-drapeau-de-la-confederation-des-etats-du-sahel-aes/",
+        "mention": "Source officielle AES ; réunion recoupée par Sidwaya/AIB, levée du 3 mars par la présidence malienne."
+      }
+    },
+    {
+      "id": "2025-02-f18",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Mission de médiation et annonce, pas de consensus",
+      "titre": "Guinée-Bissau : la CEDEAO en mission, Embaló annonce des élections",
+      "date": "2025-02-23",
+      "lieu": "Bissau (Guinée-Bissau)",
+      "quoi": "La CEDEAO et l'UNOWAS déploient une mission politique de haut niveau à Bissau, dirigée par l'ambassadeur **Bagudu Hirse**, pour un consensus sur des élections inclusives. Le 23 février, le président **Umaro Sissoco Embaló** annonce des élections présidentielle et législatives le **30 novembre 2025**. Mais la fin de son mandat est disputée : l'opposition la place au **27 février 2025**, cinq ans après sa prestation de serment, la Cour suprême au **4 septembre 2025**.",
+      "pourquoi": "C'est un fait CEDEAO très questionnable parce qu'il oppose deux dates de fin de mandat. Retiens qui dit quoi : opposition 27 février, Cour suprême 4 septembre, scrutin annoncé le 30 novembre.",
+      "aRetenir": "Mission CEDEAO-UNOWAS fin février · annonce du 23 février · élections annoncées le 30 novembre 2025 · mandat disputé : 27 février contre 4 septembre.",
+      "piege": "N'écris pas sans attribution que le mandat a expiré le 27 février : c'est la thèse de l'opposition. Et l'annonce d'une date d'élection n'est pas un consensus obtenu.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/wp-content/uploads/2025/02/LA-CEDEAO-ET-LUNOWAS-DEPLOIENT-UNE-MISSION-DE-HAUT-NIVEAU-EN-GUINEE-BISSAU.pdf",
+        "mention": "Communiqué officiel du 20 février ; annonce et dispute recoupées par l'AFP. Mission annoncée pour les 23-28 février."
+      }
+    },
+    {
+      "id": "2025-02-f19",
+      "zone": "international",
+      "categorie": "Science et technologie",
+      "probabilite": 5,
+      "statut": "Sommet tenu, déclaration politique non contraignante",
+      "titre": "Sommet de Paris sur l'IA : déclaration sans les États-Unis ni le Royaume-Uni",
+      "date": "2025-02-11",
+      "lieu": "Paris (France)",
+      "quoi": "Paris accueille les **10 et 11 février** le Sommet pour l'action sur l'intelligence artificielle, coprésidé par la **France et l'Inde**, avec des participants de **plus de 100 pays**. La déclaration finale pour une IA « inclusive et durable » est soutenue par **61 pays selon l'annonce du sommet**, dont la Chine, mais **les États-Unis et le Royaume-Uni ne la signent pas**. Le vice-président américain J. D. Vance y critique une régulation excessive.",
+      "pourquoi": "C'est le grand fait technologie et diplomatie du mois : lieu, coprésidence, signataires et refus américain sont autant de questions possibles.",
+      "aRetenir": "10-11 février 2025 · Paris · coprésidence France-Inde · plus de 100 pays participants · 61 signataires annoncés · États-Unis et Royaume-Uni non signataires.",
+      "piege": "Ne confonds pas plus de 100 pays participants et 61 signataires annoncés le 11 février : la liste officielle publiée ensuite compte 63 pays, plus l'Union européenne et la Commission de l'Union africaine. Et la déclaration est politique, pas un traité contraignant : pas d'« ONU de l'IA » créée à Paris.",
+      "source": {
+        "nom": "Présidence de la République française",
+        "url": "https://www.elysee.fr/admin/upload/default/0001/17/9c7c3bbee23850e29ac342ca1b71078e4535299e.pdf",
+        "mention": "Texte officiel de la déclaration et sa liste de signataires (63 pays, Union européenne, Commission de l'UA) ; annonce du sommet et presse du 11 février : 61 pays, refus américain et britannique."
+      }
+    },
+    {
+      "id": "2025-02-f20",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Résultat électoral établi",
+      "titre": "Élections allemandes : la CDU/CSU en tête, l'AfD deuxième",
+      "date": "2025-02-23",
+      "lieu": "Allemagne",
+      "quoi": "Les Allemands élisent les **630 députés** du Bundestag, avec une participation de **82,5 %**. La **CDU/CSU** de **Friedrich Merz** arrive en tête avec **28,5 % et 208 sièges**. L'**AfD** devient la deuxième force avec **20,8 % et 152 sièges**, devant le **SPD** du chancelier sortant Olaf Scholz, tombé à **16,4 % et 120 sièges**.",
+      "pourquoi": "C'est l'élection internationale majeure du mois : vainqueur, deuxième force, participation et sièges forment un ensemble très questionnable.",
+      "aRetenir": "23 février 2025 · 630 députés · participation 82,5 % · CDU/CSU 28,5 % (208 sièges) · AfD 20,8 % (152) · SPD 16,4 % (120).",
+      "piege": "L'AfD est deuxième, elle n'a pas gagné. Et Friedrich Merz ne devient pas chancelier le soir du scrutin : il doit encore former une coalition.",
+      "source": {
+        "nom": "Bundeswahlleiterin (autorité électorale fédérale allemande)",
+        "url": "https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+        "mention": "Résultat final officiel ; répartition des sièges identique au provisoire du 24 février."
+      }
+    },
+    {
+      "id": "2025-02-f21",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Résolution adoptée, ni cessez-le-feu ni accord de paix",
+      "titre": "ONU : la résolution 2774 demande la fin du conflit en Ukraine",
+      "date": "2025-02-24",
+      "lieu": "New York (États-Unis)",
+      "quoi": "Trois ans jour pour jour après l'invasion de l'Ukraine, le Conseil de sécurité adopte la **résolution 2774**, présentée par les États-Unis, par **10 voix pour, 0 contre et 5 abstentions** européennes. Le texte demande instamment la fin du conflit dans les plus brefs délais et une paix durable, mais il **ne désigne pas la Russie comme agresseur** et ne mentionne pas explicitement l'intégrité territoriale ukrainienne.",
+      "pourquoi": "Numéro de résolution, date symbolique, vote exact et contenu prudent : c'est un fait ONU classique de concours, avec le piège du langage neutre.",
+      "aRetenir": "24 février 2025 · résolution 2774 · 10 pour, 0 contre, 5 abstentions · texte présenté par les États-Unis.",
+      "piege": "Ce n'est ni un cessez-le-feu ni un accord de paix, et la Russie n'y est pas nommée comme agresseur. Ne confonds pas avec les deux résolutions de l'Assemblée générale le même jour.",
+      "source": {
+        "nom": "Nations unies",
+        "url": "https://documents.un.org/doc/UNDOC/GEN/N25/050/31/PDF/N2505031.PDF",
+        "mention": "Texte officiel S/RES/2774 ; vote confirmé par le compte rendu onusien de la séance."
+      }
+    },
+    {
+      "id": "2025-02-f22",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Fait établi, accord non signé ce jour-là",
+      "titre": "Trump-Zelensky : l'entretien tourne à l'affrontement public",
+      "date": "2025-02-28",
+      "lieu": "Washington (États-Unis)",
+      "quoi": "Le président ukrainien **Volodymyr Zelensky** vient à la Maison Blanche pour signer un accord donnant aux États-Unis un accès élargi aux ressources minérales ukrainiennes, en demandant des garanties de sécurité. Devant les caméras, **Donald Trump** et **J. D. Vance** le critiquent vivement. La rencontre se termine abruptement : **l'accord n'est pas signé**, la conférence de presse commune est annulée et la délégation ukrainienne repart plus tôt que prévu.",
+      "pourquoi": "C'est l'événement diplomatique le plus marquant du mois : trois noms, un lieu, un accord non signé. Le piège est justement de croire à une signature.",
+      "aRetenir": "28 février 2025 · Bureau ovale, Maison Blanche · Trump, Vance, Zelensky · accord sur les minerais non signé ce jour-là.",
+      "piege": "Ne dis pas que l'accord sur les minerais a été signé le 28 février : il ne l'a pas été. Aucun cessez-le-feu n'est sorti de cette rencontre.",
+      "source": {
+        "nom": "AFP via Al Hayat",
+        "url": "https://www.alhayat.media/fr/Economie/461389-zelensky-quitte-la-maison-blanche-apres-un-affrontement-verbal-avec-trump.html",
+        "mention": "Dépêche AFP du 28 février ; recoupée par AP et Reuters."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "5 février 2025, Conseil des ministres ?",
+          "verso": "Projet de réorganisation agraire et foncière adopté, et 255 pupilles de la Nation."
+        },
+        {
+          "recto": "11 février 2025 ?",
+          "verso": "Lancement de la plateforme Alerte-BCLCC contre la cybercriminalité."
+        },
+        {
+          "recto": "12 février 2025 ?",
+          "verso": "Projet de statut de la chefferie coutumière adopté, transmission à l'ALT accordée."
+        },
+        {
+          "recto": "15 février 2025, Addis-Abeba ?",
+          "verso": "38e sommet de l'UA : Lourenço président tournant, Youssouf élu à la Commission."
+        },
+        {
+          "recto": "20 février 2025, Niamey ?",
+          "verso": "Clôture des Assises du Niger : cinq ans de transition recommandés."
+        },
+        {
+          "recto": "22 février 2025, deux événements ?",
+          "verso": "Ouverture du 29e FESPACO à Ouagadougou et lancement du drapeau AES à Bamako."
+        },
+        {
+          "recto": "23 février 2025 ?",
+          "verso": "Élections fédérales en Allemagne, CDU/CSU en tête."
+        },
+        {
+          "recto": "24 février 2025, ONU ?",
+          "verso": "Résolution 2774 du Conseil de sécurité sur l'Ukraine."
+        },
+        {
+          "recto": "28 février 2025, Washington ?",
+          "verso": "Affrontement Trump-Zelensky, accord sur les minerais non signé."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Aboubakar Nacanabo ?",
+          "verso": "Ministre de l'Économie et des Finances, il présente le projet foncier du 5 février 2025."
+        },
+        {
+          "recto": "Émile Zerbo ?",
+          "verso": "Ministre d'État chargé de l'Administration territoriale, projet de statut de la chefferie coutumière."
+        },
+        {
+          "recto": "Mahamadou Sana ?",
+          "verso": "Ministre de la Sécurité, il lance Alerte-BCLCC le 11 février 2025."
+        },
+        {
+          "recto": "João Lourenço ?",
+          "verso": "Président de l'Angola, président tournant de l'Union africaine pour 2025."
+        },
+        {
+          "recto": "Mahmoud Ali Youssouf ?",
+          "verso": "Djiboutien élu président de la Commission de l'UA pour quatre ans."
+        },
+        {
+          "recto": "Selma Malika Haddadi ?",
+          "verso": "Algérienne élue vice-présidente de la Commission de l'UA."
+        },
+        {
+          "recto": "Abdoulaye Maïga ?",
+          "verso": "Premier ministre malien, il préside la réunion ministérielle AES de Bamako."
+        },
+        {
+          "recto": "Friedrich Merz ?",
+          "verso": "Chef de la CDU/CSU, arrivée en tête aux élections allemandes du 23 février 2025."
+        },
+        {
+          "recto": "Adèle Kabré ?",
+          "verso": "Triplé des Étalons dames contre le Burundi le 26 février 2025."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "18 à 99 ans ?",
+          "verso": "Durée du bail de longue durée prévue par le projet foncier."
+        },
+        {
+          "recto": "255 et 330 ?",
+          "verso": "Pupilles de la Nation : 255 en février 2025, 330 en 2024."
+        },
+        {
+          "recto": "286 623 tonnes, -26 % ?",
+          "verso": "Production cotonnière provisoire 2024-2025 à fin janvier."
+        },
+        {
+          "recto": "220 et 80 tonnes par jour ?",
+          "verso": "Capacités farine et son de la minoterie Moulin Double Star."
+        },
+        {
+          "recto": "235 films ?",
+          "verso": "Films sélectionnés à la 29e édition du FESPACO."
+        },
+        {
+          "recto": "716 délégués, 5 ans ?",
+          "verso": "Assises du Niger : délégués et durée de transition recommandée."
+        },
+        {
+          "recto": "41 + 20 = 61 ?",
+          "verso": "Sénat togolais : 41 élus, 20 nommés, 61 sénateurs."
+        },
+        {
+          "recto": "28,5 %, 20,8 %, 82,5 % ?",
+          "verso": "Allemagne : CDU/CSU, AfD, participation."
+        },
+        {
+          "recto": "10 pour, 0 contre, 5 abstentions ?",
+          "verso": "Vote de la résolution 2774 du Conseil de sécurité."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Projet de loi ou loi en vigueur, le 5 février 2025 ?",
+          "verso": "Projet adopté en Conseil des ministres, pas encore loi en vigueur."
+        },
+        {
+          "recto": "Chefs coutumiers rémunérés ?",
+          "verso": "Non : le projet de statut ne prévoit aucune rémunération."
+        },
+        {
+          "recto": "Campagne typhoïde en février ?",
+          "verso": "Non : campagne du 23 au 29 janvier, bilan régional le 13 février."
+        },
+        {
+          "recto": "Étalon d'or le 22 février ?",
+          "verso": "Non : ouverture le 22 février, palmarès à la clôture du 1er mars."
+        },
+        {
+          "recto": "Lourenço ou Youssouf, qui préside quoi ?",
+          "verso": "Lourenço préside l'Union un an, Youssouf la Commission quatre ans."
+        },
+        {
+          "recto": "Drapeau AES : 22 février ou 3 mars ?",
+          "verso": "Lancé le 22 février à Bamako, levé simultanément le 3 mars."
+        },
+        {
+          "recto": "Accord Trump-Zelensky signé le 28 février ?",
+          "verso": "Non : l'accord sur les minerais n'est pas signé ce jour-là."
+        },
+        {
+          "recto": "61 ou plus de 100, sommet IA de Paris ?",
+          "verso": "61 signataires annoncés le 11 février (liste officielle ensuite : 63 pays), plus de 100 pays participants."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-02-q01",
+      "zone": "burkina",
+      "question": "Que prévoit le projet de réorganisation agraire et foncière adopté en Conseil des ministres le 5 février 2025 ?",
+      "propositions": [
+        "La terre appartient à l'État",
+        "Un bail de longue durée de 5 à 10 ans pour la production agricole",
+        "La vente libre de la terre rurale aux étrangers",
+        "La suppression des droits coutumiers"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : le projet prévoit que la terre appartient à l'État. B est fausse : le bail prévu va de 18 à 99 ans, pas de 5 à 10 ans. C est fausse, un étranger ne peut pas posséder de titre de propriété sur la terre rurale. D est fausse aussi, les droits coutumiers sont reconnus."
+    },
+    {
+      "id": "2025-02-q02",
+      "zone": "burkina",
+      "question": "Quel est le statut exact du texte foncier le 5 février 2025 ?",
+      "propositions": [
+        "Une loi déjà en vigueur",
+        "Un décret d'application",
+        "Un projet de loi adopté en Conseil des ministres",
+        "Une décision de l'ALT"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : le 5 février, le Conseil des ministres adopte un projet de loi. A est fausse, le texte n'est pas encore en vigueur. B et D sont fausses : ni décret d'application, ni décision de l'ALT à cette date."
+    },
+    {
+      "id": "2025-02-q03",
+      "zone": "burkina",
+      "question": "Que prévoit le projet de statut de la chefferie coutumière adopté le 12 février 2025 ?",
+      "propositions": [
+        "Une rémunération pour les chefs coutumiers",
+        "L'interdiction de l'autoproclamation",
+        "Le maintien en fonction du chef qui s'engage en politique",
+        "La suppression de la chefferie traditionnelle"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'autoproclamation est interdite et sanctionnée. A est fausse, aucune rémunération n'est prévue. C est fausse aussi, un chef qui veut faire de la politique doit démissionner. D est fausse, le texte organise la chefferie, il ne la supprime pas."
+    },
+    {
+      "id": "2025-02-q04",
+      "zone": "burkina",
+      "question": "Qui a présenté le projet de statut de la chefferie coutumière au Conseil des ministres ?",
+      "propositions": [
+        "Aboubakar Nacanabo",
+        "Mahamadou Sana",
+        "Edasso Rodrigue Bayala",
+        "Émile Zerbo"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : Émile Zerbo, ministre d'État chargé de l'Administration territoriale. A est fausse, Nacanabo a présenté le projet foncier. B est fausse, Sana a lancé Alerte-BCLCC. C est fausse, Bayala a présenté les pupilles de la Nation."
+    },
+    {
+      "id": "2025-02-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la 29e édition du FESPACO sont exactes ?",
+      "propositions": [
+        "Elle s'ouvre le 22 février 2025 à Ouagadougou",
+        "Le Tchad est le pays invité d'honneur",
+        "235 films sont sélectionnés",
+        "L'Étalon d'or est décerné le jour de l'ouverture"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : ouverture le 22 février 2025, Tchad invité d'honneur, 235 films sélectionnés. D est fausse : le palmarès relève de la clôture du 1er mars, pas du jour d'ouverture."
+    },
+    {
+      "id": "2025-02-q06",
+      "zone": "burkina",
+      "question": "Quel est le thème de la 29e édition du FESPACO ?",
+      "propositions": [
+        "Cinéma et souveraineté numérique",
+        "Les femmes dans le cinéma africain",
+        "Cinémas d'Afrique et identités culturelles",
+        "Cinéma africain et développement durable"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : « Cinémas d'Afrique et identités culturelles ». A, B et D sont fausses : ce ne sont pas les thèmes de l'édition 2025."
+    },
+    {
+      "id": "2025-02-q07",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les forages profonds lancés le 1er février 2025 sont exactes ?",
+      "propositions": [
+        "Le programme prévoit 16 forages profonds",
+        "Ils doivent atteindre 500 à 1 000 mètres de profondeur",
+        "Le débit minimal attendu est de 50 m³/h",
+        "Les ouvrages concernent les Cascades et les Hauts-Bassins"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : 500 à 1 000 mètres, dans les Cascades et les Hauts-Bassins. A est fausse, 16 ouvrages au total, soit 8 forages et 8 piézomètres. C est fausse aussi, le débit minimal attendu est de 500 m³/h, pas 50."
+    },
+    {
+      "id": "2025-02-q08",
+      "zone": "burkina",
+      "question": "Combien d'enfants sont adoptés comme pupilles de la Nation par le décret du 5 février 2025 ?",
+      "propositions": [
+        "330",
+        "585",
+        "255",
+        "125"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 255 enfants en février 2025. A est fausse, 330 correspond aux deux décrets de 2024. B est fausse, ce serait l'addition des deux périodes. D est fausse, ce chiffre n'apparaît pas dans le décret."
+    },
+    {
+      "id": "2025-02-q09",
+      "zone": "burkina",
+      "question": "À quoi sert la plateforme Alerte-BCLCC lancée le 11 février 2025 ?",
+      "propositions": [
+        "À payer ses impôts en ligne",
+        "À signaler des actes de cybercriminalité",
+        "À réguler les programmes de télévision",
+        "À délivrer des cartes d'identité"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : signaler escroqueries en ligne, fausses informations et apologie du terrorisme. A, C et D sont fausses : ni impôts, ni régulation télévisuelle, ni cartes d'identité."
+    },
+    {
+      "id": "2025-02-q10",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la vaccination contre la fièvre typhoïde dans le Centre-Est sont exactes ?",
+      "propositions": [
+        "La campagne a eu lieu du 23 au 29 janvier 2025",
+        "Elle visait les enfants de 5 à 14 ans",
+        "842 427 enfants ont été vaccinés dans la région",
+        "La campagne s'est déroulée en février 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : campagne du 23 au 29 janvier, 842 427 enfants vaccinés. B est fausse, la cible va de 9 mois à 14 ans. D est fausse aussi, février correspond à la rencontre-bilan du 13 février, pas à la campagne."
+    },
+    {
+      "id": "2025-02-q11",
+      "zone": "burkina",
+      "question": "Dans quels villages les cours reprennent-ils le 17 février 2025 grâce au GUMI-10 ?",
+      "propositions": [
+        "Djibo, Dori et Gorom-Gorom",
+        "Bama, Saaba et Gampéla",
+        "Kalabo, Zelassé et Tandou",
+        "Tenkodogo, Kaya et Ouahigouya"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Kalabo, Zelassé et Tandou, dans la Boucle du Mouhoun. A, B et D sont fausses : ce ne sont pas les villages concernés par cette reprise."
+    },
+    {
+      "id": "2025-02-q12",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la campagne cotonnière 2024-2025 sont exactes ?",
+      "propositions": [
+        "La production provisoire est de 286 623 tonnes à fin janvier 2025",
+        "Elle baisse de 26 % par rapport à la campagne précédente",
+        "Le rendement moyen doit baisser à 627 kg/ha",
+        "La production dépasse celle de 2023-2024"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 286 623 tonnes provisoires, en baisse de 26 %. C est fausse, le rendement moyen doit s'améliorer à 827 kg/ha. D est fausse aussi, 286 623 tonnes, c'est moins que les 386 794 tonnes de la campagne précédente."
+    },
+    {
+      "id": "2025-02-q13",
+      "zone": "burkina",
+      "question": "Quelle est la capacité journalière de la minoterie Moulin Double Star inaugurée à Saaba ?",
+      "propositions": [
+        "80 tonnes de farine et 220 tonnes de son",
+        "300 tonnes de farine",
+        "15 tonnes de farine",
+        "220 tonnes de farine et 80 tonnes de son"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : 220 tonnes de farine et 80 tonnes de son par jour. A inverse les deux chiffres. B confond avec les 300 emplois directs annoncés. C confond avec les 15 milliards de FCFA d'investissement."
+    },
+    {
+      "id": "2025-02-q14",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les Étalons dames en février 2025 sont exactes ?",
+      "propositions": [
+        "Elles éliminent le Burundi sur un score cumulé de 5-1",
+        "Charlotte Millogo inscrit un triplé au match retour",
+        "Les deux matchs se jouent à Bamako",
+        "Elles sont qualifiées pour la phase finale de la CAN féminine 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : cumul de 5-1, matchs joués à Bamako. B est fausse, le triplé est d'Adèle Kabré, Charlotte Millogo marque un but. D est fausse aussi, elles atteignent seulement le dernier tour qualificatif, contre le Togo."
+    },
+    {
+      "id": "2025-02-q15",
+      "zone": "region",
+      "question": "Quelles affirmations sur le drapeau de la Confédération AES sont exactes ?",
+      "propositions": [
+        "Il est lancé le 22 février 2025 à Bamako",
+        "Il a un fond rouge avec le logo de la Confédération au centre",
+        "La première levée simultanée des couleurs a lieu le même jour",
+        "Il est lancé à Ouagadougou"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : lancement le 22 février 2025 à Bamako. B est fausse, le fond est vert, avec le logo au centre. C est fausse aussi, la levée simultanée a lieu le 3 mars. D est fausse, le lancement se fait à Bamako, pas à Ouagadougou."
+    },
+    {
+      "id": "2025-02-q16",
+      "zone": "region",
+      "question": "Qui préside la réunion ministérielle de l'AES des 22 et 23 février 2025 à Bamako ?",
+      "propositions": [
+        "Ibrahim Traoré",
+        "Assimi Goïta",
+        "Abdoulaye Maïga",
+        "Abdourahamane Tiani"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : Abdoulaye Maïga, Premier ministre malien. A, B et D sont fausses : les trois chefs d'État de l'AES ne président pas cette réunion ministérielle."
+    },
+    {
+      "id": "2025-02-q17",
+      "zone": "region",
+      "question": "Quelles affirmations sur Mahmoud Ali Youssouf sont exactes ?",
+      "propositions": [
+        "Il est élu président de la Commission de l'Union africaine le 15 février 2025",
+        "Il est de nationalité tchadienne",
+        "Son mandat est d'un an",
+        "Il succède à Mohamed Ould Cheikh Ghazouani"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : élu président de la Commission le 15 février 2025. B est fausse, il est Djiboutien ; le Tchadien, c'est son prédécesseur Moussa Faki Mahamat. C est fausse aussi, son mandat est de quatre ans renouvelables une fois. D est fausse, Ghazouani est le prédécesseur de João Lourenço à la présidence tournante."
+    },
+    {
+      "id": "2025-02-q18",
+      "zone": "region",
+      "question": "Qui prend la présidence tournante de l'Union africaine le 15 février 2025, et pour combien de temps ?",
+      "propositions": [
+        "Mahmoud Ali Youssouf, pour quatre ans",
+        "João Lourenço, pour un an",
+        "Moussa Faki Mahamat, pour un an",
+        "Mohamed Ould Cheikh Ghazouani, pour quatre ans"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : João Lourenço, président de l'Angola, pour un an. A confond avec la présidence de la Commission. C et D sont fausses : Faki Mahamat quitte la Commission, Ghazouani cède la présidence tournante."
+    },
+    {
+      "id": "2025-02-q19",
+      "zone": "region",
+      "question": "Quelles affirmations sur le sommet EAC-SADC du 8 février 2025 sont exactes ?",
+      "propositions": [
+        "Il se tient à Addis-Abeba",
+        "Il demande un cessez-le-feu immédiat dans l'est de la RDC",
+        "Il demande l'intégration des processus de Luanda et de Nairobi en un seul cadre",
+        "Félix Tshisekedi y assiste physiquement"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : appel au cessez-le-feu immédiat et intégration des processus de Luanda et de Nairobi en un seul cadre. A est fausse, le sommet se tient à Dar es Salaam, pas à Addis-Abeba. D est fausse aussi, Tshisekedi participe par visioconférence."
+    },
+    {
+      "id": "2025-02-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur les premières élections sénatoriales du Togo sont exactes ?",
+      "propositions": [
+        "41 sénateurs sont élus, 20 doivent être nommés",
+        "Le scrutin est au suffrage indirect",
+        "L'UNIR remporte 24 sièges",
+        "Tous les Togolais en âge de voter participent au scrutin"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : 41 élus et 20 nommés, au suffrage indirect. C est fausse, l'UNIR remporte 34 sièges, pas 24. D est fausse aussi, seuls les grands électeurs votent."
+    },
+    {
+      "id": "2025-02-q21",
+      "zone": "region",
+      "question": "Que recommandent les Assises nationales du Niger closes le 20 février 2025 ?",
+      "propositions": [
+        "Une transition de cinq ans renouvelable dès la signature de la Charte de la refondation",
+        "L'élévation de Tiani au grade de colonel",
+        "La dissolution des partis politiques existants",
+        "Des élections immédiates en mars 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : cinq ans renouvelables dès la signature de la Charte, dissolution des partis existants. B est fausse, les Assises proposent d'élever Tiani au grade de général d'armée. D est fausse aussi, aucune élection immédiate n'est recommandée."
+    },
+    {
+      "id": "2025-02-q22",
+      "zone": "region",
+      "question": "Quelles affirmations sur la Guinée-Bissau en février 2025 sont exactes ?",
+      "propositions": [
+        "Embaló annonce des élections le 30 novembre 2025",
+        "La Cour suprême place la fin du mandat au 4 septembre 2025",
+        "L'opposition place la fin du mandat au 27 février 2025",
+        "La CEDEAO et l'UNOWAS déploient une mission à Bissau"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : annonce du scrutin du 30 novembre 2025, fin de mandat au 4 septembre pour la Cour suprême et au 27 février pour l'opposition, mission conjointe CEDEAO-UNOWAS à Bissau."
+    },
+    {
+      "id": "2025-02-q23",
+      "zone": "international",
+      "question": "Quelles affirmations sur le Sommet de Paris sur l'IA sont exactes ?",
+      "propositions": [
+        "Il est coprésidé par la France et l'Inde",
+        "La Chine soutient la déclaration finale",
+        "Les États-Unis signent la déclaration finale",
+        "Plus de 100 pays y participent"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : coprésidence France-Inde, Chine parmi les soutiens de la déclaration, plus de 100 pays participants. C est fausse : les États-Unis, comme le Royaume-Uni, ne signent pas la déclaration."
+    },
+    {
+      "id": "2025-02-q24",
+      "zone": "international",
+      "question": "Quand se tient le Sommet pour l'action sur l'intelligence artificielle à Paris ?",
+      "propositions": [
+        "Les 10 et 11 février 2025",
+        "Le 23 février 2025",
+        "Les 15 et 16 février 2025",
+        "Le 28 février 2025"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : les 10 et 11 février 2025. B est la date des élections allemandes, C celle du sommet de l'Union africaine, D celle de l'entretien Trump-Zelensky."
+    },
+    {
+      "id": "2025-02-q25",
+      "zone": "international",
+      "question": "Quelles affirmations sur les élections allemandes du 23 février 2025 sont exactes ?",
+      "propositions": [
+        "Le SPD reste le premier parti",
+        "La CDU/CSU arrive en tête avec 28,5 %",
+        "L'AfD devient la deuxième force avec 20,8 %",
+        "La participation atteint 82,5 %"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : CDU/CSU 28,5 %, AfD deuxième à 20,8 %, participation de 82,5 %. A est fausse : le SPD tombe à 16,4 %, troisième."
+    },
+    {
+      "id": "2025-02-q26",
+      "zone": "international",
+      "question": "Combien de sièges l'AfD obtient-elle aux élections allemandes de février 2025 ?",
+      "propositions": [
+        "208",
+        "152",
+        "120",
+        "85"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 152 sièges pour l'AfD. A correspond à la CDU/CSU, C au SPD, D aux Verts."
+    },
+    {
+      "id": "2025-02-q27",
+      "zone": "international",
+      "question": "Quelles affirmations sur la résolution 2774 du Conseil de sécurité sont exactes ?",
+      "propositions": [
+        "Elle est adoptée le 24 février 2025",
+        "Le vote est de 10 voix pour, 0 contre, 5 abstentions",
+        "Elle désigne la Russie comme agresseur",
+        "Elle est présentée par les États-Unis"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : adoptée le 24 février 2025, 10 pour, 0 contre, 5 abstentions, texte présenté par les États-Unis. C est fausse : la résolution ne désigne pas la Russie comme agresseur."
+    },
+    {
+      "id": "2025-02-q28",
+      "zone": "international",
+      "question": "Que se passe-t-il lors de la visite de Zelensky à la Maison Blanche le 28 février 2025 ?",
+      "propositions": [
+        "L'accord sur les minerais est signé",
+        "Un cessez-le-feu est annoncé",
+        "La conférence de presse commune a lieu comme prévu",
+        "Zelensky obtient les garanties de sécurité demandées"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : l'accord sur les minerais n'est pas signé ce jour-là, aucun cessez-le-feu n'est annoncé, la conférence de presse commune est annulée et Zelensky repart sans les garanties demandées, après un affrontement public avec Trump et Vance."
+    },
+    {
+      "id": "2025-02-q29",
+      "zone": "burkina",
+      "question": "Quel montant la subvention aux intrants cotonniers atteint-elle pour la campagne 2024-2025 ?",
+      "propositions": [
+        "10,979 milliards de FCFA",
+        "27,077 milliards de FCFA",
+        "1,456 milliard de FCFA",
+        "286 623 milliards de FCFA"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : la subvention totale est de 39,512 milliards de FCFA. Les trois premiers montants sont les parts de l'État, des sociétés cotonnières et de l'interprofession ; le dernier confond avec les 286 623 tonnes de production."
+    },
+    {
+      "id": "2025-02-q30",
+      "zone": "burkina",
+      "question": "Qui donne le clap d'ouverture de la 29e édition du FESPACO le 22 février 2025 ?",
+      "propositions": [
+        "Ibrahim Traoré seul",
+        "Mahamat Idriss Déby Itno seul",
+        "Le ministre burkinabè de la Culture seul",
+        "Ibrahim Traoré et Mahamat Idriss Déby Itno"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le Président du Faso Ibrahim Traoré et son homologue tchadien Mahamat Idriss Déby Itno donnent ensemble le clap d'ouverture. A et B sont fausses, aucun des deux ne le donne seul. C est fausse aussi, ce n'est pas le ministre de la Culture."
+    },
+    {
+      "id": "2025-02-q31",
+      "zone": "region",
+      "question": "Combien d'États votent pour élire le président de la Commission de l'UA en février 2025 ?",
+      "propositions": [
+        "55",
+        "54",
+        "50",
+        "33"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : 49 États votent, six États sous sanctions ne participent pas au scrutin. 33, c'est le nombre de voix obtenues par Mahmoud Ali Youssouf, pas le nombre de votants."
+    },
+    {
+      "id": "2025-02-q32",
+      "zone": "international",
+      "question": "Combien de sièges le FDP obtient-il aux élections allemandes du 23 février 2025 ?",
+      "propositions": [
+        "85",
+        "64",
+        "120",
+        "208"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : avec 4,3 % des voix, le FDP passe sous le seuil et n'obtient aucun siège. 85 sièges reviennent aux Verts, 64 à Die Linke, 120 au SPD et 208 à la CDU/CSU."
+    },
+    {
+      "id": "2025-02-q33",
+      "zone": "burkina",
+      "question": "À quelle date la campagne de vaccination contre la fièvre typhoïde a-t-elle lieu dans le Centre-Est ?",
+      "propositions": [
+        "Le 13 février 2025",
+        "Du 13 au 19 février 2025",
+        "Le 1er février 2025",
+        "Du 22 février au 1er mars 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : la campagne a lieu du 23 au 29 janvier 2025. Le 13 février est la date de la rencontre-bilan à Tenkodogo."
+    }
+  ]
+}

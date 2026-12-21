@@ -1,0 +1,1102 @@
+{
+  "id": "2025-05",
+  "type": "mois",
+  "titre": "Mai 2025",
+  "debut": "2025-05-01",
+  "fin": "2025-05-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Mausolée Thomas Sankara et de ses 12 compagnons inauguré le 17 mai 2025 à Ouagadougou, 21 coups de canon.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Immersion patriotique obligatoire décrétée le 2 mai 2025, pilote pour les bacheliers 2025, un mois et six modules.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Ibrahim Traoré à Moscou le 9 mai 2025 pour les 80 ans de la Victoire, entretien avec Poutine le 10 mai.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Premières consultations directes AES-CEDEAO à Bamako le 22 mai 2025, libre circulation sauvegardée.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Banque confédérale AES : textes validés le 23 mai 2025, capital initial de 500 milliards de FCFA.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Léon XIV élu pape le 8 mai 2025, premier pape originaire des États-Unis ; accord OMS sur les pandémies adopté le 20 mai à Genève.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2025-05-f01",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Réalisé, mémorial complet en projet",
+      "titre": "Mausolée Thomas Sankara inauguré à Ouagadougou",
+      "date": "2025-05-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'image : le mausolée de **Thomas Sankara et de ses 12 compagnons** est inauguré sur l'ancien site du Conseil de l'Entente, avec **21 coups de canon**. La cérémonie est présidée par le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo**, qui représente le Président du Faso, patron de la cérémonie. Les Premiers ministres du Sénégal, **Ousmane Sonko**, et du Tchad, **Allah-Maye Halina**, sont présents. La date n'est pas choisie au hasard : le **17 mai 1983**, Sankara, alors Premier ministre, avait été arrêté, épisode présenté comme le déclencheur du mouvement qui mène à la Révolution du 4 août 1983.",
+      "pourquoi": "C'est un fait de mémoire nationale très questionnable : la date, le lieu, les 12 compagnons et le lien avec 1983 se prêtent bien aux QCM. Comprends que l'État fait de Sankara une référence officielle assumée.",
+      "aRetenir": "17 mai 2025 · Ouagadougou, ex-Conseil de l'Entente · Sankara + 12 compagnons · 21 coups de canon · 17 mai 1983 = arrestation de Sankara.",
+      "piege": "Ne confonds pas les trois dates : 17 mai 1983 arrestation, 4 août 1983 Révolution, 15 octobre 1987 assassinat. Et le mausolée est inauguré, mais l'ensemble du Mémorial, environ 14 hectares, reste un projet.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/05/18/mausolee-thomas-sankara-et-ses-12-compagnons-un-lieu-de-memoire-collective-inaugure/",
+        "mention": "Inauguration du 17 mai 2025, recoupée par l'Assemblée législative de Transition et Lefaso.net."
+      }
+    },
+    {
+      "id": "2025-05-f02",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Décision adoptée, pilote bacheliers 2025",
+      "titre": "Immersion patriotique obligatoire pour les admis aux examens",
+      "date": "2025-05-02",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends l'idée : après l'examen, avant la suite de ses études, l'élève admis passe un temps en centre pour apprendre la discipline, le vivre-ensemble et les valeurs du pays. Le Conseil des ministres adopte le décret qui institue une **immersion patriotique obligatoire** pour les élèves admis aux examens scolaires. À terme, elle vise les admis au **CAP, au BEP, au BEPC et au baccalauréat**, mais la première année est une **phase pilote limitée aux admis au baccalauréat session 2025**. Le ministre précise ensuite la durée : **un mois**, dans des centres, avec **six modules**, et un certificat exigé pour s'inscrire à l'université.",
+      "pourquoi": "C'est un sujet d'éducation et de jeunesse très actuel pour le concours : décret, pilote, durée et modules sont des réponses toutes prêtes. Retiens surtout la logique : former le citoyen, pas seulement l'élève.",
+      "aRetenir": "2 mai 2025 · décret en Conseil des ministres · pilote = bacheliers 2025 · un mois, six modules, certificat pour l'université.",
+      "piege": "Ne dis pas qu'en 2025 tous les admis au BEPC ou au CAP l'ont faite : c'est un pilote bacheliers. Et ce n'est ni le Service national pour le développement, ni un envoi au front, ni une punition.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://www.aib.media/?p=114417",
+        "mention": "Compte rendu du Conseil des ministres du 2 mai 2025 ; modalités précisées le 27 mai 2025 selon Lefaso.net."
+      }
+    },
+    {
+      "id": "2025-05-f03",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Ibrahim Traoré à Moscou pour les 80 ans de la Victoire",
+      "date": "2025-05-09",
+      "lieu": "Moscou",
+      "quoi": "Le Président du Faso assiste, sur invitation russe, à la parade du **80e anniversaire de la Victoire** de 1945, Place rouge à Moscou, et dépose une gerbe sur la Tombe du soldat inconnu. Le lendemain soir, **10 mai**, il s'entretient au Kremlin avec **Vladimir Poutine**. Son message principal n'est pas seulement militaire : il demande un **transfert de connaissances**, en science et en éducation, pour développer la production, l'industrie et l'ingénierie au Burkina Faso.",
+      "pourquoi": "La diplomatie burkinabè vers la Russie est un thème central de l'actualité : date, lieu, anniversaire et contenu de l'entretien peuvent tomber. Retiens le mot transfert de connaissances, il dit l'intention affichée.",
+      "aRetenir": "9 mai 2025 parade Place rouge · 10 mai entretien avec Poutine · 80 ans de la Victoire de 1945 · transfert de connaissances demandé.",
+      "piege": "Ne mélange pas les dates : parade le 9 mai, tête-à-tête le 10 mai au soir, communiqué daté du 11 mai. Les 80 ans comptent depuis 1945.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/visite-officielle-du-president-du-faso-a-moscou/",
+        "mention": "Visite officielle à Moscou, recoupée par Burkina24 reprenant la communication de la Présidence."
+      }
+    },
+    {
+      "id": "2025-05-f04",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé, bilan non officiel",
+      "titre": "Attaque de Djibo par le GSIM",
+      "date": "2025-05-11",
+      "lieu": "Djibo",
+      "quoi": "Retiens le fait sans te laisser piéger par les chiffres : des centaines de combattants du **Groupe de soutien à l'islam et aux musulmans (GSIM)**, affilié à Al-Qaïda, attaquent la base militaire et plusieurs quartiers de **Djibo**, chef-lieu du Soum, saisissent des armes, incendient boutiques et centres médicaux, puis se retirent le jour même. Les autorités ne publient **aucun bilan officiel**. Le groupe revendique des chiffres très élevés de soldats tués, non confirmés ; Human Rights Watch documente de son côté au moins **26 civils exécutés**.",
+      "pourquoi": "C'est un fait de sécurité majeur du mois, mais le concours peut surtout questionner la date, le lieu, l'auteur revendiqué et le caractère temporaire de l'occupation. Apprends à distinguer revendication et bilan officiel.",
+      "aRetenir": "11 mai 2025 · Djibo, région du Sahel · GSIM/JNIM · occupation temporaire, le jour même · aucun bilan officiel publié.",
+      "piege": "Ne transforme jamais la revendication du GSIM en bilan officiel. Et ne confonds pas Djibo, au Sahel le 11 mai, avec Diapaga, à l'Est, attaquée à la mi-mai.",
+      "source": {
+        "nom": "Human Rights Watch",
+        "url": "https://www.hrw.org/fr/news/2025/09/15/burkina-faso-des-groupes-armes-islamistes-ont-massacre-des-civils",
+        "mention": "Événement recoupé par International Crisis Group ; bilans divergents, aucun bilan officiel burkinabè."
+      }
+    },
+    {
+      "id": "2025-05-f05",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 5,
+      "statut": "Remise réalisée, effets attendus",
+      "titre": "Plus de 104 milliards FCFA d'équipements agropastoraux remis à Bobo-Dioulasso",
+      "date": "2025-05-22",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Imagine la cour remplie de machines : le Président du Faso remet au ministère de l'Agriculture un lot d'équipements et d'intrants de **plus de 104 milliards de FCFA** pour la campagne 2025-2026. Retiens les gros chiffres : **608 tracteurs**, **1 102 motoculteurs**, **485 motopompes**, **15 000 tonnes de semences** et **70 000 tonnes d'engrais minéraux**. C'est l'Offensive agropastorale et halieutique : produire plus, ici, pour dépendre moins des importations.",
+      "pourquoi": "L'agriculture et la souveraineté alimentaire sont au cœur des sujets probables : montant, lieu, ministre et quelques équipements suffisent à construire plusieurs questions.",
+      "aRetenir": "22 mai 2025 · Bobo-Dioulasso · plus de 104 milliards FCFA · 608 tracteurs · 70 000 tonnes d'engrais · ministre Ismaël Sombié.",
+      "piege": "La remise est réalisée, mais la production supplémentaire est un effet attendu, pas un résultat de mai 2025. Ne confonds pas avec la remise de mai 2024.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/plus-de-104-milliards-fcfa-en-equipements-et-intrants-agropastoraux-remis-au-monde-rural/",
+        "mention": "Remise du 22 mai 2025, recoupée par Burkina24."
+      }
+    },
+    {
+      "id": "2025-05-f06",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Première pierre, chantier lancé",
+      "titre": "Usine de transformation de la pomme de cajou à Péni",
+      "date": "2025-05-22",
+      "lieu": "Péni",
+      "quoi": "Le même jour que la remise agricole de Bobo, la première pierre d'une usine de transformation de la **pomme de cajou** est posée à **Péni**, sur la route de Bobo-Dioulasso. Coût annoncé : **6,65 milliards de FCFA**, capacité de **5 000 tonnes de pommes par an**, pour produire concentré, jus, vin, vinaigre et éthanol. Les emplois annoncés sont **112 directs et 1 050 indirects**, et la fin des travaux est annoncée pour décembre 2025.",
+      "pourquoi": "C'est l'industrialisation locale en exemple concret : transformer sur place au lieu d'exporter brut. Le lieu, le coût et la capacité sont questionnables.",
+      "aRetenir": "22 mai 2025 · Péni, Houet · 6,65 milliards FCFA · 5 000 tonnes de pommes par an · fin de chantier annoncée en décembre 2025.",
+      "piege": "Attention au mot : pomme de cajou, le fruit, ce n'est pas la noix de cajou. Et en mai, c'est une première pierre, pas une usine inaugurée ; les emplois sont des projections.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/05/22/pose-de-la-premiere-pierre-dune-usine-de-transformation-de-la-pomme-de-cajou-a-peni/",
+        "mention": "Reprend la Présidence du Faso ; recoupé par Lefaso.net et Sidwaya."
+      }
+    },
+    {
+      "id": "2025-05-f07",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Création juridique adoptée",
+      "titre": "Institut des Peuples Noirs-Farafina et collège militaire supérieur créés",
+      "date": "2025-05-14",
+      "lieu": "Ouagadougou",
+      "quoi": "Deux créations le même jour en Conseil des ministres. D'abord l'**Institut des peuples noirs-Farafina (IPN-Farafina)**, rattaché à la Présidence, structure panafricaine à vocation scientifique, idéologique, diplomatique et culturelle : c'est la renaissance de l'ancien IPN, pensé sous la Révolution de 1983 et créé en **1990**, puis disparu. Ensuite un **collège d'enseignement militaire supérieur**, pour former localement une élite militaire en stratégie, commandement et géopolitique, au lieu de dépendre seulement des formations à l'extérieur.",
+      "pourquoi": "Souveraineté culturelle et souveraineté de formation : les deux faits racontent la même ligne politique. Le nom Farafina, le rattachement à la Présidence et l'ancien IPN de 1990 sont de bons pièges de QCM.",
+      "aRetenir": "14 mai 2025 · IPN-Farafina rattaché à la Présidence · ancien IPN créé en 1990 · collège d'enseignement militaire supérieur créé.",
+      "piege": "L'IPN a été pensé en 1983 mais créé en 1990, puis recréé en 2025. Et le collège est créé juridiquement : il n'a pas encore formé de promotion en mai 2025.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-14-mai-2025/",
+        "mention": "Conseil des ministres du 14 mai 2025, compte rendu intégral via Lefaso.net."
+      }
+    },
+    {
+      "id": "2025-05-f08",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Deuxième Journée des coutumes et traditions",
+      "date": "2025-05-15",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **15 mai** est consacré aux coutumes et traditions : deuxième édition d'une journée instituée en **2024** pour réaffirmer la laïcité de l'État et donner aux adeptes de la religion traditionnelle un cadre officiel, comme les autres confessions ont leurs fêtes. À Ouagadougou, la cérémonie se tient dans la cour du palais du **Moogho Naaba Baongho**, chef suprême des Mossi, et des célébrations ont lieu dans plusieurs villes du pays.",
+      "pourquoi": "C'est un fait de société et de laïcité typiquement questionnable : date, édition et lieu de la cérémonie officielle. Retiens que l'État reconnaît publiquement la religion traditionnelle.",
+      "aRetenir": "15 mai 2025 · deuxième édition, instituée en 2024 · palais du Moogho Naaba Baongho à Ouagadougou · laïcité et religion traditionnelle.",
+      "piege": "Première édition en 2024, deuxième en 2025. Et 15 mai n'est ni le 15 octobre, assassinat de Sankara, ni le 15 août, Assomption.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/05/15/journee-des-coutumes-et-traditions-leducation-traditionnelle-comme-socle-du-vivre-ensemble/?__r=2.4418fbde838797ededcd3d44b139f9ac",
+        "mention": "Célébration du 15 mai 2025 au palais du Moogho Naaba rapportée par Sidwaya ; journée instituée en 2024 pour réaffirmer la laïcité, recoupée par la presse burkinabè."
+      }
+    },
+    {
+      "id": "2025-05-f09",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Mesure effective, cible annoncée",
+      "titre": "Baisse des prix des médicaments essentiels et des vaccins",
+      "date": "2025-05-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'effet concret pour les familles : à partir du **26 mai**, les prix de plusieurs médicaments essentiels génériques et vaccins baissent dans les formations sanitaires publiques et privées conventionnées. Les baisses vont de **10 % à 46 %** pour les comprimés et jusqu'à **55 %** pour les injectables. Exemples à retenir : le Captopril passe de **140 à 75 FCFA**, l'insuline de **2 750 à 2 500 FCFA**, et le sérum antivenimeux de **21 833 à 2 000 FCFA**. En parallèle, la disponibilité des 71 produits traceurs est passée de **45 % à 75 %** entre mars 2024 et avril 2025.",
+      "pourquoi": "Santé et pouvoir d'achat : date d'effet, exemples chiffrés et rôle de la CAMEG sont très questionnables. Comprends le mécanisme : on réduit les marges des dépôts et des formations sanitaires.",
+      "aRetenir": "26 mai 2025 · baisses 10 à 46 % comprimés, jusqu'à 55 % injectables · Captopril 140 → 75 FCFA · sérum antivenimeux → 2 000 FCFA · disponibilité 45 % → 75 %.",
+      "piege": "La cible de 90 % de disponibilité fin juin 2025 est un objectif, pas un résultat de mai. Et la mesure vise le public et le privé conventionné, pas toutes les pharmacies privées.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/05/27/burkina-faso-les-prix-de-plusieurs-medicaments-et-vaccins-essentiels-revus-a-la-baisse/",
+        "mention": "Conférence du ministère de la Santé du 26 mai 2025, recoupée par Lefaso.net."
+      }
+    },
+    {
+      "id": "2025-05-f10",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Signé, engagement professionnel",
+      "titre": "Pacte patriotique des médias burkinabè",
+      "date": "2025-05-14",
+      "lieu": "Ouagadougou",
+      "quoi": "Les médias burkinabè signent un **Pacte patriotique** pour une communication de guerre contre le terrorisme et pour la reconquête du territoire : promouvoir les actions des forces de défense et des VDP, éduquer au civisme, ne pas démoraliser les troupes ni faire l'apologie du terrorisme, combattre la désinformation. Le président du Conseil supérieur de la communication, **Louis Modeste Ouédraogo**, insiste : ce n'est ni une contrainte ni une volonté de museler la presse, mais un engagement des professionnels eux-mêmes.",
+      "pourquoi": "Médias, guerre de l'information et liberté de la presse : le nom du pacte, la date et le rôle du CSC peuvent tomber. Retiens la nature du texte : un engagement, pas une loi.",
+      "aRetenir": "14 mai 2025 · Ouagadougou · Pacte patriotique des médias · CSC présidé par Louis Modeste Ouédraogo · communication de guerre.",
+      "piege": "Ce n'est pas une loi votée par l'Assemblée : c'est un pacte signé par les organisations de médias. Attention, le site du CSC écrit par coquille 14 mai 2024 ; la signature est bien en 2025.",
+      "source": {
+        "nom": "CSC",
+        "url": "https://www.csc.bf/index.php/actualite/238-lutte-contre-le-terrorisme-un-pacte-patriotique-des-medias-burkinabe-existe-desormais",
+        "mention": "Source officielle du CSC, recoupée par Burkina24 ; coquille d'année sur le site officiel."
+      }
+    },
+    {
+      "id": "2025-05-f11",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Rahimo FC champion du Burkina Faso de Ligue 1",
+      "date": "2025-05-10",
+      "lieu": "Ziniaré",
+      "quoi": "Le titre se joue avant la dernière journée : le **10 mai**, Rahimo FC fait match nul 0-0 contre le Majestic à Ziniaré et devient champion avec **55 points**, avant de finir la saison à **56 points** et de recevoir le trophée le 20 mai à Bobo-Dioulasso. C'est le **deuxième titre** du club de Bama, fondé par l'ancien international **Rahim Ouédraogo**, après celui de **2019**. Au classement du 20 mai, Rahimo devance l'AS SONABEL, 53 points, et se qualifie pour la Ligue des champions de la CAF ; le tenant du titre précédent était l'AS Douanes.",
+      "pourquoi": "Le champion national, son fondateur et ses points sont des classiques de culture sportive au concours. Retiens la différence entre le jour du sacre et le classement final.",
+      "aRetenir": "10 mai 2025 sacre à Ziniaré · 55 points ce jour-là, 56 au final · deuxième titre après 2019 · fondateur Rahim Ouédraogo.",
+      "piege": "55 points au moment du sacre, 56 au classement final : ne mélange pas les deux. Et championnat n'est pas Coupe du Faso.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/05/10/burkina-faso-le-rahimo-fc-champion-pour-la-deuxieme-fois-de-son-histoire/",
+        "mention": "Sacre du 10 mai 2025, recoupé par Lefaso.net et la CAF."
+      }
+    },
+    {
+      "id": "2025-05-f12",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé, processus lancé",
+      "titre": "Premières consultations directes AES-CEDEAO à Bamako",
+      "date": "2025-05-22",
+      "lieu": "Bamako",
+      "quoi": "Retiens le sens : après la sortie effective des trois pays de l'AES de la CEDEAO le **29 janvier 2025**, les deux camps se parlent directement pour la première fois. À Bamako, les ministres des Affaires étrangères de l'AES rencontrent **Omar Alieu Touray**, président de la Commission de la CEDEAO. Ils adoptent un relevé de conclusions pour lancer les négociations et affirment vouloir **sauvegarder la libre circulation des personnes et des biens** jusqu'à de nouveaux accords.",
+      "pourquoi": "C'est le fait diplomatique régional majeur du mois : lieu, date, acteurs et libre circulation sont questionnables. Comprends bien : on négocie les relations futures, on ne revient pas en arrière.",
+      "aRetenir": "22 mai 2025 · Bamako · ministres AES + Omar Alieu Touray · libre circulation sauvegardée · négociations lancées.",
+      "piege": "Ce n'est ni un retour dans la CEDEAO, ni un accord définitif. Et Abdoulaye Diop, ministre malien, n'est pas son homonyme président de la Commission de l'UEMOA.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/cooperation-sous-regionale-laes-et-la-cedeao-se-concertent/",
+        "mention": "Communiqué conjoint reproduit par Sidwaya, recoupé par L'Essor et Actualité.bf."
+      }
+    },
+    {
+      "id": "2025-05-f13",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Textes validés, banque non opérationnelle",
+      "titre": "Banque confédérale de l'AES : textes validés, capital de 500 milliards",
+      "date": "2025-05-23",
+      "lieu": "Bamako",
+      "quoi": "Les ministres des Finances de l'AES valident à Bamako les textes de création de la **Banque confédérale pour l'investissement et le développement, BCID-AES**, et sa feuille de route. Le capital initial annoncé est de **500 milliards de FCFA**, à libérer au plus tard le **30 septembre 2025**, pour financer énergie, infrastructures, agriculture, éducation et industrialisation. Le siège reste à décider par les chefs d'État.",
+      "pourquoi": "Une banque propre à l'AES, c'est la souveraineté financière en construction : sigle, capital et échéance sont de parfaits QCM. Retiens que mai 2025 valide les textes, pas l'ouverture aux clients.",
+      "aRetenir": "23 mai 2025 · Bamako · BCID-AES · capital initial 500 milliards FCFA · libération au plus tard le 30 septembre 2025.",
+      "piege": "Ne confonds pas BCID-AES avec la BCEAO ou la BOAD, et ne dis pas que la banque fonctionne déjà en mai 2025. Le principe avait été décidé dès le sommet de Niamey du 6 juillet 2024.",
+      "source": {
+        "nom": "Maliweb",
+        "url": "https://www.maliweb.net/economie/cooperation/banque-aes-un-capital-initial-de-500-milliards-fcfa-a-mobiliser-dici-le-30-septembre-3105370.html",
+        "mention": "Réunion des ministres des Finances de l'AES, recoupée par Bamada.net."
+      }
+    },
+    {
+      "id": "2025-05-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "La CEDEAO fête ses 50 ans à Lagos",
+      "date": "2025-05-28",
+      "lieu": "Lagos",
+      "quoi": "La CEDEAO retourne là où elle est née : **Lagos**, où le traité fondateur avait été signé le **28 mai 1975** par 15 chefs d'État et de gouvernement. Cinquante ans plus tard, jour pour jour, l'organisation célèbre son cinquantenaire avec une Déclaration de Lagos commémorative. Le général **Yakubu Gowon**, ancien chef d'État nigérian, est présent comme **seul père fondateur encore en vie**, aux côtés du président nigérian **Bola Ahmed Tinubu**, alors président de l'Autorité des chefs d'État de la CEDEAO.",
+      "pourquoi": "Date de création, ville fondatrice et père fondateur vivant : c'est de la culture institutionnelle pure, très probable au concours, surtout l'année des 50 ans.",
+      "aRetenir": "28 mai 1975 traité de Lagos · 28 mai 2025 cinquantenaire à Lagos · Yakubu Gowon seul père fondateur vivant · siège actuel à Abuja.",
+      "piege": "La CEDEAO est née à Lagos, même si son siège est à Abuja. Et la Déclaration de Lagos de 2025 est commémorative : elle ne remplace pas le traité de 1975.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/la-cedeao-celebre-son-50e-anniversaire-a-lagos-et-reaffirme-son-engagement-en-faveur-de-la-cooperation-regionale/?lang=fr",
+        "mention": "Source officielle de la CEDEAO."
+      }
+    },
+    {
+      "id": "2025-05-f15",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Conférence réalisée, déclaration adoptée",
+      "titre": "Conférence de l'Union africaine sur la dette et Déclaration de Lomé",
+      "date": "2025-05-14",
+      "lieu": "Lomé",
+      "quoi": "L'Union africaine tient à Lomé sa première conférence sur la dette, du 12 au 14 mai, et adopte la **Déclaration de Lomé** : position africaine commune demandant une réforme de l'architecture financière mondiale, une **annulation de la dette au cas par cas** et l'accélération du Mécanisme africain de stabilité financière. Le président du Conseil du Togo, **Faure Essozimna Gnassingbé**, est chargé de porter ce dossier auprès du G20, du FMI et de la Banque mondiale.",
+      "pourquoi": "Dette africaine et souveraineté financière : lieu, dates et contenu de la déclaration sont questionnables. Retiens le mot clé : au cas par cas.",
+      "aRetenir": "12-14 mai 2025 · Lomé · Déclaration de Lomé adoptée le 14 mai · annulation au cas par cas · réforme du Cadre commun du G20.",
+      "piege": "Ce n'est pas une annulation générale et immédiate de la dette africaine : c'est un plaidoyer. Ne confonds pas cette conférence avec un sommet ordinaire de l'UA.",
+      "source": {
+        "nom": "UEMOA",
+        "url": "https://www.uemoa.int/index.php/actualites/premiere-conference-de-lunion-africaine-sur-la-dette",
+        "mention": "Conférence UA sur la dette ; texte de la Déclaration hébergé par le ministère togolais des Finances."
+      }
+    },
+    {
+      "id": "2025-05-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Le Togo entre dans sa Ve République, Faure Gnassingbé président du Conseil",
+      "date": "2025-05-03",
+      "lieu": "Lomé",
+      "quoi": "Changement de régime au Togo : **Faure Essozimna Gnassingbé** prête serment comme **président du Conseil**, nouvelle fonction créée par la Constitution du **6 mai 2024**. Dans ce régime parlementaire, le président du Conseil, chef du parti majoritaire à l'Assemblée, est le vrai chef du gouvernement et chef suprême des armées. Le même jour, **Jean-Lucien Savi de Tové** est élu président de la République par le Congrès, fonction devenue essentiellement honorifique.",
+      "pourquoi": "Un voisin qui change de régime, avec des titres qui trompent : c'est un piège de concours idéal. Retiens qui détient le pouvoir réel et qui porte le titre de président de la République.",
+      "aRetenir": "3 mai 2025 · Lomé · Faure Gnassingbé président du Conseil · Jean-Lucien Savi de Tové président de la République · Constitution du 6 mai 2024.",
+      "piege": "Faure Gnassingbé n'a pas été réélu président de la République : il a changé de fonction. Le président de la République togolaise est Savi de Tové, mais le pouvoir exécutif est au président du Conseil.",
+      "source": {
+        "nom": "Présidence du Conseil du Togo",
+        "url": "https://presidenceduconseil.gouv.tg/2025/05/03/renouveau-institutionnel-au-togo-faure-essozimna-gnassingbe-investi-president-du-conseil/",
+        "mention": "Source officielle togolaise, recoupée par l'ATOP et l'AFP."
+      }
+    },
+    {
+      "id": "2025-05-f17",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Décision réalisée",
+      "titre": "Dissolution de tous les partis politiques au Mali",
+      "date": "2025-05-13",
+      "lieu": "Bamako",
+      "quoi": "La séquence compte : le **7 mai**, les autorités maliennes suspendent les activités des partis ; le **12 mai**, le Conseil national de transition abroge les textes sur la charte des partis et le statut de l'opposition ; le **13 mai**, le président de transition **Assimi Goïta** signe le décret qui **dissout tous les partis politiques** et organisations à caractère politique du pays, environ 300 partis selon les estimations. Des experts de l'ONU dénoncent un pas dans la mauvaise direction.",
+      "pourquoi": "Un pays de l'AES qui dissout tous ses partis : fait politique régional majeur, avec une chronologie en trois temps parfaite pour les QCM.",
+      "aRetenir": "7 mai suspension · 12 mai abrogation des textes · 13 mai 2025 dissolution par décret d'Assimi Goïta · environ 300 partis concernés.",
+      "piege": "Suspension le 7 mai et dissolution le 13 mai sont deux étapes distinctes. Le nombre de partis, environ 300, est une estimation, pas un chiffre officiel exact.",
+      "source": {
+        "nom": "ONU Haut-Commissariat aux droits de l'homme",
+        "url": "https://www.ohchr.org/fr/press-releases/2025/05/mali-dissolution-political-parties-step-wrong-direction-warn-un-experts",
+        "mention": "Séquence recoupée par le communiqué du conseil des ministres malien du 13 mai 2025."
+      }
+    },
+    {
+      "id": "2025-05-f18",
+      "zone": "region",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Validé et présenté, lancement annoncé",
+      "titre": "Hymne de l'AES « La Confédérale » validé",
+      "date": "2025-05-09",
+      "lieu": "Bamako",
+      "quoi": "Après le logo, la devise et le drapeau, l'AES se donne un hymne : **« La Confédérale »**, validé par les experts culturels des trois pays le **9 mai** à Bamako, puis présenté le **12 mai** à **Assimi Goïta**, président en exercice de la Confédération, et le 19 mai à Ibrahim Traoré à Ouagadougou. Le lancement officiel synchronisé dans les trois capitales reste alors annoncé pour les semaines suivantes.",
+      "pourquoi": "Les symboles de l'AES sont des questions toutes faites : nom de l'hymne, date de validation, président de la Confédération. Retiens l'ordre des symboles : logo, devise, drapeau, hymne.",
+      "aRetenir": "9 mai 2025 validation à Bamako · « La Confédérale » · présenté à Goïta le 12 mai, à Traoré le 19 mai · lancement synchronisé annoncé.",
+      "piege": "« La Confédérale » n'est pas l'hymne national burkinabè, le Ditanyè. Et validé ne veut pas encore dire lancé officiellement partout le même jour.",
+      "source": {
+        "nom": "Gouvernement du Mali",
+        "url": "https://gouvernement.ml/lhymne-de-laes-les-experts-soumettent-les-resultats-de-leurs-travaux-pour-validation/",
+        "mention": "Validation du 9 mai 2025, présentation recoupée par Minute.bf et Sidwaya."
+      }
+    },
+    {
+      "id": "2025-05-f19",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Élection du pape Léon XIV",
+      "date": "2025-05-08",
+      "lieu": "Vatican",
+      "quoi": "Le conclave commencé le 7 mai dans la chapelle Sixtine élit le cardinal **Robert Francis Prevost**, qui prend le nom de **Léon XIV** et devient le **267e pape**. Né le 14 septembre 1955 à **Chicago**, il est le **premier pape originaire des États-Unis** et le premier augustinien à accéder au pontificat. Il succède à François, mort le 21 avril 2025, et la messe de début de son pontificat est célébrée le **18 mai**.",
+      "pourquoi": "Un nouveau pape est un fait mondial de culture générale : nom, origine, numéro et dates sont questionnables partout, y compris au Burkina Faso.",
+      "aRetenir": "8 mai 2025 élection · Robert Francis Prevost devient Léon XIV · 267e pape · premier pape originaire des États-Unis · messe d'inauguration le 18 mai.",
+      "piege": "Ne dis pas premier pape américain sans précision : François venait d'Argentine. La formule sûre est premier pape originaire des États-Unis. Élection le 8 mai, inauguration le 18 mai.",
+      "source": {
+        "nom": "Saint-Siège",
+        "url": "https://www.vatican.va/content/leo-xiv/fr/biography/documents/biografia_leone-xiv.html",
+        "mention": "Biographie officielle du Saint-Siège, recoupée par l'AFP."
+      }
+    },
+    {
+      "id": "2025-05-f20",
+      "zone": "international",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Cessez-le-feu annoncé",
+      "titre": "Crise Inde-Pakistan : quatre jours de frappes, cessez-le-feu le 10 mai",
+      "date": "2025-05-10",
+      "lieu": "Inde et Pakistan",
+      "quoi": "Deux voisins dotés de l'arme nucléaire se frappent pendant quatre jours. Après l'attentat du **22 avril** à Pahalgam, qui a fait 26 morts selon les bilans rapportés alors, l'Inde lance dans la nuit du 6 au **7 mai** l'**opération Sindoor** contre des sites au Pakistan. Échanges de missiles, de drones et d'artillerie suivent, jusqu'au **cessez-le-feu annoncé le 10 mai**, à partir de 17 heures, heure indienne. Donald Trump revendique une médiation américaine ; l'Inde présente l'accord comme négocié directement entre militaires des deux pays.",
+      "pourquoi": "Crise entre puissances nucléaires : dates, nom de l'opération et cessez-le-feu sont questionnables. Apprends aussi à attribuer : chaque camp raconte la médiation et les bilans à sa façon.",
+      "aRetenir": "22 avril attentat de Pahalgam · 7 mai opération Sindoor · 10 mai 2025 cessez-le-feu · Cachemire revendiqué par les deux pays.",
+      "piege": "L'attentat est d'avril, les frappes et le cessez-le-feu sont de mai. La médiation américaine est revendiquée par Washington, pas reconnue de la même façon par New Delhi. Cessez-le-feu ne veut pas dire règlement du Cachemire.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2025/05/1155426",
+        "mention": "Réaction du secrétaire général de l'ONU au cessez-le-feu du 10 mai 2025, recoupée par l'AFP."
+      }
+    },
+    {
+      "id": "2025-05-f21",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Adopté, pas encore en vigueur",
+      "titre": "Premier accord mondial de l'OMS sur les pandémies adopté à Genève",
+      "date": "2025-05-20",
+      "lieu": "Genève",
+      "quoi": "Après plus de trois ans de négociations depuis le Covid-19, les États membres de l'OMS adoptent le **premier accord mondial sur les pandémies**, lors de la **78e Assemblée mondiale de la Santé** à Genève. Objectif : mieux prévenir et affronter les futures pandémies, avec un accès équitable aux vaccins, traitements et diagnostics. Mais attention au statut : une annexe sur le partage des agents pathogènes, le système **PABS**, reste à négocier, puis il faudra **60 ratifications** pour l'entrée en vigueur. L'accord précise aussi qu'il ne donne pas à l'OMS le pouvoir d'imposer des mesures aux États : la souveraineté nationale reste affirmée.",
+      "pourquoi": "Santé mondiale et institutions : date, lieu, 60 ratifications et statut exact sont de bons QCM. Retiens la différence entre adopter un texte et le voir s'appliquer.",
+      "aRetenir": "20 mai 2025 · Genève · 78e Assemblée mondiale de la Santé · annexe PABS à négocier · 60 ratifications pour entrer en vigueur.",
+      "piege": "Adopté ne veut pas dire en vigueur. Et l'adoption en plénière se fait par consensus, après un vote en commission avec 11 abstentions : évite le mot unanimité sans précision.",
+      "source": {
+        "nom": "OMS",
+        "url": "https://www.who.int/fr/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics",
+        "mention": "Communiqué officiel de l'OMS du 20 mai 2025."
+      }
+    },
+    {
+      "id": "2025-05-f22",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Le PSG remporte sa première Ligue des champions, 5-0 contre l'Inter",
+      "date": "2025-05-31",
+      "lieu": "Munich",
+      "quoi": "Finale à sens unique à **Munich** : le **Paris Saint-Germain** bat l'**Inter Milan** par **5 buts à 0** et remporte la **première Ligue des champions de son histoire**. **Désiré Doué** marque deux fois et est désigné joueur du match ; Hakimi, Kvaratskhelia et Mayulu complètent le score. L'écart de cinq buts est le plus large jamais vu en finale de la compétition. L'entraîneur parisien est **Luis Enrique**.",
+      "pourquoi": "Sport mondial : score, lieu, adversaire et première historique sont des questions classiques. Retiens que le PSG devient le deuxième club français titré, après Marseille en 1993, déjà à Munich.",
+      "aRetenir": "31 mai 2025 · Munich · PSG 5-0 Inter Milan · première Ligue des champions du PSG · doublé de Désiré Doué · entraîneur Luis Enrique.",
+      "piege": "La finale se joue à Munich, pas à Paris. L'adversaire est l'Inter Milan, pas l'AC Milan. Et le PSG avait perdu sa précédente finale en 2020.",
+      "source": {
+        "nom": "UEFA",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0299-1de417608530-15b01ff7b150-1000/",
+        "mention": "Compte rendu officiel de l'UEFA sur la finale du 31 mai 2025."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "2 mai 2025",
+          "verso": "Décret d'immersion patriotique obligatoire adopté en Conseil des ministres."
+        },
+        {
+          "recto": "3 mai 2025",
+          "verso": "Faure Gnassingbé devient président du Conseil du Togo, Savi de Tové président de la République."
+        },
+        {
+          "recto": "8 mai 2025",
+          "verso": "Élection du pape Léon XIV, Robert Francis Prevost."
+        },
+        {
+          "recto": "9 mai 2025",
+          "verso": "Traoré à la parade des 80 ans de la Victoire à Moscou ; hymne AES « La Confédérale » validé à Bamako."
+        },
+        {
+          "recto": "10 mai 2025",
+          "verso": "Cessez-le-feu Inde-Pakistan ; Rahimo FC sacré champion du Burkina Faso."
+        },
+        {
+          "recto": "11 mai 2025",
+          "verso": "Attaque de Djibo par le GSIM, aucun bilan officiel publié."
+        },
+        {
+          "recto": "13 mai 2025",
+          "verso": "Dissolution de tous les partis politiques au Mali par décret."
+        },
+        {
+          "recto": "14 mai 2025",
+          "verso": "IPN-Farafina créé ; Pacte patriotique des médias signé ; Déclaration de Lomé sur la dette."
+        },
+        {
+          "recto": "15 mai 2025",
+          "verso": "Deuxième Journée des coutumes et traditions."
+        },
+        {
+          "recto": "17 mai 2025",
+          "verso": "Inauguration du mausolée Thomas Sankara et de ses 12 compagnons."
+        },
+        {
+          "recto": "20 mai 2025",
+          "verso": "Accord OMS sur les pandémies adopté à Genève."
+        },
+        {
+          "recto": "22 mai 2025",
+          "verso": "Consultations AES-CEDEAO à Bamako ; plus de 104 milliards d'équipements agropastoraux à Bobo."
+        },
+        {
+          "recto": "23 mai 2025",
+          "verso": "Textes de la Banque confédérale AES validés, capital 500 milliards FCFA."
+        },
+        {
+          "recto": "26 mai 2025",
+          "verso": "Baisse des prix des médicaments essentiels effective."
+        },
+        {
+          "recto": "28 mai 2025",
+          "verso": "Cinquantenaire de la CEDEAO à Lagos."
+        },
+        {
+          "recto": "31 mai 2025",
+          "verso": "PSG bat l'Inter Milan 5-0 en finale de Ligue des champions à Munich."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Rimtalba Jean Emmanuel Ouédraogo",
+          "verso": "Premier ministre du Burkina Faso, préside l'inauguration du mausolée Sankara."
+        },
+        {
+          "recto": "Ismaël Sombié",
+          "verso": "Ministre de l'Agriculture, reçoit les équipements agropastoraux de 104 milliards FCFA."
+        },
+        {
+          "recto": "Louis Modeste Ouédraogo",
+          "verso": "Président du CSC, Conseil supérieur de la communication."
+        },
+        {
+          "recto": "Rahim Ouédraogo",
+          "verso": "Fondateur de Rahimo FC, champion du Burkina Faso 2025."
+        },
+        {
+          "recto": "Omar Alieu Touray",
+          "verso": "Président de la Commission de la CEDEAO, aux consultations de Bamako."
+        },
+        {
+          "recto": "Yakubu Gowon",
+          "verso": "Seul père fondateur de la CEDEAO encore en vie en 2025."
+        },
+        {
+          "recto": "Jean-Lucien Savi de Tové",
+          "verso": "Président de la République du Togo depuis le 3 mai 2025."
+        },
+        {
+          "recto": "Robert Francis Prevost",
+          "verso": "Nom de naissance du pape Léon XIV, né à Chicago."
+        },
+        {
+          "recto": "Désiré Doué",
+          "verso": "Doublé en finale de Ligue des champions, joueur du match."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "104 milliards FCFA",
+          "verso": "Valeur des équipements et intrants agropastoraux remis le 22 mai 2025."
+        },
+        {
+          "recto": "608 tracteurs",
+          "verso": "Dans le lot agricole de Bobo-Dioulasso, avec 1 102 motoculteurs."
+        },
+        {
+          "recto": "500 milliards FCFA",
+          "verso": "Capital initial annoncé de la Banque confédérale AES."
+        },
+        {
+          "recto": "140 → 75 FCFA",
+          "verso": "Prix du Captopril après la baisse des médicaments du 26 mai 2025."
+        },
+        {
+          "recto": "45 % → 75 %",
+          "verso": "Disponibilité des 71 produits traceurs, mars 2024 à avril 2025."
+        },
+        {
+          "recto": "267e pape",
+          "verso": "Léon XIV, élu le 8 mai 2025."
+        },
+        {
+          "recto": "60 ratifications",
+          "verso": "Seuil d'entrée en vigueur de l'accord OMS sur les pandémies."
+        },
+        {
+          "recto": "5-0",
+          "verso": "Score du PSG contre l'Inter Milan en finale de Ligue des champions."
+        },
+        {
+          "recto": "56 points",
+          "verso": "Total final de Rahimo FC, champion du Burkina Faso 2025."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "17 mai 1983 / 4 août 1983 / 15 octobre 1987",
+          "verso": "Arrestation de Sankara / Révolution / assassinat de Sankara."
+        },
+        {
+          "recto": "Immersion patriotique 2025",
+          "verso": "Pilote bacheliers seulement, un mois ; ni SND, ni front, ni punition."
+        },
+        {
+          "recto": "Bilan de Djibo",
+          "verso": "Aucun bilan officiel ; les chiffres du GSIM sont des revendications."
+        },
+        {
+          "recto": "BCID-AES",
+          "verso": "Textes validés en mai 2025, banque pas encore opérationnelle ; ne pas confondre avec la BCEAO."
+        },
+        {
+          "recto": "Président du Togo",
+          "verso": "Savi de Tové porte le titre, Faure Gnassingbé gouverne comme président du Conseil."
+        },
+        {
+          "recto": "Premier pape américain",
+          "verso": "Formule trompeuse : premier pape originaire des États-Unis, François venait d'Argentine."
+        },
+        {
+          "recto": "Accord OMS adopté",
+          "verso": "Pas encore en vigueur : annexe PABS puis 60 ratifications."
+        },
+        {
+          "recto": "Pomme de cajou",
+          "verso": "Le fruit transformé à Péni, à ne pas confondre avec la noix de cajou."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2025-05-q01",
+      "zone": "burkina",
+      "question": "À quelle date le mausolée Thomas Sankara et de ses 12 compagnons a-t-il été inauguré à Ouagadougou ?",
+      "propositions": [
+        "Le 15 octobre 2025",
+        "Le 17 mai 2025",
+        "Le 4 août 2025",
+        "Le 17 mai 2024"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : l'inauguration a lieu le 17 mai 2025, date choisie en référence à l'arrestation de Sankara le 17 mai 1983. A confond avec le 15 octobre, jour de l'assassinat en 1987. C confond avec le 4 août, jour de la Révolution de 1983. D a la bonne date mais la mauvaise année."
+    },
+    {
+      "id": "2025-05-q02",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les dates liées à Thomas Sankara sont justes ?",
+      "propositions": [
+        "Il est arrêté le 17 mai 1983, alors Premier ministre",
+        "Il est assassiné le 17 mai 1987",
+        "Le 4 août 1983, Sankara prend le pouvoir : c'est la Révolution",
+        "Le mausolée inauguré en 2025 achève tout le Mémorial de 14 hectares"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : arrestation le 17 mai 1983, prise du pouvoir et Révolution le 4 août 1983. B est fausse : l'assassinat date du 15 octobre 1987. D est fausse : le mausolée est inauguré, mais l'ensemble du Mémorial reste un projet."
+    },
+    {
+      "id": "2025-05-q03",
+      "zone": "burkina",
+      "question": "Pour sa première année, l'immersion patriotique obligatoire concerne quels élèves ?",
+      "propositions": [
+        "Tous les admis au BEPC 2025",
+        "Tous les admis au CAP et au BEP 2025",
+        "Les admis au baccalauréat session 2025, en phase pilote",
+        "Tous les élèves de terminale, admis ou non"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : la phase pilote de 2025 est limitée aux admis au baccalauréat. A et B décrivent le périmètre visé à terme, pas la première année. D est fausse : seuls les admis sont concernés."
+    },
+    {
+      "id": "2025-05-q04",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'immersion patriotique sont justes ?",
+      "propositions": [
+        "C'est le Service national pour le développement sous un autre nom",
+        "Elle dure un mois, dans des centres",
+        "Elle envoie les élèves admis au front",
+        "Elle comprend six modules"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : un mois dans des centres, six modules, certificat exigé pour l'université. A et C sont fausses : le ministre a insisté, ce n'est ni le SND, ni un envoi au front, ni une punition."
+    },
+    {
+      "id": "2025-05-q05",
+      "zone": "burkina",
+      "question": "Que célèbre la parade du 9 mai 2025 à Moscou, à laquelle assiste Ibrahim Traoré ?",
+      "propositions": [
+        "Les 80 ans de la Victoire de 1945",
+        "Les 80 ans de la fondation de Moscou",
+        "Les 80 ans de la création de l'OTAN",
+        "Les 80 ans de l'indépendance de la Russie"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : 1945 plus 80 ans donne 2025, anniversaire de la Victoire sur le nazisme. B, C et D inventent d'autres anniversaires. L'entretien avec Poutine a lieu le lendemain, 10 mai."
+    },
+    {
+      "id": "2025-05-q06",
+      "zone": "burkina",
+      "question": "Quel est le bilan officiel burkinabè des pertes lors de l'attaque de Djibo du 11 mai 2025 ?",
+      "propositions": [
+        "200 soldats tués, selon le communiqué officiel",
+        "200 soldats tués à Djibo et 60 à Sollé, selon le communiqué officiel",
+        "26 soldats tués, bilan officiel publié le 18 mai",
+        "100 soldats et 100 civils tués, bilan conjoint AES"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : les autorités burkinabè n'ont publié aucun bilan officiel. Les chiffres de 200 soldats à Djibo et de 60 à Sollé sont des revendications du GSIM, non confirmées. Les 26 concernent des civils exécutés documentés par Human Rights Watch, pas un bilan officiel de soldats."
+    },
+    {
+      "id": "2025-05-q07",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la remise d'équipements agropastoraux du 22 mai 2025 à Bobo-Dioulasso sont justes ?",
+      "propositions": [
+        "Il est remis au ministère de la Santé",
+        "Le lot vaut plus de 104 milliards de FCFA",
+        "Il comprend 608 tracteurs",
+        "Il comprend 70 000 tonnes d'engrais minéraux"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : plus de 104 milliards de FCFA, 608 tracteurs, 70 000 tonnes d'engrais, pour la campagne 2025-2026. A est fausse : le lot est remis au ministère de l'Agriculture, dirigé par Ismaël Sombié."
+    },
+    {
+      "id": "2025-05-q08",
+      "zone": "burkina",
+      "question": "Quel est le statut de l'usine de transformation de la pomme de cajou de Péni en mai 2025 ?",
+      "propositions": [
+        "Usine inaugurée et en production",
+        "Usine fermée après un an d'activité",
+        "Projet abandonné faute de financement",
+        "Première pierre posée, chantier lancé"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le 22 mai 2025, c'est la pose de la première pierre, fin des travaux annoncée en décembre 2025. A va trop vite, B et C inventent une fermeture ou un abandon."
+    },
+    {
+      "id": "2025-05-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'Institut des peuples noirs-Farafina sont justes ?",
+      "propositions": [
+        "Il est rattaché à la Présidence du Faso",
+        "L'ancien IPN avait été créé en 1990",
+        "Il remplace l'Université Joseph Ki-Zerbo",
+        "Son siège est fixé à Bamako"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : IPN-Farafina rattaché à la Présidence, renaissance de l'IPN créé en 1990 après avoir été pensé en 1983. C et D sont fausses : il ne remplace aucune université et n'a pas son siège à Bamako."
+    },
+    {
+      "id": "2025-05-q10",
+      "zone": "burkina",
+      "question": "La Journée des coutumes et traditions du 15 mai 2025 était la combientième édition ?",
+      "propositions": [
+        "La deuxième",
+        "La première",
+        "La cinquième",
+        "La dixième"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : instituée en 2024, la journée en est à sa deuxième édition en 2025. B confond avec l'année de création, C et D gonflent le compteur."
+    },
+    {
+      "id": "2025-05-q11",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la baisse des prix des médicaments du 26 mai 2025 sont justes ?",
+      "propositions": [
+        "Le Captopril passe de 140 à 75 FCFA",
+        "Le sérum antivenimeux passe à 2 000 FCFA",
+        "La cible de 90 % de disponibilité est déjà atteinte en mai",
+        "La disponibilité des produits traceurs est passée de 45 % à 75 %"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : exemples chiffrés concordants et disponibilité passée de 45 % à 75 % entre mars 2024 et avril 2025. C est fausse : 90 % est la cible annoncée pour fin juin 2025, pas un résultat de mai."
+    },
+    {
+      "id": "2025-05-q12",
+      "zone": "burkina",
+      "question": "Quelle est la nature du Pacte patriotique des médias signé le 14 mai 2025 ?",
+      "propositions": [
+        "Une loi votée par l'Assemblée législative de Transition",
+        "Un décret du Président du Faso",
+        "Un engagement signé par les organisations de médias",
+        "Un traité signé avec la CEDEAO"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : c'est un pacte d'engagement des professionnels des médias, sous l'impulsion du CSC. A et B en font un texte d'État, ce qu'il n'est pas. D invente un traité régional."
+    },
+    {
+      "id": "2025-05-q13",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le titre de champion de Rahimo FC sont justes ?",
+      "propositions": [
+        "C'est le premier titre de champion du club",
+        "Le club finit la saison avec 55 points",
+        "Le tenant du titre précédent était l'AS SONABEL",
+        "Le sacre est acquis le 10 mai 2025 à Ziniaré"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : le sacre est acquis le 10 mai 2025 à Ziniaré, nul 0-0 contre le Majestic. A est fausse : c'est le deuxième titre de Rahimo, après 2019. B est fausse : 55 points le jour du sacre, 56 au classement final. C est fausse : le tenant précédent était l'AS Douanes, l'AS SONABEL finit deuxième au classement du 20 mai."
+    },
+    {
+      "id": "2025-05-q14",
+      "zone": "region",
+      "question": "Que décident les consultations AES-CEDEAO du 22 mai 2025 à Bamako ?",
+      "propositions": [
+        "Le retour immédiat des trois pays dans la CEDEAO",
+        "Le lancement de négociations et la sauvegarde de la libre circulation",
+        "La création d'une monnaie commune AES-CEDEAO",
+        "La levée de toutes les sanctions contre le Niger"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : relevé de conclusions pour lancer les négociations, libre circulation sauvegardée jusqu'à de nouveaux accords. A est fausse : pas de retour dans la CEDEAO. C et D inventent des décisions qui n'ont pas été prises."
+    },
+    {
+      "id": "2025-05-q15",
+      "zone": "region",
+      "question": "Quel est le capital initial annoncé de la Banque confédérale de l'AES, BCID-AES ?",
+      "propositions": [
+        "50 milliards de FCFA",
+        "240 milliards de FCFA",
+        "500 milliards de FCFA",
+        "1 000 milliards de FCFA"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 500 milliards de FCFA de capital initial, à libérer au plus tard le 30 septembre 2025. A divise par dix, B et D donnent d'autres montants sans rapport avec les textes validés le 23 mai 2025."
+    },
+    {
+      "id": "2025-05-q16",
+      "zone": "region",
+      "question": "Quelles affirmations sur la BCID-AES en mai 2025 sont justes ?",
+      "propositions": [
+        "La banque reçoit déjà ses premiers clients à Bamako",
+        "Son siège définitif est fixé à Ouagadougou",
+        "Elle remplace la BCEAO dans les trois pays",
+        "Son capital initial vaut 7,62 milliards d'euros"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : en mai 2025, seuls les textes et la feuille de route sont validés, la banque n'est pas opérationnelle. Le siège reste à décider par les chefs d'État, elle ne remplace pas la BCEAO, et 500 milliards de FCFA valent environ 762 millions d'euros, pas 7,62 milliards."
+    },
+    {
+      "id": "2025-05-q17",
+      "zone": "region",
+      "question": "Quelles affirmations sur le cinquantenaire de la CEDEAO sont justes ?",
+      "propositions": [
+        "Le traité fondateur a été signé le 28 mai 1975 à Lagos",
+        "La célébration des 50 ans a lieu le 28 mai 2025 à Lagos",
+        "Yakubu Gowon est le seul père fondateur encore en vie",
+        "Le siège de la CEDEAO est à Lagos"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : traité de Lagos en 1975, cinquantenaire jour pour jour à Lagos, Gowon seul père fondateur vivant. D est fausse : le siège actuel de la CEDEAO est à Abuja."
+    },
+    {
+      "id": "2025-05-q18",
+      "zone": "region",
+      "question": "Que demande la Déclaration de Lomé sur la dette, adoptée le 14 mai 2025 ?",
+      "propositions": [
+        "L'annulation immédiate de toute la dette africaine",
+        "La sortie de tous les pays africains du FMI",
+        "La création d'une monnaie unique africaine en 2025",
+        "Une annulation de la dette au cas par cas et une réforme de l'architecture financière"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : annulation au cas par cas, réforme du Cadre commun du G20, mécanisme africain de stabilité financière. A exagère la demande, B et C inventent des décisions absentes de la déclaration."
+    },
+    {
+      "id": "2025-05-q19",
+      "zone": "region",
+      "question": "Quelles affirmations sur le Togo après le 3 mai 2025 sont justes ?",
+      "propositions": [
+        "Faure Gnassingbé devient président du Conseil, chef du gouvernement",
+        "Faure Gnassingbé est réélu président de la République au suffrage universel",
+        "Le président de la République détient l'essentiel du pouvoir exécutif",
+        "Jean-Lucien Savi de Tové devient président de la République"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : dans la Ve République togolaise, le président du Conseil gouverne, le président de la République a un rôle essentiellement honorifique. B et C décrivent l'ancien régime, pas celui installé le 3 mai 2025."
+    },
+    {
+      "id": "2025-05-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur la dissolution des partis au Mali sont justes ?",
+      "propositions": [
+        "Le nombre exact officiel de partis dissous est de 300",
+        "Les activités des partis sont suspendues le 7 mai 2025",
+        "Le décret de dissolution est signé le 13 mai 2025",
+        "La dissolution est votée par référendum"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : suspension le 7 mai, abrogation des textes le 12, dissolution le 13 mai par décret d'Assimi Goïta. A est fausse : environ 300 est une estimation. D invente un référendum."
+    },
+    {
+      "id": "2025-05-q21",
+      "zone": "region",
+      "question": "Comment s'appelle l'hymne de la Confédération AES validé en mai 2025 ?",
+      "propositions": [
+        "Le Ditanyè",
+        "L'Hymne des trois frontières",
+        "La Confédérale",
+        "Le Chant du Sahel"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : « La Confédérale », validée le 9 mai 2025 à Bamako. A est l'hymne national burkinabè. B et D sont des titres inventés."
+    },
+    {
+      "id": "2025-05-q22",
+      "zone": "international",
+      "question": "Quelles affirmations sur le pape Léon XIV sont justes ?",
+      "propositions": [
+        "Il est le premier pape originaire d'Amérique latine",
+        "Il succède à Benoît XVI",
+        "Il s'appelle Robert Francis Prevost à la naissance",
+        "Il est le premier pape originaire des États-Unis"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : Robert Francis Prevost, né à Chicago, premier pape originaire des États-Unis, 267e pape. A décrit François, venu d'Argentine. B est fausse : il succède à François, mort le 21 avril 2025."
+    },
+    {
+      "id": "2025-05-q23",
+      "zone": "international",
+      "question": "Quelles affirmations sur la crise Inde-Pakistan de mai 2025 sont justes ?",
+      "propositions": [
+        "La médiation américaine est reconnue de la même façon par les deux pays",
+        "Le cessez-le-feu règle définitivement la question du Cachemire",
+        "L'attentat de Pahalgam a lieu le 22 mai 2025",
+        "L'opération Sindoor est lancée par le Pakistan contre l'Inde"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : la médiation américaine est revendiquée par Washington mais présentée autrement par New Delhi ; le cessez-le-feu du 10 mai ne règle pas le Cachemire ; l'attentat de Pahalgam date du 22 avril, pas du 22 mai ; et l'opération Sindoor est indienne, lancée contre des sites au Pakistan."
+    },
+    {
+      "id": "2025-05-q24",
+      "zone": "international",
+      "question": "Quelles affirmations sur l'accord de l'OMS sur les pandémies sont justes ?",
+      "propositions": [
+        "Il est adopté le 20 mai 2025 à Genève",
+        "Il entre en vigueur dès le lendemain de son adoption",
+        "Il faudra 60 ratifications pour son entrée en vigueur",
+        "Il donne à l'OMS le pouvoir d'imposer des mesures aux États"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : adoption le 20 mai 2025 lors de la 78e Assemblée mondiale de la Santé, entrée en vigueur après 60 ratifications et l'annexe PABS. B et D vont trop vite et trop loin : adopté ne veut pas dire en vigueur, et la souveraineté nationale reste affirmée."
+    },
+    {
+      "id": "2025-05-q25",
+      "zone": "international",
+      "question": "Quel est le résultat de la finale de Ligue des champions du 31 mai 2025 ?",
+      "propositions": [
+        "PSG 2-0 Inter Milan",
+        "Inter Milan 5-0 PSG",
+        "PSG 1-0 AC Milan",
+        "PSG 5-0 Inter Milan"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "D est juste : 5-0 pour le PSG contre l'Inter Milan à Munich, première Ligue des champions du club parisien. A donne le mauvais score, B inverse le vainqueur, C confond l'Inter avec l'AC Milan."
+    },
+    {
+      "id": "2025-05-q26",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'inauguration du mausolée Sankara sont justes ?",
+      "propositions": [
+        "Elle a lieu le 17 mai 2025 à Ouagadougou",
+        "21 coups de canon sont tirés en hommage",
+        "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo préside la cérémonie",
+        "Les Premiers ministres du Sénégal et du Tchad sont présents"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Toutes les propositions sont justes : 17 mai 2025 à Ouagadougou, 21 coups de canon, cérémonie présidée par le Premier ministre représentant le Président du Faso, présence d'Ousmane Sonko et d'Allah-Maye Halina."
+    },
+    {
+      "id": "2025-05-q27",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les prix des médicaments en mai 2025 sont justes ?",
+      "propositions": [
+        "L'insuline passe de 2 750 à 500 FCFA",
+        "Le Captopril passe de 75 à 140 FCFA",
+        "La baisse s'applique à toutes les pharmacies privées sans exception",
+        "La disponibilité des produits traceurs atteint 90 % en mai 2025"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : l'insuline passe de 2 750 à 2 500 FCFA ; le Captopril baisse de 140 à 75 FCFA, pas l'inverse ; la mesure vise le public et le privé conventionné ; et 90 % est la cible de fin juin, la disponibilité étant à 75 % en avril 2025."
+    },
+    {
+      "id": "2025-05-q28",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'immersion patriotique annoncée en mai 2025 sont justes ?",
+      "propositions": [
+        "Elle est adoptée en Conseil des ministres le 2 mai 2026",
+        "Elle dure six mois en caserne",
+        "Elle concerne d'abord les admis au BEPC 2025",
+        "Aucun certificat n'est demandé pour l'université"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le décret est adopté le 2 mai 2025 ; la durée annoncée est d'un mois ; la phase pilote concerne les admis au baccalauréat 2025 ; et un certificat est exigé pour l'inscription à l'université."
+    },
+    {
+      "id": "2025-05-q29",
+      "zone": "burkina",
+      "question": "Combien de tracteurs comprend le lot d'équipements agropastoraux remis le 22 mai 2025 ?",
+      "propositions": [
+        "400 tracteurs",
+        "608 tracteurs",
+        "1 102 tracteurs",
+        "70 000 tracteurs"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : 608 tracteurs. A donne un autre nombre, sans rapport avec le lot remis. C donne le nombre de motoculteurs, 1 102. D confond avec les 70 000 tonnes d'engrais."
+    },
+    {
+      "id": "2025-05-q30",
+      "zone": "burkina",
+      "question": "Qui a fondé Rahimo FC, champion du Burkina Faso en 2025 ?",
+      "propositions": [
+        "Rahim Ouédraogo",
+        "Charles Kaboré",
+        "Bertrand Traoré",
+        "Moumouni Dagano"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Rahimo FC, club de Bama, a été fondé par l'ancien international Rahim Ouédraogo. B, C et D sont d'autres noms du football burkinabè, sans lien de fondateur avec ce club."
+    }
+  ]
+}
