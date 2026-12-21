@@ -5,7 +5,8 @@ import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
   construireSession, construireSessionCartes, dateJour, editionSemaine,
   faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
-  grouperParTheme, moisLabel, notificationsNonLues, planDuJour, progressionLecture, questionsDues,
+  editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
+  planDuJour, progressionLecture, questionsDues,
   questionsRatees, themeFait, toutesCartes, type EtapePlan, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
@@ -21,7 +22,7 @@ import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from '../doma
 // Le coach 3D (Three.js + modèle) ne se charge que lorsqu'il apparaît.
 const Coach3D = lazy(() => import('../components/Coach3D'));
 
-type View = 'home' | 'actus' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix';
+type View = 'home' | 'actus' | 'majeurs' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix';
 const NAV: [View, string, string][] = [
   ['home', 'Accueil', 'home'],
   ['actus', 'Actualités', 'newspaper'],
@@ -64,11 +65,19 @@ export default function App() {
     loadEditions()
       .then(({ editions: eds }) => {
         setEditions(eds);
-        setEditionId((cur) => cur ?? eds[0]?.id ?? null);
+        // Période affichée par défaut : la dernière semaine complète.
+        // L'espace Faits majeurs de la semaine en cours ne l'écrase pas.
+        setEditionId((cur) => cur ?? editionSemaine(eds)?.id ?? null);
         // Clic sur une notification du téléphone : ouvrir la fiche.
         const faitDemande = new URLSearchParams(window.location.search).get('fait');
-        if (faitDemande && eds.some((e) => e.faits.some((f) => f.id === faitDemande))) {
-          setFaitId(faitDemande); setFaitBack('home'); setView('fait');
+        const editionDemandee = faitDemande
+          ? eds.find((e) => e.faits.some((f) => f.id === faitDemande)) : null;
+        if (faitDemande && editionDemandee) {
+          if ((editionDemandee.type ?? 'semaine') === 'majeurs') {
+            setView('majeurs');
+          } else {
+            setFaitId(faitDemande); setFaitBack('home'); setView('fait');
+          }
           window.history.replaceState(null, '', window.location.pathname);
         }
       })
@@ -103,9 +112,12 @@ export default function App() {
   const scrollActus = useRef(0);
 
   const edition = useMemo(
-    () => editions?.find((e) => e.id === editionId) ?? editions?.[0] ?? null,
+    () => editions?.find((e) => e.id === editionId && (e.type ?? 'semaine') !== 'majeurs')
+      ?? (editions ? editionSemaine(editions) : null),
     [editions, editionId],
   );
+  const majeurs = useMemo(
+    () => (editions ? espacesFaitsMajeurs(editions) : []), [editions]);
   const semaine = useMemo(
     () => (editions ? editionSemaine(editions) : null), [editions]);
   const notifications = useMemo(
@@ -191,7 +203,8 @@ export default function App() {
     go('actus');
   }, [go]);
 
-  const active: View = view === 'fait' ? faitBack
+  const active: View = view === 'fait' ? (faitBack === 'majeurs' ? 'actus' : faitBack)
+    : view === 'majeurs' ? 'actus'
     : view === 'test' || view === 'bilan' ? 'qcm'
     : view === 'coach-choix' ? 'home' : view;
   const [choixRetour, setChoixRetour] = useState<View>('home');
@@ -249,30 +262,22 @@ export default function App() {
           </section>
         )}
 
-        {notifications.length > 0 && view !== 'fait' && (
+        {notifications.length > 0 && view !== 'fait' && view !== 'majeurs' && (
           <section className="notif-majeur" aria-label="Nouveaux faits majeurs">
             {notifications.map(({ fait: f }) => (
               <button key={f.id} className="notif-majeur-item"
-                onClick={() => openFait(f.id, view === 'actus' ? 'actus' : 'home')}>
+                onClick={() => go('majeurs')}>
                 <span className="notif-majeur-ic"><Icon name="bell" /></span>
                 <span className="notif-majeur-main">
                   <span className="notif-majeur-kicker">
                     Nouveau fait majeur · {fmtDate(f.date)}
                   </span>
                   <span className="notif-majeur-title">{f.titre}</span>
-                  <span className="notif-majeur-open">Lire la fiche <Chev /></span>
+                  <span className="notif-majeur-open">Voir les faits majeurs <Chev /></span>
                 </span>
                 <span className="notif-majeur-dot" aria-label="Non lu" />
               </button>
             ))}
-            {permissionNotif === 'default' && (
-              <button className="btn ghost notif-majeur-permission"
-                onClick={() => {
-                  void demanderNotifications().then(setPermissionNotif);
-                }}>
-                Activer aussi les notifications du téléphone
-              </button>
-            )}
           </section>
         )}
 
@@ -283,10 +288,16 @@ export default function App() {
             ouvrirChoixCoach={() => ouvrirChoixCoach('home')} />
         )}
         {editions && edition && view === 'actus' && (
-          <Actus editions={editions} edition={edition} etat={etat}
+          <Actus editions={editionsPeriodes(editions)} majeurs={majeurs}
+            edition={edition} etat={etat}
             changerEdition={changerEdition} openFait={openFait}
+            ouvrirMajeurs={() => go('majeurs')}
             domaine={domaine} setDomaine={setDomaine}
             recherche={recherche} setRecherche={setRecherche} />
+        )}
+        {editions && view === 'majeurs' && (
+          <FaitsMajeurs espaces={majeurs} etat={etat} openFait={openFait}
+            startTest={startTest} goBack={() => go('actus')} />
         )}
         {editions && edition && view === 'fait' && fait && (
           <FicheFait fait={fait.fait} edition={fait.edition} etat={etat} update={update}
@@ -294,13 +305,15 @@ export default function App() {
             openFait={(id) => openFait(id, faitBack)} />
         )}
         {editions && edition && view === 'reviser' && (
-          <Reviser editions={editions} edition={edition} etat={etat} update={update}
+          <Reviser editions={editions} periodes={editionsPeriodes(editions)}
+            edition={edition} etat={etat} update={update}
             changerEdition={changerEdition} openFait={openFait}
             ouvrirCartes={ouvrirCartes}
             ouvrirChoixCoach={() => ouvrirChoixCoach('reviser')} />
         )}
         {editions && edition && view === 'qcm' && (
-          <QcmHome editions={editions} edition={edition} etat={etat}
+          <QcmHome editions={editions} periodes={editionsPeriodes(editions)}
+            edition={edition} etat={etat}
             changerEdition={changerEdition} startTest={startTest}
             reprendre={() => go(etat.session?.terminee ? 'bilan' : 'test')} />
         )}
@@ -310,6 +323,8 @@ export default function App() {
         )}
         {view === 'coach-choix' && (
           <ChoixCoach etat={etat} update={update}
+            permissionNotif={permissionNotif}
+            demanderNotif={() => { void demanderNotifications().then(setPermissionNotif); }}
             goBack={() => go(choixRetour)} />
         )}
         {editions && view === 'bilan' && etat.session && (
@@ -654,9 +669,11 @@ function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ou
    Plusieurs personnages 3D, aperçu vivant un à la fois, état actif
    impossible à manquer, prénom persisté local, jamais bloquant. */
 
-function ChoixCoach({ etat, update, goBack }: {
+function ChoixCoach({ etat, update, permissionNotif, demanderNotif, goBack }: {
   etat: Etat;
   update: (m: (s: Etat) => void) => void;
+  permissionNotif: PermissionNotifications;
+  demanderNotif: () => void;
   goBack: () => void;
 }) {
   const [apercuId, setApercuId] = useState(etat.coachId);
@@ -757,16 +774,64 @@ function ChoixCoach({ etat, update, goBack }: {
           {' '}Il reste sur ton téléphone, rien n’est envoyé.
         </p>
       </section>
+
+      <div className="section-label">Notifications du téléphone</div>
+      <section className="card coach-nom-card" aria-label="Notifications du téléphone">
+        {permissionNotif === 'granted' ? (
+          <>
+            <p className="coach-actif-note notif-etat">
+              <span className="periode-check" aria-hidden="true"><Icon name="check" /></span>
+              Notifications activées sur ce téléphone.
+            </p>
+            <p className="qcm-note coach-nom-note">
+              Quand un fait majeur tombe, l’application te le signale
+              aussi sur le téléphone, en plus du bandeau dans l’application.
+            </p>
+          </>
+        ) : permissionNotif === 'denied' ? (
+          <>
+            <p className="notif-etat-titre">Notifications refusées sur ce téléphone.</p>
+            <p className="qcm-note coach-nom-note">
+              Le bandeau dans l’application continue de t’attendre à
+              l’ouverture. Pour recevoir aussi l’alerte sur le téléphone,
+              autorise les notifications dans les réglages du téléphone
+              ou du navigateur, puis reviens ici.
+            </p>
+          </>
+        ) : permissionNotif === 'unsupported' ? (
+          <>
+            <p className="notif-etat-titre">Notifications non disponibles ici.</p>
+            <p className="qcm-note coach-nom-note">
+              Ce téléphone ou ce navigateur ne permet pas les
+              notifications. Le bandeau dans l’application continue de
+              t’attendre à l’ouverture.
+            </p>
+          </>
+        ) : (
+          <>
+            <p className="qcm-note coach-nom-note notif-intro">
+              Être prévenu sur le téléphone quand un fait majeur tombe,
+              en plus du bandeau dans l’application. Rien n’est forcé :
+              tu choisis.
+            </p>
+            <button className="btn primary primary-action notif-activer"
+              onClick={demanderNotif}>
+              <Icon name="bell" /> Activer les notifications
+            </button>
+          </>
+        )}
+      </section>
     </>
   );
 }
 
 /* ================= Actualités : domaines, puis thèmes ================= */
 
-function Actus({ editions, edition, etat, changerEdition, openFait, domaine, setDomaine, recherche, setRecherche }: {
-  editions: Edition[]; edition: Edition; etat: Etat;
+function Actus({ editions, majeurs, edition, etat, changerEdition, openFait, ouvrirMajeurs, domaine, setDomaine, recherche, setRecherche }: {
+  editions: Edition[]; majeurs: Edition[]; edition: Edition; etat: Etat;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
+  ouvrirMajeurs: () => void;
   domaine: Zone | null; setDomaine: (z: Zone | null) => void;
   recherche: string; setRecherche: (r: string) => void;
 }) {
@@ -819,6 +884,13 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
         </>
       ) : domaine == null ? (
         <>
+        {majeurs.map((m) => (
+          <section key={m.id} className="card list-card majeurs-entree">
+            <ActionRow icon="bell" titre={m.titre}
+              sub={`${m.faits.length} fait${m.faits.length > 1 ? 's' : ''} · ${m.qcm.length} QCM · avant l’édition de dimanche`}
+              onClick={ouvrirMajeurs} />
+          </section>
+        ))}
         <section className="domaines" aria-label="Choisir un domaine">
           {ZONES.map((z) => {
             const faits = edition.faits.filter((f) => f.zone === z);
@@ -905,6 +977,57 @@ function Actus({ editions, edition, etat, changerEdition, openFait, domaine, set
           ))}
         </>
       )}
+    </>
+  );
+}
+
+/* ================= Faits majeurs de la semaine en cours =================
+   Endroit séparé, validé par Albert le 21/12/2026 : un fait majeur
+   existe dès maintenant ici, la notification y conduit, et il ne
+   remplace pas la semaine affichée. Dimanche, il prend sa place dans
+   l'édition complète de sa semaine, sans doublon. */
+
+function FaitsMajeurs({ espaces, etat, openFait, startTest, goBack }: {
+  espaces: Edition[]; etat: Etat;
+  openFait: (id: string, back: View) => void;
+  startTest: (mode: ModeTest, cibleId?: string) => void;
+  goBack: () => void;
+}) {
+  return (
+    <>
+      <button className="back-link" onClick={goBack}>
+        <Icon name="back" /> Actualités
+      </button>
+      {espaces.length === 0 && (
+        <section className="card">
+          <p className="empty-note">Aucun fait majeur pour le moment.</p>
+        </section>
+      )}
+      {espaces.map((m) => (
+        <div key={m.id}>
+          <div className="semaine-head">
+            <div className="kicker">Semaine en cours</div>
+            <h2 className="semaine-title">{m.titre}</h2>
+            <p className="reviser-intro">
+              Ces faits sont déjà là, avec leurs QCM. Dimanche, ils
+              prendront leur place dans l’édition complète de la semaine.
+            </p>
+          </div>
+          <section className="card list-card" aria-label={m.titre}>
+            {m.faits.map((f) => (
+              <FaitRow key={f.id} fait={f} etat={etat}
+                meta={`${ZONE_LABEL[f.zone]} · ${themeFait(f.categorie)} · ${fmtDateCourt(f.date)}`}
+                onClick={() => openFait(f.id, 'majeurs')} />
+            ))}
+          </section>
+          {m.qcm.length > 0 && (
+            <button className="btn primary primary-action"
+              onClick={() => startTest('periode', m.id)}>
+              Tester ces faits en QCM · {m.qcm.length} questions
+            </button>
+          )}
+        </div>
+      ))}
     </>
   );
 }
@@ -1055,8 +1178,8 @@ const TYPES_CARTES = [
   'Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions',
 ];
 
-function Reviser({ editions, edition, etat, update, changerEdition, openFait, ouvrirCartes, ouvrirChoixCoach }: {
-  editions: Edition[]; edition: Edition; etat: Etat;
+function Reviser({ editions, periodes, edition, etat, update, changerEdition, openFait, ouvrirCartes, ouvrirChoixCoach }: {
+  editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
@@ -1337,7 +1460,7 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait, ou
       </section>
 
       <div className="section-label">Réviser une période</div>
-      <PeriodePicker editions={editions} edition={edition}
+      <PeriodePicker editions={periodes} edition={edition}
         changerEdition={changerEdition} />
       <button className="btn primary primary-action" onClick={() => demarrer('periode')}>
         Réviser 10 cartes · {edition.titre}
@@ -1361,8 +1484,8 @@ function Reviser({ editions, edition, etat, update, changerEdition, openFait, ou
 
 /* ================= QCM : accueil, test, bilan ================= */
 
-function QcmHome({ editions, edition, etat, changerEdition, startTest, reprendre }: {
-  editions: Edition[]; edition: Edition; etat: Etat;
+function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest, reprendre }: {
+  editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
   changerEdition: (id: string) => void; startTest: (m: ModeTest) => void;
   reprendre: () => void;
 }) {
@@ -1371,7 +1494,7 @@ function QcmHome({ editions, edition, etat, changerEdition, startTest, reprendre
   const session = etat.session;
   return (
     <>
-      <PeriodePicker editions={editions} edition={edition} changerEdition={changerEdition} />
+      <PeriodePicker editions={periodes} edition={edition} changerEdition={changerEdition} />
       {session && !session.terminee && (
         <button className="btn primary primary-action" onClick={reprendre}>
           Reprendre le test · question {session.index + 1}/{session.ids.length}

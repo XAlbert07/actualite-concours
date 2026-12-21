@@ -1148,28 +1148,83 @@ test('choix du coach : robot, femme, prénom, homme, persistance, Réviser', asy
   await pasDeDebordement(page);
 });
 
-test('notification fait majeur : bandeau ONU, badge, ouverture marque vu', async ({ page }) => {
+test('faits majeurs séparés : semaine 14-20 affichée, notification, fiche ONU, bouton prénom', async ({ page }) => {
+  // Permission notifications « pas encore demandée », comme sur un vrai téléphone.
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'Notification', {
+      value: {
+        permission: 'default',
+        requestPermission: async () => 'granted',
+      },
+    });
+  });
   await page.goto('/');
+  // La semaine complète 14-20 reste affichée, pas écrasée par le fait majeur.
+  await expect(page.getByText('Cette semaine')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /14 au 20 décembre 2026/ })).toBeVisible();
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
   const bandeau = page.locator('.notif-majeur-item');
   await expect(bandeau).toBeVisible();
   await expect(bandeau).toContainText('Nouveau fait majeur');
   await expect(bandeau).toContainText('21 décembre 2026');
   await expect(bandeau).toContainText('Catherine Pollard');
+  await expect(bandeau).toContainText('Voir les faits majeurs');
   await expect(page.locator('.nav-badge')).toHaveText('1');
   await aucunMotInterne(page);
   await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-01-accueil-semaine-14-20.png' });
   await page.screenshot({ path: 'captures/notification-majeur-avant.png' });
 
+  // La notification conduit à l'endroit séparé Faits majeurs.
   await bandeau.click();
+  await expect(page.getByRole('heading', {
+    name: 'Faits majeurs · semaine du 21 au 27 décembre 2026',
+  })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Catherine Pollard/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Tester ces faits en QCM · 5 questions/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-02-espace-semaine-en-cours.png' });
+
+  // Fiche ONU depuis Faits majeurs, retour au même endroit.
+  await page.getByRole('button', { name: /ONU : Catherine Pollard/ }).click();
   await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
   await expect(page.getByText(/Catherine Pollard/).first()).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-03-fiche-onu.png' });
   await page.getByRole('button', { name: /Retour/ }).click();
-  await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
+  await expect(page.getByRole('heading', {
+    name: 'Faits majeurs · semaine du 21 au 27 décembre 2026',
+  })).toBeVisible();
   await expect(page.locator('.nav-badge')).toHaveCount(0);
+
+  // Retour Actualités : période 14-20 toujours affichée, entrée majeurs séparée.
+  await page.getByRole('button', { name: /Actualités/ }).first().click();
+  await expect(page.locator('.periode-title')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await expect(page.getByRole('button', {
+    name: /Faits majeurs · semaine du 21 au 27 décembre 2026/,
+  })).toBeVisible();
+  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await expect(page.locator('.periode-list')).not.toContainText('Faits majeurs');
   await page.screenshot({ path: 'captures/notification-majeur-apres.png' });
 
-  // Rechargement : la notification vue ne revient pas.
-  await page.reload();
-  await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
+  // Bouton notification près du prénom, sans forcer.
+  await page.getByRole('button', { name: 'Accueil', exact: true }).click();
+  await page.getByRole('button', { name: /Changer de coach/ }).scrollIntoViewIfNeeded();
+  await page.getByRole('button', { name: /Changer de coach/ }).click();
+  await page.getByLabel(/Comment le coach doit t’appeler/).scrollIntoViewIfNeeded();
+  await expect(page.getByText('Ton prénom')).toBeVisible();
+  await expect(page.getByText('Notifications du téléphone')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Activer les notifications/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-04-bouton-notification-prenom.png' });
+  await page.getByRole('button', { name: /Activer les notifications/ }).click();
+  await expect(page.getByText('Notifications activées sur ce téléphone.')).toBeVisible();
+
+  // Rechargement : notification vue ne revient pas, semaine 14-20 affichée.
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: /14 au 20 décembre 2026/ })).toBeVisible();
   await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
 });

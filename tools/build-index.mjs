@@ -26,7 +26,7 @@ function checkEdition(ed, file) {
   }
   if (!Array.isArray(ed.faits) || ed.faits.length === 0) err(`${file} : aucun fait`);
   if (!Array.isArray(ed.qcm) || ed.qcm.length === 0) err(`${file} : aucun QCM`);
-  if (ed.type != null && !['semaine', 'mois'].includes(ed.type)) {
+  if (ed.type != null && !['semaine', 'mois', 'majeurs'].includes(ed.type)) {
     err(`${file} : type d'édition inconnu « ${ed.type} »`);
   }
   const ids = new Set();
@@ -152,10 +152,14 @@ const index = {
   maj: new Date().toISOString(),
   editions,
   totaux: {
-    editions: editions.length,
+    // Un espace « Faits majeurs » de la semaine en cours n'est pas une
+    // édition complète : il ne compte pas dans les éditions, mais ses
+    // faits et QCM existent déjà et comptent dans les totaux.
+    editions: editions.filter((e) => e.type !== 'majeurs').length,
+    faitsMajeurs: editions.filter((e) => e.type === 'majeurs').length,
     faits: editions.reduce((a, e) => a + e.faits, 0),
     qcm: editions.reduce((a, e) => a + e.qcm, 0),
   },
 };
 writeFileSync(join(root, 'public/data/index.json'), JSON.stringify(index, null, 2) + '\n');
-console.log(`Index régénéré : ${index.totaux.editions} édition(s), ${index.totaux.faits} faits, ${index.totaux.qcm} QCM.`);
+console.log(`Index régénéré : ${index.totaux.editions} édition(s), ${index.totaux.faitsMajeurs} espace(s) faits majeurs, ${index.totaux.faits} faits, ${index.totaux.qcm} QCM.`);

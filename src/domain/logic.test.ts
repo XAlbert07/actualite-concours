@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
   construireSession, construireSessionCartes, dateJour, estDue, faiblesses, filtrerFaits,
-  editionSemaine, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
+  editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
   notificationsNonLues, planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, verdictQcm, type Edition } from './types';
@@ -512,5 +512,19 @@ describe('notifications fait majeur', () => {
     expect(migre.notificationsTelephone).toEqual([]);
     expect(migre.lus).toEqual(['x']);
     expect(migrerEtat({ notificationsVues: 'non' }).notificationsVues).toEqual([]);
+  });
+});
+
+describe('faits majeurs séparés de la semaine affichée', () => {
+  it('l’espace majeurs en tête ne remplace pas la semaine complète', () => {
+    const majeurs = structuredClone(ed2);
+    majeurs.type = 'majeurs';
+    majeurs.titre = 'Faits majeurs · semaine en cours';
+    const semaine = structuredClone(ed1);
+    semaine.type = 'semaine';
+    const editions = [majeurs, semaine];
+    expect(editionSemaine(editions)?.id).toBe(semaine.id);
+    expect(editionsPeriodes(editions).map((e) => e.id)).toEqual([semaine.id]);
+    expect(espacesFaitsMajeurs(editions).map((e) => e.id)).toEqual([majeurs.id]);
   });
 });

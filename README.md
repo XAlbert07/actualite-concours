@@ -212,7 +212,11 @@ ratées et rappels préservés, totaux signalés).
 1. Écrire la nouvelle édition dans
    `public/data/editions/AAAA-MM-JJ_JJ.json` au format ci-dessus, à
    partir des mêmes faits et QCM vérifiés que le PDF, fiches rédigées
-   directement dans le ton Nebila ci-dessus.
+   directement dans le ton Nebila ci-dessus. Si un espace « Faits
+   majeurs » de cette semaine existe déjà (type "majeurs"), le
+   transformer en édition complète (type "semaine") en gardant
+   identifiants, fiches, QCM et cartes déjà présents, sans doublon :
+   jamais une seconde édition pour la même semaine.
 2. Lancer `tools/publier-edition.sh` : il régénère l'index, lance les
    tests unitaires, le build de production et le parcours navigateur.
    Si une étape échoue, rien n'est poussé.
@@ -229,19 +233,52 @@ aucun déploiement.
 
 ## Faits majeurs et notification dans l'app
 
-Règle d'Albert du 21/12/2026 au soir : un fait majeur est ajouté à
-l'application dès qu'il tombe, sans attendre le dimanche, avec
-notification WhatsApp et notification dans l'app. Dans les données,
-le fait porte `"majeur": true`. À l'ouverture ou à l'actualisation,
+Règle d'Albert du 21/12/2026 au soir, précisée le même soir : un fait
+majeur est ajouté à l'application dès qu'il tombe, sans attendre le
+dimanche, avec notification WhatsApp et notification dans l'app. Mais
+il ne remplace ni n'écrase jamais la semaine complète affichée. Il
+existe dès maintenant dans un endroit séparé, « Faits majeurs ·
+semaine du … au … », de la semaine en cours : la notification dans
+l'app y conduit, la fiche et ses QCM y sont accessibles, et la semaine
+précédente complète reste la période affichée par défaut tant que
+dimanche n'est pas arrivé.
+
+Dans les données, cet espace est un fichier d'édition de
+`"type": "majeurs"` (même format, mêmes identifiants de faits et de
+QCM que ceux qu'aura l'édition complète), et chaque fait majeur porte
+`"majeur": true`. Il ne compte pas comme une édition dans les totaux,
+mais ses faits et QCM comptent. À l'ouverture ou à l'actualisation,
 l'app affiche un bandeau « Nouveau fait majeur » avec titre et date,
-un badge sur Actualités, et l'accès direct à la fiche ; l'ouverture
-de la fiche marque la notification comme vue, conservée localement,
-hors ligne compris. Si l'autorisation des notifications du téléphone
-est accordée, une notification locale part aussi quand l'app ouverte
-détecte la nouveauté, une seule fois par fait, et son clic ouvre la
-fiche. Limite honnête : sans serveur d'envoi push, aucune
-notification ne peut arriver app fermée ; le bandeau dans l'app, lui,
-attend toujours à l'ouverture.
+un badge sur Actualités ; le bandeau conduit à l'espace Faits majeurs,
+l'ouverture de la fiche marque la notification comme vue, conservée
+localement, hors ligne compris. L'entrée « Faits majeurs · semaine
+en cours » reste visible dans Actualités même après lecture.
+
+Dimanche 00h00, le fait prend sa place dans l'édition complète de sa
+semaine sans doublon : on transforme le fichier `"type": "majeurs"`
+en `"type": "semaine"` avec le titre « Semaine du … au … », on garde
+les identifiants, fiches, QCM et cartes déjà présents, on ajoute les
+autres faits de la semaine et l'essentiel complet. On ne crée jamais
+une seconde édition pour la même semaine.
+
+Notifications du téléphone : le bouton « Activer les notifications »
+vit dans l'écran du coach, juste après le champ prénom, avec l'état
+clair (activées, refusées, non disponibles), sans jamais forcer. Si
+l'autorisation est accordée, une notification locale part aussi quand
+l'app ouverte détecte la nouveauté, une seule fois par fait, et son
+clic conduit à l'espace Faits majeurs. Limite honnête : sans serveur
+d'envoi push, aucune notification ne peut arriver app fermée ; le
+bandeau dans l'app, lui, attend toujours à l'ouverture.
+
+Formulation à appliquer dans le contrôle quotidien des alertes
+majeures : « Si événement majeur confirmé et nouveau : ajoute-le
+immédiatement à l'espace "Faits majeurs" de la semaine en cours
+(fichier type "majeurs", fait portant "majeur": true, fiche et QCM),
+sans créer ni écraser l'édition complète affichée ; déploie et
+vérifie en production ; envoie la notification WhatsApp avec les
+nouveaux totaux. Dimanche, l'édition complète transforme cet espace
+en semaine complète en gardant identifiants, fiches et QCM, sans
+doublon. »
 
 ## Commandes
 

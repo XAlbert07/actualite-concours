@@ -1,12 +1,12 @@
 {
   "id": "2026-12-21_27",
-  "type": "semaine",
-  "titre": "Semaine du 21 au 27 décembre 2026",
+  "type": "majeurs",
+  "titre": "Faits majeurs · semaine du 21 au 27 décembre 2026",
   "debut": "2026-12-21",
   "fin": "2026-12-27",
   "numero": 2,
   "prototype": false,
-  "note": "Semaine en cours : cette édition commence avec l'alerte majeure du lundi 21 décembre et sera complétée dimanche.",
+  "note": "Faits majeurs de la semaine en cours, en attendant l’édition complète du dimanche.",
   "essentiel": [
     {
       "texte": "ONU : le Conseil de sécurité officialise Catherine Pollard pour l'intérim du 1er janvier au 28 février 2027, faute d'accord sur le successeur de Guterres.",

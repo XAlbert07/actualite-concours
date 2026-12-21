@@ -97,7 +97,7 @@ export function construireSession(
   let ids: string[] = [];
   let titre = '';
   if (mode === 'semaine' || mode === 'periode') {
-    const ed = editions.find((e) => e.id === editionId) ?? editions[0];
+    const ed = editions.find((e) => e.id === editionId) ?? editionSemaine(editions);
     if (!ed) return null;
     ids = ed.qcm.map((q) => q.id);
     titre = mode === 'semaine'
@@ -301,7 +301,21 @@ export function faitEssentiel(texte: string, faits: Fait[]): Fait | null {
     périodes précédentes ne prennent jamais sa place à l'accueil. */
 export function editionSemaine(editions: Edition[]): Edition | null {
   return editions.find((e) => (e.type ?? 'semaine') === 'semaine')
-    ?? editions[0] ?? null;
+    ?? editionsPeriodes(editions)[0] ?? null;
+}
+
+/** Les vraies périodes affichables : semaines complètes et mois.
+    L'espace « Faits majeurs » de la semaine en cours n'en fait pas
+    partie : il ne remplace jamais la semaine affichée avant dimanche. */
+export function editionsPeriodes(editions: Edition[]): Edition[] {
+  return editions.filter((e) => (e.type ?? 'semaine') !== 'majeurs');
+}
+
+/** Les espaces « Faits majeurs » de la semaine en cours, séparés des
+    périodes. Dimanche, leur contenu prend sa place dans l'édition
+    complète de la semaine, sans doublon. */
+export function espacesFaitsMajeurs(editions: Edition[]): Edition[] {
+  return editions.filter((e) => (e.type ?? 'semaine') === 'majeurs');
 }
 
 /* ---------- Réviser : session de cartes choisie pour Albert ----------
@@ -445,7 +459,7 @@ export function construireSessionCartes(
   let candidates = toutes;
   let titre = 'Réviser 10 cartes';
   if (options.mode === 'periode') {
-    const ed = editions.find((e) => e.id === options.editionId) ?? editions[0];
+    const ed = editions.find((e) => e.id === options.editionId) ?? editionSemaine(editions);
     if (!ed) return null;
     candidates = toutes.filter((c) => c.editionId === ed.id);
     titre = `Réviser · ${ed.titre}`;

@@ -1,10 +1,10 @@
 {
-  "maj": "2026-12-21T20:54:39.630Z",
+  "maj": "2026-12-21T21:33:14.183Z",
   "editions": [
     {
       "id": "2026-12-21_27",
-      "type": "semaine",
-      "titre": "Semaine du 21 au 27 décembre 2026",
+      "type": "majeurs",
+      "titre": "Faits majeurs · semaine du 21 au 27 décembre 2026",
       "debut": "2026-12-21",
       "fin": "2026-12-27",
       "numero": 2,
@@ -303,7 +303,8 @@
     }
   ],
   "totaux": {
-    "editions": 25,
+    "editions": 24,
+    "faitsMajeurs": 1,
     "faits": 474,
     "qcm": 686
   }

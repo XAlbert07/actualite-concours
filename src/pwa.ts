@@ -102,8 +102,8 @@ export async function demanderNotifications(): Promise<PermissionNotifications> 
   }
 }
 
-/** Notification locale d'un nouveau fait majeur. Le clic ouvre la fiche
-    (paramètre ?fait= lu par l'app, voir service worker). */
+/** Notification locale d'un nouveau fait majeur. Le clic conduit à
+    l'espace Faits majeurs (paramètre ?fait= lu par l'app). */
 export async function notifierNouveauFait(
   faitId: string, titre: string, dateLabel: string,
 ): Promise<boolean> {

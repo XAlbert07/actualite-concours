@@ -93,7 +93,7 @@ export function verdictQcm(selection: number[] | undefined, q: Qcm): string {
 export interface CarteRevision { recto: string; verso: string }
 export interface BlocRevision { type: string; cartes: CarteRevision[] }
 
-export type TypeEdition = 'semaine' | 'mois';
+export type TypeEdition = 'semaine' | 'mois' | 'majeurs';
 
 export interface Edition {
   id: string;
@@ -126,7 +126,7 @@ export interface EditionIndex {
 export interface DataIndex {
   maj: string;
   editions: EditionIndex[];
-  totaux: { editions: number; faits: number; qcm: number };
+  totaux: { editions: number; faitsMajeurs: number; faits: number; qcm: number };
 }
 
 export interface QcmStat {
