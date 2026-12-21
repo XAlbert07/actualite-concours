@@ -156,3 +156,93 @@ export function progressionLecture(edition: Edition, etat: Etat): { lus: number;
   const total = edition.faits.length;
   return { lus, total, pct: total ? Math.round((lus / total) * 100) : 0 };
 }
+
+/* ---------- Thèmes d'affichage ----------
+   Les catégories des éditions sont libres et parfois incohérentes en casse
+   (« Aes / Institutions », « Finances Publiques »…). L'interface regroupe
+   les faits par thème normalisé, sans changer le format JSON : une
+   catégorie inconnue retombe sur son propre nom nettoyé. */
+
+const THEME_ORDER = [
+  'Institutions', 'Diplomatie', 'Économie et finances', 'Agriculture',
+  'Santé', 'Culture et société', 'Médias et droit',
+];
+
+const ACRONYMES = new Set(['aes', 'cedeao', 'uemoa', 'onu', 'unesco', 'bce', 'g20', 'bceao', 'hcbe', 'chr', 'chru', 'chu']);
+
+function nettoyerCategorie(categorie: string): string {
+  const morceaux = categorie.split('/').map((m) => m.trim()).filter(Boolean);
+  const nettoye = morceaux.map((m) => m.split(/\s+/).map((mot) => {
+    const bas = sansAccents(mot);
+    if (ACRONYMES.has(bas)) return mot.toUpperCase();
+    return mot.charAt(0).toUpperCase() + mot.slice(1).toLowerCase();
+  }).join(' ')).join(' · ');
+  return nettoye || 'Autres faits';
+}
+
+export function themeFait(categorie: string): string {
+  const c = sansAccents(categorie);
+  if (/sante|hopital|medical/.test(c)) return 'Santé';
+  if (/agriculture|rural|elevage|peche|environnement|climat/.test(c)) return 'Agriculture';
+  if (/culture|memoire|diaspora|unesco|societe|sport|education|religion/.test(c)) return 'Culture et société';
+  if (/medias|presse|droit|justice/.test(c)) return 'Médias et droit';
+  if (/diplomatie|onu|g20|maintien de la paix|international/.test(c)) return 'Diplomatie';
+  if (/finances|budget|monnaie|economie|bce|uemoa|commerce|industrie|energie|transport|mines/.test(c)) return 'Économie et finances';
+  if (/institutions|cedeao|aes|gouvernement|politique|securite|defense|armee/.test(c)) return 'Institutions';
+  return nettoyerCategorie(categorie);
+}
+
+export interface GroupeTheme { theme: string; faits: Fait[] }
+
+export function grouperParTheme(faits: Fait[]): GroupeTheme[] {
+  const groupes = new Map<string, Fait[]>();
+  for (const f of faits) {
+    const t = themeFait(f.categorie);
+    groupes.set(t, [...(groupes.get(t) ?? []), f]);
+  }
+  return [...groupes.entries()]
+    .map(([theme, fs]) => ({ theme, faits: fs }))
+    .sort((a, b) => {
+      const ia = THEME_ORDER.indexOf(a.theme);
+      const ib = THEME_ORDER.indexOf(b.theme);
+      if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      return a.theme.localeCompare(b.theme, 'fr');
+    });
+}
+
+/* ---------- Essentiel : relier chaque point au fait correspondant ----------
+   L'essentiel d'une édition est une liste de phrases sans identifiant de
+   fait. On relie chaque phrase au fait le plus proche par recouvrement de
+   mots (titre pondéré), pour afficher le titre court et la phrase
+   « à retenir » du fait, et ouvrir sa fiche au toucher. Aucun mot interne
+   de la phrase d'origine n'est affiché. */
+
+const MOTS_VIDES = new Set([
+  'avec', 'dans', 'pour', 'plus', 'sont', 'cette', 'leur', 'leurs', 'entre',
+  'apres', 'avant', 'chez', 'vers', 'sous', 'sans', 'depuis', 'alors',
+  'concours', 'probabilite', 'annonce', 'annoncee', 'confirme', 'confirmee',
+]);
+
+function motsUtiles(texte: string): Set<string> {
+  return new Set(
+    sansAccents(texte).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)
+      .filter((m) => m.length >= 3 && !MOTS_VIDES.has(m)),
+  );
+}
+
+export function faitEssentiel(texte: string, faits: Fait[]): Fait | null {
+  const mots = motsUtiles(texte);
+  let meilleur: Fait | null = null;
+  let meilleurScore = 0;
+  for (const f of faits) {
+    const titre = motsUtiles(f.titre);
+    const corps = motsUtiles(`${f.aRetenir} ${f.quoi}`);
+    let score = 0;
+    for (const m of mots) {
+      if (titre.has(m)) score += 3;
+      else if (corps.has(m)) score += 1;
+    }
+    if (score > meilleurScore) { meilleurScore = score; meilleur = f; }
+  }
+  return meilleurScore >= 3 ? meilleur : null;
+}

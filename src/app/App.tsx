@@ -2,9 +2,9 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { ZONE_LABEL } from '../domain/types';
 import {
-  appliquerReponse, bilanSession, construireSession, filtrerFaits,
-  fmtDate, fmtDateCourt, melanger, moisLabel, progressionLecture,
-  questionsDues, questionsRatees,
+  appliquerReponse, bilanSession, construireSession, faitEssentiel,
+  filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme, melanger,
+  moisLabel, progressionLecture, questionsDues, questionsRatees, themeFait,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
@@ -18,8 +18,15 @@ const NAV: [View, string, string][] = [
   ['reviser', 'Réviser', 'zap'],
   ['qcm', 'QCM', 'layers'],
 ];
+const ZONES: Zone[] = ['burkina', 'region', 'international'];
 const ZONE_ICON: Record<Zone, string> = {
   burkina: 'flag', region: 'layers', international: 'target',
+};
+const MODE_LABEL: Record<ModeTest, string> = {
+  semaine: 'Test de la semaine',
+  cumulatif: 'Test cumulatif',
+  ratees: 'Questions ratées',
+  rappel: 'Rappel espacé',
 };
 
 export default function App() {
@@ -29,6 +36,8 @@ export default function App() {
   const [editionId, setEditionId] = useState<string | null>(null);
   const [faitId, setFaitId] = useState<string | null>(null);
   const [faitBack, setFaitBack] = useState<View>('actus');
+  const [domaine, setDomaine] = useState<Zone | null>(null);
+  const [recherche, setRecherche] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const [installApp, setInstallApp] = useState<(() => Promise<boolean>) | null>(null);
@@ -56,6 +65,13 @@ export default function App() {
   }, []);
 
   const go = useCallback((v: View) => { setView(v); window.scrollTo(0, 0); }, []);
+  const goDomaines = useCallback(() => {
+    setDomaine(null); setRecherche(''); go('actus');
+  }, [go]);
+  const changerEdition = useCallback((id: string) => {
+    setEditionId(id); setDomaine(null); setRecherche('');
+  }, []);
+
   const edition = useMemo(
     () => editions?.find((e) => e.id === editionId) ?? editions?.[0] ?? null,
     [editions, editionId],
@@ -95,9 +111,9 @@ export default function App() {
               <path d="M7.5 9h6M7.5 12.5h6M7.5 16h4" />
             </svg>
           </div>
-          <div>
+          <div className="brand-text">
             <h1>Actualité</h1>
-            <p>Burkina Faso · Région · International — pour les concours</p>
+            <p>Burkina Faso · Région · International</p>
           </div>
         </div>
       </header>
@@ -114,23 +130,18 @@ export default function App() {
           <section className="card"><p className="muted" style={{ margin: 0 }}>Chargement des actualités…</p></section>
         )}
         {applyUpdate && (
-          <section className="card" style={{ borderColor: 'var(--brand-line)' }}>
-            <p style={{ margin: '0 0 8px' }}>
-              <b>Nouvelles actualités disponibles.</b> Ta progression est conservée.
-            </p>
-            <button className="btn primary" onClick={applyUpdate}>Mettre à jour maintenant</button>
+          <section className="notice">
+            <p><b>Nouvelles actualités disponibles.</b> Ta progression est conservée.</p>
+            <button className="btn primary" onClick={applyUpdate}>Mettre à jour</button>
           </section>
         )}
         {installApp && (
-          <section className="card" style={{ borderColor: 'var(--brand-line)' }}>
-            <p style={{ margin: '0 0 8px' }}>
-              <b>Installe Actualité sur ton téléphone</b> pour l’ouvrir comme une
-              vraie application et réviser hors ligne.
-            </p>
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <section className="notice">
+            <p><b>Installe Actualité sur ton téléphone</b> pour réviser hors ligne.</p>
+            <div className="notice-actions">
               <button className="btn primary" onClick={() => {
                 void installApp().then(() => setInstallApp(null));
-              }}>Installer l’application</button>
+              }}>Installer</button>
               <button className="btn ghost" onClick={() => {
                 localStorage.setItem('actualite_install_dismissed', '1');
                 setInstallApp(null);
@@ -141,23 +152,27 @@ export default function App() {
 
         {editions && edition && view === 'home' && (
           <Home editions={editions} edition={edition} etat={etat}
-            setEditionId={setEditionId} go={go} openFait={openFait} startTest={startTest} />
+            changerEdition={changerEdition} go={go} goDomaines={goDomaines}
+            openFait={openFait} startTest={startTest} />
         )}
         {editions && edition && view === 'actus' && (
           <Actus editions={editions} edition={edition} etat={etat}
-            setEditionId={setEditionId} openFait={openFait} />
+            changerEdition={changerEdition} openFait={openFait}
+            domaine={domaine} setDomaine={setDomaine}
+            recherche={recherche} setRecherche={setRecherche} />
         )}
         {editions && edition && view === 'fait' && fait && (
           <FicheFait fait={fait.fait} edition={fait.edition} etat={etat} update={update}
-            goBack={() => go(faitBack)} />
+            goBack={() => go(faitBack)}
+            openFait={(id) => openFait(id, faitBack)} />
         )}
         {editions && edition && view === 'reviser' && (
           <Reviser editions={editions} edition={edition} etat={etat}
-            setEditionId={setEditionId} openFait={openFait} />
+            changerEdition={changerEdition} openFait={openFait} />
         )}
         {editions && edition && view === 'qcm' && (
           <QcmHome editions={editions} edition={edition} etat={etat}
-            setEditionId={setEditionId} startTest={startTest}
+            changerEdition={changerEdition} startTest={startTest}
             reprendre={() => go(etat.session?.terminee ? 'bilan' : 'test')} />
         )}
         {editions && view === 'test' && etat.session && (
@@ -172,7 +187,7 @@ export default function App() {
       <nav className="bottom" aria-label="Navigation principale">
         {NAV.map(([v, label, ic]) => (
           <button key={v} className={active === v ? 'on' : ''} aria-label={label}
-            onClick={() => go(v)}>
+            onClick={() => (v === 'actus' ? goDomaines() : go(v))}>
             <Icon name={ic} /><span>{label}</span>
           </button>
         ))}
@@ -181,117 +196,206 @@ export default function App() {
   );
 }
 
+/* ================= Éléments partagés ================= */
+
+function ActionRow({ icon, titre, sub, onClick }: {
+  icon: string; titre: string; sub: string; onClick: () => void;
+}) {
+  return (
+    <button className="action-row" onClick={onClick}>
+      <span className="action-ic"><Icon name={icon} /></span>
+      <span className="action-main">
+        <span className="action-title">{titre}</span>
+        <span className="action-sub">{sub}</span>
+      </span>
+      <Chev />
+    </button>
+  );
+}
+
+function FaitRow({ fait, etat, onClick, meta }: {
+  fait: Fait; etat: Etat; onClick: () => void; meta?: string;
+}) {
+  const lu = etat.lus.includes(fait.id);
+  return (
+    <button className={`fait-row${lu ? ' lu' : ''}`} onClick={onClick}>
+      <span className={`read-check${lu ? ' done' : ''}`} aria-hidden="true">
+        {lu && <Icon name="check" />}
+      </span>
+      <span className="fait-main">
+        <span className="fait-title">{fait.titre}</span>
+        <span className="fait-meta">{meta ?? fmtDateCourt(fait.date)}</span>
+      </span>
+      {(etat.favoris.includes(fait.id) || etat.aRevoir.includes(fait.id)) && (
+        <span className="fait-flags">
+          {etat.favoris.includes(fait.id) && <Icon name="star" />}
+          {etat.aRevoir.includes(fait.id) && <Icon name="bookmark" />}
+        </span>
+      )}
+      <Chev />
+    </button>
+  );
+}
+
+function PeriodePicker({ editions, edition, changerEdition }: {
+  editions: Edition[]; edition: Edition; changerEdition: (id: string) => void;
+}) {
+  const idx = editions.findIndex((e) => e.id === edition.id);
+  return (
+    <div className="periode-head">
+      <div className="periode-text">
+        <div className="kicker">{moisLabel(edition.debut)}</div>
+        <div className="periode-title">{edition.titre}</div>
+      </div>
+      {editions.length > 1 && (
+        <div className="periode-nav">
+          <button className="round-btn" disabled={idx >= editions.length - 1}
+            aria-label="Semaine précédente"
+            onClick={() => changerEdition(editions[idx + 1].id)}>
+            <Icon name="back" />
+          </button>
+          <button className="round-btn" disabled={idx <= 0}
+            aria-label="Semaine suivante"
+            onClick={() => changerEdition(editions[idx - 1].id)}>
+            <Icon name="chev" />
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, setEditionId, go, openFait, startTest }: {
+function Home({ editions, edition, etat, changerEdition, go, goDomaines, openFait, startTest }: {
   editions: Edition[]; edition: Edition; etat: Etat;
-  setEditionId: (id: string) => void; go: (v: View) => void;
+  changerEdition: (id: string) => void; go: (v: View) => void;
+  goDomaines: () => void;
   openFait: (id: string, back: View) => void; startTest: (m: ModeTest) => void;
 }) {
   const prog = progressionLecture(edition, etat);
-  const dues = questionsDues(editions, etat).length;
-  const ratees = questionsRatees(editions, etat).length;
-  const totalFaits = editions.reduce((a, e) => a + e.faits.length, 0);
-  const totalQcm = editions.reduce((a, e) => a + e.qcm.length, 0);
   const session = etat.session;
+  const prochain = edition.faits.find((f) => !etat.lus.includes(f.id));
+  const essentiel = useMemo(
+    () => edition.essentiel
+      .map((e) => faitEssentiel(e.texte, edition.faits))
+      .filter((f): f is Fait => f != null),
+    [edition],
+  );
+  const [pos, setPos] = useState(0);
+  useEffect(() => { setPos(0); }, [edition.id]);
+  const faitEss = essentiel[Math.min(pos, Math.max(essentiel.length - 1, 0))];
+  const marques = editions.flatMap((e) => e.faits)
+    .filter((f) => etat.favoris.includes(f.id) || etat.aRevoir.includes(f.id));
+
   return (
     <>
-      <div className="today-head">
-        <div className="today-date">{edition.titre}{edition.prototype ? ' · prototype' : ''}</div>
-      </div>
-
-      <section className="card">
-        <h2>Ta semaine
-          <span className="h-sub">{edition.faits.length} faits · {edition.qcm.length} QCM · nouvelle édition chaque dimanche soir</span>
+      <div className="semaine-head">
+        <div className="kicker">Cette semaine</div>
+        <h2 className="semaine-title">
+          {edition.titre.replace(/^Semaine du /, '')}
         </h2>
-        <div className="home-line" style={{ marginTop: 0 }}>
-          <span>Lecture : <b>{prog.lus}/{prog.total} faits</b></span>
-          <span>QCM dus : <b>{dues}</b></span>
-          <span>Ratées à retravailler : <b>{ratees}</b></span>
+        <div className="progress-line">
+          <span>
+            {prog.lus === 0
+              ? `${prog.total} faits à découvrir`
+              : prog.lus >= prog.total
+                ? 'Tous les faits sont lus'
+                : `${prog.lus} fait${prog.lus > 1 ? 's' : ''} lu${prog.lus > 1 ? 's' : ''} sur ${prog.total}`}
+          </span>
+          <span className="progress-count">{prog.lus}/{prog.total}</span>
         </div>
-        <div className="bar" style={{ marginTop: 12 }} aria-label={`Lecture ${prog.pct} %`}>
+        <div className="bar" role="progressbar" aria-valuenow={prog.pct}
+          aria-valuemin={0} aria-valuemax={100} aria-label="Lecture de la semaine">
           <i style={{ width: `${prog.pct}%` }} />
         </div>
-        {session && !session.terminee && (
-          <button className="btn primary" style={{ marginTop: 14 }} onClick={() => go('test')}>
-            Reprendre le test en cours · question {session.index + 1}/{session.ids.length}
-          </button>
-        )}
-      </section>
+      </div>
 
-      <div className="section-label">L’essentiel de la semaine</div>
-      <section className="card">
-        <ol className="essentiel-list">
-          {edition.essentiel.map((e, i) => <li key={i}>{e.texte}</li>)}
-        </ol>
-      </section>
-
-      <div className="section-label">À faire maintenant</div>
-      <button className="btn" onClick={() => go('actus')}>
-        <span className="mode-ic"><Icon name="newspaper" /></span>
-        <span className="grow">
-          <span className="t">Lire les faits de la semaine</span>
-          <span className="sub">Burkina, région et international, par période</span>
-        </span><Chev />
-      </button>
-      <button className="btn" onClick={() => startTest('semaine')}>
-        <span className="mode-ic"><Icon name="layers" /></span>
-        <span className="grow">
-          <span className="t">Test QCM de la semaine</span>
-          <span className="sub">{edition.qcm.length} questions corrigées, bilan à la fin</span>
-        </span><Chev />
-      </button>
-      {dues > 0 && (
-        <button className="btn" onClick={() => startTest('rappel')}>
-          <span className="mode-ic sand"><Icon name="refresh" /></span>
-          <span className="grow">
-            <span className="t">Rappel espacé</span>
-            <span className="sub">{dues} question{dues > 1 ? 's' : ''} due{dues > 1 ? 's' : ''} aujourd’hui</span>
-          </span><Chev />
+      {session && !session.terminee ? (
+        <button className="btn primary primary-action" onClick={() => go('test')}>
+          Reprendre le test · question {session.index + 1}/{session.ids.length}
+        </button>
+      ) : prochain ? (
+        <button className="btn primary primary-action"
+          onClick={() => openFait(prochain.id, 'home')}>
+          {prog.lus === 0 ? 'Commencer la lecture' : 'Continuer la lecture'}
+        </button>
+      ) : (
+        <button className="btn primary primary-action" onClick={() => startTest('semaine')}>
+          Tester la semaine en QCM
         </button>
       )}
-      {ratees > 0 && (
-        <button className="btn" onClick={() => startTest('ratees')}>
-          <span className="mode-ic sand"><Icon name="target" /></span>
-          <span className="grow">
-            <span className="t">Retravailler les ratées</span>
-            <span className="sub">{ratees} question{ratees > 1 ? 's' : ''} à reprendre</span>
-          </span><Chev />
-        </button>
-      )}
-      <button className="btn" onClick={() => go('reviser')}>
-        <span className="mode-ic"><Icon name="zap" /></span>
-        <span className="grow">
-          <span className="t">Révision éclair</span>
-          <span className="sub">Dates, noms, chiffres et pièges en cartes</span>
-        </span><Chev />
-      </button>
 
-      <div className="section-label">Périodes</div>
-      <section className="card">
-        {editions.map((e) => (
-          <button key={e.id} className="home-link" onClick={() => { setEditionId(e.id); go('actus'); }}>
-            <span>{e.titre}<span className="li-sub" style={{ display: 'block', fontSize: 13, color: 'var(--muted)' }}>
-              {e.faits.length} faits · {e.qcm.length} QCM{e.prototype ? ' · prototype' : ''}
-            </span></span>
-            <span className="go">Ouvrir</span>
+      {faitEss && (
+        <section className="essentiel" aria-label="L’essentiel de la semaine">
+          <div className="essentiel-head">
+            <h3>L’essentiel</h3>
+            <span className="essentiel-count">{pos + 1}/{essentiel.length}</span>
+          </div>
+          <button className="essentiel-card" onClick={() => openFait(faitEss.id, 'home')}>
+            <span className="essentiel-domaine">{ZONE_LABEL[faitEss.zone]}</span>
+            <span className="essentiel-title">{faitEss.titre}</span>
+            <span className="essentiel-retenir">{faitEss.aRetenir}</span>
+            <span className="essentiel-open">Lire la fiche <Chev /></span>
           </button>
-        ))}
-        <p className="muted" style={{ margin: '12px 0 0' }}>
-          Au total : {totalFaits} faits et {totalQcm} QCM. Chaque dimanche, la
-          nouvelle édition s’ajoute ici et les QCM se mettent à jour.
-        </p>
+          <div className="essentiel-nav">
+            <button className="step-btn" disabled={pos <= 0}
+              onClick={() => setPos(pos - 1)}>
+              <Icon name="back" /> Précédent
+            </button>
+            <span className="essentiel-dots" aria-hidden="true">
+              {essentiel.map((f, i) => (
+                <i key={f.id} className={i === pos ? 'on' : ''} />
+              ))}
+            </span>
+            <button className="step-btn" disabled={pos >= essentiel.length - 1}
+              onClick={() => setPos(pos + 1)}>
+              Suivant <Icon name="chev" />
+            </button>
+          </div>
+        </section>
+      )}
+
+      <div className="section-label">Continuer</div>
+      <section className="card list-card">
+        <ActionRow icon="newspaper" titre="Actualités par domaine"
+          sub="Burkina Faso, région, international"
+          onClick={goDomaines} />
+        <ActionRow icon="layers" titre="QCM de la semaine"
+          sub={`${edition.qcm.length} questions, bilan à la fin`}
+          onClick={() => startTest('semaine')} />
+        <ActionRow icon="zap" titre="Révision éclair"
+          sub="Dates, noms, chiffres et pièges"
+          onClick={() => go('reviser')} />
       </section>
 
-      {(etat.favoris.length > 0 || etat.aRevoir.length > 0) && (
+      {editions.length > 1 && (
+        <>
+          <div className="section-label">Semaines précédentes</div>
+          <section className="card list-card">
+            {editions.filter((e) => e.id !== edition.id).map((e) => (
+              <button key={e.id} className="action-row"
+                onClick={() => { changerEdition(e.id); goDomaines(); }}>
+                <span className="action-main">
+                  <span className="action-title">{e.titre}</span>
+                  <span className="action-sub">{e.faits.length} faits · {e.qcm.length} QCM</span>
+                </span>
+                <Chev />
+              </button>
+            ))}
+          </section>
+        </>
+      )}
+
+      {marques.length > 0 && (
         <>
           <div className="section-label">Tes faits marqués</div>
-          <section className="card">
-            {editions.flatMap((e) => e.faits)
-              .filter((f) => etat.favoris.includes(f.id) || etat.aRevoir.includes(f.id))
-              .map((f) => (
-                <FaitRow key={f.id} fait={f} etat={etat} onClick={() => openFait(f.id, 'home')} />
-              ))}
+          <section className="card list-card">
+            {marques.map((f) => (
+              <FaitRow key={f.id} fait={f} etat={etat}
+                meta={`${ZONE_LABEL[f.zone]} · ${fmtDateCourt(f.date)}`}
+                onClick={() => openFait(f.id, 'home')} />
+            ))}
           </section>
         </>
       )}
@@ -299,101 +403,116 @@ function Home({ editions, edition, etat, setEditionId, go, openFait, startTest }
   );
 }
 
-/* ================= Actualités / périodes ================= */
+/* ================= Actualités : domaines, puis thèmes ================= */
 
-function PeriodePicker({ editions, edition, setEditionId }: {
-  editions: Edition[]; edition: Edition; setEditionId: (id: string) => void;
-}) {
-  const idx = editions.findIndex((e) => e.id === edition.id);
-  return (
-    <div className="periode-head">
-      <div>
-        <div className="today-date">{moisLabel(edition.debut)}</div>
-        <div style={{ fontWeight: 720, fontSize: 18 }}>{edition.titre}</div>
-      </div>
-      <div className="periode-nav">
-        <button className="tool-btn" disabled={idx >= editions.length - 1}
-          aria-label="Semaine précédente"
-          onClick={() => setEditionId(editions[idx + 1].id)}>
-          <Icon name="back" />
-        </button>
-        <button className="tool-btn" disabled={idx <= 0}
-          aria-label="Semaine suivante"
-          onClick={() => setEditionId(editions[idx - 1].id)}>
-          <Icon name="chev" />
-        </button>
-      </div>
-    </div>
-  );
-}
-
-function FaitRow({ fait, etat, onClick }: { fait: Fait; etat: Etat; onClick: () => void }) {
-  const lu = etat.lus.includes(fait.id);
-  return (
-    <button className={`fait-row${lu ? ' lu' : ''}`} onClick={onClick}>
-      <span className={`zone-ic zone-${fait.zone}`}><Icon name={ZONE_ICON[fait.zone]} /></span>
-      <span className="fait-main">
-        <span className="fait-title">{fait.titre}</span>
-        <span className="fait-meta">
-          <span>{fmtDateCourt(fait.date)} · {fait.lieu}</span>
-          <span className="badge">{ZONE_LABEL[fait.zone]}</span>
-          {fait.probabilite != null && <span className="badge lock">Probabilité {fait.probabilite}/5</span>}
-          {lu && <span className="badge ok">Lu</span>}
-        </span>
-      </span>
-      <span className="fait-flags">
-        {etat.favoris.includes(fait.id) && <Icon name="star" />}
-        {etat.aRevoir.includes(fait.id) && <Icon name="bookmark" />}
-      </span>
-      <Chev />
-    </button>
-  );
-}
-
-function Actus({ editions, edition, etat, setEditionId, openFait }: {
+function Actus({ editions, edition, etat, changerEdition, openFait, domaine, setDomaine, recherche, setRecherche }: {
   editions: Edition[]; edition: Edition; etat: Etat;
-  setEditionId: (id: string) => void; openFait: (id: string, back: View) => void;
+  changerEdition: (id: string) => void;
+  openFait: (id: string, back: View) => void;
+  domaine: Zone | null; setDomaine: (z: Zone | null) => void;
+  recherche: string; setRecherche: (r: string) => void;
 }) {
-  const [zone, setZone] = useState<Zone | 'toutes'>('toutes');
-  const [recherche, setRecherche] = useState('');
-  const faits = filtrerFaits(edition.faits, zone, recherche);
-  const prog = progressionLecture(edition, etat);
+  const enRecherche = recherche.trim().length > 0;
+  const resultats = enRecherche ? filtrerFaits(edition.faits, 'toutes', recherche) : [];
+  const faitsDomaine = domaine ? edition.faits.filter((f) => f.zone === domaine) : [];
+  const groupes = grouperParTheme(faitsDomaine);
+  const lusDomaine = faitsDomaine.filter((f) => etat.lus.includes(f.id)).length;
+
   return (
     <>
-      <PeriodePicker editions={editions} edition={edition} setEditionId={setEditionId} />
-      {edition.note && <section className="card"><p className="empty-note">{edition.note}</p></section>}
+      {(domaine == null || enRecherche) && (
+        <PeriodePicker editions={editions} edition={edition} changerEdition={changerEdition} />
+      )}
+      {(domaine == null || enRecherche) && (
       <div className="search-row">
         <span className="search-ic"><Icon name="search" /></span>
         <input value={recherche} onChange={(e) => setRecherche(e.target.value)}
-          placeholder="Chercher un nom, un lieu, un chiffre, une date…"
-          aria-label="Rechercher dans les faits" />
-      </div>
-      <div className="chips" role="tablist" aria-label="Filtrer par zone">
-        {(['toutes', 'burkina', 'region', 'international'] as const).map((z) => (
-          <button key={z} className={`chip${zone === z ? ' on' : ''}`}
-            onClick={() => setZone(z)}>
-            {z === 'toutes' ? 'Toutes' : ZONE_LABEL[z]}
+          placeholder="Rechercher un fait"
+          aria-label="Rechercher dans les faits de la semaine" />
+        {enRecherche && (
+          <button className="search-clear" aria-label="Effacer la recherche"
+            onClick={() => setRecherche('')}>
+            <Icon name="x" />
           </button>
-        ))}
+        )}
       </div>
-      <section className="card">
-        <h2>{faits.length} fait{faits.length > 1 ? 's' : ''}
-          <span className="h-sub">Lecture de la semaine : {prog.lus}/{prog.total}</span>
-        </h2>
-        {faits.length === 0 && <p className="empty-note">Aucun fait ne correspond. Essaie un autre mot ou enlève le filtre.</p>}
-        {faits.map((f) => (
-          <FaitRow key={f.id} fait={f} etat={etat} onClick={() => openFait(f.id, 'actus')} />
-        ))}
-      </section>
+      )}
+
+      {enRecherche ? (
+        <>
+          <div className="section-label">
+            {resultats.length} résultat{resultats.length > 1 ? 's' : ''}
+          </div>
+          <section className="card list-card">
+            {resultats.length === 0 && (
+              <p className="empty-note">Aucun fait ne correspond. Essaie un autre mot.</p>
+            )}
+            {resultats.map((f) => (
+              <FaitRow key={f.id} fait={f} etat={etat}
+                meta={`${ZONE_LABEL[f.zone]} · ${themeFait(f.categorie)} · ${fmtDateCourt(f.date)}`}
+                onClick={() => openFait(f.id, 'actus')} />
+            ))}
+          </section>
+        </>
+      ) : domaine == null ? (
+        <section className="domaines" aria-label="Choisir un domaine">
+          {ZONES.map((z) => {
+            const faits = edition.faits.filter((f) => f.zone === z);
+            const lus = faits.filter((f) => etat.lus.includes(f.id)).length;
+            const themes = grouperParTheme(faits).map((g) => g.theme).join(' · ');
+            return (
+              <button key={z} className="domaine-card" onClick={() => setDomaine(z)}>
+                <span className={`zone-ic zone-${z}`}><Icon name={ZONE_ICON[z]} /></span>
+                <span className="domaine-main">
+                  <span className="domaine-name">{ZONE_LABEL[z]}</span>
+                  <span className="domaine-themes">{themes}</span>
+                  <span className="domaine-progress">
+                    <span className="bar thin" aria-hidden="true">
+                      <i style={{ width: `${faits.length ? (lus / faits.length) * 100 : 0}%` }} />
+                    </span>
+                    <span>{lus}/{faits.length} lus</span>
+                  </span>
+                </span>
+                <Chev />
+              </button>
+            );
+          })}
+        </section>
+      ) : (
+        <>
+          <button className="back-link" onClick={() => setDomaine(null)}>
+            <Icon name="back" /> Tous les domaines
+          </button>
+          <div className="domaine-head">
+            <h2>{ZONE_LABEL[domaine]}</h2>
+            <span>{lusDomaine}/{faitsDomaine.length} lus</span>
+          </div>
+          {groupes.map((g) => (
+            <section key={g.theme} className="theme-block">
+              <div className="theme-label">
+                <h3>{g.theme}</h3>
+                <span>{g.faits.length} fait{g.faits.length > 1 ? 's' : ''}</span>
+              </div>
+              <div className="card list-card">
+                {g.faits.map((f) => (
+                  <FaitRow key={f.id} fait={f} etat={etat}
+                    onClick={() => openFait(f.id, 'actus')} />
+                ))}
+              </div>
+            </section>
+          ))}
+        </>
+      )}
     </>
   );
 }
 
 /* ================= Fiche fait ================= */
 
-function FicheFait({ fait, edition, etat, update, goBack }: {
+function FicheFait({ fait, edition, etat, update, goBack, openFait }: {
   fait: Fait; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void; goBack: () => void;
+  openFait: (id: string) => void;
 }) {
   useEffect(() => {
     update((s) => {
@@ -408,57 +527,67 @@ function FicheFait({ fait, edition, etat, update, goBack }: {
     s[cle] = s[cle].includes(fait.id)
       ? s[cle].filter((x) => x !== fait.id) : [...s[cle], fait.id];
   });
-  const idx = edition.faits.findIndex((f) => f.id === fait.id);
+  const ordonnes = grouperParTheme(
+    edition.faits.filter((f) => f.zone === fait.zone),
+  ).flatMap((g) => g.faits);
+  const idx = ordonnes.findIndex((f) => f.id === fait.id);
+  const precedent = idx > 0 ? ordonnes[idx - 1] : null;
+  const suivant = idx >= 0 && idx < ordonnes.length - 1 ? ordonnes[idx + 1] : null;
+
   return (
     <>
-      <button className="btn ghost" style={{ width: 'auto' }} onClick={goBack}>
+      <button className="back-link" onClick={goBack}>
         <Icon name="back" /> Retour
       </button>
-      <section className="card">
-        <div className="fait-kicker">
-          {ZONE_LABEL[fait.zone]} · {fait.categorie}
-          {fait.probabilite != null ? ` · probabilité concours ${fait.probabilite}/5` : ''}
-        </div>
-        <h2 className="fait-h">{fait.titre}</h2>
-        <p className="muted" style={{ margin: 0 }}>
-          {fmtDate(fait.date)} · {fait.lieu}
-          {fait.statut ? ` · ${fait.statut}` : ''} · {edition.titre}
-        </p>
-        <div className="fait-actions">
-          <button className={`tool-btn${favori ? ' on' : ''}`} onClick={() => bascule('favoris')}>
-            <Icon name="star" /> {favori ? 'Favori' : 'Mettre en favori'}
+      <article className="fiche">
+        <div className="kicker">{ZONE_LABEL[fait.zone]} · {themeFait(fait.categorie)}</div>
+        <h2 className="fiche-title">{fait.titre}</h2>
+        <p className="fiche-meta">{fmtDate(fait.date)} · {fait.lieu}</p>
+
+        <div className="fiche-actions">
+          <button className={`mark-btn${favori ? ' on' : ''}`} aria-pressed={favori}
+            onClick={() => bascule('favoris')}>
+            <Icon name="star" /> Favori
           </button>
-          <button className={`tool-btn${aRevoir ? ' on' : ''}`} onClick={() => bascule('aRevoir')}>
-            <Icon name="bookmark" /> {aRevoir ? 'À revoir' : 'Marquer à revoir'}
+          <button className={`mark-btn${aRevoir ? ' on' : ''}`} aria-pressed={aRevoir}
+            onClick={() => bascule('aRevoir')}>
+            <Icon name="bookmark" /> À revoir
           </button>
         </div>
+
         <div className="fait-body">
           <h3>Ce qui s’est passé</h3>
           <p>{fait.quoi}</p>
           <h3>Pourquoi c’est important</h3>
           <p>{fait.pourquoi}</p>
           <div className="retenir-box">
-            <h3>À retenir pour le concours</h3>
-            <p style={{ margin: 0 }}>{fait.aRetenir}</p>
+            <h3>À retenir</h3>
+            <p>{fait.aRetenir}</p>
           </div>
           <div className="piege-box">
             <h3>Piège possible</h3>
-            <p style={{ margin: 0 }}>{fait.piege}</p>
+            <p>{fait.piege}</p>
           </div>
           <p className="source-line">
             Source : {fait.source.url
               ? <a href={fait.source.url} target="_blank" rel="noreferrer">{fait.source.nom}</a>
               : fait.source.nom}
-            {fait.source.mention ? ` — ${fait.source.mention.replace(/^Sources?\s*:\s*/, '')}` : ''}
           </p>
         </div>
-      </section>
+      </article>
+
+      <div className="fiche-position">
+        Fait {idx + 1} sur {ordonnes.length} · {ZONE_LABEL[fait.zone]}
+      </div>
       <div className="q-nav">
-        <button className="btn prev" disabled={idx <= 0}
-          onClick={() => { /* navigation via retour liste */ goBack(); }}>
-          Fait {idx + 1}/{edition.faits.length}
+        <button className="btn prev" disabled={!precedent}
+          onClick={() => precedent && openFait(precedent.id)}>
+          Précédent
         </button>
-        <button className="btn primary next" onClick={goBack}>Retour à la liste</button>
+        <button className="btn primary next" disabled={!suivant}
+          onClick={() => suivant && openFait(suivant.id)}>
+          {suivant ? 'Fait suivant' : 'Dernier fait'}
+        </button>
       </div>
     </>
   );
@@ -466,9 +595,10 @@ function FicheFait({ fait, edition, etat, update, goBack }: {
 
 /* ================= Révision éclair ================= */
 
-function Reviser({ editions, edition, etat, setEditionId, openFait }: {
+function Reviser({ editions, edition, etat, changerEdition, openFait }: {
   editions: Edition[]; edition: Edition; etat: Etat;
-  setEditionId: (id: string) => void; openFait: (id: string, back: View) => void;
+  changerEdition: (id: string) => void;
+  openFait: (id: string, back: View) => void;
 }) {
   const types = edition.revision.map((b) => b.type);
   const [type, setType] = useState(types[0] ?? '');
@@ -484,20 +614,24 @@ function Reviser({ editions, edition, etat, setEditionId, openFait }: {
     .filter((f) => etat.aRevoir.includes(f.id) || etat.favoris.includes(f.id));
   return (
     <>
-      <PeriodePicker editions={editions} edition={edition} setEditionId={(id) => {
-        setEditionId(id); setPos(0); setRevele(false); setOrdre([]);
+      <PeriodePicker editions={editions} edition={edition} changerEdition={(id) => {
+        changerEdition(id); setPos(0); setRevele(false); setOrdre([]);
       }} />
-      <div className="chips" role="tablist" aria-label="Type de cartes">
-        {types.map((t) => (
-          <button key={t} className={`chip${bloc?.type === t ? ' on' : ''}`}
-            onClick={() => choisir(t)}>{t}</button>
+      <div className="type-grid" role="tablist" aria-label="Type de cartes">
+        {edition.revision.map((b) => (
+          <button key={b.type} className={`type-btn${bloc?.type === b.type ? ' on' : ''}`}
+            aria-label={b.type}
+            onClick={() => choisir(b.type)}>
+            <span>{b.type.split(' ')[0]}</span>
+            <span className="type-count">{b.cartes.length}</span>
+          </button>
         ))}
       </div>
       {carte ? (
         <>
           <button className="card flash-card" onClick={() => setRevele(!revele)}
             aria-label={revele ? 'Masquer la réponse' : 'Révéler la réponse'}>
-            <span className="flash-type">{bloc.type} · carte {pos + 1}/{cartes.length}</span>
+            <span className="flash-type">Carte {pos + 1}/{cartes.length}</span>
             <span className="flash-recto">{carte.recto}</span>
             {revele
               ? <span className="flash-verso">{carte.verso}</span>
@@ -508,9 +642,9 @@ function Reviser({ editions, edition, etat, setEditionId, openFait }: {
               onClick={() => { setPos(pos - 1); setRevele(false); }}>
               Précédente
             </button>
-            <button className="btn" style={{ flex: '0 0 auto', width: 'auto' }}
+            <button className="btn shuffle-btn" aria-label="Mélanger les cartes"
               onClick={() => { setOrdre(melanger(cartes.map((_, i) => i))); setPos(0); setRevele(false); }}>
-              <Icon name="refresh" /> Mélanger
+              <Icon name="refresh" />
             </button>
             <button className="btn primary next" disabled={pos >= cartes.length - 1}
               onClick={() => { setPos(pos + 1); setRevele(false); }}>
@@ -522,85 +656,62 @@ function Reviser({ editions, edition, etat, setEditionId, openFait }: {
         <section className="card"><p className="empty-note">Pas encore de cartes pour cette période.</p></section>
       )}
 
-      <div className="section-label">Faits à revoir et favoris</div>
-      <section className="card">
-        {marques.length === 0
-          ? <p className="empty-note">Aucun fait marqué. Sur une fiche fait, touche « Marquer à revoir » ou « Mettre en favori ».</p>
-          : marques.map((f) => (
-            <FaitRow key={f.id} fait={f} etat={etat} onClick={() => openFait(f.id, 'reviser')} />
-          ))}
-      </section>
+      {marques.length > 0 && (
+        <>
+          <div className="section-label">Tes faits marqués</div>
+          <section className="card list-card">
+            {marques.map((f) => (
+              <FaitRow key={f.id} fait={f} etat={etat}
+                meta={`${ZONE_LABEL[f.zone]} · ${fmtDateCourt(f.date)}`}
+                onClick={() => openFait(f.id, 'reviser')} />
+            ))}
+          </section>
+        </>
+      )}
     </>
   );
 }
 
 /* ================= QCM : accueil, test, bilan ================= */
 
-function QcmHome({ editions, edition, etat, setEditionId, startTest, reprendre }: {
+function QcmHome({ editions, edition, etat, changerEdition, startTest, reprendre }: {
   editions: Edition[]; edition: Edition; etat: Etat;
-  setEditionId: (id: string) => void; startTest: (m: ModeTest) => void;
+  changerEdition: (id: string) => void; startTest: (m: ModeTest) => void;
   reprendre: () => void;
 }) {
   const dues = questionsDues(editions, etat).length;
   const ratees = questionsRatees(editions, etat).length;
-  const total = editions.reduce((a, e) => a + e.qcm.length, 0);
-  const vues = Object.keys(etat.qcm).length;
-  const ok = Object.values(etat.qcm).reduce((a, s) => a + s.ok, 0);
-  const ko = Object.values(etat.qcm).reduce((a, s) => a + s.ko, 0);
   const session = etat.session;
   return (
     <>
-      <PeriodePicker editions={editions} edition={edition} setEditionId={setEditionId} />
-      <div className="kpi-row">
-        <div className="kpi"><div className="n">{total}</div><div className="l">questions au total</div></div>
-        <div className="kpi"><div className="n">{vues}</div><div className="l">questions vues</div></div>
-        <div className="kpi"><div className="n">{ok + ko ? Math.round((ok / (ok + ko)) * 100) : 0} %</div><div className="l">de réussite</div></div>
-      </div>
+      <PeriodePicker editions={editions} edition={edition} changerEdition={changerEdition} />
       {session && !session.terminee && (
-        <button className="btn primary" onClick={reprendre}>
-          Reprendre le test en cours · question {session.index + 1}/{session.ids.length}
+        <button className="btn primary primary-action" onClick={reprendre}>
+          Reprendre le test · question {session.index + 1}/{session.ids.length}
         </button>
       )}
-      <button className="btn" onClick={() => startTest('semaine')}>
-        <span className="mode-ic"><Icon name="calendar" /></span>
-        <span className="grow">
-          <span className="t">Test de la semaine</span>
-          <span className="sub">{edition.titre} · {edition.qcm.length} questions</span>
-        </span><Chev />
-      </button>
-      <button className="btn" onClick={() => startTest('cumulatif')}>
-        <span className="mode-ic"><Icon name="layers" /></span>
-        <span className="grow">
-          <span className="t">Test cumulatif</span>
-          <span className="sub">Toutes les éditions, 20 questions, dues et ratées d’abord</span>
-        </span><Chev />
-      </button>
-      <button className="btn" disabled={ratees === 0} onClick={() => startTest('ratees')}>
-        <span className="mode-ic sand"><Icon name="target" /></span>
-        <span className="grow">
-          <span className="t">Retravailler les ratées</span>
-          <span className="sub">{ratees ? `${ratees} question${ratees > 1 ? 's' : ''} ratée${ratees > 1 ? 's' : ''} au dernier passage` : 'Aucune ratée pour le moment'}</span>
-        </span><Chev />
-      </button>
-      <button className="btn" disabled={dues === 0} onClick={() => startTest('rappel')}>
-        <span className="mode-ic sand"><Icon name="refresh" /></span>
-        <span className="grow">
-          <span className="t">Rappel espacé</span>
-          <span className="sub">{dues ? `${dues} question${dues > 1 ? 's' : ''} due${dues > 1 ? 's' : ''} aujourd’hui` : 'Rien de dû aujourd’hui, reviens demain'}</span>
-        </span><Chev />
-      </button>
-      <section className="card">
-        <h2>Comment ça marche</h2>
-        <p className="empty-note">
-          Pendant le test, aucun score ne s’affiche : tu réponds, tu valides,
-          tu lis l’explication. Le bilan arrive à la fin. Les questions ratées
-          reviennent le lendemain, les réussies après 1, 3, 7 puis 14 jours.
-          Chaque dimanche, la nouvelle édition ajoute ses questions au cumulatif.
-        </p>
-        <p className="muted" style={{ marginBottom: 0 }}>
-          Tests terminés : {etat.testsTermines}
-        </p>
+      <section className="card list-card">
+        <ActionRow icon="calendar" titre="Test de la semaine"
+          sub={`${edition.qcm.length} questions`}
+          onClick={() => startTest('semaine')} />
+        <ActionRow icon="layers" titre="Test cumulatif"
+          sub="Toutes les semaines, 20 questions"
+          onClick={() => startTest('cumulatif')} />
+        {ratees > 0 && (
+          <ActionRow icon="target" titre="Retravailler les ratées"
+            sub={`${ratees} question${ratees > 1 ? 's' : ''}`}
+            onClick={() => startTest('ratees')} />
+        )}
+        {dues > 0 && (
+          <ActionRow icon="refresh" titre="Rappel espacé"
+            sub={`${dues} question${dues > 1 ? 's' : ''} à revoir aujourd’hui`}
+            onClick={() => startTest('rappel')} />
+        )}
       </section>
+      <p className="qcm-note">
+        Aucun score pendant le test. Le bilan arrive à la fin, et les
+        questions ratées reviennent le lendemain.
+      </p>
     </>
   );
 }
@@ -662,13 +773,13 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
     <>
       <div className="q-head">
         <span className="q-count">Question {session.index + 1}/{session.ids.length}</span>
-        <span className="q-context">{session.titre}</span>
+        <span className="q-context">{MODE_LABEL[session.mode]}</span>
       </div>
       <div className="q-progress" aria-hidden="true">
         <i style={{ width: `${((session.index + (revealed ? 1 : 0)) / session.ids.length) * 100}%` }} />
       </div>
       <section className="card">
-        <QuestionCard q={q} contexte={entree.edition.titre}
+        <QuestionCard q={q} contexte=""
           selected={selected} revealed={revealed}
           onSelect={revealed ? undefined : choisir} />
         {revealed && (
@@ -700,7 +811,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
             </button>
           )}
       </div>
-      <button className="btn ghost" onClick={goQcm}>
+      <button className="pause-btn" onClick={goQcm}>
         Mettre en pause, reprendre plus tard
       </button>
     </>
@@ -717,8 +828,8 @@ function Bilan({ editions, etat, go, startTest }: {
   return (
     <>
       <section className="card bilan-hero">
-        <div className="bilan-kicker">{session.titre}</div>
-        <Ring pctVal={b.pct} size={150} label={`${b.pct} %`} sub={`${b.ok}/${b.total} bonnes réponses`} tone={b.tone} />
+        <div className="bilan-kicker">{MODE_LABEL[session.mode]}</div>
+        <Ring pctVal={b.pct} size={150} label={`${b.pct} %`} sub={`${b.ok} sur ${b.total}`} tone={b.tone} />
         <p className="bilan-mention">{b.mention}</p>
         <p className="bilan-next">{b.suite}</p>
         <div className="bilan-split">
@@ -753,13 +864,11 @@ function Bilan({ editions, etat, go, startTest }: {
           Retravailler les ratées maintenant
         </button>
       )}
-      <button className="btn" onClick={() => go('reviser')}>
-        <span className="mode-ic"><Icon name="zap" /></span>
-        <span className="grow">
-          <span className="t">Révision éclair</span>
-          <span className="sub">Dates, noms, chiffres et pièges en cartes</span>
-        </span><Chev />
-      </button>
+      <section className="card list-card">
+        <ActionRow icon="zap" titre="Révision éclair"
+          sub="Dates, noms, chiffres et pièges"
+          onClick={() => go('reviser')} />
+      </section>
       <button className="btn ghost" onClick={() => go('home')}>Retour à l’accueil</button>
     </>
   );

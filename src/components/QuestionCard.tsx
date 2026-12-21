@@ -17,7 +17,7 @@ export default function QuestionCard({ q, contexte, selected, revealed, onSelect
   return (
     <>
       <div className="q-context">
-        <b>{ZONE_LABEL[q.zone]}</b>{' '}· {contexte}
+        <b>{ZONE_LABEL[q.zone]}</b>{contexte ? ` · ${contexte}` : ''}
       </div>
       <p className="statement" style={{ marginTop: 8 }}>{q.question}</p>
       {q.propositions.map((prop, i) => {

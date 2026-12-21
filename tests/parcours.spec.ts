@@ -1,65 +1,107 @@
 import { expect, test } from '@playwright/test';
 
+test.use({ viewport: { width: 390, height: 844 } });
+
 async function pasDeDebordement(page: import('@playwright/test').Page) {
   const deborde = await page.evaluate(() =>
     document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
   expect(deborde).toBe(false);
 }
 
-test('parcours complet : accueil, période, fiche, révision, QCM, bilan, ratées', async ({ page }) => {
+async function aucunMotInterne(page: import('@playwright/test').Page) {
+  const texte = await page.evaluate(() => document.body.innerText);
+  expect(texte).not.toMatch(/probabilit|prototype/i);
+}
+
+test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision, QCM', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
-  await expect(page.getByText('L’essentiel de la semaine')).toBeVisible();
-  await expect(page.getByText(/AES à Ouagadougou/)).toBeVisible();
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Commencer la lecture' })).toBeVisible();
+  await expect(page.getByText('L’essentiel')).toBeVisible();
+  await expect(page.getByText('1/10')).toBeVisible();
+  await expect(page.getByText(/Conseil des ministres de l'AES/)).toBeVisible();
+  await expect(page.getByText(/Campagne céréalière 2026/)).toHaveCount(0);
+  await aucunMotInterne(page);
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/01-accueil.png', fullPage: true });
+  await page.screenshot({ path: 'captures/refonte-01-accueil.png' });
 
-  // Actualités : filtre zone + recherche
+  for (let i = 0; i < 9; i++) {
+    await page.getByRole('button', { name: /Suivant/ }).click();
+  }
+  await expect(page.getByText('10/10')).toBeVisible();
+  await expect(page.getByText(/G20 de Miami/)).toBeVisible();
+  await expect(page.getByRole('button', { name: /Suivant/ })).toBeDisabled();
+  await page.screenshot({ path: 'captures/refonte-02-essentiel.png' });
+
+  await page.locator('.essentiel-card').click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await aucunMotInterne(page);
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await expect(page.getByText('L’essentiel')).toBeVisible();
+
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await expect(page.getByText('20 faits')).toBeVisible();
-  await page.getByRole('button', { name: 'Burkina Faso', exact: true }).click();
-  await expect(page.getByText('10 faits')).toBeVisible();
-  await page.getByPlaceholder(/Chercher un nom/).fill('Manga 167');
-  await expect(page.getByRole('heading', { name: /^1 fait/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Région \/ AES/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /International/ })).toBeVisible();
+  await expect(page.getByText(/CHR de Manga/)).toHaveCount(0);
+  await aucunMotInterne(page);
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/02-actualites.png', fullPage: true });
+  await page.screenshot({ path: 'captures/refonte-03-domaines.png' });
 
-  // Fiche fait complète + favori
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await expect(page.getByRole('heading', { name: 'Agriculture' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Santé' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Économie et finances' })).toBeVisible();
+  await expect(page.getByText(/Monnaie ECO/)).toHaveCount(0);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/refonte-04-domaine-burkina.png' });
+
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+  await page.getByPlaceholder('Rechercher un fait').fill('Manga 167');
+  await expect(page.getByText('1 résultat')).toBeVisible();
   await page.getByRole('button', { name: /CHR de Manga/ }).click();
   await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
   await expect(page.getByText('Pourquoi c’est important')).toBeVisible();
-  await expect(page.getByText('À retenir pour le concours')).toBeVisible();
+  await expect(page.getByText('À retenir', { exact: true })).toBeVisible();
   await expect(page.getByText('Piège possible')).toBeVisible();
-  await page.getByRole('button', { name: 'Mettre en favori' }).click();
-  await expect(page.getByRole('button', { name: 'Favori', exact: true })).toBeVisible();
+  await aucunMotInterne(page);
+  await page.getByRole('button', { name: /Favori/ }).click();
+  await expect(page.getByRole('button', { name: /Favori/ })).toHaveAttribute('aria-pressed', 'true');
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/03-fiche-fait.png', fullPage: true });
-  await page.getByRole('button', { name: 'Retour à la liste' }).click();
+  await page.screenshot({ path: 'captures/refonte-05-fiche-fait.png' });
 
-  // Révision éclair : révélation + suivante + autre type
+  await page.getByRole('button', { name: 'Fait suivant' }).click();
+  await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await expect(page.getByText('1 résultat')).toBeVisible();
+  await page.getByRole('button', { name: 'Effacer la recherche' }).click();
+  await expect(page.getByRole('button', { name: /International/ })).toBeVisible();
+
   await page.getByRole('button', { name: 'Réviser', exact: true }).click();
-  await expect(page.getByText(/Dates à retenir · carte 1\/12/)).toBeVisible();
+  await expect(page.getByText(/Carte 1\/12/)).toBeVisible();
   await page.getByRole('button', { name: 'Révéler la réponse' }).click();
   await expect(page.getByText(/Première consultation diplomatique AES–Iran, Niamey/)).toBeVisible();
   await page.getByRole('button', { name: 'Suivante', exact: true }).click();
-  await expect(page.getByText(/carte 2\/12/)).toBeVisible();
-  await page.getByRole('button', { name: 'Pièges et confusions' }).click();
-  await expect(page.getByText(/Pièges et confusions · carte 1\/8/)).toBeVisible();
+  await expect(page.getByText(/Carte 2\/12/)).toBeVisible();
+  await page.getByRole('button', { name: /Pièges et confusions/ }).click();
+  await expect(page.getByText(/Carte 1\/8/)).toBeVisible();
+  await aucunMotInterne(page);
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/04-revision-eclair.png', fullPage: true });
+  await page.screenshot({ path: 'captures/refonte-06-revision.png' });
 
-  // QCM semaine : 20 questions, 1 ratée volontaire (Q1), bilan 95 %
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await aucunMotInterne(page);
   await page.getByRole('button', { name: /Test de la semaine/ }).click();
   await expect(page.getByText('Question 1/20')).toBeVisible();
   await expect(page.getByText(/production céréalière provisoire/)).toBeVisible();
-  // aucun score pendant la session
   await expect(page.getByText(/bonnes réponses/)).toHaveCount(0);
-  await page.screenshot({ path: 'captures/05-qcm.png', fullPage: true });
+  await page.screenshot({ path: 'captures/refonte-07-qcm.png' });
   const bonnes = ['B', 'C', 'C', 'B', 'C', 'A', 'C', 'B', 'C', 'A',
     'C', 'A', 'D', 'B', 'B', 'C', 'C', 'B', 'B', 'B'];
   for (let i = 0; i < 20; i++) {
-    const lettre = i === 0 ? 'A' : bonnes[i]; // Q1 volontairement ratée
+    const lettre = i === 0 ? 'A' : bonnes[i];
     await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: lettre }) }).first().click();
     await page.getByRole('button', { name: 'Valider' }).click();
     await expect(page.getByText('Explication')).toBeVisible();
@@ -67,17 +109,15 @@ test('parcours complet : accueil, période, fiche, révision, QCM, bilan, ratée
     await page.getByRole('button', { name: i === 19 ? 'Voir le bilan' : 'Question suivante' }).click();
   }
   await expect(page.getByText('95 %')).toBeVisible();
-  await expect(page.getByText('19/20 bonnes réponses')).toBeVisible();
-  await expect(page.getByText('Questions ratées')).toBeVisible();
+  await expect(page.getByText('19 sur 20')).toBeVisible();
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/06-bilan.png', fullPage: true });
+  await page.screenshot({ path: 'captures/refonte-08-bilan.png' });
 
-  // Ratées : 1 question, reprise exacte après rechargement
   await page.getByRole('button', { name: 'Retravailler les ratées maintenant' }).click();
   await expect(page.getByText('Question 1/1')).toBeVisible();
   await page.reload();
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
-  await page.getByRole('button', { name: /Reprendre le test en cours/ }).click();
+  await page.getByRole('button', { name: /Reprendre le test/ }).click();
   await expect(page.getByText('Question 1/1')).toBeVisible();
   await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: 'B' }) }).first().click();
   await page.getByRole('button', { name: 'Valider' }).click();
@@ -85,7 +125,7 @@ test('parcours complet : accueil, période, fiche, révision, QCM, bilan, ratée
   await page.getByRole('button', { name: 'Voir le bilan' }).click();
   await expect(page.getByText('100 %')).toBeVisible();
 
-  // Progression lecture persistante sur l'accueil
   await page.getByRole('button', { name: 'Accueil', exact: true }).click();
-  await expect(page.getByText(/Lecture : 1\/20 faits/)).toBeVisible();
+  await expect(page.getByText('3 faits lus sur 20')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Continuer la lecture' })).toBeVisible();
 });

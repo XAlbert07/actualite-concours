@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, bilanSession, construireSession, estDue, filtrerFaits,
-  progressionLecture, questionsDues, questionsRatees,
+  faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
+  questionsRatees, themeFait,
 } from './logic';
 import { ETAT_VIDE, type Edition } from './types';
 
@@ -94,5 +95,43 @@ describe('progressionLecture', () => {
   it('compte les faits lus de l’édition', () => {
     const etat = { ...ETAT_VIDE, lus: ['e1-f1'] };
     expect(progressionLecture(ed1, etat)).toEqual({ lus: 1, total: 1, pct: 100 });
+  });
+});
+
+describe('themeFait', () => {
+  it('normalise les catégories incohérentes en thèmes stables', () => {
+    expect(themeFait('Aes / Institutions')).toBe('Institutions');
+    expect(themeFait('Finances Publiques')).toBe('Économie et finances');
+    expect(themeFait('Budget')).toBe('Économie et finances');
+    expect(themeFait('Santé / Régions')).toBe('Santé');
+    expect(themeFait('Mémoire / Culture')).toBe('Culture et société');
+    expect(themeFait('Aes / Diplomatie')).toBe('Diplomatie');
+    expect(themeFait('Onu / Maintien De La Paix')).toBe('Diplomatie');
+    expect(themeFait('Médias / Droit')).toBe('Médias et droit');
+  });
+  it('retombe proprement sur une catégorie inconnue', () => {
+    expect(themeFait('tourisme')).toBe('Tourisme');
+    expect(themeFait('')).toBe('Autres faits');
+  });
+  it('groupe les faits par thème dans un ordre stable', () => {
+    const groupes = grouperParTheme([
+      { ...ed1.faits[0], id: 'a', categorie: 'Santé' },
+      { ...ed1.faits[0], id: 'b', categorie: 'Agriculture' },
+      { ...ed1.faits[0], id: 'c', categorie: 'Santé / Régions' },
+    ]);
+    expect(groupes.map((g) => g.theme)).toEqual(['Agriculture', 'Santé']);
+    expect(groupes[1].faits.map((f) => f.id)).toEqual(['a', 'c']);
+  });
+});
+
+describe('faitEssentiel', () => {
+  it('relie une phrase d’essentiel au fait correspondant', () => {
+    const faits = [
+      { ...ed1.faits[0], id: 'manga', titre: 'CHR de Manga officiellement inauguré' },
+      { ...ed1.faits[0], id: 'eco', titre: 'Monnaie ECO : pas de billets en 2027' },
+    ];
+    expect(faitEssentiel('Manga : hôpital inauguré, 167 lits.', faits)?.id).toBe('manga');
+    expect(faitEssentiel('Monnaie ECO : billets envisagés vers 2030.', faits)?.id).toBe('eco');
+    expect(faitEssentiel('Sujet sans rapport aucun.', faits)).toBeNull();
   });
 });
