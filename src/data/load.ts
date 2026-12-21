@@ -19,7 +19,15 @@ export function loadEtat(): Etat {
   try {
     const brut = localStorage.getItem(CLE);
     if (!brut) return structuredClone(ETAT_VIDE);
-    return { ...structuredClone(ETAT_VIDE), ...(JSON.parse(brut) as Partial<Etat>) };
+    const etat = { ...structuredClone(ETAT_VIDE), ...(JSON.parse(brut) as Partial<Etat>) };
+    // Migration : anciennes sessions à réponse unique (nombre) vers
+    // sélection multiple (tableau d'indices, [4] = « aucune »).
+    if (etat.session?.reponses) {
+      for (const [id, v] of Object.entries(etat.session.reponses)) {
+        if (typeof v === 'number') etat.session.reponses[id] = [v];
+      }
+    }
+    return etat;
   } catch {
     return structuredClone(ETAT_VIDE);
   }

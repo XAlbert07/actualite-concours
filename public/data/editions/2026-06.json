@@ -1,0 +1,1033 @@
+{
+  "id": "2026-06",
+  "type": "mois",
+  "titre": "Juin 2026",
+  "debut": "2026-06-01",
+  "fin": "2026-06-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Rupture diplomatique Burkina Faso–France annoncée le 26 juin, à effet immédiat. Elle vise le cadre institutionnel entre États, pas les liens entre les peuples.",
+      "probabilite": 5
+    },
+    {
+      "texte": "BEPC 2026 : 54,06 % de réussite, contre 48,45 % en 2025. Le ministre parle du meilleur résultat depuis 50 ans.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Attaques coordonnées repoussées le 30 juin à Gayéri, Solhan et Sebba, selon l'État-Major : plus de 400 assaillants neutralisés, bilan officiel non confirmé indépendamment.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Aéroport de Niamey attaqué le 18 juin : bilan provisoire officiel de 13 morts côté amis et 22 assaillants neutralisés. L'attribution reste contestée.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Protocole États-Unis–Iran signé le 17 juin : 60 jours pour négocier un accord final, passage sans péage dans le détroit d'Ormuz pendant cette période.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Coupe du monde ouverte le 11 juin à Mexico : première édition à 48 équipes, dans trois pays. Le Mexique bat l'Afrique du Sud 2-0.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-06-f01",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Rupture des relations diplomatiques avec la France",
+      "date": "2026-06-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord la date et l'effet : le gouvernement annonce rompre les relations diplomatiques avec la République française **à compter du 26 juin 2026**. Il dit que les conditions du respect mutuel, de la confiance et de la non-ingérence ne sont plus réunies, et accuse Paris d'activisme contre les intérêts du Burkina Faso. Le communiqué est signé par le porte-parole du gouvernement, **Pingdwendé Gilbert Ouédraogo**. La France dit prendre acte d'une décision qu'elle juge hostile et sans fondement.",
+      "pourquoi": "C'est un tournant diplomatique majeur, très questionnable : date, signataire, motifs invoqués. Comprends bien la portée : ce sont les relations entre États qui sont rompues, pas les liens entre les peuples.",
+      "aRetenir": "26 juin 2026 · effet immédiat · Pingdwendé Gilbert Ouédraogo · cadre institutionnel diplomatique seulement.",
+      "piege": "Ne dis pas que les liens entre les peuples burkinabè et français sont rompus : le communiqué dit exactement le contraire, et promet la protection des ressortissants français.",
+      "source": {
+        "nom": "Ministère des Affaires étrangères du Burkina Faso",
+        "url": "https://diplomatie.gov.bf/index.php/communique-relatif-a-la-rupture-des-relations-diplomatiques-entre-le-burkina-faso-et-la-republique-francaise/",
+        "mention": "Recoupé par Le Monde du 27 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f02",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Attaques coordonnées repoussées à Gayéri, Solhan et Sebba",
+      "date": "2026-06-30",
+      "lieu": "Gayéri, Solhan et Sebba",
+      "quoi": "Trois localités, un même jour : selon l'État-Major Général des Armées, les Forces armées nationales et les Volontaires pour la défense de la Patrie ont repoussé, avec appui aérien, des attaques complexes et coordonnées contre leurs positions à **Gayéri** (région de la Sirba), **Solhan** et **Sebba** (région du Liptako). Le bilan officiel parle de **plus de 400 assaillants neutralisés**, plus de 250 motos et 353 armes récupérées, et **trois militaires burkinabè tués**.",
+      "pourquoi": "Fait sécuritaire majeur de fin juin, avec trois noms de lieux et des chiffres précis à retenir. Mais retiens aussi la prudence : ce bilan vient du communiqué militaire, publié le 1er juillet, sans confirmation indépendante.",
+      "aRetenir": "30 juin 2026 · Gayéri, Solhan, Sebba · bilan officiel : plus de 400 neutralisés, 353 armes, 3 militaires tués.",
+      "piege": "Ne confonds pas 250 motos et 353 armes : l'inversion est le piège classique. Et le lien avec la rupture avec la France est une accusation officielle, pas un fait établi.",
+      "source": {
+        "nom": "Ouaga24 (reprenant le communiqué de l'État-Major)",
+        "url": "https://ouaga24.com/attaques-terroristes-au-burkina-faso-larmee-neutralise-400-assaillants/",
+        "mention": "Bilan de l'État-Major publié le 1er juillet 2026, non confirmé indépendamment."
+      }
+    },
+    {
+      "id": "2026-06-f03",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "BEPC 2026 : 54,06 % de réussite, un record depuis 50 ans",
+      "date": "2026-06-19",
+      "lieu": "Ouagadougou",
+      "quoi": "Le chiffre à retenir d'abord : **54,06 %** de réussite au BEPC 2026, contre **48,45 %** en 2025. Le ministre de l'Enseignement secondaire, le **Pr Moumouni Zoungrana**, présente ce résultat comme le meilleur depuis 50 ans, pour **218 049 candidats**. Les garçons réussissent à 57,84 %, les filles à 51,56 %. La région de la Sirba arrive première avec 59,74 %. L'enseignement technique et professionnel affiche 79,03 % de réussite globale.",
+      "pourquoi": "Les résultats d'examens nationaux tombent facilement au concours : taux, comparaison avec l'année précédente, nom du ministre. La progression de 5,6 points est le cœur du fait.",
+      "aRetenir": "19 juin 2026 · BEPC 54,06 % (48,45 % en 2025) · 218 049 candidats · Pr Moumouni Zoungrana · Sirba première.",
+      "piege": "48,45 %, c'est le taux de 2025, pas celui de 2026. Et 79,03 % concerne le technique et professionnel, pas le BEPC.",
+      "source": {
+        "nom": "OuagaNews (conférence du ministre)",
+        "url": "https://ouaganews.net/burkina-examens-du-bepc-bep-et-cap-2026-des-resultats-en-nette-progression/",
+        "mention": "Recoupé par Faso Observateur citant l'AIB."
+      }
+    },
+    {
+      "id": "2026-06-f04",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Communes classées : 200 de moyen exercice, 149 de plein exercice",
+      "date": "2026-06-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres classe les communes du pays en trois groupes : **200 communes de moyen exercice**, **149 communes de plein exercice** et **2 communes à statut particulier**. C'est l'application du Code général des collectivités territoriales de décembre 2025. Le même Conseil définit ce qu'est une ville : une localité bâtie en continu d'au moins **15 000 habitants**, avec eau potable, électricité et transport. Trois catégories de villes : métropole, moyenne et petite.",
+      "pourquoi": "La décentralisation et les collectivités sont des classiques du concours. Les trois nombres du classement et le seuil de 15 000 habitants sont exactement le genre de chiffres qu'on te demandera.",
+      "aRetenir": "4 juin 2026 · 200 moyen exercice · 149 plein exercice · 2 statut particulier · ville : 15 000 habitants minimum.",
+      "piege": "Ne dis pas 149 communes de moyen exercice : c'est l'inverse, 200 moyen et 149 plein. Et les noms des 2 communes à statut particulier ne sont pas donnés dans la synthèse officielle : ne les devine pas.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/conseil-des-ministres-n19-du-04-juin-2026/",
+        "mention": "Conseil des ministres n°19 du 4 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f05",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Coton 2025-2026 : production en hausse de 7 %",
+      "date": "2026-06-25",
+      "lieu": "Ouagadougou",
+      "quoi": "La production de coton graine 2025-2026 atteint **314 293 tonnes**, contre 294 507 tonnes la campagne précédente : **+7 %**. Le ministre du Commerce, **Serge Gnaniodem Poda**, présente ce bilan au Conseil des ministres. Pour la campagne suivante, l'engrais à crédit est fixé à **17 500 FCFA le sac de 50 kg**, et la subvention des intrants, **15,8 milliards FCFA**, sera entièrement payée par les sociétés cotonnières.",
+      "pourquoi": "Le coton est une filière stratégique du Burkina Faso. Production, pourcentage de hausse et prix de l'engrais sont trois chiffres questionnables en une seule fiche.",
+      "aRetenir": "25 juin 2026 · 314 293 tonnes · +7 % · engrais 17 500 FCFA le sac de 50 kg · Serge Gnaniodem Poda.",
+      "piege": "294 507 tonnes, c'est la campagne précédente. Et la subvention de 15,8 milliards est à la charge des sociétés cotonnières, pas directement du budget de l'État.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-conseil-des-ministres-du-25-juin-2026/",
+        "mention": "Synthèse du Conseil des ministres du 25 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f06",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Bourses d'études supérieures : les critères sont révisés",
+      "date": "2026-06-25",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte un nouveau décret sur les bourses de l'enseignement supérieur, relecture de celui de 2021. Le changement le plus simple à retenir : le **critère des revenus des parents est supprimé** dans l'attribution. Les dossiers d'aides passent au Fonds de soutien à l'éducation et à la recherche, le **FOSER Bãngr baoobo**. Et tout étudiant partant étudier à l'étranger, boursier ou sur fonds propres, devra d'abord obtenir une **autorisation du ministère** de l'Enseignement supérieur, dirigé par **Adjima Thiombiano**.",
+      "pourquoi": "Les bourses et les études à l'étranger concernent directement les candidats aux concours et les étudiants. La suppression du critère des revenus des parents est le point qu'on retiendra.",
+      "aRetenir": "25 juin 2026 · suppression du critère des revenus des parents · FOSER Bãngr baoobo · autorisation préalable pour étudier à l'étranger.",
+      "piege": "L'autorisation préalable concerne aussi les étudiants sur fonds propres, pas seulement les boursiers. C'est là que beaucoup se tromperont.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-conseil-des-ministres-du-25-juin-2026/",
+        "mention": "Synthèse du Conseil des ministres du 25 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f07",
+      "zone": "burkina",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "8e Journée nationale de l'arbre : « Ma concession, mon arbre »",
+      "date": "2026-06-20",
+      "lieu": "Ouagadougou et tout le territoire",
+      "quoi": "La 8e Journée nationale de l'arbre se tient sous le thème **« Ma concession, mon arbre »**, couplée à « L'heure patriotique pour reverdir le Faso » : l'objectif est de mettre en terre **5 millions de plants en une heure**, de 8 h à 9 h. La campagne nationale de reforestation, lancée ensuite le 27 juin sous le thème « Une institution, un bosquet », vise plus de 15 millions de plants jusqu'à fin septembre.",
+      "pourquoi": "L'environnement et le reboisement reviennent souvent dans les questions d'actualité nationale. Thème, édition et objectifs chiffrés sont faciles à questionner.",
+      "aRetenir": "20 juin 2026 · 8e édition · « Ma concession, mon arbre » · objectif 5 millions de plants en une heure.",
+      "piege": "5 millions et 15 millions sont des objectifs, pas des bilans confirmés. Ne les présente jamais comme des résultats atteints.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/16150/",
+        "mention": "Annonce au Conseil des ministres du 18 juin ; plantations du 20 juin rapportées par l'AIB et Sidwaya."
+      }
+    },
+    {
+      "id": "2026-06-f08",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Paludisme : la campagne CPS+ vise près de 5 millions d'enfants",
+      "date": "2026-06-23",
+      "lieu": "Ouagadougou",
+      "quoi": "La 10e campagne de chimio-prévention du paludisme saisonnier, la **CPS+**, vise près de **5 millions d'enfants** de juin à octobre 2026. Elle concerne surtout les enfants de **3 à 59 mois**, avec extension aux 5 à 9 ans dans les zones à forte incidence. Cinq passages sont prévus ; le premier, du 25 au 28 juin, couvre 24 districts prioritaires et plus de 1,2 million d'enfants. Le traitement préventif est gratuit, sur trois jours à chaque passage.",
+      "pourquoi": "Le paludisme est la première cause de consultation au Burkina Faso : ses campagnes de prévention sont des sujets de concours évidents, avec âge ciblé et nombre d'enfants à retenir.",
+      "aRetenir": "Annonce le 23 juin 2026 · 10e CPS+ · près de 5 millions d'enfants · 3 à 59 mois · cinq passages.",
+      "piege": "Ce n'est pas une vaccination : ce sont des médicaments préventifs. Et 5 millions est la cible de la campagne, pas un résultat final.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/06/23/cps-2026-une-offensive-nationale-pour-proteger-pres-de-5-millions-denfants-contre-le-paludisme/",
+        "mention": "Présentation du Secrétariat permanent pour l'élimination du paludisme, recoupée par Minute.bf."
+      }
+    },
+    {
+      "id": "2026-06-f09",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Intelligence artificielle : une feuille de route nationale 2026-2030",
+      "date": "2026-06-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministère de la Transition digitale réunit un atelier de validation de la feuille de route nationale de l'intelligence artificielle, à l'horizon **2030**. L'idée défendue par le secrétaire général du ministère, **Borlli Michel Jonas Somé** : une IA au service des réalités du Burkina Faso, dans le respect de sa souveraineté. Domaines prioritaires : santé, culture, éducation, agriculture, eau, énergie et administration publique.",
+      "pourquoi": "L'intelligence artificielle est un thème montant des concours. L'horizon 2030 et les domaines prioritaires sont les points questionnables.",
+      "aRetenir": "17 juin 2026 · feuille de route IA 2026-2030 · atelier de validation · Borlli Michel Jonas Somé.",
+      "piege": "Validation en atelier ne veut pas dire adoption formelle par décret. Dis « atelier de validation », pas « loi adoptée ».",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/06/17/ia-le-burkina-faso-ambitionne-une-transformation-numerique-adaptee-a-ses-realites/",
+        "mention": "Recoupé par Wayeno le 24 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f10",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "SENAC-UB à Dédougou : la culture universitaire en fête",
+      "date": "2026-06-13",
+      "lieu": "Dédougou",
+      "quoi": "La 7e Semaine nationale des arts et de la culture des universités, la **SENAC-UB**, rassemble à Dédougou environ **1 200 étudiants** de plus de 30 universités, sous le thème « Diversité culturelle et engagement patriotique ». Au programme : slam, musique, théâtre, humour, conte, lutte traditionnelle, handisport, scrabble et awalé. La Nuit des lauréats a lieu le 13 juin.",
+      "pourquoi": "La culture n'est pas un thème secondaire au concours : édition, lieu et thème d'une manifestation nationale étudiante se questionnent très bien.",
+      "aRetenir": "Juin 2026 · 7e SENAC-UB · Dédougou · environ 1 200 étudiants · Nuit des lauréats le 13 juin.",
+      "piege": "Les dates exactes varient selon les sources, 7 au 14 juin dans l'annonce officielle, activités rapportées dès le 8. Retiens le lieu, l'édition et la Nuit des lauréats du 13 juin.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/06/14/senac-ub-2026-faites-de-la-culture-et-du-patriotisme-les-piliers-intangibles-de-votre-engagement-citoyen-pingdwende-gilbert-ouedraogo/",
+        "mention": "Recoupé par leFaso.net."
+      }
+    },
+    {
+      "id": "2026-06-f11",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Tentative d'incursion contre l'aéroport de Niamey",
+      "date": "2026-06-18",
+      "lieu": "Niamey, Niger",
+      "quoi": "Des assaillants arrivés en taxis et en fourgonnette tentent de pénétrer dans l'aérogare de l'aéroport international **Diori Hamani** de Niamey. Selon le communiqué du ministère nigérien de la Défense, ils sont neutralisés avant d'atteindre l'aérogare. Bilan provisoire officiel : **13 morts côté amis**, dont 11 éléments des forces de défense et de sécurité et 2 civils, 4 blessés, **22 assaillants neutralisés** et une vingtaine de suspects interpellés. L'aéroport reste ouvert au trafic.",
+      "pourquoi": "Attaque majeure dans un pays de l'AES, avec bilan chiffré officiel : exactement ce qu'un examinateur peut demander. La prudence sur l'attribution fait partie du fait.",
+      "aRetenir": "18 juin 2026 · aéroport Diori Hamani, Niamey · bilan provisoire : 13 morts côté amis, 22 assaillants neutralisés.",
+      "piege": "L'attribution est contestée : le ministère nigérien parle de mercenaires à la solde de la France, des médias rapportent une revendication du Jnim. Aucune des deux n'est un fait établi.",
+      "source": {
+        "nom": "Agence Nigérienne de Presse (ANP)",
+        "url": "https://anp.ne/tentative-dincursion-terroriste-a-laerogare-de-niamey-11-fds-et-2-civils-tues-22-assaillants-neutralises-20-suspects-interpelles/",
+        "mention": "Communiqué du ministère nigérien de la Défense, bilan provisoire."
+      }
+    },
+    {
+      "id": "2026-06-f12",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Ministres des Affaires étrangères de l'AES réunis à Bamako",
+      "date": "2026-06-20",
+      "lieu": "Bamako, Mali",
+      "quoi": "Les trois ministres des Affaires étrangères de l'AES se réunissent à Bamako, dans le pilier Diplomatie de la Feuille de route de l'An II. La réunion est présidée par **Karamoko Jean-Marie Traoré** du Burkina Faso, pays qui assure la présidence de la Confédération, avec Abdoulaye Diop du Mali et Bakary Yaou Sangaré du Niger. Décisions : coordonner davantage, « parler d'une seule voix », et poursuivre l'étude d'une **carte diplomatique confédérale**.",
+      "pourquoi": "La construction institutionnelle de l'AES est au cœur des questions d'actualité. Président de séance, lieu et carte diplomatique confédérale sont les points à retenir.",
+      "aRetenir": "20 juin 2026 · Bamako · présidence Karamoko Jean-Marie Traoré · étude d'une carte diplomatique confédérale.",
+      "piege": "La carte diplomatique confédérale est à l'étude, pas encore créée. Et la réunion des ministres est le 20 juin, après celle des hauts fonctionnaires les 17 et 18 juin.",
+      "source": {
+        "nom": "AMAP (Agence malienne de presse)",
+        "url": "https://amap.ml/2026/06/20/aes-reunion-des-ministres-des-affaires-etrangeres-a-bamako/",
+        "mention": "Communiqué final repris par plusieurs médias."
+      }
+    },
+    {
+      "id": "2026-06-f13",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Industrie et commerce AES : trois chantiers prioritaires",
+      "date": "2026-06-15",
+      "lieu": "Ouagadougou",
+      "quoi": "La 4e réunion des ministres de l'Industrie et du Commerce de l'AES s'ouvre à Ouagadougou, sous la présidence du Premier ministre **Rimtalba Jean Emmanuel Ouédraogo**. Trois chantiers prioritaires : l'**industrialisation endogène**, pour arrêter d'exporter les matières premières brutes ; la **fluidification du commerce intra-AES**, vers un marché unique sahélien ; et l'**harmonisation des textes** contre la concurrence déloyale. Le ministre burkinabè est Serge Gnaniodem Poda.",
+      "pourquoi": "Le pilier Développement de l'AES se construit par ce type de réunions. Les trois chantiers, dans l'ordre, font une très bonne question.",
+      "aRetenir": "15 juin 2026 · 4e réunion · industrialisation endogène, commerce intra-AES, harmonisation des textes.",
+      "piege": "« Produire ce que nous consommons » est l'objectif affiché, pas un résultat déjà atteint. Le marché unique sahélien est un chantier, pas une réalité.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/industrie-et-commerce-intra-aes-le-premier-ministre-appelle-a-des-resultats-concrets/",
+        "mention": "Recoupé par Burkina24."
+      }
+    },
+    {
+      "id": "2026-06-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Création de l'Union des collectivités territoriales de l'AES",
+      "date": "2026-06-11",
+      "lieu": "Niamey, Niger",
+      "quoi": "Les collectivités territoriales du Burkina Faso, du Mali et du Niger créent à Niamey l'**Union des collectivités territoriales de l'AES**, l'UCT-AES : un cadre permanent de coopération pour le développement local et la gouvernance territoriale. Son premier président, élu pour un **mandat d'un an**, est le Burkinabè **Abdoulaye Bassinga**, président de l'Association des régions du Burkina Faso.",
+      "pourquoi": "Nouvelle institution de l'AES, avec un président burkinabè et un mandat court : nom, sigle et durée sont questionnables.",
+      "aRetenir": "11 juin 2026 · Niamey · UCT-AES créée · président Abdoulaye Bassinga · mandat d'un an.",
+      "piege": "Le mandat du bureau est d'un an, pas de trois ou cinq ans comme beaucoup d'institutions. C'est le détail qui piège.",
+      "source": {
+        "nom": "Agence Nigérienne de Presse (ANP)",
+        "url": "https://anp.ne/naissance-a-niamey-de-lunion-des-collectivites-territoriales-de-laes/",
+        "mention": "Confirmé par le ministère nigérien de l'Intérieur."
+      }
+    },
+    {
+      "id": "2026-06-f15",
+      "zone": "region",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Jeunesse et sports AES : quatre projets adoptés",
+      "date": "2026-06-26",
+      "lieu": "Ouagadougou",
+      "quoi": "Les ministres des Sports, de la Jeunesse et de l'Emploi de l'AES adoptent à Ouagadougou **cinq documents** et lancent **quatre projets** : les **Jeux de l'AES**, le Forum de la jeunesse et du volontariat, le Salon confédéral de l'emploi et le Centre de développement de la jeunesse et des sports. La ministre burkinabè est **Annick Pikbougoum/Zingué Ouattara**.",
+      "pourquoi": "Jeunesse, sport et emploi sont des thèmes qui reviennent aux concours. La liste des quatre projets est mémorisable et questionnable.",
+      "aRetenir": "26 juin 2026 · Ouagadougou · quatre projets dont les Jeux de l'AES · cinq documents adoptés.",
+      "piege": "Les documents sont adoptés, les Jeux et le Salon ne sont pas encore réalisés. Ne dis pas que les premiers Jeux de l'AES ont eu lieu en juin 2026.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/jeunesse-emploi-et-sports-au-sein-de-laes-le-premier-ministre-appelle-a-des-actions-visibles/",
+        "mention": "Détail des documents recoupé par La Tribune du Faso et le gouvernement malien."
+      }
+    },
+    {
+      "id": "2026-06-f16",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "BCEAO en juin : le taux directeur maintenu à 3,00 %",
+      "date": "2026-06-10",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Le Comité de politique monétaire de la BCEAO, présidé par le gouverneur **Jean-Claude Kassi Brou**, maintient le principal taux directeur à **3,00 %**, niveau en vigueur depuis le 16 mars 2026. Le taux du guichet de prêt marginal reste à **5,00 %** et le coefficient des réserves obligatoires à **3,00 %**. Le contexte explique la décision : l'inflation de l'UEMOA est à **-0,2 %** au premier trimestre 2026, avec une prévision de 1,6 % pour l'année, et la croissance est estimée à **6,1 %**.",
+      "pourquoi": "Taux directeur, inflation et croissance de l'UEMOA sont des chiffres classiques de culture économique au concours. Ici, les trois sont dans un seul communiqué officiel.",
+      "aRetenir": "10 juin 2026 · Dakar · taux directeur maintenu à 3,00 % · inflation -0,2 % au premier trimestre · croissance estimée 6,1 %.",
+      "piege": "1,6 % est la prévision d'inflation pour 2026, pas le chiffre du premier trimestre. Et 6,5 % est la croissance de 2025, pas celle attendue en 2026.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/communique-presse/reunion-ordinaire-du-comite-de-politique-monetaire-de-la-bceao-tenue-le-10-juin",
+        "mention": "Communiqué officiel du Comité de politique monétaire."
+      }
+    },
+    {
+      "id": "2026-06-f17",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Protocole États-Unis–Iran : 60 jours pour négocier",
+      "date": "2026-06-17",
+      "lieu": "Signature à distance, médiation du Pakistan",
+      "quoi": "Après l'annonce du 14 juin, le protocole d'accord entre les États-Unis et l'Iran, dit « Mémorandum d'Islamabad », est signé par voie électronique, à distance, le **17 juin** au soir, sous médiation du Pakistan. Il déclare la fin des opérations militaires sur tous les fronts, y compris le Liban, et ouvre une période de **60 jours**, prolongeable, pour négocier un accord final. Pendant ces 60 jours, l'Iran assure le passage sûr et **sans péage** des navires commerciaux dans le détroit d'Ormuz ; les États-Unis commencent la levée de leur blocus naval, à achever sous 30 jours.",
+      "pourquoi": "C'est le fait diplomatique mondial du mois, avec un détroit stratégique pour le pétrole. Les durées de 60 et 30 jours sont les chiffres à retenir.",
+      "aRetenir": "Annonce 14 juin, signature 17 juin 2026 · 60 jours de négociation · Ormuz sans péage · blocus levé sous 30 jours.",
+      "piege": "Ce n'est pas un accord final de paix : le nucléaire, les sanctions et l'uranium enrichi restent à négocier. Ne dis pas que tout est réglé.",
+      "source": {
+        "nom": "USIP",
+        "url": "https://www.usip.org/iran-united-states/",
+        "mention": "Recoupé par Le Monde du 15 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f18",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Sommet du G7 à Évian sous présidence française",
+      "date": "2026-06-15",
+      "lieu": "Évian-les-Bains, France",
+      "quoi": "Le 52e sommet du G7 se tient du **15 au 17 juin** à Évian-les-Bains, sous présidence française. Les dirigeants adoptent **neuf déclarations unanimes** : Ukraine, minerais critiques, croissance, cancer, Ebola, trafic de migrants et de drogue, sécurité numérique des mineurs. Le Brésil, la Corée du Sud, l'Égypte, l'Inde et le Kenya sont pays partenaires associés ; Volodymyr Zelensky participe à la séquence Ukraine.",
+      "pourquoi": "Le G7, sa présidence tournante et ses invités sont des questions classiques d'institutions internationales. Lieu, dates et nombre de déclarations sont les points précis.",
+      "aRetenir": "15 au 17 juin 2026 · Évian-les-Bains · présidence française · neuf déclarations unanimes.",
+      "piege": "Le G7 compte sept pays membres ; le Brésil, l'Inde ou le Kenya étaient invités partenaires, pas membres. Ne les mets pas dans la liste des membres.",
+      "source": {
+        "nom": "Élysée",
+        "url": "https://www.elysee.fr/emmanuel-macron/sommet-du-g7-devian-2026",
+        "mention": "Bilan officiel de l'Élysée du 17 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f19",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Coupe du monde 2026 : ouverture à Mexico, 48 équipes",
+      "date": "2026-06-11",
+      "lieu": "Mexico, Mexique",
+      "quoi": "La Coupe du monde de football s'ouvre le **11 juin** au stade de Mexico. C'est la première édition à **48 sélections**, disputée dans **trois pays**, le Canada, les États-Unis et le Mexique, dans 16 villes, pour 104 matches. En ouverture, le Mexique bat l'Afrique du Sud **2-0**, buts de Julián Quiñones et Raúl Jiménez. Le tournoi se termine le 19 juillet.",
+      "pourquoi": "Première Coupe du monde à 48 équipes et à trois pays hôtes : ce sont des records faciles à questionner, avec la date et le score d'ouverture.",
+      "aRetenir": "11 juin 2026 · Mexico · 48 équipes · trois pays hôtes · 104 matches · Mexique 2-0 Afrique du Sud.",
+      "piege": "Le vainqueur et la finale relèvent du 19 juillet, pas de juin. Et 48 équipes ne veut pas dire 48 pays hôtes : les hôtes sont trois.",
+      "source": {
+        "nom": "FIFA",
+        "url": "https://www.fifa.com/fr/de/mens/worldcup/canadamexicousa2026/articles/tout-savoir-coupe-du-monde-2026-villes-hotes-dates-usa-mexique-canada",
+        "mention": "Match d'ouverture recoupé par Al Jazeera le 11 juin 2026."
+      }
+    },
+    {
+      "id": "2026-06-f20",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Conseil de sécurité de l'ONU : cinq membres élus pour 2027-2028",
+      "date": "2026-06-03",
+      "lieu": "New York, États-Unis",
+      "quoi": "L'Assemblée générale de l'ONU élit cinq membres non permanents du Conseil de sécurité pour le mandat 2027-2028 : l'**Autriche**, le **Portugal**, **Trinité-et-Tobago**, le **Zimbabwe** et le **Kirghizstan**, qui y siègera pour la première fois depuis son adhésion à l'ONU en 1992. Ils remplaceront le Danemark, la Grèce, le Pakistan, Panama et la Somalie. L'Allemagne, avec 104 voix, n'obtient pas de siège. Le mandat commence le **1er janvier 2027**.",
+      "pourquoi": "Le fonctionnement du Conseil de sécurité, membres permanents et non permanents, est un classique absolu du concours. Le Zimbabwe élu concerne directement l'Afrique.",
+      "aRetenir": "3 juin 2026 · Autriche, Portugal, Trinité-et-Tobago, Zimbabwe, Kirghizstan · mandat dès le 1er janvier 2027.",
+      "piege": "Ces cinq pays sont membres non permanents, sans droit de veto. Le veto appartient aux cinq membres permanents, qui ne sont pas élus.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/en/story/2026/06/1167636",
+        "mention": "Recoupé par Reuters le 3 juin 2026."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "3 juin 2026",
+          "verso": "Élection de cinq membres non permanents du Conseil de sécurité de l'ONU pour 2027-2028."
+        },
+        {
+          "recto": "4 juin 2026",
+          "verso": "Classement des communes : 200 de moyen exercice, 149 de plein exercice, 2 à statut particulier."
+        },
+        {
+          "recto": "10 juin 2026",
+          "verso": "BCEAO : taux directeur maintenu à 3,00 % à Dakar."
+        },
+        {
+          "recto": "11 juin 2026",
+          "verso": "Ouverture de la Coupe du monde à Mexico ; création de l'UCT-AES à Niamey."
+        },
+        {
+          "recto": "15 juin 2026",
+          "verso": "Ouverture du sommet du G7 à Évian ; réunion industrie et commerce de l'AES à Ouagadougou."
+        },
+        {
+          "recto": "17 juin 2026",
+          "verso": "Signature du protocole États-Unis–Iran ; atelier de validation de la feuille de route IA du Burkina Faso."
+        },
+        {
+          "recto": "18 juin 2026",
+          "verso": "Tentative d'incursion contre l'aéroport Diori Hamani de Niamey."
+        },
+        {
+          "recto": "19 juin 2026",
+          "verso": "BEPC 2026 : 54,06 % de réussite présentés à Ouagadougou."
+        },
+        {
+          "recto": "20 juin 2026",
+          "verso": "Ministres des Affaires étrangères de l'AES à Bamako ; 8e Journée nationale de l'arbre."
+        },
+        {
+          "recto": "25 juin 2026",
+          "verso": "Conseil des ministres : coton +7 % et révision des bourses d'études supérieures."
+        },
+        {
+          "recto": "26 juin 2026",
+          "verso": "Rupture diplomatique Burkina Faso–France ; projets jeunesse et sports de l'AES adoptés."
+        },
+        {
+          "recto": "30 juin 2026",
+          "verso": "Attaques coordonnées repoussées à Gayéri, Solhan et Sebba, selon l'État-Major."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Pingdwendé Gilbert Ouédraogo",
+          "verso": "Porte-parole du gouvernement, signataire du communiqué de rupture avec la France."
+        },
+        {
+          "recto": "Pr Moumouni Zoungrana",
+          "verso": "Ministre de l'Enseignement secondaire, présente les résultats du BEPC 2026."
+        },
+        {
+          "recto": "Serge Gnaniodem Poda",
+          "verso": "Ministre du Commerce, bilan cotonnier 2025-2026 en hausse de 7 %."
+        },
+        {
+          "recto": "Adjima Thiombiano",
+          "verso": "Ministre de l'Enseignement supérieur, réforme des bourses d'études."
+        },
+        {
+          "recto": "Borlli Michel Jonas Somé",
+          "verso": "Secrétaire général du ministère de la Transition digitale, feuille de route IA 2026-2030."
+        },
+        {
+          "recto": "Karamoko Jean-Marie Traoré",
+          "verso": "Ministre burkinabè des Affaires étrangères, préside la réunion AES de Bamako."
+        },
+        {
+          "recto": "Abdoulaye Bassinga",
+          "verso": "Premier président de l'UCT-AES, mandat d'un an."
+        },
+        {
+          "recto": "Annick Pikbougoum/Zingué Ouattara",
+          "verso": "Ministre burkinabè des Sports, de la Jeunesse et de l'Emploi, projets AES jeunesse."
+        },
+        {
+          "recto": "Jean-Claude Kassi Brou",
+          "verso": "Gouverneur de la BCEAO, taux directeur maintenu à 3,00 %."
+        },
+        {
+          "recto": "Rimtalba Jean Emmanuel Ouédraogo",
+          "verso": "Premier ministre du Burkina Faso, ouvre la réunion industrie et commerce de l'AES."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "54,06 %",
+          "verso": "Taux de réussite au BEPC 2026, contre 48,45 % en 2025."
+        },
+        {
+          "recto": "218 049",
+          "verso": "Nombre de candidats au BEPC 2026."
+        },
+        {
+          "recto": "200 / 149 / 2",
+          "verso": "Communes de moyen exercice, de plein exercice et à statut particulier."
+        },
+        {
+          "recto": "15 000 habitants",
+          "verso": "Seuil minimum pour qu'une localité soit définie comme ville."
+        },
+        {
+          "recto": "314 293 tonnes",
+          "verso": "Production de coton graine 2025-2026, en hausse de 7 %."
+        },
+        {
+          "recto": "17 500 FCFA",
+          "verso": "Prix du sac de 50 kg d'engrais à crédit pour la campagne cotonnière 2026-2027."
+        },
+        {
+          "recto": "5 millions de plants",
+          "verso": "Objectif de « L'heure patriotique pour reverdir le Faso », en une heure, le 20 juin."
+        },
+        {
+          "recto": "Près de 5 millions d'enfants",
+          "verso": "Cible de la campagne CPS+ contre le paludisme, enfants de 3 à 59 mois surtout."
+        },
+        {
+          "recto": "13 et 22",
+          "verso": "Bilan provisoire de Niamey : 13 morts côté amis, 22 assaillants neutralisés."
+        },
+        {
+          "recto": "3,00 %",
+          "verso": "Taux directeur de la BCEAO maintenu le 10 juin 2026."
+        },
+        {
+          "recto": "60 jours",
+          "verso": "Période de négociation ouverte par le protocole États-Unis–Iran, Ormuz sans péage."
+        },
+        {
+          "recto": "48 équipes, 104 matches",
+          "verso": "Première Coupe du monde à 48 sélections, dans trois pays hôtes."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Rupture avec la France = rupture entre les peuples ?",
+          "verso": "Non. Seul le cadre institutionnel diplomatique entre États est visé ; les liens entre peuples sont explicitement préservés."
+        },
+        {
+          "recto": "250 armes et 353 motos à Gayéri, Solhan, Sebba ?",
+          "verso": "Non, c'est l'inverse : plus de 250 motos et 353 armes, selon le bilan officiel de l'État-Major."
+        },
+        {
+          "recto": "Qui a attaqué l'aéroport de Niamey ?",
+          "verso": "Attribution contestée : mercenaires à la solde de la France selon Niamey, revendication du Jnim rapportée par des médias. Aucune n'est établie."
+        },
+        {
+          "recto": "48,45 % au BEPC 2026 ?",
+          "verso": "Non, 48,45 % est le taux de 2025. En 2026, c'est 54,06 %."
+        },
+        {
+          "recto": "149 communes de moyen exercice ?",
+          "verso": "Non : 200 de moyen exercice, 149 de plein exercice, 2 à statut particulier."
+        },
+        {
+          "recto": "5 millions de plants mis en terre le 20 juin ?",
+          "verso": "C'est l'objectif annoncé, pas un bilan national confirmé."
+        },
+        {
+          "recto": "La CPS+ est une vaccination ?",
+          "verso": "Non, ce sont des médicaments préventifs contre le paludisme, gratuits, sur trois jours par passage."
+        },
+        {
+          "recto": "Accord de paix final entre États-Unis et Iran ?",
+          "verso": "Non, un protocole ouvrant 60 jours de négociation. Nucléaire et sanctions restent à traiter."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-06-q01",
+      "zone": "burkina",
+      "question": "À partir de quelle date la rupture des relations diplomatiques entre le Burkina Faso et la France prend-elle effet ?",
+      "propositions": [
+        "Le 14 juin 2026",
+        "Le 20 juin 2026",
+        "Le 26 juin 2026",
+        "Le 1er juillet 2026"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Le communiqué annonce la rupture « pour compter de ce jour 26 juin 2026 » : effet immédiat, signé par le porte-parole Pingdwendé Gilbert Ouédraogo."
+    },
+    {
+      "id": "2026-06-q02",
+      "zone": "burkina",
+      "question": "Que vise exactement la rupture diplomatique annoncée le 26 juin 2026 ?",
+      "propositions": [
+        "Les liens historiques et culturels entre les peuples burkinabè et français",
+        "La protection des ressortissants français, qui est supprimée",
+        "Le dialogue avec l'ensemble des États, désormais fermé",
+        "Les relations commerciales avec tous les pays européens"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : la rupture vise exclusivement le cadre institutionnel des relations diplomatiques entre les deux États. Les liens entre les peuples sont préservés et la protection des ressortissants français est réaffirmée."
+    },
+    {
+      "id": "2026-06-q03",
+      "zone": "burkina",
+      "question": "Dans quelles trois localités des attaques coordonnées ont-elles été repoussées le 30 juin 2026, selon l'État-Major ?",
+      "propositions": [
+        "Gayéri, Solhan et Sebba",
+        "Djibo, Dori et Gorom-Gorom",
+        "Kaya, Kongoussi et Boulsa",
+        "Fada N'Gourma, Pama et Diapaga"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Gayéri dans la région de la Sirba, Solhan et Sebba dans le Liptako. Les forces burkinabè et les VDP ont riposté avec appui aérien."
+    },
+    {
+      "id": "2026-06-q04",
+      "zone": "burkina",
+      "question": "Selon le communiqué de l'État-Major, quel est le bilan des attaques du 30 juin 2026 ?",
+      "propositions": [
+        "Plus de 200 assaillants neutralisés, aucun mort côté burkinabè",
+        "Plus de 400 assaillants neutralisés, aucun militaire tué",
+        "353 motos et 250 armes récupérées",
+        "22 assaillants neutralisés et une vingtaine de suspects interpellés"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le bilan officiel parle de plus de 400 assaillants neutralisés, plus de 250 motos et 353 armes récupérées, et trois militaires burkinabè tués. Le bilan de 22 neutralisés concerne Niamey, le 18 juin."
+    },
+    {
+      "id": "2026-06-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les résultats du BEPC 2026 sont vraies ?",
+      "propositions": [
+        "Le taux de 79,03 % est le taux national de réussite au BEPC.",
+        "Le taux national atteint 54,06 %, contre 48,45 % en 2025.",
+        "Les résultats sont présentés le 25 juin 2026 à Ouagadougou.",
+        "Le Pr Moumouni Zoungrana présente ce résultat comme le meilleur depuis 50 ans."
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "Les justes sont B et D. B : le taux national est bien de 54,06 % en 2026, contre 48,45 % en 2025. D : c'est le Pr Moumouni Zoungrana qui présente ce résultat comme le meilleur depuis 50 ans. A est faux : 79,03 % concerne l'enseignement technique et professionnel, pas le BEPC. C est faux : les résultats sont présentés le 19 juin, pas le 25."
+    },
+    {
+      "id": "2026-06-q06",
+      "zone": "burkina",
+      "question": "À propos des résultats du BEPC 2026, quelle affirmation est vraie ?",
+      "propositions": [
+        "Les filles réussissent mieux que les garçons, 57,84 % contre 51,56 %",
+        "La région de la Sirba arrive dernière avec 49,71 %",
+        "Le taux de 48,45 % est celui de l'année 2026",
+        "218 049 candidats ont été admis au BEPC"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : les garçons réussissent à 57,84 % et les filles à 51,56 % ; la Sirba est première avec 59,74 % ; 48,45 % est le taux de 2025 ; et 218 049 est le nombre de candidats, pas d'admis."
+    },
+    {
+      "id": "2026-06-q07",
+      "zone": "burkina",
+      "question": "Comment les communes du Burkina Faso sont-elles classées par le décret du 4 juin 2026 ?",
+      "propositions": [
+        "149 de moyen exercice, 200 de plein exercice, 2 à statut particulier",
+        "200 de moyen exercice, 149 de plein exercice, 2 à statut particulier",
+        "200 de moyen exercice, 149 de plein exercice, 12 à statut particulier",
+        "351 communes toutes de plein exercice"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. 200 communes de moyen exercice, 149 de plein exercice et 2 à statut particulier, en application du Code général des collectivités territoriales."
+    },
+    {
+      "id": "2026-06-q08",
+      "zone": "burkina",
+      "question": "Selon la définition adoptée en juin 2026, à partir de combien d'habitants une localité peut-elle être une ville ?",
+      "propositions": [
+        "5 000 habitants",
+        "10 000 habitants",
+        "15 000 habitants",
+        "50 000 habitants"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Au moins 15 000 habitants, dans une localité bâtie en continu, avec eau potable, électricité et transport. Trois catégories : métropole, moyenne et petite ville."
+    },
+    {
+      "id": "2026-06-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le coton burkinabè, en juin 2026, sont vraies ?",
+      "propositions": [
+        "La production de coton graine 2025-2026 atteint 314 293 tonnes, en hausse de 7 %.",
+        "La subvention des intrants, de 15,8 milliards de FCFA, sera entièrement payée par les sociétés cotonnières.",
+        "L'engrais à crédit est fixé à 25 000 FCFA le sac de 50 kg pour la campagne suivante.",
+        "Le bilan cotonnier est présenté par le Pr Moumouni Zoungrana."
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "Les justes sont A et B. A : 314 293 tonnes de coton graine, contre 294 507 tonnes la campagne précédente, soit +7 %. B : les 15,8 milliards de FCFA de subvention des intrants sont à la charge des sociétés cotonnières. C est faux : l'engrais à crédit est fixé à 17 500 FCFA le sac de 50 kg. D est faux : le bilan est présenté par Serge Gnaniodem Poda, ministre du Commerce."
+    },
+    {
+      "id": "2026-06-q10",
+      "zone": "burkina",
+      "question": "Quel critère d'attribution des bourses d'études supérieures est supprimé par le décret du 25 juin 2026 ?",
+      "propositions": [
+        "Le critère de la nationalité burkinabè",
+        "Le critère des résultats scolaires",
+        "Le critère d'âge des étudiants",
+        "Le critère lié aux revenus des parents"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Le critère des revenus des parents disparaît. Les aides passent au FOSER Bãngr baoobo, et tout départ d'études à l'étranger exige une autorisation préalable du ministère, boursier ou non."
+    },
+    {
+      "id": "2026-06-q11",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la Journée nationale de l'arbre de juin 2026 sont vraies ?",
+      "propositions": [
+        "La Journée nationale de l'arbre ne concerne que Ouagadougou.",
+        "La campagne de reforestation lancée le 27 juin a pour thème « Ma concession, mon arbre ».",
+        "La 8e Journée nationale de l'arbre se tient le 20 juin sous le thème « Ma concession, mon arbre ».",
+        "L'objectif est de mettre en terre 5 millions de plants en une heure, de 8 h à 9 h."
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "Les justes sont C et D. C : c'est la 8e édition, le 20 juin, sous le thème « Ma concession, mon arbre ». D : les 5 millions de plants en une heure, de 8 h à 9 h, sont l'objectif de « L'heure patriotique pour reverdir le Faso », pas un bilan confirmé. A est faux : la journée concerne Ouagadougou et tout le territoire. B est faux : la campagne lancée le 27 juin a pour thème « Une institution, un bosquet »."
+    },
+    {
+      "id": "2026-06-q12",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la campagne CPS+ 2026 contre le paludisme sont vraies ?",
+      "propositions": [
+        "La 10e campagne CPS+ vise près de 5 millions d'enfants, de juin à octobre 2026.",
+        "La CPS+ est une campagne de vaccination des enfants.",
+        "Cinq passages sont prévus, avec un traitement préventif gratuit sur trois jours à chaque passage.",
+        "La campagne vise principalement les enfants de 6 à 14 ans."
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "Les justes sont A et C. A : la 10e CPS+ vise près de 5 millions d'enfants de juin à octobre, c'est la cible de la campagne, pas un résultat final. C : cinq passages sont prévus, traitement préventif gratuit sur trois jours à chaque fois. B est faux : ce sont des médicaments préventifs, pas un vaccin. D est faux : la campagne vise surtout les enfants de 3 à 59 mois."
+    },
+    {
+      "id": "2026-06-q13",
+      "zone": "burkina",
+      "question": "Jusqu'à quel horizon court la feuille de route nationale de l'intelligence artificielle validée en atelier le 17 juin 2026 ?",
+      "propositions": [
+        "2035",
+        "2028",
+        "2040",
+        "2030"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Feuille de route 2026-2030, pour une IA au service des réalités du Burkina Faso : santé, éducation, agriculture, eau, énergie, administration."
+    },
+    {
+      "id": "2026-06-q14",
+      "zone": "burkina",
+      "question": "Où se tient la 7e Semaine nationale des arts et de la culture des universités en juin 2026 ?",
+      "propositions": [
+        "À Koudougou",
+        "À Bobo-Dioulasso",
+        "À Dédougou",
+        "À Ouahigouya"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. À Dédougou, avec environ 1 200 étudiants de plus de 30 universités, sous le thème « Diversité culturelle et engagement patriotique »."
+    },
+    {
+      "id": "2026-06-q15",
+      "zone": "region",
+      "question": "Quel est le bilan provisoire officiel de la tentative d'incursion contre l'aéroport de Niamey le 18 juin 2026 ?",
+      "propositions": [
+        "13 morts côté amis et 22 assaillants neutralisés",
+        "22 morts côté amis et 13 assaillants neutralisés",
+        "Aucun mort, 22 assaillants neutralisés",
+        "13 morts côté amis et plus de 400 assaillants neutralisés"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. 13 morts côté amis, dont 11 éléments des forces de défense et de sécurité et 2 civils, 4 blessés, 22 assaillants neutralisés. Les plus de 400 neutralisés concernent Gayéri, Solhan et Sebba le 30 juin."
+    },
+    {
+      "id": "2026-06-q16",
+      "zone": "region",
+      "question": "À propos de l'attaque de l'aéroport de Niamey, quelle affirmation est établie ?",
+      "propositions": [
+        "Il est établi que la France a commandité l'attaque",
+        "Il est établi que le Jnim a mené l'attaque",
+        "Les assaillants ont atteint et occupé l'aérogare",
+        "L'aéroport est resté fermé au trafic après l'attaque"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : l'attribution est contestée entre la version officielle nigérienne et une revendication rapportée du Jnim ; les assaillants ont été neutralisés avant l'aérogare et l'aéroport est resté ouvert."
+    },
+    {
+      "id": "2026-06-q17",
+      "zone": "region",
+      "question": "Quelles affirmations sur la réunion des ministres des Affaires étrangères de l'AES, le 20 juin 2026, sont vraies ?",
+      "propositions": [
+        "La carte diplomatique confédérale est déjà créée et en usage.",
+        "La réunion, à Bamako, est présidée par Karamoko Jean-Marie Traoré, du Burkina Faso.",
+        "Les ministres décident de coordonner davantage leur action et de parler d'une seule voix.",
+        "La réunion se tient à Ouagadougou."
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "Les justes sont B et C. B : Karamoko Jean-Marie Traoré préside la réunion à Bamako, car le Burkina Faso assure la présidence de la Confédération. C : les ministres décident bien de coordonner davantage leur action et de parler d'une seule voix. A est faux : la carte diplomatique confédérale est seulement à l'étude, pas encore créée. D est faux : la réunion se tient à Bamako, pas à Ouagadougou."
+    },
+    {
+      "id": "2026-06-q18",
+      "zone": "region",
+      "question": "Quelles affirmations sur les priorités des ministres de l'Industrie et du Commerce de l'AES, réunis le 15 juin 2026, sont vraies ?",
+      "propositions": [
+        "L'industrialisation endogène vise à arrêter d'exporter les matières premières brutes.",
+        "La fluidification du commerce intra-AES doit conduire vers un marché unique sahélien.",
+        "La création d'une monnaie unique fait partie des trois chantiers prioritaires retenus.",
+        "L'harmonisation des textes doit lutter contre la concurrence déloyale."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "Les justes sont A, B et D : ce sont les trois chantiers prioritaires. A : produire sur place au lieu d'exporter les matières premières brutes. B : faire circuler les marchandises dans l'AES, vers un marché unique sahélien qui reste un chantier, pas une réalité. D : harmoniser les textes contre la concurrence déloyale. C est faux : la monnaie unique ne fait pas partie des trois chantiers retenus."
+    },
+    {
+      "id": "2026-06-q19",
+      "zone": "region",
+      "question": "Qui est le premier président de l'Union des collectivités territoriales de l'AES, créée le 11 juin 2026 ?",
+      "propositions": [
+        "Abdoulaye Bassinga, du Burkina Faso, pour un mandat d'un an",
+        "Abdoulaye Garba Maiga, du Mali, pour un mandat de trois ans",
+        "Boubacar Soumana Garanke, du Niger, pour un mandat de cinq ans",
+        "Mohamed Toumba, du Niger, pour un mandat d'un an"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Abdoulaye Bassinga, président de l'Association des régions du Burkina Faso, élu pour un mandat d'un an à Niamey."
+    },
+    {
+      "id": "2026-06-q20",
+      "zone": "region",
+      "question": "Quelles affirmations sur la réunion jeunesse, sports et emploi de l'AES du 26 juin 2026 sont vraies ?",
+      "propositions": [
+        "Les ministres adoptent cinq documents et lancent quatre projets.",
+        "Les Jeux de l'AES figurent parmi les projets lancés.",
+        "Annick Pikbougoum/Zingué Ouattara est la ministre burkinabè des Sports, de la Jeunesse et de l'Emploi.",
+        "Les premiers Jeux de l'AES ont déjà eu lieu en juin 2026."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "Les justes sont A, B et C. A : cinq documents adoptés et quatre projets lancés à Ouagadougou. B : les Jeux de l'AES font partie des quatre projets, avec le Forum de la jeunesse et du volontariat, le Salon confédéral de l'emploi et le Centre de développement de la jeunesse et des sports. C : c'est bien Annick Pikbougoum/Zingué Ouattara pour le Burkina Faso. D est faux : les projets sont lancés, les premiers Jeux n'ont pas encore eu lieu."
+    },
+    {
+      "id": "2026-06-q21",
+      "zone": "region",
+      "question": "Quelle décision prend la BCEAO le 10 juin 2026 sur son principal taux directeur ?",
+      "propositions": [
+        "Elle le relève à 3,50 %",
+        "Elle le maintient à 3,00 %",
+        "Elle l'abaisse à 2,50 %",
+        "Elle le maintient à 5,00 %"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Maintien à 3,00 %, niveau en vigueur depuis le 16 mars 2026. 5,00 % est le taux du guichet de prêt marginal, pas le taux directeur principal."
+    },
+    {
+      "id": "2026-06-q22",
+      "zone": "region",
+      "question": "Selon le communiqué de la BCEAO du 10 juin 2026, quelle affirmation est vraie ?",
+      "propositions": [
+        "L'inflation de l'UEMOA est de 1,6 % au premier trimestre 2026",
+        "L'inflation prévue pour 2026 est de -0,2 %",
+        "La croissance attendue en 2026 est de 6,5 %",
+        "Le coefficient des réserves obligatoires est maintenu à 5,00 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : l'inflation est de -0,2 % au premier trimestre 2026 et prévue à 1,6 % sur l'année ; la croissance attendue en 2026 est de 6,1 %, après 6,5 % en 2025 ; les réserves obligatoires sont maintenues à 3,00 %."
+    },
+    {
+      "id": "2026-06-q23",
+      "zone": "international",
+      "question": "Quelle durée le protocole États-Unis–Iran de juin 2026 ouvre-t-il pour négocier un accord final ?",
+      "propositions": [
+        "30 jours",
+        "45 jours",
+        "60 jours",
+        "90 jours"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. 60 jours, prolongeables d'un commun accord. Les 30 jours concernent l'achèvement de la levée du blocus naval américain."
+    },
+    {
+      "id": "2026-06-q24",
+      "zone": "international",
+      "question": "Quelles affirmations sur le protocole d'accord entre les États-Unis et l'Iran, en juin 2026, sont vraies ?",
+      "propositions": [
+        "Le protocole est signé à distance le 17 juin, sous médiation du Pakistan.",
+        "Le protocole déclare la fin des opérations militaires sur tous les fronts, y compris le Liban.",
+        "Pendant la période de négociation, l'Iran assure le passage sûr et sans péage des navires commerciaux dans le détroit d'Ormuz.",
+        "Les États-Unis commencent la levée de leur blocus naval, à achever sous 30 jours."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Toutes les affirmations sont justes : A, B, C et D. A : signature à distance le 17 juin, sous médiation du Pakistan, après l'annonce du 14 juin. B : le protocole déclare la fin des opérations militaires sur tous les fronts, y compris le Liban. C : passage sûr et sans péage dans le détroit d'Ormuz pendant la période de négociation. D : la levée du blocus naval américain commence, à achever sous 30 jours. Retiens le piège : ce n'est pas un accord final, le nucléaire et les sanctions restent à négocier."
+    },
+    {
+      "id": "2026-06-q25",
+      "zone": "international",
+      "question": "Quelles affirmations sur le sommet du G7 de juin 2026 sont vraies ?",
+      "propositions": [
+        "Le 52e sommet du G7 se tient du 15 au 17 juin à Évian-les-Bains, sous présidence française.",
+        "Le Brésil et l'Inde participent au sommet comme pays membres du G7.",
+        "Volodymyr Zelensky ne participe pas à la séquence consacrée à l'Ukraine.",
+        "Les dirigeants adoptent neuf déclarations unanimes."
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "Les justes sont A et D. A : 52e sommet, du 15 au 17 juin à Évian-les-Bains, sous présidence française. D : neuf déclarations unanimes sont adoptées. B est faux : le Brésil et l'Inde sont des pays partenaires associés, pas des membres du G7. C est faux : Volodymyr Zelensky participe bien à la séquence consacrée à l'Ukraine."
+    },
+    {
+      "id": "2026-06-q26",
+      "zone": "international",
+      "question": "Quelles affirmations sur la Coupe du monde de football 2026 sont vraies ?",
+      "propositions": [
+        "Le tournoi se termine le 19 juin 2026.",
+        "C'est la première édition à réunir 48 sélections.",
+        "Elle se dispute dans trois pays : le Canada, les États-Unis et le Mexique.",
+        "Elle compte 104 matches, disputés dans 16 villes."
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "Les justes sont B, C et D. B : première Coupe du monde à 48 sélections. C : trois pays hôtes, le Canada, les États-Unis et le Mexique, et non 48 pays hôtes. D : 104 matches dans 16 villes. A est faux : le tournoi se termine le 19 juillet, pas le 19 juin."
+    },
+    {
+      "id": "2026-06-q27",
+      "zone": "international",
+      "question": "Quel est le résultat du match d'ouverture de la Coupe du monde, le 11 juin 2026 à Mexico ?",
+      "propositions": [
+        "Mexique 2-0 Afrique du Sud",
+        "Mexique 1-1 Afrique du Sud",
+        "Afrique du Sud 2-0 Mexique",
+        "Mexique 3-1 Afrique du Sud"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Le Mexique bat l'Afrique du Sud 2-0, buts de Julián Quiñones et Raúl Jiménez, au stade de Mexico."
+    },
+    {
+      "id": "2026-06-q28",
+      "zone": "international",
+      "question": "Lequel de ces pays est élu membre non permanent du Conseil de sécurité de l'ONU le 3 juin 2026 ?",
+      "propositions": [
+        "La Somalie",
+        "L'Allemagne",
+        "Le Zimbabwe",
+        "Le Pakistan"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Les cinq élus pour 2027-2028 : Autriche, Portugal, Trinité-et-Tobago, Zimbabwe et Kirghizstan. L'Allemagne échoue avec 104 voix ; la Somalie et le Pakistan sont les sortants."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
-import { ZONE_LABEL, libelleBonneReponse } from '../domain/types';
+import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste } from '../domain/types';
 import {
   appliquerReponse, bilanSession, construireSession, editionSemaine, faitEssentiel,
   filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme, melanger,
@@ -769,18 +769,29 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
     );
   }
   const q: Qcm = entree.q;
-  const selected = session.reponses[id] ?? null;
+  const selected = session.reponses[id] ?? [];
   const revealed = session.validees.includes(id);
-  const bonne = selected === q.bonneReponse;
+  const bonne = selectionJuste(selected, q);
   const derniere = session.index >= session.ids.length - 1;
 
   const choisir = (i: number) => update((s) => {
-    if (s.session) s.session.reponses[id] = i;
+    if (!s.session) return;
+    const actuel = s.session.reponses[id] ?? [];
+    if (i === AUCUNE_INDEX) {
+      // « Aucune » est exclusive : elle déselectionne A-D.
+      s.session.reponses[id] = actuel.includes(AUCUNE_INDEX) ? [] : [AUCUNE_INDEX];
+    } else {
+      // Cocher une proposition déselectionne « aucune ».
+      const sansAucune = actuel.filter((v) => v !== AUCUNE_INDEX);
+      s.session.reponses[id] = sansAucune.includes(i)
+        ? sansAucune.filter((v) => v !== i)
+        : [...sansAucune, i].sort((a, b) => a - b);
+    }
   });
   const valider = () => update((s) => {
     if (!s.session || s.session.validees.includes(id)) return;
     s.session.validees.push(id);
-    s.qcm[id] = appliquerReponse(s.qcm[id], s.session.reponses[id] === q.bonneReponse);
+    s.qcm[id] = appliquerReponse(s.qcm[id], selectionJuste(s.session.reponses[id], q));
   });
   const suivant = () => {
     if (derniere) {
@@ -818,7 +829,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
           <>
             <div className={`verdict ${bonne ? 'ok' : 'ko'}`}>
               <span className="v-ic"><Icon name={bonne ? 'check' : 'x'} /></span>
-              {bonne ? 'Bonne réponse.' : `Pas tout à fait. La bonne réponse : ${libelleBonneReponse(q)}.`}
+              {bonne ? 'Bonne réponse.' : `Pas tout à fait. Réponses justes : ${libelleBonneReponse(q)}.`}
             </div>
             <div className="expl">
               <h3>Explication</h3>
@@ -833,7 +844,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
         </button>
         {!revealed
           ? (
-            <button className="btn primary next" disabled={selected == null} onClick={valider}>
+            <button className="btn primary next" disabled={selected.length === 0} onClick={valider}>
               Valider
             </button>
           )
@@ -883,7 +894,7 @@ function Bilan({ editions, etat, go, startTest }: {
             <div className="wrong-item" key={q.id}>
               <div className="w-statement">{q.question}</div>
               <div className="w-answer">
-                Bonne réponse : {libelleBonneReponse(q)}
+                Réponses justes : {libelleBonneReponse(q)}
               </div>
               <div className="w-theme">{ZONE_LABEL[q.zone]}</div>
             </div>

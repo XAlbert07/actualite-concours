@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T04:54:16.457Z",
+  "maj": "2026-12-21T05:08:27.958Z",
   "editions": [
     {
       "id": "2026-12-14_20",
@@ -36,11 +36,59 @@
       "faits": 15,
       "qcm": 24,
       "fichier": "/data/editions/2026-10.json"
+    },
+    {
+      "id": "2026-09",
+      "type": "mois",
+      "titre": "Septembre 2026",
+      "debut": "2026-09-01",
+      "fin": "2026-09-30",
+      "numero": null,
+      "prototype": false,
+      "faits": 19,
+      "qcm": 28,
+      "fichier": "/data/editions/2026-09.json"
+    },
+    {
+      "id": "2026-08",
+      "type": "mois",
+      "titre": "Août 2026",
+      "debut": "2026-08-01",
+      "fin": "2026-08-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 17,
+      "qcm": 23,
+      "fichier": "/data/editions/2026-08.json"
+    },
+    {
+      "id": "2026-07",
+      "type": "mois",
+      "titre": "Juillet 2026",
+      "debut": "2026-07-01",
+      "fin": "2026-07-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 16,
+      "qcm": 22,
+      "fichier": "/data/editions/2026-07.json"
+    },
+    {
+      "id": "2026-06",
+      "type": "mois",
+      "titre": "Juin 2026",
+      "debut": "2026-06-01",
+      "fin": "2026-06-30",
+      "numero": null,
+      "prototype": false,
+      "faits": 20,
+      "qcm": 28,
+      "fichier": "/data/editions/2026-06.json"
     }
   ],
   "totaux": {
-    "editions": 3,
-    "faits": 50,
-    "qcm": 74
+    "editions": 7,
+    "faits": 122,
+    "qcm": 175
   }
 }

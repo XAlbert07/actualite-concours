@@ -1,0 +1,868 @@
+{
+  "id": "2026-08",
+  "type": "mois",
+  "titre": "Août 2026",
+  "debut": "2026-08-01",
+  "fin": "2026-08-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Immersion patriotique : 65 000 appelés achèvent la 2e édition le 27 août, après 30 jours, clôture au stade du 4-Août.",
+      "probabilite": 5
+    },
+    {
+      "texte": "ARCOD : le 3 août, l'Assemblée adopte la loi fusionnant le CSC et la CIL en une seule autorité de régulation de la communication et des données.",
+      "probabilite": 5
+    },
+    {
+      "texte": "4 et 5 août : journées de recueillement travaillées depuis 2026, pas des jours fériés. La fête nationale reste le 11 décembre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Électricité : Bobo-Dioulasso 26,4 MW le 7 août (fonds propres SONABEL annoncés), Koudougou et Kaya 25 MW les 10 et 11 août.",
+      "probabilite": 5
+    },
+    {
+      "texte": "AES énergie et mines : convention-cadre signée le 13 août à Ouagadougou, Semaine de l'Énergie et des Mines créée.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO : le général sénégalais Birame Diop succède à Omar Alieu Touray le 31 août à Abuja, mandature 2026-2030.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-08-f01",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Vidéo-verbalisation : les caméras verbalisent à Ouagadougou",
+      "date": "2026-08-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'idée : depuis le 1er août, des caméras repèrent certaines infractions sans qu'un agent soit présent sur place. En **douze heures**, le système a relevé **1 099 infractions** : ceinture de sécurité non portée, excès de vitesse, feu rouge franchi, téléphone tenu en main au volant. Le ministre de la Sécurité, **Mahamadou Sana**, a vérifié le dispositif au centre de supervision le jour même. L'objectif affiché n'est pas d'abord de remplir les caisses, mais de réduire les accidents.",
+      "pourquoi": "La sécurité routière est un sujet de concours classique, et là les chiffres sont nets : 1er août, 1 099 infractions en douze heures. Retiens aussi le nom du ministre.",
+      "aRetenir": "1er août 2026 · 1 099 infractions en 12 heures · ministre Mahamadou Sana.",
+      "piege": "Ne confonds pas avec le contrôle du casque : ce sont deux mesures du même mois, mais la vidéo-verbalisation vise d'abord les automobilistes. Et le dispositif avait été expérimenté avant : le 1er août, c'est l'entrée en vigueur. Et ne confonds pas les échelles : les **19 910 infractions**, c'est le bilan de tout le mois d'août, présenté le 4 septembre.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/08/03/e-verbalisation-1-099-infractions-au-code-de-la-route-enregistrees-en-12-heures/",
+        "mention": "Chiffre du 1er août réactualisé le jour même ; bilan du mois présenté le 4 septembre 2026."
+      }
+    },
+    {
+      "id": "2026-08-f02",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Barrages de Kokologho et de Gouloré : l'eau revient dans le Boulkiemdé",
+      "date": "2026-08-01",
+      "lieu": "Kokologho, Boulkiemdé",
+      "quoi": "Imagine un barrage cassé depuis **près de dix-huit ans** : c'était Kokologho. Le Premier ministre, **Rimtalba Jean Emmanuel Ouédraogo**, a mis en eau ce barrage réhabilité, puis celui de Gouloré entièrement reconstruit. Les travaux, faits par l'**ONBAH** en trois mois sur le budget de l'État, portent Kokologho à plus de **800 000 m³** et Gouloré à plus de **1 020 000 m³**, contre 80 000 m³ pour l'ancien ouvrage.",
+      "pourquoi": "Maîtriser l'eau, c'est produire toute l'année : irrigation, pisciculture, revenus pour les femmes et les jeunes. Au concours, retiens les deux noms, la province et les capacités.",
+      "aRetenir": "1er août 2026 · Boulkiemdé · Kokologho plus de 800 000 m³ · Gouloré plus de 1 020 000 m³ · ONBAH.",
+      "piege": "Ne dis pas que les deux barrages sont neufs : Kokologho est réhabilité, Gouloré est reconstruit. Et la mise en eau n'est pas la fin : le périmètre irrigué de Kokologho reste à aménager.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aiburkina-test-02.mccat-test.gov.bf/?p=159491",
+        "mention": "Dépêche AIB du 1er août 2026."
+      }
+    },
+    {
+      "id": "2026-08-f03",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "ARCOD : une seule autorité pour la communication et les données personnelles",
+      "date": "2026-08-03",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord la fusion : le **CSC**, qui régulait les médias, et la **CIL**, qui protégeait les données personnelles, deviennent une seule autorité, l'**ARCOD**. Les députés de l'Assemblée législative du peuple ont adopté la loi organique le 3 août, à l'unanimité des **71 députés présents**. Le texte compte **74 articles** et donne à l'ARCOD un pouvoir de sanction. Le même jour, une nouvelle loi sur la protection des données personnelles a aussi été adoptée.",
+      "pourquoi": "C'est une réforme institutionnelle majeure, prévue par la Constitution révisée : un seul régulateur pour l'information et le numérique. Le sigle ARCOD et les deux institutions fusionnées sont très questionnables.",
+      "aRetenir": "3 août 2026 · ARCOD = CSC + CIL · loi organique n°038-2026/ALP · 74 articles.",
+      "piege": "Ne dis pas que l'ARCOD fonctionne dès le 3 août : adoption ne veut pas dire promulgation ni installation. Les lois ont été promulguées le 22 septembre 2026, et le collège installé plus tard.",
+      "source": {
+        "nom": "Assemblée législative du peuple",
+        "url": "https://www.an.bf/831",
+        "mention": "Communiqué officiel du 3 août 2026 ; promulgation le 22 septembre rapportée par la presse spécialisée."
+      }
+    },
+    {
+      "id": "2026-08-f04",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "4 et 5 août : journées de recueillement, pas jours fériés",
+      "date": "2026-08-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Deux dates à ne pas mélanger. Le **4 août** rappelle l'avènement de la Révolution de **1983** sous Thomas Sankara ; le **5 août** rappelle la proclamation de l'indépendance en **1960**. Le président Ibrahim Traoré a rendu hommage à Sankara et appelé à poursuivre l'idéal révolutionnaire. Depuis la loi de janvier 2026, ces deux journées sont des **journées de commémoration et de recueillement** : on travaille, les administrations ont fonctionné de 7 h 30 à 14 h.",
+      "pourquoi": "C'est le piège parfait du concours : beaucoup croient encore le 5 août férié. Retiens le nouveau statut et les deux années, 1983 et 1960.",
+      "aRetenir": "4 août 1983 Révolution · 5 août 1960 indépendance · recueillement, non chômé depuis 2026.",
+      "piege": "La fête nationale fériée reste le 11 décembre, proclamation de la République en 1958. Ne confonds pas les trois dates : 11 décembre 1958, 5 août 1960, 4 août 1983.",
+      "source": {
+        "nom": "leFaso.net",
+        "url": "https://lefaso.net/Commemoration-du-4-aout-2026-Le-capitaine-Ibrahim-Traore-invite-les-Burkinabe-a",
+        "mention": "Message de la Présidence du Faso du 4 août 2026 ; loi sur les jours chômés adoptée le 9 janvier 2026."
+      }
+    },
+    {
+      "id": "2026-08-f05",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Étalons dames : éliminées par l'Afrique du Sud, mais une première victoire historique",
+      "date": "2026-08-04",
+      "lieu": "Casablanca, Maroc",
+      "quoi": "Le parcours s'arrête aux portes des quarts de finale : battues **1-0** par l'Afrique du Sud, championne en titre, les Étalons dames quittent la CAN féminine au Maroc. Un match nul aurait suffi pour passer. Mais retiens l'autre face : le **31 juillet**, elles avaient battu la Tanzanie **2-1**, la **première victoire de leur histoire** en phase finale de CAN féminine, grâce à Adèle Kabré et à la capitaine Balkissa Sawadogo.",
+      "pourquoi": "Le sport féminin burkinabè écrit une page : première victoire en phase finale. C'est le fait que l'examinateur peut demander, avec l'adversaire et le score.",
+      "aRetenir": "31 juillet 2026 : Burkina 2-1 Tanzanie, première victoire · 4 août : défaite 0-1 contre l'Afrique du Sud, élimination.",
+      "piege": "La victoire historique date du 31 juillet, pas d'août. Et ne dis pas quart de finale : élimination dès la phase de groupes, avec une victoire et deux défaites.",
+      "source": {
+        "nom": "AES Insider",
+        "url": "http://aesinsider.com/can-feminine-2026-burkina-afrique-du-sud-0-1-les-etalons-dames-sorties-la-tete-haute/",
+        "mention": "Recoupé par Burkina24 pour la victoire du 31 juillet."
+      }
+    },
+    {
+      "id": "2026-08-f06",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Électricité : trois centrales thermiques mises en service en cinq jours",
+      "date": "2026-08-07",
+      "lieu": "Bobo-Dioulasso, Koudougou, Kaya",
+      "quoi": "Retiens la série : **Bobo-Dioulasso le 7 août** avec **26,4 MW**, puis **Koudougou le 10 août** et **Kaya le 11 août** avec **25 MW** chacune. À Bobo, l'extension porte le site de 60 à **86,4 MW**, pour **33,893 milliards de FCFA** annoncé financé sur fonds propres de la SONABEL, en quinze mois de travaux. Le ministre de l'Énergie, **Yacouba Zabré Gouba**, a inauguré les installations. Koudougou et Kaya, elles, sont réalisées avec l'entreprise BUTEC, pour environ **15 milliards de FCFA** chacune.",
+      "pourquoi": "Produire son électricité, c'est la souveraineté énergétique affichée par le gouvernement. Les puissances et les trois villes se retiennent facilement en QCM.",
+      "aRetenir": "Bobo 26,4 MW le 7 août · Koudougou 25 MW le 10 · Kaya 25 MW le 11 · Bobo sur fonds propres SONABEL annoncés.",
+      "piege": "Ne mélange pas les puissances : 26,4 MW c'est Bobo, 25 MW c'est Koudougou et Kaya. Et la centrale de Pabré, 50 MW, date du 21 juillet, pas d'août. Le financement n'est pas le même partout : fonds propres SONABEL annoncés à Bobo, partenariat avec BUTEC à Koudougou et Kaya.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/08/09/souverainete-energetique-une-nouvelle-centrale-thermique-de-264-mw-inauguree-a-bobo-dioulasso/",
+        "mention": "Recoupé par Burkina24 pour Koudougou et Kaya."
+      }
+    },
+    {
+      "id": "2026-08-f07",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Paludisme : les Journées nationales de lutte anti-vectorielle sont lancées",
+      "date": "2026-08-08",
+      "lieu": "Ouagadougou",
+      "quoi": "L'idée est simple : sans gîtes larvaires, moins de moustiques, moins de paludisme. Les **Journées nationales de lutte anti-vectorielle** ont été lancées le 8 août, avec curage de caniveaux et destruction de gîtes, sous le thème « **Ne soyons plus les complices des moustiques, détruisons les gîtes larvaires** ». Quatre passages sont prévus d'août à novembre 2026, pendant la saison des pluies.",
+      "pourquoi": "La prévention communautaire complète les moustiquaires et la chimioprévention chez les enfants. Le thème et les quatre passages sont les points à retenir.",
+      "aRetenir": "8 août 2026 · premier passage 8-9 août · quatre passages jusqu'en novembre · thème des gîtes larvaires.",
+      "piege": "Ne confonds pas avec la campagne CPS+ d'octobre, qui donne des médicaments aux enfants de 3 à 59 mois : ici, on détruit les endroits où les moustiques se reproduisent.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/paludisme-lancement-officiel-des-journees-nationales-de-lutte-anti-vectorielle-au-burkina-faso/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-08-f08",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Burkina-Burundi : 14 accords signés à Bujumbura",
+      "date": "2026-08-13",
+      "lieu": "Bujumbura, Burundi",
+      "quoi": "Première du genre : la première Commission mixte de coopération entre le Burkina Faso et le Burundi s'est achevée par la signature de **14 accords** : agriculture, sécurité, santé, services aériens, jeunesse, sport, suppression de visa pour les passeports diplomatiques, de service et ordinaires, reconnaissance des permis de conduire. Les ministres des Affaires étrangères, **Karamoko Jean Marie Traoré** et **Édouard Bizimana**, ont signé les textes.",
+      "pourquoi": "C'est la coopération Sud-Sud en acte, au-delà de l'espace AES. Le chiffre 14, la ville Bujumbura et la suppression de visa sont les points questionnables.",
+      "aRetenir": "13 août 2026 · Bujumbura · 14 accords · première Commission mixte Burkina-Burundi.",
+      "piege": "Signé ne veut pas dire appliqué : des comités sectoriels de suivi doivent encore mettre les accords en œuvre. Et le Burundi n'est pas membre de l'AES.",
+      "source": {
+        "nom": "Ministère des Affaires étrangères du Burkina Faso",
+        "url": "https://diplomatie.gov.bf/index.php/premiere-commission-mixte-de-cooperation-burkina-faso-republique-du-burundi-14-accords-signes-pour-rapprocher-les-peuples-des-deux-pays/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-08-f09",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Immersion patriotique : 65 000 appelés achèvent la deuxième édition",
+      "date": "2026-08-27",
+      "lieu": "Ouagadougou, stade du 4-Août",
+      "quoi": "Pendant **30 jours**, environ **65 000 jeunes**, nouveaux bacheliers pour l'essentiel, ont vécu ensemble : civisme, discipline, solidarité, effort partagé. La clôture de la **deuxième édition** de l'Immersion patriotique obligatoire a eu lieu au stade du 4-Août, présidée par le président Ibrahim Traoré, qui a insisté sur l'humilité et annoncé de futurs **centres nationaux d'immersion** ouverts à tous.",
+      "pourquoi": "C'est l'instrument de formation citoyenne du moment, institué par décret en mai 2025. Retiens 65 000, 30 jours, deuxième édition, stade du 4-Août.",
+      "aRetenir": "27 août 2026 · 65 000 appelés · 30 jours · 2e édition · stade du 4-Août.",
+      "piege": "Les 65 000 sont répartis dans tout le pays, pas tous dans le stade : la cérémonie du stade concerne le Kadiogo. Et les centres nationaux d'immersion sont annoncés, pas encore créés.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/08/27/burkina-faso-cloture-de-lipo-2026-le-chef-de-letat-invite-les-appeles-a-cultiver-les-valeurs-dhumilite-de-solidarite-de-bonne-moralite/",
+        "mention": "Recoupé par Burkina24."
+      }
+    },
+    {
+      "id": "2026-08-f10",
+      "zone": "region",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Union africaine : dialogue continental jeunesse et femmes à Bujumbura",
+      "date": "2026-08-10",
+      "lieu": "Bujumbura, Burundi",
+      "quoi": "Le président burundais **Évariste Ndayishimiye**, président en exercice de l'Union africaine, a ouvert la **5e édition du Dialogue continental sur l'Agenda Jeunesse, Paix et Sécurité**, élargie cette année aux femmes, sous le thème « **Eau, Paix et Leadership inclusif en Afrique** ». L'idée : les jeunes et les femmes ne sont pas des spectateurs de la paix, ils doivent la construire.",
+      "pourquoi": "Jeunesse, femmes, paix et sécurité : c'est un thème que les concours aiment, avec un président en exercice de l'UA à connaître.",
+      "aRetenir": "10 août 2026 · Bujumbura · 5e dialogue Jeunesse, Paix et Sécurité · Ndayishimiye, président en exercice de l'UA.",
+      "piege": "Ne confonds pas avec la Commission mixte Burkina-Burundi, signée trois jours plus tard dans la même ville : deux événements différents.",
+      "source": {
+        "nom": "Ministère des Affaires étrangères du Burundi",
+        "url": "https://www.mae.gov.bi/wp-content/uploads/2026/08/MAGAZINE-No-47-Du-10-AU-14-AOUT-2026-VF.pdf",
+        "mention": "Magazine officiel n°47 du 14 août 2026."
+      }
+    },
+    {
+      "id": "2026-08-f11",
+      "zone": "region",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "AES humanitaire et genre : deux déclarations de Ouagadougou",
+      "date": "2026-08-12",
+      "lieu": "Ouagadougou",
+      "quoi": "Trois jours de travaux, deux déclarations. Le **2e forum humanitaire de l'AES** et la **2e réunion des ministres du Genre** se sont achevés par les **déclarations de Ouagadougou** : passer de l'urgence à la résilience, éviter le piège de l'assistanat, et lancer la plateforme régionale des organisations de femmes de l'AES. Le thème du forum le dit bien : « **De l'urgence à la résilience** ».",
+      "pourquoi": "L'AES ne parle pas que de sécurité : humanitaire, femmes et résilience font partie du projet confédéral. Retiens le thème et les deux déclarations.",
+      "aRetenir": "10-12 août 2026 · Ouagadougou · 2e forum humanitaire AES · déclarations de Ouagadougou.",
+      "piege": "La première édition du forum avait eu lieu au Mali en août 2025, avec la déclaration de Niamey : Ouagadougou 2026 est la deuxième, pas la première.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/08/11/2e-forum-humanitaire-et-reunion-ministerielle-du-genre-lalliance-des-etats-du-sahel-renforce-sa-cooperation-a-ouagadougou/",
+        "mention": "Clôture recoupée par la presse régionale."
+      }
+    },
+    {
+      "id": "2026-08-f12",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "AES énergie et mines : une convention-cadre signée à Ouagadougou",
+      "date": "2026-08-13",
+      "lieu": "Ouagadougou",
+      "quoi": "Première rencontre des ministres de l'Énergie, des Mines et du Pétrole de l'AES, et des signatures à la clé : une **convention-cadre** pour exploiter ensemble les ressources énergétiques, minières et pétrolières, et un mémorandum créant la **Semaine de l'Énergie, des Mines et des Hydrocarbures de l'AES**. Sa première édition est confiée au Burkina Faso, annoncée du 14 au 19 septembre 2026. Or, lithium, uranium, pétrole : l'idée est que ces richesses financent emplois et infrastructures des trois pays.",
+      "pourquoi": "C'est la souveraineté économique de l'AES en actes : harmoniser les politiques minières et énergétiques. Retiens convention-cadre, première rencontre, Ouagadougou.",
+      "aRetenir": "13 août 2026 · Ouagadougou · convention-cadre énergie-mines-pétrole · Semaine AES créée.",
+      "piege": "La Semaine de l'Énergie et des Mines est créée en août mais se tient en septembre : ne confonds pas la signature et l'événement. Et harmoniser ne veut pas dire monnaie ou entreprise unique déjà en place.",
+      "source": {
+        "nom": "Autorité du Liptako-Gourma",
+        "url": "https://liptakogourma.org/rencontre-ministerielle-sur-lenergie-les-mines-et-le-petrole-des-pays-membres-de-laes-du-10-au-13-aout-2026/",
+        "mention": "Recoupé par Burkina24, source Primature."
+      }
+    },
+    {
+      "id": "2026-08-f13",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Mali : 82 militaires libérés après près de quatre mois de captivité",
+      "date": "2026-08-13",
+      "lieu": "Bamako, Mali",
+      "quoi": "L'état-major malien a annoncé la libération de **82 militaires** des Forces armées maliennes, retenus en otage depuis les attaques du **25 avril 2026** par la coalition JNIM/FLA. Ils sont en sécurité et pris en charge. Selon une source du ministère malien des Affaires étrangères citée par l'AFP, la libération est le fruit d'une **médiation algérienne**. Le FLA parle de son côté d'environ **80 soldats** libérés, capturés entre 2023 et 2026, et d'environ **118 autres** encore détenus.",
+      "pourquoi": "Un fait de sécurité majeur dans l'espace AES, avec un chiffre net : 82. Retiens aussi la date des attaques, 25 avril 2026.",
+      "aRetenir": "13 août 2026 · 82 militaires libérés · otages depuis le 25 avril 2026 · médiation algérienne rapportée.",
+      "piege": "Les versions divergent : l'armée annonce 82 libérés, otages depuis le 25 avril 2026 ; le FLA parle d'environ 80 libérés, capturés entre 2023 et 2026, et d'environ 118 soldats encore détenus. Libération ne veut donc pas dire que tous les soldats détenus sont libres.",
+      "source": {
+        "nom": "Gouvernement du Mali",
+        "url": "https://gouvernement.ml/liberation-ce-jeudi-13-aout-2026-de-82-militaires-des-forces-armees-maliennes-dirpa/",
+        "mention": "Communiqué DIRPA ; médiation algérienne rapportée par l'AFP."
+      }
+    },
+    {
+      "id": "2026-08-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "CEDEAO : le général Birame Diop succède à Omar Alieu Touray",
+      "date": "2026-08-31",
+      "lieu": "Abuja, Nigeria",
+      "quoi": "Passation de charges à Abuja : le général sénégalais **Birame Diop** prend la présidence de la Commission de la CEDEAO, succédant au Gambien **Omar Alieu Touray** au terme de son mandat de **quatre ans**. Le Nigérian **Anthony Ogunjimi** devient vice-président. La nouvelle équipe dirige pour la mandature **2026-2030**, dans une organisation éprouvée par les transitions, le terrorisme et le départ des trois États de l'AES.",
+      "pourquoi": "Le président de la Commission de la CEDEAO est une question classique de concours : nouveau nom, pays, prédécesseur. Tout est là.",
+      "aRetenir": "31 août 2026 · Abuja · Birame Diop (Sénégal) succède à Omar Alieu Touray (Gambie) · mandature 2026-2030.",
+      "piege": "Birame Diop préside la Commission, pas la CEDEAO entière : la présidence en exercice de l'organisation est assurée par un chef d'État. Et Anthony Ogunjimi est vice-président, pas président.",
+      "source": {
+        "nom": "Dakaractu",
+        "url": "https://www.dakaractu.com/Abuja-General-Birame-Diop-officiellement-installe-president-de-la-Commission-de-la-CEDEAO_a275548.html",
+        "mention": "Recoupé par APAnews et la Voix du Nigeria, citant le communiqué de la CEDEAO."
+      }
+    },
+    {
+      "id": "2026-08-f15",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Zambie : Hakainde Hichilema réélu pour un second mandat",
+      "date": "2026-08-18",
+      "lieu": "Lusaka, Zambie",
+      "quoi": "La Commission électorale a proclamé la réélection du président sortant **Hakainde Hichilema** avec environ **60,5 % des voix**, contre environ **37,9 %** pour **Brian Mundubile**. Le scrutin avait eu lieu le **13 août**, le dépouillement avait été suspendu après des violences et des vols de bulletins signalés, et l'opposition conteste le résultat. Hichilema, au pouvoir depuis 2021, obtient un second mandat de cinq ans sans second tour.",
+      "pourquoi": "Une élection africaine majeure du mois, avec des chiffres nets : 60,5 % contre 37,9 %. Retiens le nom du président réélu et celui de son adversaire.",
+      "aRetenir": "Scrutin 13 août 2026 · proclamation 18 août · Hichilema environ 60,5 % · Mundubile environ 37,9 %.",
+      "piege": "Ne confonds pas la date du vote, 13 août, et la proclamation des résultats, 18 août. Et réélu ne veut pas dire résultat accepté par tous : l'opposition conteste.",
+      "source": {
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/fr/affaires/zambie-hichilema-rlu-pour-un-second-mandat-la-prsidence-2026-08-18/",
+        "mention": "Résultats de la Commission électorale de Zambie rapportés par Reuters."
+      }
+    },
+    {
+      "id": "2026-08-f16",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "ONU : la course à la succession d'António Guterres se resserre",
+      "date": "2026-08-21",
+      "lieu": "New York, États-Unis",
+      "quoi": "Qui dirigera l'ONU après **António Guterres**, dont le second mandat se termine le **31 décembre 2026** ? Le Conseil de sécurité a tenu un deuxième vote indicatif, à huis clos. **Carolyn Rodrigues-Birkett**, du Guyana, prend la tête avec **huit voix d'encouragement**, devant Rebeca Grynspan, en tête au premier scrutin du 30 juillet et tombée à sept voix. Pour l'emporter, il faut au moins **neuf voix** sans veto d'un membre permanent, puis l'Assemblée générale nomme le candidat recommandé.",
+      "pourquoi": "La succession du secrétaire général de l'ONU est un sujet de concours évident pour fin 2026. Retiens la règle : neuf voix, pas de veto, nomination par l'Assemblée générale.",
+      "aRetenir": "21 août 2026 · deuxième vote indicatif · Rodrigues-Birkett en tête · Guterres jusqu'au 31 décembre 2026.",
+      "piege": "En tête d'un vote indicatif ne veut pas dire élue : avec huit voix, Rodrigues-Birkett restait sous le seuil de neuf, et la décision finale n'était pas prise en août.",
+      "source": {
+        "nom": "Médias24",
+        "url": "https://medias24.com/agence-presse/nouveau-vote-au-conseil-de-securite-pour-designer-le-prochain-chef-de-lonu/",
+        "mention": "Résultat du deuxième vote rapporté par le bulletin du LASPAD, août 2026."
+      }
+    },
+    {
+      "id": "2026-08-f17",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Libye : un accord sous l'égide de l'ONU pour relancer les élections",
+      "date": "2026-08-30",
+      "lieu": "Tripoli, Libye",
+      "quoi": "Est et Ouest libyens autour de la même table : un accord signé à Tripoli, au siège de la mission de l'ONU, prévoit des élections législatives et présidentielle dans un délai maximal de **24 mois**, sous un exécutif unique et des institutions unifiées. Le texte recompose la Haute Commission électorale nationale et doit débloquer le cadre juridique du scrutin, attendu depuis plus de dix ans. L'envoyée spéciale de l'ONU, **Hanna Tetteh**, a facilité les discussions.",
+      "pourquoi": "La Libye divisée depuis 2011 reste un dossier africain majeur. Retiens 24 mois, Tripoli, Hanna Tetteh.",
+      "aRetenir": "30 août 2026 · Tripoli · élections sous 24 mois · envoyée de l'ONU Hanna Tetteh.",
+      "piege": "Accord signé ne veut pas dire élections certaines ni date fixée : le délai de 24 mois est lié à la mise en place d'un exécutif unique et d'institutions unifiées, condition pas encore remplie en août.",
+      "source": {
+        "nom": "Hespress",
+        "url": "https://fr.hespress.com/486520-libye-un-accord-sous-legide-de-lonu-ouvre-la-voie-a-des-elections-nationales.html",
+        "mention": "Dépêche AFP du 30 août 2026, recoupée par ONU Info en septembre."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er août 2026",
+          "verso": "Entrée en vigueur de la vidéo-verbalisation à Ouagadougou ; mise en eau des barrages de Kokologho et de Gouloré."
+        },
+        {
+          "recto": "3 août 2026",
+          "verso": "Adoption de la loi organique créant l'ARCOD, fusion du CSC et de la CIL."
+        },
+        {
+          "recto": "4 août 2026",
+          "verso": "Journée de recueillement pour l'avènement de la Révolution de 1983 ; élimination des Étalons dames par l'Afrique du Sud."
+        },
+        {
+          "recto": "7 août 2026",
+          "verso": "Mise en service de la centrale thermique de Bobo-Dioulasso, 26,4 MW."
+        },
+        {
+          "recto": "8 août 2026",
+          "verso": "Lancement des Journées nationales de lutte anti-vectorielle contre le paludisme."
+        },
+        {
+          "recto": "13 août 2026",
+          "verso": "14 accords Burkina-Burundi à Bujumbura ; convention-cadre AES énergie-mines ; 82 militaires maliens libérés."
+        },
+        {
+          "recto": "18 août 2026",
+          "verso": "Proclamation de la réélection d'Hakainde Hichilema en Zambie."
+        },
+        {
+          "recto": "27 août 2026",
+          "verso": "Clôture de la 2e Immersion patriotique obligatoire, 65 000 appelés."
+        },
+        {
+          "recto": "31 août 2026",
+          "verso": "Birame Diop prend la présidence de la Commission de la CEDEAO à Abuja."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Mahamadou Sana",
+          "verso": "Ministre de la Sécurité, vidéo-verbalisation et contrôle du casque."
+        },
+        {
+          "recto": "Yacouba Zabré Gouba",
+          "verso": "Ministre de l'Énergie, des Mines et des Carrières, centrales thermiques d'août 2026."
+        },
+        {
+          "recto": "Karamoko Jean Marie Traoré",
+          "verso": "Ministre des Affaires étrangères du Burkina Faso, 14 accords signés à Bujumbura."
+        },
+        {
+          "recto": "Birame Diop",
+          "verso": "Général sénégalais, président de la Commission de la CEDEAO depuis le 31 août 2026."
+        },
+        {
+          "recto": "Omar Alieu Touray",
+          "verso": "Gambien, président sortant de la Commission de la CEDEAO après quatre ans."
+        },
+        {
+          "recto": "Hakainde Hichilema",
+          "verso": "Président de la Zambie réélu pour un second mandat en août 2026."
+        },
+        {
+          "recto": "Carolyn Rodrigues-Birkett",
+          "verso": "Candidate du Guyana en tête du deuxième vote indicatif pour diriger l'ONU."
+        },
+        {
+          "recto": "Hanna Tetteh",
+          "verso": "Envoyée spéciale de l'ONU pour la Libye, accord électoral du 30 août 2026."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "1 099",
+          "verso": "Infractions relevées par la vidéo-verbalisation en douze heures le 1er août 2026."
+        },
+        {
+          "recto": "65 000",
+          "verso": "Appelés de la 2e Immersion patriotique obligatoire, 30 jours."
+        },
+        {
+          "recto": "26,4 MW",
+          "verso": "Puissance ajoutée à Bobo-Dioulasso ; site porté de 60 à 86,4 MW."
+        },
+        {
+          "recto": "25 MW",
+          "verso": "Puissance de chacune des centrales de Koudougou et de Kaya."
+        },
+        {
+          "recto": "14",
+          "verso": "Accords signés entre le Burkina Faso et le Burundi le 13 août 2026."
+        },
+        {
+          "recto": "82",
+          "verso": "Militaires maliens libérés le 13 août 2026."
+        },
+        {
+          "recto": "60,5 %",
+          "verso": "Score approximatif d'Hakainde Hichilema à la présidentielle zambienne."
+        },
+        {
+          "recto": "24 mois",
+          "verso": "Délai maximal prévu par l'accord libyen pour des élections nationales."
+        },
+        {
+          "recto": "74 articles",
+          "verso": "Loi organique créant l'ARCOD, adoptée le 3 août 2026."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Le 5 août est-il férié ?",
+          "verso": "Non. Depuis 2026, 4 et 5 août sont des journées de recueillement travaillées ; la fête nationale fériée est le 11 décembre."
+        },
+        {
+          "recto": "11 décembre 1958, 5 août 1960, 4 août 1983",
+          "verso": "République proclamée, indépendance proclamée, avènement de la Révolution : trois dates à ne pas mélanger."
+        },
+        {
+          "recto": "Victoire des Étalons dames : août ou juillet ?",
+          "verso": "31 juillet 2026 contre la Tanzanie, 2-1. Le 4 août, c'est l'élimination contre l'Afrique du Sud."
+        },
+        {
+          "recto": "ARCOD adoptée = ARCOD en fonction ?",
+          "verso": "Non. Adoption le 3 août, promulgation le 22 septembre, installation du collège plus tard."
+        },
+        {
+          "recto": "Birame Diop préside quoi ?",
+          "verso": "La Commission de la CEDEAO, pas l'organisation entière, dont la présidence en exercice revient à un chef d'État."
+        },
+        {
+          "recto": "Zambie : 13 ou 18 août ?",
+          "verso": "Vote le 13 août, proclamation des résultats le 18 août."
+        },
+        {
+          "recto": "Semaine AES énergie-mines : août ou septembre ?",
+          "verso": "Créée le 13 août à Ouagadougou, première édition annoncée en septembre au Burkina Faso."
+        },
+        {
+          "recto": "65 000 appelés dans le stade ?",
+          "verso": "Non, répartis dans tout le pays ; le stade du 4-Août accueille la cérémonie du Kadiogo."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-08-q01",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la vidéo-verbalisation entrée en vigueur le 1er août 2026 sont vraies ?",
+      "propositions": [
+        "Le système a relevé 1 099 infractions en douze heures le 1er août.",
+        "Elle ne vise que le non-port du casque.",
+        "Elle repère notamment la ceinture non portée, les excès de vitesse, les feux rouges franchis et le téléphone tenu en main au volant.",
+        "Le bilan de tout le mois d'août est de 1 099 infractions."
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "Ce sont A et C. Le 1er août, 1 099 infractions ont été relevées en douze heures : ceinture, vitesse, feu rouge, téléphone au volant. B est fausse : le contrôle du casque est une autre mesure du même mois. D est fausse : les 19 910 infractions, c'est le bilan de tout le mois d'août."
+    },
+    {
+      "id": "2026-08-q02",
+      "zone": "burkina",
+      "question": "Dans quelle province se trouvent les barrages de Kokologho et de Gouloré, mis en eau le 1er août 2026 ?",
+      "propositions": [
+        "Le Sanguié",
+        "Le Ziro",
+        "Le Boulkiemdé",
+        "Le Kadiogo"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Les deux barrages sont dans le Boulkiemdé. Kokologho était cassé depuis près de dix-huit ans."
+    },
+    {
+      "id": "2026-08-q03",
+      "zone": "burkina",
+      "question": "L'ARCOD, créée par la loi organique adoptée le 3 août 2026, fusionne quelles institutions ?",
+      "propositions": [
+        "Le CSC et l'ARCEP",
+        "La CIL et l'ANPTIC",
+        "Le CSC et la SONABEL",
+        "La CIL et l'Assemblée législative du peuple"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. L'ARCOD fusionne le Conseil supérieur de la communication (CSC) et la Commission de l'informatique et des libertés (CIL) : une seule autorité pour les médias et les données personnelles."
+    },
+    {
+      "id": "2026-08-q04",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les dates des 4 et 5 août au Burkina Faso sont vraies ?",
+      "propositions": [
+        "Le 4 août rappelle l'avènement de la Révolution en 1983.",
+        "Le 5 août rappelle la proclamation de l'indépendance en 1960.",
+        "Depuis 2026, les 4 et 5 août sont des jours fériés chômés.",
+        "La fête nationale fériée reste le 11 décembre."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "Ce sont A, B et D. Le 4 août 1983, c'est la Révolution ; le 5 août 1960, l'indépendance ; la fête nationale fériée reste le 11 décembre. C est fausse : depuis 2026, les 4 et 5 août sont des journées de commémoration et de recueillement, et on travaille."
+    },
+    {
+      "id": "2026-08-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les Étalons dames à la CAN féminine 2026 sont vraies ?",
+      "propositions": [
+        "Elles ont battu l'Afrique du Sud 1-0 le 4 août.",
+        "Elles ont battu la Tanzanie 2-1 le 31 juillet, la première victoire de leur histoire en phase finale de CAN féminine.",
+        "Elles ont atteint les quarts de finale.",
+        "Adèle Kabré et la capitaine Balkissa Sawadogo ont marqué lors de la victoire contre la Tanzanie."
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "Ce sont B et D. Le 31 juillet, victoire 2-1 contre la Tanzanie, buts d'Adèle Kabré et de Balkissa Sawadogo : une première en phase finale. A est fausse : le 4 août, c'est l'Afrique du Sud qui les bat 1-0. C est fausse : elles sont éliminées dès la phase de groupes."
+    },
+    {
+      "id": "2026-08-q06",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les centrales thermiques mises en service en août 2026 sont vraies ?",
+      "propositions": [
+        "Bobo-Dioulasso ajoute 26,4 MW le 7 août.",
+        "Koudougou ajoute 26,4 MW le 10 août.",
+        "Kaya ajoute 50 MW le 11 août.",
+        "Koudougou et Kaya ajoutent 25 MW chacune."
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "Ce sont A et D. Bobo-Dioulasso, c'est 26,4 MW le 7 août ; Koudougou le 10 et Kaya le 11, c'est 25 MW chacune. B est fausse : les 26,4 MW appartiennent à Bobo, pas à Koudougou. C est fausse : les 50 MW, c'est la centrale de Pabré, en juillet."
+    },
+    {
+      "id": "2026-08-q07",
+      "zone": "burkina",
+      "question": "Quelles villes ont reçu une centrale thermique de 25 MW les 10 et 11 août 2026 ?",
+      "propositions": [
+        "Koudougou et Kaya",
+        "Banfora et Dédougou",
+        "Ouagadougou et Bobo-Dioulasso",
+        "Fada N'Gourma et Manga"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Koudougou le 10 août, Kaya le 11 août, 25 MW chacune, après Bobo-Dioulasso le 7 août."
+    },
+    {
+      "id": "2026-08-q08",
+      "zone": "burkina",
+      "question": "Quel est le thème des Journées nationales de lutte anti-vectorielle lancées le 8 août 2026 ?",
+      "propositions": [
+        "« Zéro paludisme en 2030 »",
+        "« La santé pour tous, partout »",
+        "« Ne soyons plus les complices des moustiques, détruisons les gîtes larvaires »",
+        "« Un enfant, une moustiquaire »"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Le thème vise les gîtes larvaires : sans endroits où les moustiques se reproduisent, moins de paludisme. Quatre passages sont prévus d'août à novembre."
+    },
+    {
+      "id": "2026-08-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la coopération entre le Burkina Faso et le Burundi en août 2026 sont vraies ?",
+      "propositions": [
+        "Sept accords ont été signés le 13 août à Bujumbura.",
+        "Quatorze accords ont été signés le 13 août à Bujumbura.",
+        "C'était la première Commission mixte de coopération entre les deux pays.",
+        "Le Burundi est membre de l'AES."
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "Ce sont B et C. Le 13 août à Bujumbura, quatorze accords sont signés à l'issue de la première Commission mixte, dont la suppression de visa entre les deux pays. A est fausse : le bon chiffre est quatorze, pas sept. D est fausse : le Burundi n'est pas membre de l'AES."
+    },
+    {
+      "id": "2026-08-q10",
+      "zone": "burkina",
+      "question": "Combien de jeunes ont achevé la deuxième édition de l'Immersion patriotique obligatoire, clôturée le 27 août 2026 ?",
+      "propositions": [
+        "45 000 appelés",
+        "55 000 appelés",
+        "75 000 appelés",
+        "85 000 appelés"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Environ 65 000 appelés ont suivi les 30 jours d'immersion, répartis dans tout le pays, avec la cérémonie de clôture au stade du 4-Août pour le Kadiogo."
+    },
+    {
+      "id": "2026-08-q11",
+      "zone": "burkina",
+      "question": "Où s'est tenue la cérémonie de clôture de l'Immersion patriotique obligatoire 2026 pour la région du Kadiogo ?",
+      "propositions": [
+        "À la place de la Nation",
+        "Au Mémorial Thomas Sankara",
+        "Au camp Sangoulé Lamizana",
+        "Au stade du 4-Août à Ouagadougou"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Le stade du 4-Août, sous la présidence du capitaine Ibrahim Traoré, qui a annoncé de futurs centres nationaux d'immersion."
+    },
+    {
+      "id": "2026-08-q12",
+      "zone": "region",
+      "question": "Quel est le thème du 5e Dialogue continental sur l'Agenda Jeunesse, Paix et Sécurité, ouvert le 10 août 2026 à Bujumbura ?",
+      "propositions": [
+        "« Eau, Paix et Leadership inclusif en Afrique »",
+        "« De l'urgence à la résilience »",
+        "« Financer l'intégration africaine »",
+        "« La jeunesse au service du numérique »"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Le dialogue de Bujumbura, élargi aux femmes, porte sur l'eau, la paix et le leadership inclusif. « De l'urgence à la résilience », c'est le forum humanitaire de l'AES à Ouagadougou."
+    },
+    {
+      "id": "2026-08-q13",
+      "zone": "region",
+      "question": "Comment s'appellent les textes adoptés à la clôture du 2e forum humanitaire et genre de l'AES, le 12 août 2026 ?",
+      "propositions": [
+        "Les déclarations de Bujumbura",
+        "Les déclarations de Niamey",
+        "Les déclarations de Ouagadougou",
+        "Les déclarations de Bamako"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Les déclarations de Ouagadougou, l'une humanitaire, l'autre sur le genre. Niamey, c'était la première édition en 2025."
+    },
+    {
+      "id": "2026-08-q14",
+      "zone": "region",
+      "question": "Quelles affirmations sur la rencontre des ministres de l'Énergie, des Mines et du Pétrole de l'AES, le 13 août 2026, sont vraies ?",
+      "propositions": [
+        "Une monnaie commune de l'AES y a été créée.",
+        "La Semaine de l'Énergie, des Mines et des Hydrocarbures de l'AES s'est tenue en août 2026.",
+        "Une convention-cadre d'exploitation des ressources énergétiques, minières et pétrolières y a été signée à Ouagadougou.",
+        "La première édition de la Semaine de l'Énergie, des Mines et des Hydrocarbures de l'AES est confiée au Burkina Faso, annoncée du 14 au 19 septembre 2026."
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "Ce sont C et D. Le 13 août à Ouagadougou, les ministres signent la convention-cadre et créent la Semaine de l'Énergie, des Mines et des Hydrocarbures de l'AES, dont la première édition est confiée au Burkina Faso en septembre. A est fausse : aucune monnaie commune n'y est créée. B est fausse : la Semaine est créée en août, mais elle se tient en septembre."
+    },
+    {
+      "id": "2026-08-q15",
+      "zone": "region",
+      "question": "Quel pays doit accueillir la première Semaine de l'Énergie, des Mines et des Hydrocarbures de l'AES ?",
+      "propositions": [
+        "Le Togo",
+        "Le Niger",
+        "Le Mali",
+        "Le Burkina Faso"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. La première édition est confiée au Burkina Faso, annoncée du 14 au 19 septembre 2026. La décision est prise en août, l'événement a lieu en septembre."
+    },
+    {
+      "id": "2026-08-q16",
+      "zone": "region",
+      "question": "Combien de militaires maliens ont été libérés le 13 août 2026 ?",
+      "propositions": [
+        "28 militaires",
+        "82 militaires",
+        "118 militaires",
+        "52 militaires"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. 82 militaires des Forces armées maliennes, otages depuis les attaques du 25 avril 2026 selon l'armée. Le chiffre d'environ 118 correspond aux soldats que le FLA dit encore détenir ; le FLA parle aussi d'environ 80 libérés, contre 82 annoncés par l'armée."
+    },
+    {
+      "id": "2026-08-q17",
+      "zone": "region",
+      "question": "Qui a pris la présidence de la Commission de la CEDEAO le 31 août 2026 à Abuja ?",
+      "propositions": [
+        "Omar Alieu Touray",
+        "Anthony Ogunjimi",
+        "Bassirou Diomaye Faye",
+        "Macky Sall"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. C'est le général sénégalais Birame Diop qui succède à Omar Alieu Touray. Anthony Ogunjimi devient vice-président."
+    },
+    {
+      "id": "2026-08-q18",
+      "zone": "international",
+      "question": "Avec environ quel pourcentage des voix Hakainde Hichilema a-t-il été réélu président de la Zambie en août 2026 ?",
+      "propositions": [
+        "50,5 %",
+        "55,5 %",
+        "65,5 %",
+        "70,5 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Il est réélu avec environ 60,5 % des voix, contre environ 37,9 % pour Brian Mundubile. Vote le 13 août, proclamation le 18 août."
+    },
+    {
+      "id": "2026-08-q19",
+      "zone": "international",
+      "question": "Quelles affirmations sur la succession d'António Guterres à la tête de l'ONU, en août 2026, sont vraies ?",
+      "propositions": [
+        "Le second mandat d'António Guterres se termine le 31 décembre 2026.",
+        "Carolyn Rodrigues-Birkett, du Guyana, était en tête du deuxième vote indicatif du Conseil de sécurité, le 21 août, avec huit voix d'encouragement.",
+        "Pour l'emporter, il faut au moins neuf voix sans veto d'un membre permanent du Conseil de sécurité.",
+        "Carolyn Rodrigues-Birkett était déjà élue secrétaire générale en août 2026."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "Ce sont A, B et C. Guterres termine le 31 décembre 2026 ; au deuxième vote indicatif, Rodrigues-Birkett mène avec huit voix ; il en faut au moins neuf, sans veto d'un membre permanent. D est fausse : en tête d'un vote indicatif ne veut pas dire élue, et huit voix restent sous le seuil de neuf."
+    },
+    {
+      "id": "2026-08-q20",
+      "zone": "international",
+      "question": "Quelles affirmations sur l'accord libyen du 30 août 2026 sont vraies ?",
+      "propositions": [
+        "Il a été signé à Tripoli, au siège de la mission de l'ONU.",
+        "Il prévoit des élections législatives et présidentielle dans un délai maximal de 24 mois.",
+        "Il prévoit un exécutif unique et des institutions unifiées.",
+        "Il recompose la Haute Commission électorale nationale."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Ce sont A, B, C et D. Signé à Tripoli sous l'égide de l'ONU, l'accord prévoit des élections sous 24 mois au maximum, un exécutif unique, des institutions unifiées et la recomposition de la Haute Commission électorale. Retiens le piège : accord signé ne veut pas dire élections certaines, la condition de l'exécutif unique n'était pas encore remplie en août."
+    },
+    {
+      "id": "2026-08-q21",
+      "zone": "burkina",
+      "question": "Que devient le 4 août depuis la loi de janvier 2026 sur les jours chômés ?",
+      "propositions": [
+        "Un jour de deuil national chômé",
+        "La fête nationale",
+        "Un jour férié chômé et payé",
+        "Une journée de commémoration et de recueillement, travaillée"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Le 4 août, comme le 5 août, est une journée de commémoration et de recueillement : on travaille. La fête nationale fériée reste le 11 décembre."
+    },
+    {
+      "id": "2026-08-q22",
+      "zone": "region",
+      "question": "De quel pays le nouveau président de la Commission de la CEDEAO, Birame Diop, est-il originaire ?",
+      "propositions": [
+        "De la Gambie",
+        "Du Sénégal",
+        "De la Côte d'Ivoire",
+        "Du Nigeria"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Birame Diop est sénégalais. Son prédécesseur Omar Alieu Touray est gambien, et le vice-président Anthony Ogunjimi est nigérian."
+    },
+    {
+      "id": "2026-08-q23",
+      "zone": "international",
+      "question": "Qui est l'envoyée spéciale de l'ONU qui a facilité l'accord libyen du 30 août 2026 ?",
+      "propositions": [
+        "Navi Pillay",
+        "Rebeca Grynspan",
+        "Hanna Tetteh",
+        "Amina Mohammed"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Hanna Tetteh, représentante spéciale du secrétaire général pour la Libye, a réuni les parties à Tripoli."
+    }
+  ]
+}

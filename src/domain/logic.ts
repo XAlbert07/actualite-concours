@@ -1,4 +1,5 @@
 import type { Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionQcm, Zone } from './types';
+import { selectionJuste } from './types';
 
 export function fmtDate(iso: string): string {
   const d = new Date(iso + 'T12:00:00');
@@ -138,7 +139,7 @@ export function bilanSession(session: SessionQcm, editions: Edition[]): Bilan {
   for (const id of session.ids) {
     const q = parId.get(id);
     if (!q) continue;
-    if (session.reponses[id] === q.bonneReponse) ok += 1;
+    if (selectionJuste(session.reponses[id], q)) ok += 1;
     else ratees.push(q);
   }
   const total = session.ids.length;

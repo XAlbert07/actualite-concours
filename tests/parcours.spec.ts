@@ -1,4 +1,22 @@
 import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+function bonnesDe(fichier: string): number[][] {
+  const ed = JSON.parse(readFileSync(`public/data/editions/${fichier}`, 'utf8'));
+  return ed.qcm.map((q: { bonnesReponses: number[] }) => q.bonnesReponses);
+}
+
+async function cocher(page: import('@playwright/test').Page, indices: number[]) {
+  if (indices.length === 0) {
+    await page.locator('.opt-none').click();
+    return;
+  }
+  for (const i of indices) {
+    await page.locator('.opt').filter({
+      has: page.locator('.letter', { hasText: 'ABCD'[i] }),
+    }).first().click();
+  }
+}
 
 test.use({ viewport: { width: 390, height: 844 } });
 
@@ -103,27 +121,21 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await aucunMotInterne(page);
   await page.getByRole('button', { name: /Test de la semaine/ }).click();
   await expect(page.getByText('Question 1/28')).toBeVisible();
-  await expect(page.getByText(/production céréalière provisoire/)).toBeVisible();
+  await expect(page.getByText(/campagne céréalière 2026/)).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
   await expect(page.getByText(/bonnes réponses/)).toHaveCount(0);
   // Proposition « aucune correcte » toujours présente, ligne discrète.
   await expect(page.locator('.opt-none')).toContainText(
     "Aucune de ces réponses n'est correcte");
   await page.screenshot({ path: 'captures/qcm-aucune.png' });
   await page.screenshot({ path: 'captures/refonte-07-qcm.png' });
-  const bonnes = [3, 1, 0, 2, 2, 0, 0, 0, 1, 2, 1, 2, 1, 1, 3, 1,
-    2, 2, 3, 3, 0, 4, 0, 4, 3, 4, 4, 4];
+  const bonnes = bonnesDe('2026-12-14_20.json');
   for (let i = 0; i < 28; i++) {
-    const choix = i === 0 ? 0 : bonnes[i]; // première volontairement fausse
-    if (choix === 4) {
-      await page.locator('.opt-none').click();
-    } else {
-      await page.locator('.opt').filter({
-        has: page.locator('.letter', { hasText: 'ABCD'[choix] }),
-      }).first().click();
-    }
+    // Première volontairement incomplète (A seul, il fallait A, B et C).
+    await cocher(page, i === 0 ? [0] : bonnes[i]);
     await page.getByRole('button', { name: 'Valider' }).click();
     await expect(page.getByText('Explication')).toBeVisible();
-    if (i === 0) await expect(page.getByText(/La bonne réponse : D/)).toBeVisible();
+    if (i === 0) await expect(page.getByText(/Réponses justes : A/)).toBeVisible();
     await page.getByRole('button', { name: i === 27 ? 'Voir le bilan' : 'Question suivante' }).click();
   }
   await expect(page.getByText('96 %')).toBeVisible();
@@ -137,7 +149,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await page.getByRole('button', { name: /Reprendre le test/ }).click();
   await expect(page.getByText('Question 1/1')).toBeVisible();
-  await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: 'D' }) }).first().click();
+  await cocher(page, [0, 1, 2]);
   await page.getByRole('button', { name: 'Valider' }).click();
   await expect(page.getByText('Bonne réponse.')).toBeVisible();
   await page.getByRole('button', { name: 'Voir le bilan' }).click();
@@ -284,4 +296,84 @@ test('octobre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', as
   await page.getByRole('button', { name: /Test cumulatif/ }).click();
   await expect(page.getByText('Question 1/20')).toBeVisible();
   await aucunMotInterne(page);
+});
+
+test('vague juin-septembre 2026 : six périodes précédentes, septembre, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  for (const mois of ['Novembre 2026', 'Octobre 2026', 'Septembre 2026',
+    'Août 2026', 'Juillet 2026', 'Juin 2026']) {
+    await expect(page.getByRole('button', { name: new RegExp(mois) })).toBeAttached();
+  }
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Septembre 2026/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop -= 320; });
+  await page.screenshot({ path: 'captures/vague1-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Septembre 2026/ }).click();
+  await expect(page.getByText('Septembre 2026').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await expect(page.getByText(/Politique et institutions/).first()).toBeVisible();
+  await expect(page.getByText(/Économie et finances/).first()).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/vague1-02-septembre-domaines.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await expect(page.getByRole('heading', { name: 'Économie et finances' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sport' })).toBeVisible();
+  await page.getByRole('button', { name: /RAFFINOR-BF/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague1-03-fiche-raffinor.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Septembre 2026/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague1-04-qcm.png' });
+
+  await page.getByRole('button', { name: /Test · Septembre 2026/ }).click();
+  await expect(page.getByText('Question 1/28')).toBeVisible();
+  await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  // Exclusivité de « aucune » : elle déselectionne A-D, et inversement.
+  const optA = page.locator('.opt').filter({
+    has: page.locator('.letter', { hasText: 'A' }) }).first();
+  const optB = page.locator('.opt').filter({
+    has: page.locator('.letter', { hasText: 'B' }) }).first();
+  await optA.click();
+  await expect(optA).toHaveAttribute('aria-pressed', 'true');
+  await page.locator('.opt-none').click();
+  await expect(optA).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.opt-none')).toHaveAttribute('aria-pressed', 'true');
+  await optB.click();
+  await expect(page.locator('.opt-none')).toHaveAttribute('aria-pressed', 'false');
+  await optA.click();
+  await expect(optA).toHaveAttribute('aria-pressed', 'true');
+  await expect(optB).toHaveAttribute('aria-pressed', 'true');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/vague1-05-qcm-multi.png' });
+  await page.getByRole('button', { name: 'Valider' }).click();
+  await expect(page.getByText('Bonne réponse.')).toBeVisible();
+  await expect(page.getByText(/A et B sont justes/)).toBeVisible();
+  await page.screenshot({ path: 'captures/vague1-06-verdict-multi.png' });
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
 });

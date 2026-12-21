@@ -504,41 +504,51 @@
     {
       "id": "2026-10-q01",
       "zone": "burkina",
-      "question": "Combien d'articles compte le nouveau Code pénal adopté le 20 octobre 2026 ?",
+      "question": "Quelles affirmations sur le nouveau Code pénal adopté le 20 octobre 2026 sont vraies ?",
       "propositions": [
-        "933 articles",
-        "1 033 articles",
-        "633 articles",
-        "733 articles"
+        "Il compte 933 articles",
+        "Il a été adopté à l'unanimité des 71 membres de l'Assemblée législative du peuple",
+        "Il maintient l'abolition de la peine de mort décidée en 2018",
+        "La dernière exécution connue au Burkina Faso remonte à 2018"
       ],
-      "bonneReponse": 0,
-      "explication": "933 articles, adoptés à l'unanimité des 71 membres de l'Assemblée législative du peuple. Le texte rétablit la peine de mort pour certaines infractions."
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : le nouveau Code pénal compte 933 articles et les 71 membres de l'Assemblée législative du peuple l'ont adopté à l'unanimité. C est fausse, car le texte rétablit la peine de mort pour certaines infractions au lieu de maintenir son abolition. D est fausse aussi : 2018 est l'année de l'abolition, et la dernière exécution connue remonte à 1988."
     },
     {
       "id": "2026-10-q02",
       "zone": "burkina",
-      "question": "Où le Pacte NEKRE a-t-il été lancé le 17 octobre 2026 ?",
+      "question": "Quelles affirmations sur le Pacte NEKRE lancé le 17 octobre 2026 sont vraies ?",
       "propositions": [
-        "À Bobo-Dioulasso",
-        "À Koudougou",
-        "À Kaya",
-        "À Gaoua"
+        "Il a été lancé à Kaya",
+        "NEKRE veut dire l'éveil en mooré",
+        "Il fixe cinq ordres de marche pour refonder l'école",
+        "Il a été lancé 40 ans après l'Appel de Gaoua de Thomas Sankara"
       ],
-      "bonneReponse": 2,
-      "explication": "Kaya. Gaoua est le piège : c'est là que Sankara avait lancé son appel le 17 octobre 1986, quarante ans plus tôt."
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D sont justes : le Pacte NEKRE a été lancé à Kaya, NEKRE veut dire l'éveil en mooré, et la date marque 40 ans depuis l'Appel de Gaoua lancé par Thomas Sankara le 17 octobre 1986. C est fausse, car le pacte fixe sept ordres de marche, pas cinq."
     },
     {
       "id": "2026-10-q03",
       "zone": "burkina",
-      "question": "Quelle superficie irriguée supplémentaire l'opération lancée à Niaogho doit-elle livrer ?",
+      "question": "Quelles affirmations sur l'opération d'irrigation lancée à Niaogho le 20 octobre 2026 sont vraies ?",
       "propositions": [
-        "10 000 hectares",
-        "30 000 hectares",
-        "100 000 hectares",
-        "50 000 hectares"
+        "Elle vise 50 000 hectares irrigués supplémentaires",
+        "Le Burkina Faso comptait déjà 100 000 hectares irrigués au lancement",
+        "Les périmètres doivent être livrés au plus tard le 31 octobre 2027",
+        "Les travaux de terrassement porteront sur 10 000 hectares"
       ],
-      "bonneReponse": 3,
-      "explication": "50 000 hectares supplémentaires, à livrer au plus tard le 31 octobre 2027. Le pays comptait moins de 30 000 hectares irrigués au lancement."
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : l'opération vise 50 000 hectares irrigués supplémentaires, à livrer au plus tard le 31 octobre 2027. B est fausse, car le Burkina Faso comptait moins de 30 000 hectares irrigués au lancement. D est fausse aussi : les travaux de terrassement porteront sur 60 000 hectares, pas 10 000."
     },
     {
       "id": "2026-10-q04",
@@ -550,34 +560,42 @@
         "4 200 milliards de recettes, 4 800 milliards de dépenses",
         "4 200 milliards de recettes et de dépenses"
       ],
-      "bonneReponse": 2,
-      "explication": ": 4 200 milliards FCFA de recettes contre 4 800 milliards de dépenses. C'est un avant-projet, pas encore le budget voté."
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "4 200 milliards FCFA de recettes contre 4 800 milliards de dépenses. C'est un avant-projet, pas encore le budget voté."
     },
     {
       "id": "2026-10-q05",
       "zone": "burkina",
-      "question": "Quel pays était l'invité d'honneur du 18e SIAO ouvert le 30 octobre 2026 ?",
+      "question": "Quelles affirmations sur le SIAO ouvert le 30 octobre 2026 sont vraies ?",
       "propositions": [
-        "Le Ghana",
-        "Le Niger",
-        "Le Mali",
-        "La Côte d'Ivoire"
+        "C'est la 18e édition du Salon international de l'artisanat de Ouagadougou",
+        "Le Mali était le pays invité d'honneur et le Ghana un invité spécial",
+        "Le salon s'est terminé le jour même de son ouverture, le 30 octobre",
+        "Des exposants de plus de 30 pays étaient annoncés"
       ],
-      "bonneReponse": 0,
-      "explication": "Le Ghana. Le Mali et le Niger étaient invités spéciaux. Le salon s'est tenu jusqu'au 8 novembre."
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : c'est la 18e édition du SIAO, avec des exposants de plus de 30 pays annoncés. B est fausse, car le Ghana était l'invité d'honneur, tandis que le Mali et le Niger étaient invités spéciaux. C est fausse aussi : le salon était prévu jusqu'au 8 novembre, pas seulement le 30 octobre."
     },
     {
       "id": "2026-10-q06",
       "zone": "burkina",
-      "question": "Comment s'est terminé le match amical Argentine-Burkina Faso de la nuit du 3 au 4 octobre 2026 ?",
+      "question": "Quelles affirmations sur le match Argentine-Burkina Faso de la nuit du 3 au 4 octobre 2026 sont vraies ?",
       "propositions": [
-        "Victoire burkinabè 1-0",
-        "Défaite burkinabè 3-0",
-        "Match nul 2-2",
-        "Défaite burkinabè 7-0"
+        "C'était un match des éliminatoires de la CAN",
+        "L'Argentine a battu le Burkina Faso 7-0",
+        "Le score était déjà de 5-0 à la pause",
+        "Le Burkina Faso alignait son équipe type au complet"
       ],
-      "bonneReponse": 3,
-      "explication": "7-0 pour l'Argentine au stade Monumental de Buenos Aires, contre une équipe burkinabè largement remaniée et arrivée en retard après un voyage bloqué au Maroc."
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : l'Argentine a gagné 7-0, avec déjà 5-0 à la pause. A est fausse, car c'était un match amical, pas un match d'éliminatoires de la CAN. D est fausse aussi : l'équipe burkinabè était largement remaniée, avec des joueurs de moins de 23 ans."
     },
     {
       "id": "2026-10-q07",
@@ -589,47 +607,60 @@
         "Entre 100 000 et 200 000",
         "Plus de 200 000"
       ],
-      "bonneReponse": 3,
+      "bonnesReponses": [
+        3
+      ],
       "explication": "Plus de 200 000 visiteurs depuis l'ouverture au public le 19 mai 2025, chiffre annoncé lors du 39e anniversaire de l'assassinat de Sankara."
     },
     {
       "id": "2026-10-q08",
       "zone": "burkina",
-      "question": "Qui la campagne CPS+ contre le paludisme vise-t-elle principalement ?",
+      "question": "Quelles affirmations sur la campagne CPS+ contre le paludisme sont vraies ?",
       "propositions": [
-        "Les personnes âgées",
-        "Les femmes enceintes",
-        "Les voyageurs",
-        "Les enfants de 3 à 59 mois"
+        "C'est une campagne de vaccination",
+        "Elle vise principalement les enfants de 3 à 59 mois",
+        "Elle concerne uniquement les personnes âgées",
+        "Environ 5,5 millions d'enfants étaient ciblés dans tout le pays"
       ],
-      "bonneReponse": 3,
-      "explication": "Les enfants de 3 à 59 mois, avec une extension aux 5 à 9 ans dans le Nazinon. Environ 5,5 millions d'enfants étaient ciblés."
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : la CPS+ vise principalement les enfants de 3 à 59 mois, soit environ 5,5 millions d'enfants ciblés dans tout le pays. A est fausse, car c'est une chimioprévention, pas une vaccination. C est fausse aussi : ce sont les jeunes enfants qui sont ciblés, pas uniquement les personnes âgées."
     },
     {
       "id": "2026-10-q09",
       "zone": "region",
-      "question": "Qu'ont décidé la CEDEAO et l'AES à Dakar le 17 octobre 2026 ?",
+      "question": "Quelles affirmations sur la rencontre CEDEAO-AES de Dakar du 17 octobre 2026 sont vraies ?",
       "propositions": [
-        "La signature d'un accord-cadre",
-        "La dissolution de la CEDEAO",
-        "La création de groupes de travail conjoints",
-        "Le retour de l'AES dans la CEDEAO"
+        "C'était la première session ministérielle formelle de dialogue entre la CEDEAO et l'AES",
+        "La rencontre s'est tenue à Dakar, au Sénégal",
+        "Des groupes de travail thématiques conjoints ont été créés",
+        "Ces groupes de travail doivent préparer un accord-cadre de coopération"
       ],
-      "bonneReponse": 2,
-      "explication": "Les groupes de travail thématiques conjoints doivent préparer un accord-cadre de coopération. Aucun accord n'a été signé à Dakar."
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : à Dakar, la CEDEAO et l'AES ont tenu leur première session ministérielle formelle de dialogue et créé des groupes de travail thématiques conjoints chargés de préparer un accord-cadre de coopération. Retiens le piège : préparer l'accord-cadre ne veut pas dire qu'un accord a déjà été signé."
     },
     {
       "id": "2026-10-q10",
       "zone": "region",
-      "question": "Où a eu lieu la cérémonie d'ouverture des Jeux olympiques de la jeunesse Dakar 2026 ?",
+      "question": "Quelles affirmations sur les Jeux olympiques de la jeunesse Dakar 2026 sont vraies ?",
       "propositions": [
-        "À Diamniadio",
-        "À Saly",
-        "À Dakar même",
-        "À Thiès"
+        "La cérémonie d'ouverture a eu lieu à Dakar même",
+        "C'est la 2e édition estivale des Jeux olympiques de la jeunesse",
+        "C'est la première édition olympique organisée en Afrique",
+        "Le programme compte 25 sports de compétition"
       ],
-      "bonneReponse": 0,
-      "explication": "Au stade Abdoulaye Wade de Diamniadio, le 31 octobre 2026. C'est la première édition olympique organisée en Afrique."
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : c'est la première édition olympique organisée en Afrique, avec 25 sports de compétition au programme. A est fausse, car malgré le nom Dakar 2026, l'ouverture a eu lieu au stade Abdoulaye Wade de Diamniadio. B est fausse aussi : c'est la 4e édition estivale des Jeux olympiques de la jeunesse, pas la 2e."
     },
     {
       "id": "2026-10-q11",
@@ -641,7 +672,9 @@
         "Aboubakar Nacanabo",
         "Abdoulaye Bio Tchané"
       ],
-      "bonneReponse": 2,
+      "bonnesReponses": [
+        2
+      ],
       "explication": "Aboubakar Nacanabo, ministre burkinabè de l'Économie et des Finances. La session a adopté la directive sur les marchés publics et la stratégie de protection sociale 2026-2035."
     },
     {
@@ -654,7 +687,9 @@
         "Abdel Fattah El-Sisi",
         "Évariste Ndayishimiye"
       ],
-      "bonneReponse": 0,
+      "bonnesReponses": [
+        0
+      ],
       "explication": "Mahmoud Ali Youssouf. Évariste Ndayishimiye est président en exercice de l'UA, ce qui est différent de la présidence de la Commission."
     },
     {
@@ -667,21 +702,27 @@
         "51,79 %",
         "47,03 %"
       ],
-      "bonneReponse": 2,
+      "bonnesReponses": [
+        2
+      ],
       "explication": "51,79 % des suffrages valides, contre 48,21 % pour Flávio Bolsonaro. Lula avait été devancé au premier tour."
     },
     {
       "id": "2026-10-q14",
       "zone": "international",
-      "question": "Qui a reçu le prix Nobel de la paix 2026 ?",
+      "question": "Quelles affirmations sur le prix Nobel de la paix 2026 sont vraies ?",
       "propositions": [
-        "Louise Mushikiwabo",
-        "Ellen Johnson Sirleaf",
-        "Leymah Gbowee",
-        "Navi Pillay"
+        "Il a été annoncé à Stockholm",
+        "La lauréate, Navi Pillay, est une juriste sud-africaine",
+        "Il récompense ses efforts en faveur de la paix et du droit international",
+        "Navi Pillay a été Haute-Commissaire des Nations unies aux droits de l'homme"
       ],
-      "bonneReponse": 3,
-      "explication": "La juriste sud-africaine Navi Pillay, pour ses efforts en faveur de la paix et du droit international. Annonce le 9 octobre à Oslo."
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : Navi Pillay est une juriste sud-africaine récompensée pour ses efforts en faveur de la paix et du droit international, et elle a été Haute-Commissaire des Nations unies aux droits de l'homme. A est fausse, car le prix Nobel de la paix est annoncé à Oslo, pas à Stockholm."
     },
     {
       "id": "2026-10-q15",
@@ -693,125 +734,137 @@
         "4,5 %",
         "2,3 %"
       ],
-      "bonneReponse": 1,
+      "bonnesReponses": [
+        1
+      ],
       "explication": "3,1 % pour le monde en 2026, puis 3,4 % en 2027. Les 4,5 %, c'est la prévision pour l'Afrique subsaharienne."
     },
     {
-      "bonneReponse": 1,
-      "explication": "Me Edasso Rodrigue Bayala, ministre de la Justice. Aboubakar Nacanabo est ministre de l'Économie et des Finances, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, et Rimtalba Jean Emmanuel Ouédraogo est Premier ministre.",
       "id": "2026-10-q16",
+      "zone": "burkina",
+      "question": "Qui a défendu le nouveau Code pénal adopté le 20 octobre 2026 ?",
       "propositions": [
         "Aboubakar Nacanabo",
         "Me Edasso Rodrigue Bayala",
         "Rimtalba Jean Emmanuel Ouédraogo",
         "Karamoko Jean-Marie Traoré"
       ],
-      "question": "Qui a défendu le nouveau Code pénal adopté le 20 octobre 2026 ?",
-      "zone": "burkina"
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Me Edasso Rodrigue Bayala, ministre de la Justice. Aboubakar Nacanabo est ministre de l'Économie et des Finances, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, et Rimtalba Jean Emmanuel Ouédraogo est Premier ministre."
     },
     {
-      "bonneReponse": 1,
-      "explication": ": le 17 octobre 2026 marque 40 ans depuis l'Appel de Gaoua lancé par Thomas Sankara le 17 octobre 1986 pour la qualité de l'enseignement. L'assassinat de Sankara, lui, date du 15 octobre 1987.",
       "id": "2026-10-q17",
+      "zone": "burkina",
+      "question": "Pourquoi le Pacte NEKRE a-t-il été lancé un 17 octobre ?",
       "propositions": [
         "Parce que c'est la date d'ouverture du Mémorial Thomas Sankara",
         "Parce que 40 ans plus tôt, le 17 octobre 1986, Thomas Sankara lançait l'Appel de Gaoua",
         "Parce que c'est l'anniversaire de l'assassinat de Thomas Sankara",
         "Parce que c'est la date d'ouverture du SIAO"
       ],
-      "question": "Pourquoi le Pacte NEKRE a-t-il été lancé un 17 octobre ?",
-      "zone": "burkina"
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Le 17 octobre 2026 marque 40 ans depuis l'Appel de Gaoua lancé par Thomas Sankara le 17 octobre 1986 pour la qualité de l'enseignement. L'assassinat de Sankara, lui, date du 15 octobre 1987."
     },
     {
-      "bonneReponse": 4,
-      "explication": "Aucune de ces réponses n'est correcte : la livraison est prévue au plus tard le 31 octobre 2027. Avril 2027 marque la fin des travaux de terrassement, pas la livraison. Le 31 octobre 2026 est le jour du lancement des Jeux olympiques de la jeunesse, le 8 novembre 2026 la fin du SIAO et le 13 novembre 2026 la fin de ces Jeux.",
       "id": "2026-10-q18",
+      "zone": "burkina",
+      "question": "Au plus tard à quelle date les 50 000 hectares irrigués supplémentaires lancés à Niaogho doivent-ils être livrés ?",
       "propositions": [
         "Le 31 octobre 2026",
         "En avril 2027",
         "Le 8 novembre 2026",
         "Le 13 novembre 2026"
       ],
-      "question": "Au plus tard à quelle date les 50 000 hectares irrigués supplémentaires lancés à Niaogho doivent-ils être livrés ?",
-      "zone": "burkina"
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : la livraison est prévue au plus tard le 31 octobre 2027. Avril 2027 marque la fin des travaux de terrassement, pas la livraison. Le 31 octobre 2026 est le jour du lancement des Jeux olympiques de la jeunesse, le 8 novembre 2026 la fin du SIAO et le 13 novembre 2026 la fin de ces Jeux."
     },
     {
-      "bonneReponse": 4,
-      "explication": "Aucune de ces réponses n'est correcte : c'est Aboubakar Nacanabo, ministre de l'Économie et des Finances. Me Edasso Rodrigue Bayala est ministre de la Justice, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, Rimtalba Jean Emmanuel Ouédraogo Premier ministre et le capitaine Ibrahim Traoré président du Faso, qui présidait le Conseil des ministres.",
       "id": "2026-10-q19",
+      "zone": "burkina",
+      "question": "Qui est le ministre de l'Économie et des Finances qui rattache l'avant-projet de budget 2027 au plan RELANCE ?",
       "propositions": [
         "Me Edasso Rodrigue Bayala",
         "Karamoko Jean-Marie Traoré",
         "Rimtalba Jean Emmanuel Ouédraogo",
         "Le capitaine Ibrahim Traoré"
       ],
-      "question": "Qui est le ministre de l'Économie et des Finances qui rattache l'avant-projet de budget 2027 au plan RELANCE ?",
-      "zone": "burkina"
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : c'est Aboubakar Nacanabo, ministre de l'Économie et des Finances. Me Edasso Rodrigue Bayala est ministre de la Justice, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, Rimtalba Jean Emmanuel Ouédraogo Premier ministre et le capitaine Ibrahim Traoré président du Faso, qui présidait le Conseil des ministres."
     },
     {
-      "bonneReponse": 1,
-      "explication": "La 18e édition du Salon international de l'artisanat de Ouagadougou, prévue jusqu'au 8 novembre. La 4e édition concerne les Jeux olympiques de la jeunesse, la 8e la réunion de coordination de l'Union africaine et le 39e anniversaire l'hommage à Thomas Sankara.",
       "id": "2026-10-q20",
+      "zone": "burkina",
+      "question": "Quelle édition du SIAO a été ouverte le 30 octobre 2026 à Ouagadougou ?",
       "propositions": [
         "La 4e édition",
         "La 18e édition",
         "La 39e édition",
         "La 8e édition"
       ],
-      "question": "Quelle édition du SIAO a été ouverte le 30 octobre 2026 à Ouagadougou ?",
-      "zone": "burkina"
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "La 18e édition du Salon international de l'artisanat de Ouagadougou, prévue jusqu'au 8 novembre. La 4e édition concerne les Jeux olympiques de la jeunesse, la 8e la réunion de coordination de l'Union africaine et le 39e anniversaire l'hommage à Thomas Sankara."
     },
     {
-      "bonneReponse": 4,
-      "explication": "Aucune de ces réponses n'est correcte : du côté de l'AES, c'était Karamoko Jean-Marie Traoré, ministre burkinabè des Affaires étrangères. Cheikh Niang coprésidait du côté de la CEDEAO, Aboubakar Nacanabo présidait le Conseil des ministres de l'UEMOA, Mahmoud Ali Youssouf préside la Commission de l'Union africaine et Évariste Ndayishimiye est président en exercice de l'Union africaine.",
       "id": "2026-10-q21",
+      "zone": "region",
+      "question": "Qui coprésidait la première session formelle CEDEAO-AES de Dakar du côté de l'AES ?",
       "propositions": [
         "Cheikh Niang",
         "Aboubakar Nacanabo",
         "Mahmoud Ali Youssouf",
         "Évariste Ndayishimiye"
       ],
-      "question": "Qui coprésidait la première session formelle CEDEAO-AES de Dakar du côté de l'AES ?",
-      "zone": "region"
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : du côté de l'AES, c'était Karamoko Jean-Marie Traoré, ministre burkinabè des Affaires étrangères. Cheikh Niang coprésidait du côté de la CEDEAO, Aboubakar Nacanabo présidait le Conseil des ministres de l'UEMOA, Mahmoud Ali Youssouf préside la Commission de l'Union africaine et Évariste Ndayishimiye est président en exercice de l'Union africaine."
     },
     {
-      "bonneReponse": 1,
-      "explication": "25 sports de compétition. Attention au piège : les 10 autres sports du programme sont des sports d'engagement, pas de compétition.",
       "id": "2026-10-q22",
+      "zone": "region",
+      "question": "Combien de sports de compétition comptait le programme des Jeux olympiques de la jeunesse Dakar 2026 ?",
       "propositions": [
         "39 sports",
         "25 sports",
         "10 sports",
         "30 sports"
       ],
-      "question": "Combien de sports de compétition comptait le programme des Jeux olympiques de la jeunesse Dakar 2026 ?",
-      "zone": "region"
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "25 sports de compétition. Attention au piège : les 10 autres sports du programme sont des sports d'engagement, pas de compétition."
     },
     {
-      "bonneReponse": 0,
-      "explication": ": au premier tour, Flávio Bolsonaro menait avec 47,03 % contre 45,16 % pour Lula, puis Lula a gagné le second tour avec 51,79 %. Son adversaire était Flávio Bolsonaro, le fils de Jair Bolsonaro, et c'est son quatrième mandat.",
       "id": "2026-10-q23",
+      "zone": "international",
+      "question": "Quelle affirmation décrit correctement le parcours de Lula à l'élection présidentielle brésilienne de 2026 ?",
       "propositions": [
         "Devancé au premier tour, il a été réélu au second tour pour un quatrième mandat",
         "Son adversaire au second tour était Jair Bolsonaro",
         "Il a gagné le premier tour, puis le second tour",
         "Il a été réélu pour un troisième mandat"
       ],
-      "question": "Quelle affirmation décrit correctement le parcours de Lula à l'élection présidentielle brésilienne de 2026 ?",
-      "zone": "international"
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Au premier tour, Flávio Bolsonaro menait avec 47,03 % contre 45,16 % pour Lula, puis Lula a gagné le second tour avec 51,79 %. Son adversaire était Flávio Bolsonaro, le fils de Jair Bolsonaro, et c'est son quatrième mandat."
     },
     {
-      "bonneReponse": 4,
-      "explication": "Aucune de ces réponses n'est correcte : le prix Nobel de la paix est remis à Oslo, le 10 décembre. Stockholm est le piège, car c'est là que sont remis les autres prix Nobel. Dakar, Bangkok et El-Alamein sont des lieux d'autres événements d'octobre 2026, sans rapport avec la remise du prix.",
       "id": "2026-10-q24",
+      "zone": "international",
+      "question": "Dans quelle ville le prix Nobel de la paix est-il remis ?",
       "propositions": [
         "À Stockholm",
         "À Dakar",
         "À Bangkok",
         "À El-Alamein"
       ],
-      "question": "Dans quelle ville le prix Nobel de la paix est-il remis ?",
-      "zone": "international"
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le prix Nobel de la paix est remis à Oslo, le 10 décembre. Stockholm est le piège, car c'est là que sont remis les autres prix Nobel. Dakar, Bangkok et El-Alamein sont des lieux d'autres événements d'octobre 2026, sans rapport avec la remise du prix."
     }
   ]
 }

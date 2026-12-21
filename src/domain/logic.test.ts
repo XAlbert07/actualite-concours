@@ -4,7 +4,7 @@ import {
   editionSemaine, faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
   questionsRatees, themeFait,
 } from './logic';
-import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, libelleBonneReponse, type Edition } from './types';
+import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, type Edition } from './types';
 
 function edition(id: string, debut: string, nq: number): Edition {
   return {
@@ -21,7 +21,7 @@ function edition(id: string, debut: string, nq: number): Edition {
     qcm: Array.from({ length: nq }, (_, i) => ({
       id: `${id}-q${i}`, zone: 'burkina' as const,
       question: `Question ${i} ?`, propositions: ['A', 'B', 'C', 'D'],
-      bonneReponse: i % 4, explication: 'Parce que.',
+      bonnesReponses: [i % 4], explication: 'Parce que.',
     })),
   };
 }
@@ -83,28 +83,53 @@ describe('construireSession', () => {
 describe('bilanSession', () => {
   it('compte justes et ratées, mention selon le résultat', () => {
     const s = construireSession('semaine', [ed1], ETAT_VIDE, 'e1')!;
-    for (const q of ed1.qcm) s.reponses[q.id] = q.bonneReponse;
-    s.reponses[ed1.qcm[0].id] = (ed1.qcm[0].bonneReponse + 1) % 4;
+    for (const q of ed1.qcm) s.reponses[q.id] = [...q.bonnesReponses];
+    s.reponses[ed1.qcm[0].id] = [(ed1.qcm[0].bonnesReponses[0] + 1) % 4];
     const b = bilanSession(s, [ed1]);
     expect(b).toMatchObject({ total: 20, ok: 19, ko: 1, pct: 95, tone: 'excellent' });
     expect(b.ratees.map((q) => q.id)).toEqual(['e1-q0']);
   });
 });
 
-describe('proposition « aucune correcte »', () => {
-  it('bonneReponse 4 : bilan, ratées et libellé la gèrent', () => {
-    const ed = edition('e3', '2026-11-01', 2);
-    ed.qcm[0].bonneReponse = AUCUNE_INDEX;
-    ed.qcm[1].bonneReponse = AUCUNE_INDEX;
+describe('réponses multiples : 0, 1, 2, 3 ou 4 justes', () => {
+  it('notation sur l’ensemble exact seulement', () => {
+    const ed = edition('e3', '2026-11-01', 5);
+    ed.qcm[0].bonnesReponses = []; // aucune correcte
+    ed.qcm[1].bonnesReponses = [1];
+    ed.qcm[2].bonnesReponses = [0, 2];
+    ed.qcm[3].bonnesReponses = [0, 1, 3];
+    ed.qcm[4].bonnesReponses = [0, 1, 2, 3]; // toutes justes
+    expect(selectionJuste([AUCUNE_INDEX], ed.qcm[0])).toBe(true);
+    expect(selectionJuste([0], ed.qcm[0])).toBe(false);
+    expect(selectionJuste([1], ed.qcm[1])).toBe(true);
+    expect(selectionJuste([1, 2], ed.qcm[1])).toBe(false);
+    expect(selectionJuste([2, 0], ed.qcm[2])).toBe(true);
+    expect(selectionJuste([0], ed.qcm[2])).toBe(false);
+    expect(selectionJuste([0, 2, 3], ed.qcm[2])).toBe(false);
+    expect(selectionJuste([AUCUNE_INDEX], ed.qcm[2])).toBe(false);
+    expect(selectionJuste([3, 0, 1], ed.qcm[3])).toBe(true);
+    expect(selectionJuste([0, 1, 2, 3], ed.qcm[4])).toBe(true);
+    expect(selectionJuste([0, 1, 2], ed.qcm[4])).toBe(false);
+    expect(selectionJuste([], ed.qcm[1])).toBe(false);
+    expect(selectionJuste(undefined, ed.qcm[1])).toBe(false);
+  });
+  it('bilan, ratées et libellés gèrent les ensembles', () => {
+    const ed = edition('e3', '2026-11-01', 3);
+    ed.qcm[0].bonnesReponses = [];
+    ed.qcm[1].bonnesReponses = [0, 2];
+    ed.qcm[2].bonnesReponses = [0, 1, 2, 3];
     const s = construireSession('periode', [ed], ETAT_VIDE, 'e3')!;
-    s.reponses[ed.qcm[0].id] = AUCUNE_INDEX; // juste
-    s.reponses[ed.qcm[1].id] = 0; // faux : aucune était la bonne
+    s.reponses[ed.qcm[0].id] = [AUCUNE_INDEX];
+    s.reponses[ed.qcm[1].id] = [0]; // incomplet : ratée
+    s.reponses[ed.qcm[2].id] = [0, 1, 2, 3];
     const b = bilanSession(s, [ed]);
-    expect(b).toMatchObject({ total: 2, ok: 1, ko: 1 });
+    expect(b).toMatchObject({ total: 3, ok: 2, ko: 1 });
     expect(b.ratees.map((q) => q.id)).toEqual([ed.qcm[1].id]);
     expect(libelleBonneReponse(ed.qcm[0])).toBe(AUCUNE_LABEL);
-    expect(libelleBonneReponse({ ...ed.qcm[0], bonneReponse: 1 }))
-      .toBe('B : B');
+    expect(libelleBonneReponse(ed.qcm[1])).toBe('A : A · C : C');
+    expect(libelleBonneReponse(ed.qcm[2])).toContain('toutes les propositions sont justes');
+    expect(lettresJustes(ed.qcm[1])).toBe('A et C');
+    expect(lettresJustes(ed.qcm[2])).toBe('A, B, C et D');
   });
 });
 

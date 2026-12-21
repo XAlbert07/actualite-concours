@@ -1,0 +1,826 @@
+{
+  "id": "2026-07",
+  "type": "mois",
+  "titre": "Juillet 2026",
+  "debut": "2026-07-01",
+  "fin": "2026-07-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Mine d'or Bouboulou : permis accordé le 9 juillet à la SOPAMIB, société d'État, à Yako. Production totale attendue 7,27 tonnes sur 15 ans, 1 272 emplois.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO à Lungi le 19 juillet : Bassirou Diomaye Faye élu président en exercice, le général Birame Diop désigné président de la Commission à partir du 1er septembre 2026.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Baccalauréat 2026 : 61,54 % de réussite, 63 455 admis, en progression de 4,95 points par rapport à 2025.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Offensive agropastorale 2023-2025 : bilan présenté le 31 juillet, couverture céréalière de 124,6 %, production de 7 142 484 tonnes en 2025-2026.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Coupe du monde 2026 : l'Espagne bat l'Argentine 1-0 après prolongation en finale le 19 juillet, but de Ferran Torres à la 106e minute, deuxième étoile après 2010.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Importation de la farine, du couscous et de la semoule suspendue le 30 juillet jusqu'à nouvel ordre, pour écouler la production nationale ; deux mois de transition pour les importations déjà engagées.",
+      "probabilite": 4
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-07-f01",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Académie technologique du Faso créée par décret",
+      "date": "2026-07-02",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord la date : c'est le **2 juillet 2026** que le Conseil des ministres adopte le décret qui crée l'**Académie technologique du Faso (ATF)**, rattachée directement à la Présidence du Faso. Sa mission : former au pays des ingénieurs dans les technologies de pointe, métallurgie, nucléaire, aéronautique, cybersécurité, métiers miniers. Le chantier, commencé en décembre 2025, est alors en phase de finition.",
+      "pourquoi": "Former ses ingénieurs chez soi plutôt que les envoyer à l'étranger, c'est le cœur de l'idée. Au concours, on peut te demander la date de création ou l'autorité de tutelle : la Présidence, pas un ministère.",
+      "aRetenir": "2 juillet 2026 · décret de création · rattachée à la Présidence du Faso · ingénieurs en technologies de pointe.",
+      "piege": "Ne confonds pas création et ouverture : l'Académie est créée en juillet, elle n'ouvre ses portes à Pabré que le 23 novembre 2026.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-du-conseil-des-ministres-du-2-juillet-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f02",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Mine d'or Bouboulou : première grande mine 100 % État",
+      "date": "2026-07-09",
+      "lieu": "Yako",
+      "quoi": "Comprends le sens : pour la première fois, une grande mine d'or industrielle sera exploitée par l'État lui-même, à travers sa filiale **SOPAMIB Bouboulou SA**, de la société d'État SOPAMIB. Le Conseil des ministres accorde le permis d'exploitation de **Bouboulou**, dans la commune de **Yako**, région de Yaadga. Les réserves sont estimées à **10 772 890 tonnes de minerai** à 0,64 gramme d'or par tonne. La production totale attendue est de **7,27 tonnes d'or** sur une durée de vie de **15 ans**, avec **1 272 emplois** plus de 32 milliards de FCFA d'investissement et plus de **39 milliards de FCFA de recettes directes attendues** pour le budget national.",
+      "pourquoi": "C'est la souveraineté minière en acte : l'État ne se contente plus de taxes, il exploite lui-même. Les chiffres à retenir sont simples et très questionnables : Yako, SOPAMIB, 7,27 tonnes, 15 ans.",
+      "aRetenir": "9 juillet 2026 · Yako (Yaadga) · SOPAMIB · 7,27 tonnes d'or au total · 15 ans · 1 272 emplois.",
+      "piege": "Attention au piège classique : 7,27 tonnes, c'est la production totale sur 15 ans, pas par an. Et le 9 juillet, c'est l'octroi du permis, pas le début de la production.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/conseil-des-ministres-n23-du-09-juillet-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f03",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Croissance 2025 : 5,3 %, déficit en forte baisse",
+      "date": "2026-07-09",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte le projet de loi de règlement de l'exercice 2025, présenté par la ministre déléguée chargée du Budget, **Fatoumata Bako/Traoré**. Deux chiffres à retenir : la croissance atteint **5,3 % en 2025**, contre 4,8 % en 2024 ; et le déficit budgétaire général tombe à environ **334 milliards de FCFA**, contre 856 milliards en 2024. Le résultat comptable national passe de 4 à **72 milliards de FCFA**.",
+      "pourquoi": "Ce sont les chiffres officiels de référence sur l'économie burkinabè en 2025 : ils peuvent tomber tels quels au concours, surtout le couple 5,3 % et 334 milliards.",
+      "aRetenir": "9 juillet 2026 · croissance 5,3 % en 2025 (4,8 % en 2024) · déficit environ 334 milliards (856 en 2024) · Fatoumata Bako/Traoré.",
+      "piege": "Ne mélange pas les années : les chiffres portent sur l'exercice 2025, ils sont seulement annoncés en juillet 2026.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-conseil-des-ministres-du-9-juillet-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f04",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Baccalauréat 2026 : 61,54 % de réussite",
+      "date": "2026-07-10",
+      "lieu": "Ouagadougou",
+      "quoi": "Les résultats définitifs du baccalauréat 2026 sont publiés par le ministère de l'Enseignement secondaire et de la Formation professionnelle et technique. Le taux national de réussite est de **61,54 %**, avec **63 455 candidats admis** sur **103 095 présents** (106 004 inscrits). C'est une progression de **4,95 points** par rapport à la session 2025, et le cap des 60 % est franchi.",
+      "pourquoi": "Le taux de réussite au bac est un chiffre d'actualité que les examinateurs aiment : simple, daté, comparable d'une année à l'autre. Retiens 61,54 % et 63 455 admis.",
+      "aRetenir": "10 juillet 2026 · 61,54 % de réussite · 63 455 admis · +4,95 points par rapport à 2025.",
+      "piege": "Attention aux effectifs : 106 004 candidats étaient inscrits, 103 095 étaient présents. Le taux se calcule sur les présents.",
+      "source": {
+        "nom": "leFaso.net, d'après le ministère de l'Enseignement secondaire",
+        "url": "https://lefaso.net/spip.php?article147778",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f05",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Hôpital mobile de campagne à Fada N'Gourma : plus de 2 000 patients",
+      "date": "2026-07-20",
+      "lieu": "Fada N'Gourma",
+      "quoi": "Dans le cadre de l'**Initiative présidentielle pour la Santé**, l'armée déploie son hôpital mobile de campagne à **Fada N'Gourma**, région du Goulmou, du 12 au 20 juillet, pour soigner gratuitement les personnes déplacées internes et les populations vulnérables : quatre camions-cliniques, deux blocs opératoires, scanner et laboratoire. Le bilan, présenté le 20 juillet par le médecin-colonel **Rigobert Kiba** : **plus de 2 000 patients consultés** et **38 patients opérés**, dont une prothèse totale de hanche.",
+      "pourquoi": "L'hôpital qui va vers les populations au lieu d'attendre les malades : c'est le lien Armée-Nation en pratique, et les chiffres du bilan sont faciles à questionner.",
+      "aRetenir": "12 au 20 juillet 2026 · Fada N'Gourma (Goulmou) · plus de 2 000 consultés · 38 opérés · soins gratuits.",
+      "piege": "Ne dis pas que c'est un nouvel hôpital construit : c'est un hôpital mobile, déployé pour dix jours puis reparti.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/initiative-presidentielle-pour-la-sante-bilan-du-deploiement-de-lhopital-mobile-de-campagne-des-armees-a-fada-ngourma/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f06",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "10e JPICC : la culture burkinabè à l'ère de l'intelligence artificielle",
+      "date": "2026-07-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de la Communication, de la Culture, des Arts et du Tourisme, **Pingdwendé Gilbert Ouédraogo**, ouvre la **10e édition des Journées de Promotion des Industries Culturelles et Créatives (JPICC)**, les 24 et 25 juillet au **Musée national du Burkina Faso**. Le thème dit tout : « Industries culturelles et créatives burkinabè à l'ère de l'intelligence artificielle ». Panels, masterclass, rencontres d'affaires et foire d'exposition pendant deux jours.",
+      "pourquoi": "Culture et intelligence artificielle dans le même thème, c'est exactement le genre de fait qui montre que l'actualité culturelle bouge. Retiens l'édition, le lieu et le thème.",
+      "aRetenir": "24-25 juillet 2026 · 10e édition des JPICC · Musée national · thème : culture et intelligence artificielle.",
+      "piege": "Ne confonds pas avec le SIAO, le salon de l'artisanat : les JPICC concernent les industries culturelles et créatives, musique, cinéma, livre, numérique.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/07/24/industries-culturelles-et-creatives-le-mccat-ouvre-les-10eme-jpicc-sous-le-theme-general-de-lintelligence-artificielle/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f07",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Farine, couscous, semoule : importation suspendue",
+      "date": "2026-07-30",
+      "lieu": "Ouagadougou",
+      "quoi": "Un communiqué interministériel signé le **30 juillet 2026** par quatre ministères, Industrie et Commerce, Agriculture, Santé, Économie et Finances, suspend **jusqu'à nouvel ordre** l'importation de la **farine, y compris la farine infantile, du couscous et de la semoule** sur tout le territoire. L'idée est simple : si on continue d'importer, la production nationale ne s'écoule pas. Les opérateurs qui avaient déjà engagé des importations ont **deux mois** pour finir leurs formalités.",
+      "pourquoi": "C'est le « consommer local » appliqué à des produits du quotidien. La liste des produits et le délai de transition sont les deux points questionnables.",
+      "aRetenir": "30 juillet 2026 · farine, farine infantile, couscous, semoule · jusqu'à nouvel ordre · deux mois de transition.",
+      "piege": "La suspension n'est pas définitive : elle vaut « jusqu'à nouvel ordre ». Et elle ne concerne pas le riz, souvent cité à tort.",
+      "source": {
+        "nom": "leFaso.net, d'après le ministère de l'Industrie et du Commerce",
+        "url": "https://lefaso.net/?page=impression&id_article=148296",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f08",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Offensive agropastorale : couverture céréalière de 124,6 %",
+      "date": "2026-07-31",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministère de l'Agriculture présente le bilan de l'**Offensive agropastorale et halieutique 2023-2025**, porté par son secrétaire technique **Amos Kienou**. Le chiffre central : la production céréalière atteint **7 142 484 tonnes** pour la campagne 2025-2026, contre 6 072 137 tonnes la campagne précédente, soit un taux de couverture des besoins céréaliers de **124,6 %**. Plus de **273 milliards de FCFA** ont été investis entre 2023 et 2025, sur huit filières stratégiques : riz, maïs, blé, volaille, pomme de terre, mangue, bétail-viande et poisson.",
+      "pourquoi": "124,6 % de couverture, cela veut dire que le pays produit plus de céréales qu'il n'en consomme : c'est le chiffre de l'autosuffisance alimentaire, très questionnable au concours.",
+      "aRetenir": "31 juillet 2026 · bilan 2023-2025 · 7 142 484 tonnes · couverture 124,6 % · plus de 273 milliards de FCFA investis.",
+      "piege": "Le bilan porte sur la période 2023-2025 et la campagne 2025-2026, pas sur la campagne 2026-2027 en cours. Et 124,6 %, c'est la couverture des besoins, pas une hausse de production.",
+      "source": {
+        "nom": "Faso Voxpress, d'après le ministère de l'Agriculture",
+        "url": "https://fasovoxpress.com/burkina-faso-autosuffisance-alimentaire-plus-de-273-milliards-de-f-cfa-investis-entre-2023-et-2025-une-production-cerealiere-record-de-plus-de-7-millions-de-tonnes/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f09",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "CAN féminine : première victoire historique des Étalons dames",
+      "date": "2026-07-31",
+      "lieu": "Casablanca (Maroc)",
+      "quoi": "Les **Étalons dames** battent la **Tanzanie 2-1** au stade Larbi Zaouli de Casablanca, lors de la deuxième journée du groupe B de la CAN féminine Maroc 2026. **Adèle Kabré** ouvre le score à la 43e minute, **Aisha Mnunka** égalise pour la Tanzanie à la 62e minute, puis la capitaine **Balkissa Sawadogo** donne la victoire à la 80e minute et est élue femme du match. C'est la **première victoire du Burkina Faso en phase finale de CAN féminine**, après la défaite 4-1 contre la Côte d'Ivoire en ouverture.",
+      "pourquoi": "Première victoire de l'histoire en phase finale : c'est le fait sportif burkinabè du mois, avec des noms et un score faciles à retenir.",
+      "aRetenir": "31 juillet 2026 · Burkina Faso 2-1 Tanzanie · Kabré 43e, Sawadogo 80e · première victoire en phase finale de CAN féminine.",
+      "piege": "Ne confonds pas avec les Étalons hommes : ce sont les dames, à la CAN féminine au Maroc. Et ce n'est qu'un match de groupe, pas un titre.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/07/31/can-feminine-2026-le-burkina-faso-bat-la-tanzanie-2-1-premiere-victoire-dans-la-competition/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f10",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "AES : les ministres de la Défense examinent le statut de la Force unifiée",
+      "date": "2026-07-10",
+      "lieu": "Ouagadougou",
+      "quoi": "Les ministres de la Défense des trois pays de la Confédération AES se réunissent à Ouagadougou : le général de division **Célestin Simporé** pour le Burkina Faso, qui préside, le général **Salifou Mody** pour le Niger et le général **Oumar Diarra** pour le Mali. Au centre des travaux : le **projet de statut de la Force unifiée de l'AES**, le texte juridique qui encadre les opérations militaires conjointes contre le terrorisme, dans la feuille de route de l'An 2 de la Confédération.",
+      "pourquoi": "La Force unifiée existe sur le terrain, il lui faut un cadre légal commun : c'est une étape institutionnelle majeure de l'AES, avec trois noms de ministres à connaître.",
+      "aRetenir": "10 juillet 2026 · Ouagadougou · statut de la Force unifiée AES · Simporé, Mody, Diarra.",
+      "piege": "Les ministres examinent et valident le projet de statut : ne dis pas que la Force unifiée est créée ce jour-là, elle est déjà fonctionnelle.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/a-e-s/aes-les-ministres-de-la-defense-examinent-un-projet-de-statut-de-la-force-unifiee/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f11",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "CEDEAO à Lungi : Diomaye Faye président en exercice",
+      "date": "2026-07-19",
+      "lieu": "Lungi (Sierra Leone)",
+      "quoi": "La **69e session ordinaire** de la Conférence des chefs d'État et de gouvernement de la CEDEAO se tient à **Lungi**, en Sierra Leone, couplée au Sommet sur l'avenir de l'intégration régionale. Les chefs d'État signent la Déclaration d'engagement du **Pacte pour l'avenir de l'intégration régionale** et réaffirment le lancement progressif de la monnaie unique **ECO à partir de 2027**. Surtout, deux noms changent : **Bassirou Diomaye Faye**, président du Sénégal, est élu **président en exercice** de la CEDEAO, succédant à Julius Maada Bio ; et le général **Birame Diop**, du Sénégal, est désigné prochain **président de la Commission** à compter du **1er septembre 2026**, après Omar Alieu Touray.",
+      "pourquoi": "Président en exercice et président de la Commission, ce sont les deux postes que les examinateurs demandent. Et le Burkina, le Mali et le Niger n'y siègent plus : ils sont dans l'AES.",
+      "aRetenir": "19 juillet 2026 · Lungi, Sierra Leone · 69e session · Diomaye Faye président en exercice · Birame Diop à la Commission dès le 1er septembre 2026 · ECO dès 2027.",
+      "piege": "Ne confonds pas les deux présidences : Diomaye Faye préside la Conférence des chefs d'État, Birame Diop dirigera la Commission, l'administration. Et l'ECO n'est pas encore en circulation.",
+      "source": {
+        "nom": "CEDEAO (ecowas.int)",
+        "url": "https://www.ecowas.int/la-cedeao-tient-un-sommet-sur-lavenir-de-lintegration-regionale-en-afrique-de-louest-et-la-69e-session-ordinaire-de-la-conference-des-chefs-detat-et-de-gouvernement-en-sierra-leone/?lang=fr",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f12",
+      "zone": "region",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Union africaine : sommet extraordinaire sur la santé à Accra",
+      "date": "2026-07-21",
+      "lieu": "Accra (Ghana)",
+      "quoi": "Chefs d'État et ministres de la Santé se réunissent les **21 et 22 juillet** à **Accra**, au Ghana, pour un **sommet extraordinaire de l'Union africaine consacré à la santé**, sous la présidence du chef de l'État ghanéen **John Dramani Mahama**. L'objectif affiché : mettre fin au **sida et à la tuberculose d'ici 2030**, réduire les décès maternels évitables et bâtir une **souveraineté sanitaire** africaine, fabrication locale de médicaments et de vaccins, pour dépendre moins des financements extérieurs. Le président de la Commission de l'UA, **Mahamoud Ali Youssouf**, appelle à passer « de l'engagement à l'action ».",
+      "pourquoi": "Un sommet extraordinaire, ce n'est pas la réunion ordinaire : le thème santé et l'horizon 2030 sont les deux points à retenir.",
+      "aRetenir": "21-22 juillet 2026 · Accra · sommet extraordinaire UA sur la santé · sida et tuberculose : horizon 2030 · Mahama, Mahamoud Ali Youssouf.",
+      "piege": "Ne confonds pas avec le sommet ordinaire de l'UA à Addis-Abeba : celui-ci est extraordinaire, thématique, et se tient à Accra.",
+      "source": {
+        "nom": "Maliweb",
+        "url": "https://www.maliweb.net/union-africaine-oua/sommet-extraordinaire-de-lunion-africaine-pour-batir-une-souverainete-sanitaire-3118623.html",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f13",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "BCEAO : croissance de l'UEMOA à 6,7 % en 2025, inflation nulle",
+      "date": "2026-07-22",
+      "lieu": "Dakar (Sénégal)",
+      "quoi": "Le gouverneur de la BCEAO, **Jean-Claude Kassi Brou**, présente à Dakar le **rapport annuel 2025** de la Banque centrale. Deux chiffres : la croissance de l'UEMOA atteint **6,7 % en 2025**, contre 6,2 % en 2024 ; et l'inflation moyenne annuelle revient à **0,0 %**, contre 3,5 % en 2024, grâce au repli des prix importés et à une bonne campagne agricole.",
+      "pourquoi": "Ce sont les chiffres officiels de référence pour les huit pays de l'UEMOA, dont le Burkina Faso. Le couple 6,7 % et 0,0 % est très questionnable.",
+      "aRetenir": "22 juillet 2026 · Dakar · rapport annuel 2025 · croissance UEMOA 6,7 % · inflation 0,0 % · Jean-Claude Kassi Brou.",
+      "piege": "Inflation nulle ne veut pas dire prix en baisse : les prix sont restés stables en moyenne. Et les chiffres portent sur 2025, présentés en 2026.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/content/presentation-du-rapport-annuel-2025-de-la-bceao-la-resilience-des-economies-de-lunion-face",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f14",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Coupe du monde 2026 : l'Espagne championne du monde",
+      "date": "2026-07-19",
+      "lieu": "New York New Jersey (États-Unis)",
+      "quoi": "L'**Espagne** remporte la Coupe du monde 2026 en battant l'**Argentine**, tenante du titre, **1-0 après prolongation** en finale au stade de New York New Jersey. Le seul but est marqué par **Ferran Torres** à la **106e minute**. C'est la **deuxième étoile** de la Roja après 2010. Le capitaine **Rodri** reçoit le Ballon d'or du meilleur joueur du tournoi, et l'entraîneur est **Luis de la Fuente**. C'était la première Coupe du monde à 48 équipes, organisée aux États-Unis, au Mexique et au Canada.",
+      "pourquoi": "Le vainqueur de la Coupe du monde est une question d'actualité sportive quasi certaine : pays, score, buteur et minute sont à connaître.",
+      "aRetenir": "19 juillet 2026 · Espagne 1-0 Argentine après prolongation · Ferran Torres, 106e · deuxième étoile après 2010 · 48 équipes.",
+      "piege": "Le but n'est pas marqué dans le temps réglementaire : 0-0 à la fin des 90 minutes, but en prolongation. Et l'Argentine était la tenante du titre.",
+      "source": {
+        "nom": "FIFA",
+        "url": "https://www.fifa.com/fr/tournaments/mens/worldcup/canadamexicousa2026/articles/lespagne-championne-du-monde-par-la-maitrise",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f15",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "BRICS : la médecine traditionnelle entre dans la déclaration des ministres de la Santé",
+      "date": "2026-07-24",
+      "lieu": "Chandigarh (Inde)",
+      "quoi": "La **16e réunion des ministres de la Santé des BRICS**, les 23 et 24 juillet à **Chandigarh**, en Inde, produit une première : la déclaration ministérielle contient une section dédiée à la **médecine traditionnelle, complémentaire et intégrative**, avec la création d'un **groupe d'experts BRICS** sur le sujet. Les BRICS comptent 11 pays, dont trois africains : l'Égypte, l'Éthiopie et l'Afrique du Sud. Le sommet des chefs d'État, lui, est prévu en septembre à New Delhi.",
+      "pourquoi": "Santé et BRICS dans le même fait : retiens le lieu, l'édition de la réunion et la nouveauté, la médecine traditionnelle reconnue officiellement.",
+      "aRetenir": "23-24 juillet 2026 · Chandigarh, Inde · 16e réunion des ministres de la Santé des BRICS · médecine traditionnelle, groupe d'experts créé.",
+      "piege": "Ne confonds pas réunion ministérielle et sommet des chefs d'État : en juillet, ce sont les ministres de la Santé ; le sommet BRICS a lieu en septembre.",
+      "source": {
+        "nom": "OMS (who.int)",
+        "url": "https://www.who.int/news/item/27-07-2026-brics-elevates-traditional-medicine-with-landmark-declaration-and-new-expert-working-group",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-07-f16",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Tour de France 2026 : Pogacar remporte son cinquième Tour",
+      "date": "2026-07-26",
+      "lieu": "Paris (France)",
+      "quoi": "Le Slovène **Tadej Pogacar** remporte le **Tour de France 2026**, parti de Barcelone le 4 juillet et achevé le **26 juillet** sur les Champs-Élysées. C'est son **cinquième Tour**, ce qui l'amène au record de victoires partagé avec Anquetil, Merckx, Hinault et Indurain. Il devance le Belge **Remco Evenepoel** de 6 minutes 26 et le Mexicain **Isaac del Toro** de 9 minutes 42.",
+      "pourquoi": "Cinq Tours, c'est le record historique : le nom du vainqueur et le chiffre cinq sont les deux points à retenir.",
+      "aRetenir": "26 juillet 2026 · Tadej Pogacar, cinquième Tour · Evenepoel deuxième, del Toro troisième · départ de Barcelone.",
+      "piege": "Pogacar ne gagne pas la dernière étape à Paris, remportée par Mathieu van der Poel : il gagne le classement général, ce n'est pas la même chose.",
+      "source": {
+        "nom": "Cycling Weekly",
+        "url": "https://www.cyclingweekly.com/racing/who-is-leading-the-tour-de-france-2026",
+        "mention": ""
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "2 juil. 2026",
+          "verso": "Décret de création de l'Académie technologique du Faso, rattachée à la Présidence."
+        },
+        {
+          "recto": "9 juil. 2026",
+          "verso": "Permis de la mine d'or Bouboulou accordé à la SOPAMIB ; croissance 2025 annoncée à 5,3 %."
+        },
+        {
+          "recto": "10 juil. 2026",
+          "verso": "Résultats du baccalauréat 2026 : 61,54 % de réussite. Ministres de la Défense de l'AES à Ouagadougou."
+        },
+        {
+          "recto": "19 juil. 2026",
+          "verso": "69e session de la CEDEAO à Lungi ; finale de la Coupe du monde, Espagne championne."
+        },
+        {
+          "recto": "21-22 juil. 2026",
+          "verso": "Sommet extraordinaire de l'Union africaine sur la santé à Accra."
+        },
+        {
+          "recto": "22 juil. 2026",
+          "verso": "Rapport annuel 2025 de la BCEAO présenté à Dakar : croissance UEMOA 6,7 %, inflation 0,0 %."
+        },
+        {
+          "recto": "30 juil. 2026",
+          "verso": "Suspension de l'importation de la farine, du couscous et de la semoule."
+        },
+        {
+          "recto": "31 juil. 2026",
+          "verso": "Bilan de l'Offensive agropastorale, couverture céréalière 124,6 % ; première victoire des Étalons dames en CAN féminine."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Bassirou Diomaye Faye",
+          "verso": "Président du Sénégal, élu président en exercice de la CEDEAO le 19 juillet 2026 à Lungi."
+        },
+        {
+          "recto": "Birame Diop",
+          "verso": "Général sénégalais, désigné président de la Commission de la CEDEAO à partir du 1er septembre 2026."
+        },
+        {
+          "recto": "Jean-Claude Kassi Brou",
+          "verso": "Gouverneur de la BCEAO, présente le rapport annuel 2025 le 22 juillet 2026 à Dakar."
+        },
+        {
+          "recto": "Fatoumata Bako/Traoré",
+          "verso": "Ministre déléguée chargée du Budget, présente les chiffres 2025 : croissance 5,3 %, déficit environ 334 milliards."
+        },
+        {
+          "recto": "Célestin Simporé, Salifou Mody, Oumar Diarra",
+          "verso": "Ministres de la Défense du Burkina Faso, du Niger et du Mali, réunis le 10 juillet 2026 sur le statut de la Force unifiée de l'AES."
+        },
+        {
+          "recto": "Mahamoud Ali Youssouf",
+          "verso": "Président de la Commission de l'Union africaine, sommet extraordinaire sur la santé à Accra."
+        },
+        {
+          "recto": "Ferran Torres",
+          "verso": "Buteur de la finale de la Coupe du monde 2026, à la 106e minute, Espagne 1-0 Argentine."
+        },
+        {
+          "recto": "Balkissa Sawadogo",
+          "verso": "Capitaine des Étalons dames, but de la victoire 2-1 contre la Tanzanie le 31 juillet 2026."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "7,27 tonnes",
+          "verso": "Production totale d'or attendue de la mine Bouboulou sur 15 ans, pas par an."
+        },
+        {
+          "recto": "61,54 %",
+          "verso": "Taux de réussite au baccalauréat 2026 au Burkina Faso, 63 455 admis."
+        },
+        {
+          "recto": "124,6 %",
+          "verso": "Taux de couverture des besoins céréaliers, bilan de l'Offensive agropastorale 2023-2025."
+        },
+        {
+          "recto": "7 142 484 tonnes",
+          "verso": "Production céréalière de la campagne 2025-2026."
+        },
+        {
+          "recto": "5,3 %",
+          "verso": "Croissance du Burkina Faso en 2025, contre 4,8 % en 2024."
+        },
+        {
+          "recto": "6,7 % et 0,0 %",
+          "verso": "Croissance et inflation de l'UEMOA en 2025, rapport annuel de la BCEAO."
+        },
+        {
+          "recto": "1 272 emplois",
+          "verso": "Emplois attendus de la mine d'or Bouboulou à Yako."
+        },
+        {
+          "recto": "5",
+          "verso": "Nombre de Tours de France remportés par Tadej Pogacar après l'édition 2026, record partagé."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "ATF : juillet ou novembre ?",
+          "verso": "Créée par décret le 2 juillet 2026, ouverte à Pabré le 23 novembre 2026. Deux dates, deux faits."
+        },
+        {
+          "recto": "Bouboulou : 7,27 tonnes par an ?",
+          "verso": "Non : 7,27 tonnes au total sur 15 ans de durée de vie de la mine."
+        },
+        {
+          "recto": "Diomaye Faye ou Birame Diop ?",
+          "verso": "Faye préside la Conférence des chefs d'État de la CEDEAO ; Diop dirigera la Commission dès le 1er septembre 2026."
+        },
+        {
+          "recto": "Suspension farine : définitive ?",
+          "verso": "Non : jusqu'à nouvel ordre, avec deux mois de transition pour les importations déjà engagées. Le riz n'est pas concerné."
+        },
+        {
+          "recto": "124,6 % : hausse de production ?",
+          "verso": "Non : c'est la couverture des besoins céréaliers. La production passe de 6 072 137 à 7 142 484 tonnes."
+        },
+        {
+          "recto": "Finale du Mondial : but en 90 minutes ?",
+          "verso": "Non : 0-0 à la fin du temps réglementaire, but de Ferran Torres à la 106e minute, en prolongation."
+        },
+        {
+          "recto": "Sommet UA d'Accra : ordinaire ?",
+          "verso": "Non : sommet extraordinaire, consacré à la santé, pas le sommet ordinaire d'Addis-Abeba."
+        },
+        {
+          "recto": "Bac 2026 : 106 004 ou 103 095 ?",
+          "verso": "106 004 inscrits, 103 095 présents. Le taux de 61,54 % se calcule sur les présents."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-07-q01",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la mine d'or Bouboulou, dont le permis d'exploitation a été accordé le 9 juillet 2026, sont vraies ?",
+      "propositions": [
+        "Elle se trouve dans la commune de Yako.",
+        "Sa production attendue est de 7,27 tonnes d'or par an.",
+        "Elle sera exploitée par une entreprise privée étrangère.",
+        "Elle doit créer 1 272 emplois."
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "Ce sont A et D. Bouboulou est à Yako, dans la région de Yaadga, avec 1 272 emplois attendus. B est fausse : les 7,27 tonnes sont la production totale sur 15 ans, pas par an. C est fausse : elle sera exploitée par la SOPAMIB, la société d'État."
+    },
+    {
+      "id": "2026-07-q02",
+      "zone": "burkina",
+      "question": "Quelle production d'or annuelle est attendue de la mine Bouboulou ?",
+      "propositions": [
+        "7,27 tonnes par an",
+        "0,64 tonne par an",
+        "10,77 tonnes par an",
+        "39 tonnes par an"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : les 7,27 tonnes sont la production totale attendue sur 15 ans de durée de vie, pas par an. 10,77, ce sont les millions de tonnes de minerai en réserve, 0,64 la teneur en grammes d'or par tonne de minerai, et 39 les milliards de FCFA de recettes directes attendues."
+    },
+    {
+      "id": "2026-07-q03",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le baccalauréat 2026 au Burkina Faso sont vraies ?",
+      "propositions": [
+        "106 004 candidats étaient présents aux épreuves.",
+        "Le taux national de réussite est de 61,54 %.",
+        "63 455 candidats ont été admis.",
+        "Le taux de réussite a baissé par rapport à 2025."
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "Ce sont B et C. Réussite de 61,54 % et 63 455 admis : le cap des 60 % est franchi. A est fausse : 106 004, c'est le nombre d'inscrits, les présents étaient 103 095. D est fausse : le taux progresse de 4,95 points par rapport à 2025."
+    },
+    {
+      "id": "2026-07-q04",
+      "zone": "burkina",
+      "question": "Combien de candidats étaient présents aux épreuves du baccalauréat 2026 au Burkina Faso ?",
+      "propositions": [
+        "63 455 candidats",
+        "106 004 candidats",
+        "110 095 candidats",
+        "96 004 candidats"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : 103 095 candidats étaient présents. 106 004, c'est le nombre d'inscrits, et 63 455, le nombre d'admis."
+    },
+    {
+      "id": "2026-07-q05",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le bilan de l'Offensive agropastorale présenté le 31 juillet 2026 sont vraies ?",
+      "propositions": [
+        "Le taux de couverture des besoins céréaliers atteint 124,6 %.",
+        "La production céréalière atteint 7 142 484 tonnes pour la campagne 2025-2026.",
+        "124,6 % est la hausse de la production céréalière en un an.",
+        "Plus de 273 milliards de FCFA ont été investis entre 2023 et 2025."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "Ce sont A, B et D. Couverture de 124,6 %, production de 7 142 484 tonnes en 2025-2026, plus de 273 milliards de FCFA investis entre 2023 et 2025. C est fausse : 124,6 %, c'est la couverture des besoins, pas une hausse de production."
+    },
+    {
+      "id": "2026-07-q06",
+      "zone": "burkina",
+      "question": "Que signifie un taux de couverture céréalière de 124,6 % ?",
+      "propositions": [
+        "La production a augmenté de 124,6 % en un an",
+        "124,6 % des terres sont cultivées",
+        "124,6 % des céréales consommées sont importées",
+        "Le pays produit plus de céréales qu'il n'en consomme"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Produire 124,6 % des besoins, c'est produire plus que ce que le pays consomme : c'est le seuil de l'autosuffisance alimentaire dépassé."
+    },
+    {
+      "id": "2026-07-q07",
+      "zone": "burkina",
+      "question": "Lequel de ces produits est concerné par la suspension d'importation du 30 juillet 2026 ?",
+      "propositions": [
+        "Le riz",
+        "Le sucre",
+        "L'huile alimentaire",
+        "Le lait en poudre"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : la suspension concerne la farine, y compris la farine infantile, le couscous et la semoule. Le riz, souvent cité, n'est pas dans la liste."
+    },
+    {
+      "id": "2026-07-q08",
+      "zone": "burkina",
+      "question": "Quel délai de transition ont les opérateurs qui avaient déjà engagé des importations de farine avant le 30 juillet 2026 ?",
+      "propositions": [
+        "Deux semaines",
+        "Un mois",
+        "Deux mois",
+        "Six mois"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Deux mois pour achever les formalités en cours, la suspension valant jusqu'à nouvel ordre."
+    },
+    {
+      "id": "2026-07-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'Académie technologique du Faso sont vraies ?",
+      "propositions": [
+        "Elle a été créée par décret le 23 novembre 2026.",
+        "Elle est rattachée à un ministère.",
+        "Elle a été créée par décret le 2 juillet 2026.",
+        "Elle doit former au pays des ingénieurs dans les technologies de pointe."
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "Ce sont C et D. Créée par décret le 2 juillet 2026, l'Académie doit former des ingénieurs en technologies de pointe : métallurgie, nucléaire, aéronautique, cybersécurité, métiers miniers. A est fausse : le 23 novembre, c'est son ouverture à Pabré. B est fausse : elle est rattachée directement à la Présidence du Faso."
+    },
+    {
+      "id": "2026-07-q10",
+      "zone": "burkina",
+      "question": "Quel taux de croissance le Burkina Faso a-t-il enregistré en 2025, selon les chiffres présentés le 9 juillet 2026 ?",
+      "propositions": [
+        "4,8 %",
+        "6,7 %",
+        "5,3 %",
+        "3,5 %"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. 5,3 % en 2025, contre 4,8 % en 2024. Attention : 6,7 %, c'est la croissance de l'UEMOA, pas celle du Burkina seul."
+    },
+    {
+      "id": "2026-07-q11",
+      "zone": "burkina",
+      "question": "Dans quelle ville l'hôpital mobile de campagne des armées a-t-il été déployé du 12 au 20 juillet 2026 ?",
+      "propositions": [
+        "Dori",
+        "Kaya",
+        "Gaoua",
+        "Fada N'Gourma"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. À Fada N'Gourma, région du Goulmou : plus de 2 000 patients consultés et 38 opérés, gratuitement."
+    },
+    {
+      "id": "2026-07-q12",
+      "zone": "burkina",
+      "question": "Quel était le thème de la 10e édition des JPICC, les 24 et 25 juillet 2026 au Musée national ?",
+      "propositions": [
+        "Les industries culturelles et créatives à l'ère de l'intelligence artificielle",
+        "Le cinéma burkinabè à l'ère du numérique",
+        "Le patrimoine culturel et la jeunesse",
+        "L'artisanat africain vers l'industrialisation"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Le thème exact : culture et intelligence artificielle, défis, opportunités et stratégies d'adaptation. Ne confonds pas avec le SIAO, le salon de l'artisanat."
+    },
+    {
+      "id": "2026-07-q13",
+      "zone": "burkina",
+      "question": "Qui a marqué le but de la victoire des Étalons dames contre la Tanzanie, le 31 juillet 2026 à la CAN féminine ?",
+      "propositions": [
+        "Adèle Kabré",
+        "Balkissa Sawadogo",
+        "Nina Dabilgou",
+        "Aisha Mnunka"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. La capitaine Balkissa Sawadogo marque à la 80e minute le but du 2-1. Adèle Kabré avait ouvert le score, Aisha Mnunka avait égalisé pour la Tanzanie."
+    },
+    {
+      "id": "2026-07-q14",
+      "zone": "region",
+      "question": "Quelles affirmations sur la 69e session de la CEDEAO, le 19 juillet 2026, sont vraies ?",
+      "propositions": [
+        "Elle s'est tenue à Lungi, en Sierra Leone.",
+        "Bassirou Diomaye Faye y a été élu président de la Commission de la CEDEAO.",
+        "Birame Diop y a été désigné président de la Commission de la CEDEAO à partir du 1er septembre 2026.",
+        "La monnaie unique ECO y est entrée en circulation."
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "Ce sont A et C. Session à Lungi le 19 juillet, et Birame Diop désigné à la Commission dès le 1er septembre 2026. B est fausse : Diomaye Faye est élu président en exercice, il préside la Conférence des chefs d'État, pas la Commission. D est fausse : l'ECO doit être lancée progressivement à partir de 2027, elle n'est pas encore en circulation."
+    },
+    {
+      "id": "2026-07-q15",
+      "zone": "region",
+      "question": "À partir de quelle date le général Birame Diop prend-il la présidence de la Commission de la CEDEAO ?",
+      "propositions": [
+        "Le 19 juillet 2026",
+        "Le 1er août 2026",
+        "Le 1er janvier 2027",
+        "Le 19 septembre 2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : Birame Diop prend la présidence de la Commission le 1er septembre 2026, après la fin du mandat d'Omar Alieu Touray. Le 19 juillet, c'est la date de sa désignation à Lungi."
+    },
+    {
+      "id": "2026-07-q16",
+      "zone": "region",
+      "question": "Sur quoi portait la réunion des ministres de la Défense de l'AES, le 10 juillet 2026 à Ouagadougou ?",
+      "propositions": [
+        "La création de la Force unifiée de l'AES",
+        "La monnaie commune de l'AES",
+        "Le projet de statut de la Force unifiée de l'AES",
+        "Le passeport confédéral de l'AES"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. La Force unifiée est déjà fonctionnelle ; les ministres examinent son statut, le cadre juridique des opérations conjointes."
+    },
+    {
+      "id": "2026-07-q17",
+      "zone": "region",
+      "question": "Quelles affirmations sur le sommet de l'Union africaine des 21 et 22 juillet 2026 sont vraies ?",
+      "propositions": [
+        "C'était le sommet ordinaire de l'Union africaine, à Addis-Abeba.",
+        "C'était un sommet extraordinaire consacré à la santé, à Accra.",
+        "Il vise à mettre fin au sida et à la tuberculose d'ici 2030.",
+        "Il était présidé par le chef de l'État ghanéen John Dramani Mahama."
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "Ce sont B, C et D. Sommet extraordinaire sur la santé à Accra, horizon 2030 pour le sida et la tuberculose, sous la présidence de John Dramani Mahama. A est fausse : ce n'est pas le sommet ordinaire d'Addis-Abeba, c'est un sommet extraordinaire et thématique."
+    },
+    {
+      "id": "2026-07-q18",
+      "zone": "region",
+      "question": "Quelles affirmations sur le rapport annuel 2025 de la BCEAO, présenté le 22 juillet 2026, sont vraies ?",
+      "propositions": [
+        "La croissance de l'UEMOA a été de 5,3 % en 2025.",
+        "La croissance de l'UEMOA a été de 6,7 % en 2025.",
+        "L'inflation moyenne de l'UEMOA a été de 3,5 % en 2025.",
+        "L'inflation moyenne de l'UEMOA a été de 0,0 % en 2025."
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "Ce sont B et D. Pour l'UEMOA en 2025 : croissance de 6,7 % et inflation moyenne nulle. A est fausse : 5,3 %, c'est la croissance du Burkina Faso seul. C est fausse : 3,5 %, c'était l'inflation de 2024."
+    },
+    {
+      "id": "2026-07-q19",
+      "zone": "international",
+      "question": "Quelles affirmations sur la finale de la Coupe du monde 2026 sont vraies ?",
+      "propositions": [
+        "L'Espagne a battu l'Argentine 1-0 après prolongation.",
+        "Ferran Torres a marqué le seul but à la 106e minute.",
+        "C'est la deuxième étoile de l'Espagne, après 2010.",
+        "C'était la première Coupe du monde à 48 équipes, organisée aux États-Unis, au Mexique et au Canada."
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Ce sont A, B, C et D. Espagne 1-0 Argentine après prolongation, but de Ferran Torres à la 106e minute, deuxième étoile après 2010, première édition à 48 équipes. Retiens le piège : 0-0 à la fin des 90 minutes, le but tombe en prolongation."
+    },
+    {
+      "id": "2026-07-q20",
+      "zone": "international",
+      "question": "Combien de Coupes du monde l'Espagne compte-t-elle après sa victoire de 2026 ?",
+      "propositions": [
+        "Une",
+        "Trois",
+        "Quatre",
+        "Deux"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Deux étoiles : 2010 et 2026. Ne confonds pas avec les titres de champion d'Europe."
+    },
+    {
+      "id": "2026-07-q21",
+      "zone": "international",
+      "question": "Où s'est tenue la 16e réunion des ministres de la Santé des BRICS, les 23 et 24 juillet 2026 ?",
+      "propositions": [
+        "Chandigarh",
+        "New Delhi",
+        "Rio de Janeiro",
+        "Kazan"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. À Chandigarh, en Inde. New Delhi accueillera le sommet des chefs d'État en septembre : ne confonds pas les deux rendez-vous."
+    },
+    {
+      "id": "2026-07-q22",
+      "zone": "international",
+      "question": "Combien de Tours de France Tadej Pogacar a-t-il remportés après sa victoire du 26 juillet 2026 ?",
+      "propositions": [
+        "Trois",
+        "Cinq",
+        "Quatre",
+        "Six"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Cinq Tours, le record partagé avec Anquetil, Merckx, Hinault et Indurain."
+    }
+  ]
+}

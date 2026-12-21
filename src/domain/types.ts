@@ -30,19 +30,42 @@ export interface Qcm {
       réponses n'est correcte » est ajoutée par l'interface sur chaque
       question, en ligne discrète sans lettre. */
   propositions: string[];
-  /** 0 à 3 : proposition A à D. 4 (AUCUNE_INDEX) : aucune des
-      propositions A-D n'est correcte. */
-  bonneReponse: number;
+  /** Indices des propositions justes, triés, parmi 0 à 3 (A à D).
+      Le nombre de justes varie : 1 le plus souvent, parfois 2, 3 ou
+      4 (toutes justes). Tableau vide : aucune proposition A-D n'est
+      correcte, c'est la ligne « Aucune de ces réponses n'est
+      correcte » qui est la bonne réponse. */
+  bonnesReponses: number[];
   explication: string;
 }
 
 export const AUCUNE_INDEX = 4;
 export const AUCUNE_LABEL = "Aucune de ces réponses n'est correcte";
 
-/** Libellé complet de la bonne réponse, bilan et verdict compris. */
+/** Lettres des propositions justes, par exemple « A et C ». */
+export function lettresJustes(q: Qcm): string {
+  const lettres = q.bonnesReponses.map((i) => 'ABCD'[i]);
+  if (lettres.length === 0) return AUCUNE_LABEL;
+  if (lettres.length === 1) return lettres[0];
+  return `${lettres.slice(0, -1).join(', ')} et ${lettres[lettres.length - 1]}`;
+}
+
+/** Libellé complet des bonnes réponses, bilan et verdict compris. */
 export function libelleBonneReponse(q: Qcm): string {
-  if (q.bonneReponse === AUCUNE_INDEX) return AUCUNE_LABEL;
-  return `${'ABCD'[q.bonneReponse]} : ${q.propositions[q.bonneReponse]}`;
+  if (q.bonnesReponses.length === 0) return AUCUNE_LABEL;
+  if (q.bonnesReponses.length === 4) return 'A, B, C et D : toutes les propositions sont justes';
+  return q.bonnesReponses
+    .map((i) => `${'ABCD'[i]} : ${q.propositions[i]}`)
+    .join(' · ');
+}
+
+/** Notation sur l'ensemble exact : sélection [4] = « aucune » choisie. */
+export function selectionJuste(selection: number[] | undefined, q: Qcm): boolean {
+  if (!selection || selection.length === 0) return false;
+  if (selection.includes(AUCUNE_INDEX)) return q.bonnesReponses.length === 0;
+  const triee = [...selection].sort((a, b) => a - b);
+  return triee.length === q.bonnesReponses.length
+    && triee.every((v, i) => v === q.bonnesReponses[i]);
 }
 
 export interface CarteRevision { recto: string; verso: string }
@@ -102,7 +125,9 @@ export interface SessionQcm {
   titre: string;
   ids: string[];
   index: number;
-  reponses: Record<string, number>;
+  /** Sélection par question : indices A-D cochés, ou [4] pour
+      « Aucune de ces réponses n'est correcte » (exclusive). */
+  reponses: Record<string, number[]>;
   validees: string[];
   demarreeLe: string;
   terminee: boolean;

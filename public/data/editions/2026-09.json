@@ -1,0 +1,1014 @@
+{
+  "id": "2026-09",
+  "type": "mois",
+  "titre": "Septembre 2026",
+  "debut": "2026-09-01",
+  "fin": "2026-09-30",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "RAFFINOR-BF inaugurée le 28 septembre : première raffinerie d'or du Burkina, plus de 11 milliards FCFA, capacité annoncée de 164 tonnes par an puis 515.",
+      "probabilite": 5
+    },
+    {
+      "texte": "TEXFORCES-BF inauguré le 9 septembre à Bobo-Dioulasso : les uniformes des FDS et des VDP cousus au Burkina, 17 milliards FCFA.",
+      "probabilite": 5
+    },
+    {
+      "texte": "ONG : au moins 80 % de leurs ressources doivent aller directement au terrain, décision du Conseil des ministres du 24 septembre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Projet de nouveau Code de la santé publique adopté en Conseil des ministres le 24 septembre, pour remplacer le texte de 1994.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Maroc : le PAM gagne les législatives du 23 septembre, et Fatima Ezzahra El Mansouri devient le 29 septembre la première femme Première ministre du pays.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Éliminatoires CAN 2027 : les Étalons commencent avec 4 points, nul 1-1 contre le Bénin puis victoire 1-0 contre la Centrafrique.",
+      "probabilite": 4
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-09-f01",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "TEXFORCES-BF : les uniformes des forces cousus au Burkina",
+      "date": "2026-09-09",
+      "lieu": "Logofourousso, Bobo-Dioulasso",
+      "quoi": "Retiens l'idée simple : le coton burkinabè ne part plus seulement à l'étranger, il devient des tenues ici même. Le président du Faso, le capitaine Ibrahim Traoré, a inauguré le complexe industriel textile des Forces du Burkina Faso, **TEXFORCES-BF**, chargé de confectionner les uniformes des Forces de défense et de sécurité et des Volontaires pour la défense de la Patrie, et aussi des vêtements pour les civils. Le complexe, lancé en **avril 2024**, représente un investissement de **17 milliards de FCFA** sur environ **30 hectares**. Ses capacités annoncées sont grandes : jusqu'à **20 millions de mètres de tissu** tissés par an et **4 à 6 millions de tenues**.",
+      "pourquoi": "C'est la transformation locale en acte : matière première burkinabè, usine burkinabè, tenues pour les forces burkinabè. Au concours, le nom, la ville et le chiffre de 17 milliards sont les repères.",
+      "aRetenir": "9 septembre 2026 · Logofourousso, Bobo-Dioulasso · 17 milliards FCFA · uniformes FDS et VDP · coton transformé sur place.",
+      "piege": "Ne le place pas à Ouagadougou : c'est à Bobo-Dioulasso. Et il ne coud pas que des uniformes, il produit aussi pour les civils.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/inauguration-du-complexe-industriel-texforces-bf-un-symbole-de-souverainete-hautement-strategique-et-politique/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f02",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "Électrification : un projet de plus de 104 milliards FCFA",
+      "date": "2026-09-10",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Comprends d'abord l'objectif : amener le courant à beaucoup plus de Burkinabè. Le Conseil des ministres, réuni à Bobo-Dioulasso sous la présidence du capitaine Ibrahim Traoré, a autorisé le financement d'initiatives pour accroître la capacité énergétique du pays. Le ministre de l'Énergie, des Mines et des Carrières, **Yacouba Zabré Gouba**, annonce un projet de **plus de 104 milliards FCFA** pour renforcer la **SONABEL** et la nouvelle Agence **Faso Vêenem**, avec un but clair : atteindre **70 % de taux d'électrification à l'horizon 2030** et réduire la dépendance énergétique.",
+      "pourquoi": "Deux chiffres suffisent à retenir le fait : 104 milliards et 70 % en 2030. C'est le genre de couple montant-objectif que les examinateurs aiment.",
+      "aRetenir": "10 septembre 2026 · plus de 104 milliards FCFA · SONABEL et Faso Vêenem · objectif 70 % d'électrification en 2030.",
+      "piege": "C'est une autorisation de financement, pas de l'électricité déjà livrée. Et 70 %, c'est l'objectif de 2030, pas le taux d'aujourd'hui.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/conseil-des-ministres-du-10-septembre-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f03",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Université Nazi-Boni : un amphithéâtre de 1 200 places inauguré",
+      "date": "2026-09-11",
+      "lieu": "Nasso, Bobo-Dioulasso",
+      "quoi": "Imagine des étudiants qui suivent le cours assis, au lieu de rester debout ou dehors : c'est le sens de ce bâtiment. Le président du Faso a inauguré à l'Université Nazi-Boni un complexe d'amphithéâtres construit dans le cadre de l'**Initiative présidentielle pour une Éducation de Qualité pour tous (IPEQ)**. Il compte un grand amphithéâtre de **1 200 places**, **4 mini-amphithéâtres de 210 places** et **6 laboratoires** modernes, pour une capacité globale annoncée d'environ **3 257 personnes**. Ce complexe fait partie d'une première série de **12 infrastructures** en construction dans le pays.",
+      "pourquoi": "L'IPEQ est un sigle à connaître, et 1 200 places est le chiffre qui marque. Le fait montre l'investissement de l'État dans l'enseignement supérieur.",
+      "aRetenir": "11 septembre 2026 · Université Nazi-Boni, Bobo-Dioulasso · 1 200 places · IPEQ · capacité globale 3 257 personnes.",
+      "piege": "Ne confonds pas les 1 200 places du grand amphithéâtre avec les 3 257 places de tout le complexe.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/modernisation-des-infrastructures-academiques-le-camarade-capitaine-ibrahim-traore-inaugure-un-amphitheatre-de-1-200-places/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f04",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Santé animale : plus de 2 milliards FCFA pour vacciner le cheptel",
+      "date": "2026-09-19",
+      "lieu": "Kombissiri",
+      "quoi": "Retiens ceci : un animal malade, c'est le revenu de l'éleveur qui tombe. Le ministre d'État chargé de l'Agriculture, le commandant **Ismaël Sombié**, et le ministre délégué chargé des Ressources animales, **Amadou Dicko**, ont lancé conjointement les campagnes de déparasitage, de vaccination, d'insémination artificielle et d'identification numérique des animaux. Les cibles sont énormes : plus de **18 millions de volailles**, **5 millions de bovins** et plus de **5 millions de petits ruminants** à vacciner, pour un coût global de **plus de 2 milliards FCFA**, avec des vaccinations fortement subventionnées, jusqu'à la gratuité.",
+      "pourquoi": "L'élevage fait vivre des millions de Burkinabè. Les trois chiffres de cibles et le nom de Kombissiri sont les repères de QCM.",
+      "aRetenir": "19 septembre 2026 · Kombissiri · plus de 2 milliards FCFA · 18 millions de volailles, 5 millions de bovins, 5 millions de petits ruminants.",
+      "piege": "Ce sont des cibles de campagne annoncées au lancement, pas des résultats déjà obtenus.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/09/20/sante-animale-plus-de-2-milliards-fcfa-mobilises-pour-vacciner-inseminer-et-identifier-le-cheptel/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f05",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "SITHO 2026 : la 16e édition du salon du tourisme à Ouagadougou",
+      "date": "2026-09-22",
+      "lieu": "Parc d'exposition du SIAO, Ouagadougou",
+      "quoi": "Ne confonds pas les deux salons : le **SIAO**, c'est l'artisanat ; le **SITHO**, c'est le tourisme et l'hôtellerie. Le Premier ministre, Rimtalba Jean Emmanuel Ouédraogo, a ouvert la **16e édition du SITHO**, du **22 au 27 septembre**, sur le thème « Financement des projets structurants : un levier pour le développement du tourisme ». Le **Mali et le Niger** étaient les pays invités spéciaux, et la région du **Guiriko** était mise à l'honneur. À la clôture, le bilan faisait état de **138 stands** d'exposition professionnelle.",
+      "pourquoi": "Le SITHO fait partie des grands rendez-vous culturels et économiques du pays, comme le FESPACO et le SIAO. L'édition, le thème et les invités spéciaux sont questionnables.",
+      "aRetenir": "22 au 27 septembre 2026 · 16e édition du SITHO · Mali et Niger invités spéciaux · région du Guiriko à l'honneur.",
+      "piege": "SITHO n'est pas SIAO : tourisme et hôtellerie d'un côté, artisanat de l'autre, même si le salon se tient au parc d'exposition du SIAO.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/salon-international-du-tourisme-et-de-lhotellerie-de-ouagadougou-la-16e-edition-ouvre-ses-portes/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f06",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "315 Martyrs et 10 Invalides de la Nation reconnus par décret",
+      "date": "2026-09-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Derrière ces deux chiffres, il y a des vies données pour le pays. Le Conseil des ministres a adopté deux décrets, en application de la **loi du 10 juin 2022** portant statut de martyr et d'invalide de la Nation : la qualité de **Martyr de la Nation** est reconnue à **315 personnes**, et celle d'**Invalide de la Nation** à **10 personnes**. Le porte-parole du gouvernement, Pingdwendé Gilbert Ouédraogo, a expliqué qu'il s'agit de rendre hommage aux citoyens qui se sont illustrés par leur bravoure et leur sacrifice.",
+      "pourquoi": "C'est la reconnaissance officielle de l'État envers ceux qui sont tombés ou ont été blessés pour la Nation. Les chiffres 315 et 10, et la loi de 2022, sont à retenir.",
+      "aRetenir": "24 septembre 2026 · 315 Martyrs de la Nation · 10 Invalides de la Nation · loi du 10 juin 2022.",
+      "piege": "Ne inverse pas les chiffres : 315 martyrs, 10 invalides. Et la loi date de 2022, les décrets de reconnaissance sont de septembre 2026.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/09/24/conseil-des-ministres-du-24-septembre-2026-le-gouvernement-officialise-les-statuts-de-315-martyrs-et-10-invalides-de-la-nation-et-met-fin-au-laisser-faire-pour-les-associations-et-ong/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f07",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "ONG au Burkina : au moins 80 % des ressources pour le terrain",
+      "date": "2026-09-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends la règle avec un exemple simple : si une ONG reçoit 100 francs, au moins **80 francs** doivent aller directement aux investissements sur le terrain, pas dans les bureaux et les frais. Le Conseil des ministres a adopté deux décrets qui encadrent les ONG et associations de développement : un **accord-cadre** obligatoire pour les associations de droit burkinabè, et une **convention de siège** pour les entités étrangères. Le ministre de l'Économie et des Finances, **Aboubakar Nakanabo**, l'a dit clairement : les financements doivent respecter les priorités nationales et produire un impact réel.",
+      "pourquoi": "C'est une décision de souveraineté qui peut tomber au concours : le chiffre de 80 % est simple, net, mémorisable.",
+      "aRetenir": "24 septembre 2026 · au moins 80 % des ressources des ONG pour le terrain · accord-cadre pour les associations burkinabè, convention de siège pour les étrangères.",
+      "piege": "Ne inverse pas les deux documents : accord-cadre pour les Burkinabè, convention de siège pour les étrangères. Et 80 %, c'est un minimum, pas un maximum.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/09/24/conseil-des-ministres-du-24-septembre-2026-le-gouvernement-officialise-les-statuts-de-315-martyrs-et-10-invalides-de-la-nation-et-met-fin-au-laisser-faire-pour-les-associations-et-ong/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f08",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Nouveau Code de la santé publique : le texte de 1994 relu",
+      "date": "2026-09-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Le texte qui organise la santé au Burkina date de **1994** : plus de trente ans. Le Conseil des ministres a examiné et adopté un projet de loi portant nouveau **Code de la santé publique**, relecture de la loi du **19 mai 1994**. Le ministre de la Santé, **Robert Lucien Jean-Claude Kargougou**, parle d'un cadre devenu obsolète. Les nouveautés annoncées : don d'organes, soins palliatifs à tous les niveaux, **corps de réserve sanitaire**, dossier médical personnel, santé numérique avec télémédecine et e-pharmacie, et **identifiant de santé unique** pour chaque citoyen. Le texte part maintenant à l'Assemblée législative du Peuple.",
+      "pourquoi": "Remplacer un code de plus de trente ans, c'est une réforme majeure. La date de 1994 et les innovations comme le corps de réserve sanitaire sont les repères.",
+      "aRetenir": "24 septembre 2026 · projet de Code de la santé publique · remplace la loi du 19 mai 1994 · corps de réserve sanitaire · identifiant de santé unique.",
+      "piege": "Attention au piège : le Conseil des ministres a adopté le projet de loi, mais la loi définitive doit encore passer devant l'Assemblée législative du Peuple. Ne dis pas que le nouveau code est déjà en vigueur.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-du-conseil-des-ministres-du-24-septembre-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f09",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Éliminatoires CAN 2027 : les Étalons démarrent avec 4 points",
+      "date": "2026-09-25",
+      "lieu": "Ouagadougou et Casablanca",
+      "quoi": "Deux matchs, deux visages. Pour leur entrée dans les éliminatoires de la **CAN 2027**, les Étalons ont d'abord été tenus en échec par le **Bénin, 1-1**, au stade du 4-Août : penalty de **Franck Lassina Traoré**, puis égalisation béninoise aussi sur penalty, par Aiyegun Tosin. Trois jours plus tard, à Casablanca, ils se sont repris en battant la **Centrafrique 1-0**, grâce à **Aboubacar Camara**, entré en cours de jeu et buteur presque aussitôt. Bilan après deux journées : **4 points** dans le groupe F, sous le sélectionneur **Amir Abdou**.",
+      "pourquoi": "C'est le début du chemin qui mènera à la qualification de novembre. Les deux scores et le total de 4 points sont à retenir.",
+      "aRetenir": "25 septembre : Burkina 1-1 Bénin · 28 septembre : Centrafrique 0-1 Burkina · 4 points après deux journées · groupe F.",
+      "piege": "Ne dis pas que les Étalons ont gagné leurs deux matchs : un nul à domicile, une victoire à l'extérieur. Et le match contre la Centrafrique s'est joué à Casablanca, pas à Bangui.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/09/27/eliminatoires-can-2027-burkina-faso-benin-1-1-les-etalons-passent-a-cote-de-leur-objectif/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f10",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "RAFFINOR-BF : la première raffinerie d'or du Burkina inaugurée",
+      "date": "2026-09-28",
+      "lieu": "Ouagadougou",
+      "quoi": "C'est le fait du mois, retiens-le bien : l'or burkinabè va désormais être raffiné au Burkina. Le président du Faso, le capitaine Ibrahim Traoré, a inauguré **RAFFINOR-BF**, la **première raffinerie d'or** du pays. L'investissement dépasse **11 milliards FCFA**, mobilisés par l'État à travers la Société nationale des substances précieuses, la **SONASP**, avec des partenaires privés nationaux. La capacité annoncée est de **164 tonnes d'or par an** pour la première phase, et elle doit passer à **515 tonnes par an** avec la deuxième phase. La pureté annoncée des lingots est de **99,99 %**. Le directeur général est **Adama Sawadogo**, et la première pierre avait été posée le **18 novembre 2023**.",
+      "pourquoi": "Transformer sur place au lieu d'exporter brut : c'est le cœur de la souveraineté minière. Tous les chiffres de cette fiche peuvent tomber au QCM.",
+      "aRetenir": "28 septembre 2026 · RAFFINOR-BF, première raffinerie d'or · plus de 11 milliards FCFA · 164 tonnes par an, puis 515 · pureté annoncée 99,99 %.",
+      "piege": "Ne confonds pas les deux capacités : 164 tonnes aujourd'hui, 515 tonnes à terme. Et ce n'est pas une mine, c'est une raffinerie : elle transforme l'or, elle ne l'extrait pas. Et 164 tonnes comme 99,99 % sont les chiffres annoncés à l'inauguration, pas une production déjà mesurée.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/09/28/souverainete-miniere-le-president-du-faso-inaugure-la-premiere-raffinerie-dor/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f11",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "CEDEAO : le général Birame Diop prend la tête de la Commission",
+      "date": "2026-09-01",
+      "lieu": "Abuja, Nigeria",
+      "quoi": "Un nouveau patron pour la Commission de la CEDEAO. Le général sénégalais **Birame Diop**, ancien ministre des Forces armées du Sénégal, est entré en fonction comme **président de la Commission de la CEDEAO**, au siège d'Abuja, pour un mandat qui court jusqu'en **2030**. Il avait été désigné le **19 juillet 2026** lors du 69e sommet ordinaire de l'organisation, en Sierra Leone, où il était le seul candidat. Le Sénégal cumule alors deux responsabilités : le président **Bassirou Diomaye Faye** assure la présidence en exercice de la CEDEAO, et Birame Diop conduit sa Commission.",
+      "pourquoi": "Même si le Burkina a quitté la CEDEAO, ses dirigeants et ses décisions restent des questions classiques de concours. Le nom Birame Diop est le repère.",
+      "aRetenir": "1er septembre 2026 · Birame Diop, président de la Commission de la CEDEAO · mandat jusqu'en 2030 · siège à Abuja.",
+      "piege": "Ne confonds pas les deux fauteuils : Diomaye Faye préside la Conférence des chefs d'État, Birame Diop préside la Commission, l'organe exécutif.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/people/h-e-general-birame-diop/?lang=fr",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f12",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "BCEAO en septembre : le taux directeur maintenu à 3,00 %",
+      "date": "2026-09-09",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Quand la BCEAO bouge son taux directeur, c'est le prix de l'argent qui bouge dans toute l'UEMOA. Cette fois, elle n'a pas bougé : le Comité de politique monétaire a maintenu le principal taux directeur à **3,00 %** et le taux du guichet de prêt marginal à **5,00 %**, des niveaux en vigueur depuis le **16 mars 2026**. La BCEAO prévoit pour 2026 une croissance de **6,1 %** et une inflation moyenne de **1,0 %** dans l'Union, après 0,0 % en 2025.",
+      "pourquoi": "Le taux directeur de la BCEAO est une question d'économie classique. 3,00 % et la date du 9 septembre sont les repères.",
+      "aRetenir": "9 septembre 2026 · taux directeur BCEAO maintenu à 3,00 % · guichet de prêt marginal 5,00 % · croissance UEMOA prévue 6,1 % en 2026.",
+      "piege": "Maintenu ne veut pas dire baissé : le taux reste à 3,00 %, il ne change pas.",
+      "source": {
+        "nom": "Abidjan.net",
+        "url": "https://news.abidjan.net/articles/749166/uemoa-la-bceao-maintient-son-principal-taux-directeur-a-3-officiel",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f13",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "AES : première Semaine de l'énergie, des mines et des hydrocarbures",
+      "date": "2026-09-15",
+      "lieu": "Ouagadougou",
+      "quoi": "Trois pays, une même richesse sous le sol, et une volonté commune : ne plus seulement extraire, mais transformer. Le Mali, le Burkina Faso et le Niger ont ouvert la **première Semaine de l'énergie, des mines et des hydrocarbures de l'AES, la SEMH-AES**, couplée à la **8e Semaine des activités minières d'Afrique de l'Ouest, la SAMAO**. Plus de **2 000 professionnels** y ont débattu de la gouvernance des ressources extractives, sous la présidence du Premier ministre burkinabè, Rimtalba Jean Emmanuel Ouédraogo. L'idée forte : l'or, le lithium, l'uranium et le pétrole ne sont un atout que s'ils sont sécurisés et transformés localement.",
+      "pourquoi": "C'est l'AES économique en action, pas seulement l'AES militaire. Les sigles SEMH-AES et SAMAO sont à connaître.",
+      "aRetenir": "15 septembre 2026 · première SEMH-AES à Ouagadougou · couplée à la 8e SAMAO · plus de 2 000 professionnels.",
+      "piege": "C'est la première édition de la SEMH-AES, mais la huitième de la SAMAO : ne mélange pas les numéros.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/09/17/energie-mines-petrole-le-burkina-le-mali-et-le-niger-accelerent-lharmonisation-de-leurs-politiques-au-sein-de-laes/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "AES : un protocole pour gérer ensemble les frontières communes",
+      "date": "2026-09-16",
+      "lieu": "Ouagadougou",
+      "quoi": "Une frontière mal gérée, ce sont des populations abandonnées et des trafics qui passent. Les trois pays de l'AES ont validé et adopté un **Protocole additionnel au Traité de la Confédération des États du Sahel, relatif à la coopération transfrontalière**, et une décision créant un **cadre de concertation** entre les autorités administratives des régions frontalières. La cérémonie de clôture a été présidée par le ministre d'État chargé de l'Administration territoriale, **Émile Zerbo**, représentant le Premier ministre. Une feuille de route et un plan d'actions ont été présentés.",
+      "pourquoi": "C'est une étape juridique concrète de la Confédération : les trois États s'engagent à gérer ensemble leurs zones frontalières.",
+      "aRetenir": "16 septembre 2026 · protocole additionnel AES sur la coopération transfrontalière · cadre de concertation des régions frontalières · Émile Zerbo.",
+      "piege": "Ce protocole s'ajoute au Traité de la Confédération, il ne le remplace pas : c'est pour cela qu'on dit « additionnel ».",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/a-e-s/espace-aes-une-feuille-de-route-adoptee-pour-le-renforcement-de-la-cooperation-transfrontaliere/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Maroc : le PAM gagne les législatives, une femme Première ministre",
+      "date": "2026-09-23",
+      "lieu": "Rabat, Maroc",
+      "quoi": "Deux faits en un, et le deuxième est historique. Aux élections législatives du **23 septembre**, le **Parti Authenticité et Modernité, le PAM**, arrive en tête avec **97 sièges sur 395** à la Chambre des représentants, devant le RNI, 66 sièges, et l'Istiqlal, 65 sièges. La participation tombe à environ **38 %**, son plus bas niveau depuis des années. Le **29 septembre**, le roi **Mohammed VI** nomme **Fatima Ezzahra El Mansouri**, dirigeante du PAM et maire de Marrakech, au poste de Première ministre : c'est la **première femme** à diriger le gouvernement marocain.",
+      "pourquoi": "Une première femme cheffe de gouvernement dans un pays africain, c'est exactement le genre de fait que les examinateurs retiennent, avec le nom et la date.",
+      "aRetenir": "23 septembre 2026 · PAM en tête, 97 sièges sur 395 · 29 septembre : Fatima Ezzahra El Mansouri nommée Première ministre, première femme au Maroc.",
+      "piege": "Le PAM gagne mais n'a pas la majorité absolue tout seul : 97 sièges, loin des 198 nécessaires. Et la nomination de la Première ministre est le 29 septembre, pas le jour du vote.",
+      "source": {
+        "nom": "Union interparlementaire (Parline)",
+        "url": "https://data.ipu.org/fr/parliament/MA/MA-LC01/election/MA-LC01-E20260923/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f16",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "AES à l'ONU : la Confédération plaide sa cause devant le monde",
+      "date": "2026-09-25",
+      "lieu": "New York, États-Unis",
+      "quoi": "La Confédération des États du Sahel est allée défendre sa vision là où le monde entier écoute. En marge de la **81e Assemblée générale de l'ONU**, la délégation de l'AES a organisé un événement parallèle de haut niveau, devant une salle pleine de partenaires bilatéraux et multilatéraux. L'équipe réunissait le Premier ministre du Niger, **Ali Mahaman Lamine Zeine**, et les ministres des Affaires étrangères des trois pays, avec le Burkinabè **Karamoko Jean Marie Traoré** à la modération. Le message : paix et développement avec les peuples du Sahel, dans le respect de leur souveraineté, et une Confédération ouverte aux partenariats.",
+      "pourquoi": "C'est la diplomatie unifiée de l'AES en action. La date, le lieu et les noms des trois ministres sont les repères.",
+      "aRetenir": "25 septembre 2026 · événement AES en marge de la 81e Assemblée générale de l'ONU · Ali Mahaman Lamine Zeine · Karamoko Jean Marie Traoré à la modération.",
+      "piege": "Cet événement se tient en marge de l'Assemblée générale, ce n'est pas un discours devant l'Assemblée elle-même.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/09/27/confederation-aes-une-offensive-diplomatique-reussie-au-siege-de-lonu/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f17",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Suède : la gauche gagne les législatives sans pouvoir gouverner",
+      "date": "2026-09-13",
+      "lieu": "Stockholm, Suède",
+      "quoi": "Gagner les élections ne suffit pas toujours pour gouverner, la Suède vient de le montrer. Aux législatives du **13 septembre**, le bloc de centre-gauche mené par **Magdalena Andersson** remporte **176 sièges sur 349** au Riksdag, le Parlement suédois, contre 173 pour le bloc de droite du Premier ministre sortant, **Ulf Kristersson**. Le Parti social-démocrate arrive en tête avec **99 sièges**. Kristersson démissionne le **17 septembre**, mais le 28 septembre, Magdalena Andersson renonce à former un gouvernement, faute de soutiens suffisants.",
+      "pourquoi": "C'est un bel exemple de régime parlementaire : majorité de sièges ne veut pas dire gouvernement automatique.",
+      "aRetenir": "13 septembre 2026 · bloc de gauche 176 sièges sur 349 · Parti social-démocrate 99 sièges · Kristersson démissionne le 17 septembre.",
+      "piege": "Le bloc de gauche gagne en sièges, mais sa cheffe renonce à former le gouvernement dès le 28 septembre : ne dis pas qu'elle devient Première ministre en septembre.",
+      "source": {
+        "nom": "Union interparlementaire (Parline)",
+        "url": "https://data.ipu.org/fr/parliament/SE/SE-LC01/election/SE-LC01-E20260913/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f18",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "BCE et Fed relèvent leurs taux face à l'inflation de l'énergie",
+      "date": "2026-09-16",
+      "lieu": "Francfort et Washington",
+      "quoi": "Deux banques centrales, le même geste, à six jours d'intervalle. Le **10 septembre**, la **Banque centrale européenne** relève ses taux directeurs de **25 points de base** : le taux de la facilité de dépôt passe à **2,50 %**. Le **16 septembre**, la **Réserve fédérale américaine, la Fed**, relève aussi son taux de 25 points de base, portant sa fourchette cible à **3,75 %-4,00 %** : c'est sa **première hausse depuis 2023**, votée à l'unanimité, sous la présidence de **Kevin Warsh**. La cause commune : une inflation nourrie par le renchérissement de l'énergie.",
+      "pourquoi": "Les décisions de la BCE et de la Fed influencent le crédit et les prix partout, y compris en Afrique. Les deux dates et les deux taux sont à retenir.",
+      "aRetenir": "10 septembre : BCE, taux de dépôt 2,50 % · 16 septembre : Fed, fourchette 3,75 %-4,00 %, première hausse depuis 2023.",
+      "piege": "Ne confonds pas les deux banques : la BCE d'abord, le 10, la Fed ensuite, le 16. Et 25 points de base, c'est 0,25 point de pourcentage.",
+      "source": {
+        "nom": "Crédit Agricole, Études économiques",
+        "url": "https://etudes-economiques.credit-agricole.com/s3-b-dj-prod-drupal-internet/s3fs-public/document/documents-2026-09/Persp26-180-Monde-Hebdo-20260918.pdf",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-09-f19",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "81e Assemblée générale de l'ONU : restaurer la confiance",
+      "date": "2026-09-22",
+      "lieu": "New York, États-Unis",
+      "quoi": "Chaque septembre, les dirigeants du monde se retrouvent à New York. La **81e session de l'Assemblée générale des Nations Unies** s'est ouverte le **8 septembre**, et son débat général, avec chefs d'État et de gouvernement, s'est tenu du **22 au 28 septembre**. Le thème de la session : « **Restaurer la confiance, gérer la transformation : une ONU au service de tous** ». Le président de l'Assemblée générale est le Bangladais **Khalilur Rahman**. À la clôture, il a relevé que le mot le plus revenu dans les discours des gouvernements était « **paix** ».",
+      "pourquoi": "Le numéro de session, le thème et le nom du président sont des questions classiques de culture générale et de concours.",
+      "aRetenir": "81e session de l'Assemblée générale de l'ONU · débat général du 22 au 28 septembre 2026 · thème : restaurer la confiance · président Khalilur Rahman.",
+      "piege": "La session s'ouvre le 8 septembre, mais le débat général des chefs d'État commence le 22 : deux dates différentes pour le même événement.",
+      "source": {
+        "nom": "Centre régional d'information de l'ONU (UNRIC)",
+        "url": "https://unric.org/fr/lassemblee-generale-des-nations-unies-en-sept-questions-2/",
+        "mention": ""
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er sept. 2026",
+          "verso": "Birame Diop entre en fonction comme président de la Commission de la CEDEAO, à Abuja."
+        },
+        {
+          "recto": "9 sept. 2026",
+          "verso": "Inauguration de TEXFORCES-BF à Bobo-Dioulasso ; la BCEAO maintient son taux directeur à 3,00 %."
+        },
+        {
+          "recto": "10 sept. 2026",
+          "verso": "Projet d'électrification de plus de 104 milliards FCFA ; la BCE relève ses taux."
+        },
+        {
+          "recto": "11 sept. 2026",
+          "verso": "Complexe d'amphithéâtres de 1 200 places inauguré à l'Université Nazi-Boni."
+        },
+        {
+          "recto": "13 sept. 2026",
+          "verso": "Législatives en Suède : le bloc de gauche remporte 176 sièges sur 349."
+        },
+        {
+          "recto": "15 sept. 2026",
+          "verso": "Ouverture de la première SEMH-AES à Ouagadougou, couplée à la 8e SAMAO."
+        },
+        {
+          "recto": "16 sept. 2026",
+          "verso": "Protocole AES de coopération transfrontalière ; la Fed relève ses taux, première hausse depuis 2023."
+        },
+        {
+          "recto": "19 sept. 2026",
+          "verso": "Lancement des campagnes de santé animale à Kombissiri."
+        },
+        {
+          "recto": "22 sept. 2026",
+          "verso": "Ouverture du 16e SITHO et du débat général de la 81e Assemblée générale de l'ONU."
+        },
+        {
+          "recto": "23 sept. 2026",
+          "verso": "Élections législatives au Maroc : le PAM arrive en tête avec 97 sièges."
+        },
+        {
+          "recto": "24 sept. 2026",
+          "verso": "315 Martyrs et 10 Invalides reconnus ; règle des 80 % pour les ONG ; projet de Code de la santé publique."
+        },
+        {
+          "recto": "28 sept. 2026",
+          "verso": "Inauguration de RAFFINOR-BF, première raffinerie d'or du Burkina."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Adama Sawadogo",
+          "verso": "Directeur général de RAFFINOR-BF, la première raffinerie d'or du Burkina."
+        },
+        {
+          "recto": "Yacouba Zabré Gouba",
+          "verso": "Ministre de l'Énergie, des Mines et des Carrières."
+        },
+        {
+          "recto": "Ismaël Sombié",
+          "verso": "Ministre d'État chargé de l'Agriculture, lance les campagnes de santé animale."
+        },
+        {
+          "recto": "Robert Lucien Jean-Claude Kargougou",
+          "verso": "Ministre de la Santé, porte le projet de nouveau Code de la santé publique."
+        },
+        {
+          "recto": "Aboubakar Nakanabo",
+          "verso": "Ministre de l'Économie et des Finances, annonce la règle des 80 % pour les ONG."
+        },
+        {
+          "recto": "Émile Zerbo",
+          "verso": "Ministre d'État chargé de l'Administration territoriale, préside la clôture de la rencontre AES sur les frontières."
+        },
+        {
+          "recto": "Birame Diop",
+          "verso": "Général sénégalais, président de la Commission de la CEDEAO depuis le 1er septembre 2026."
+        },
+        {
+          "recto": "Fatima Ezzahra El Mansouri",
+          "verso": "Première femme Première ministre du Maroc, nommée le 29 septembre 2026."
+        },
+        {
+          "recto": "Khalilur Rahman",
+          "verso": "Président bangladais de la 81e Assemblée générale de l'ONU."
+        },
+        {
+          "recto": "Kevin Warsh",
+          "verso": "Président de la Réserve fédérale américaine, la Fed."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "164 tonnes par an",
+          "verso": "Capacité annoncée de RAFFINOR-BF en première phase, 515 tonnes à terme."
+        },
+        {
+          "recto": "Plus de 11 milliards FCFA",
+          "verso": "Investissement de la raffinerie d'or RAFFINOR-BF."
+        },
+        {
+          "recto": "17 milliards FCFA",
+          "verso": "Investissement du complexe textile TEXFORCES-BF."
+        },
+        {
+          "recto": "Plus de 104 milliards FCFA",
+          "verso": "Projet d'électrification, objectif 70 % de taux d'électrification en 2030."
+        },
+        {
+          "recto": "1 200 places",
+          "verso": "Grand amphithéâtre inauguré à l'Université Nazi-Boni."
+        },
+        {
+          "recto": "18 millions de volailles",
+          "verso": "Cible de vaccination de la campagne de santé animale, avec 5 millions de bovins."
+        },
+        {
+          "recto": "315 et 10",
+          "verso": "Martyrs de la Nation et Invalides de la Nation reconnus par décret."
+        },
+        {
+          "recto": "80 %",
+          "verso": "Part minimum des ressources des ONG qui doit aller directement au terrain."
+        },
+        {
+          "recto": "4 points",
+          "verso": "Total des Étalons après deux journées des éliminatoires de la CAN 2027."
+        },
+        {
+          "recto": "3,00 %",
+          "verso": "Taux directeur de la BCEAO, maintenu le 9 septembre 2026."
+        },
+        {
+          "recto": "97 sièges sur 395",
+          "verso": "Score du PAM aux législatives marocaines du 23 septembre 2026."
+        },
+        {
+          "recto": "176 sièges sur 349",
+          "verso": "Score du bloc de gauche aux législatives suédoises du 13 septembre 2026."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "SITHO ou SIAO ?",
+          "verso": "SITHO : tourisme et hôtellerie. SIAO : artisanat. Le SITHO se tient au parc d'exposition du SIAO."
+        },
+        {
+          "recto": "164 ou 515 tonnes ?",
+          "verso": "164 tonnes par an aujourd'hui pour RAFFINOR-BF, 515 tonnes à terme avec la deuxième phase."
+        },
+        {
+          "recto": "Le nouveau Code de la santé est-il en vigueur ?",
+          "verso": "Non : projet de loi adopté en Conseil des ministres, il doit encore passer devant l'Assemblée législative du Peuple."
+        },
+        {
+          "recto": "Accord-cadre ou convention de siège ?",
+          "verso": "Accord-cadre pour les associations burkinabè, convention de siège pour les ONG étrangères."
+        },
+        {
+          "recto": "Qui préside quoi à la CEDEAO ?",
+          "verso": "Diomaye Faye préside la Conférence des chefs d'État, Birame Diop préside la Commission."
+        },
+        {
+          "recto": "Les Étalons ont-ils gagné leurs deux matchs ?",
+          "verso": "Non : nul 1-1 contre le Bénin à Ouagadougou, victoire 1-0 contre la Centrafrique à Casablanca."
+        },
+        {
+          "recto": "BCE ou Fed en premier ?",
+          "verso": "La BCE relève ses taux le 10 septembre, la Fed le 16 septembre."
+        },
+        {
+          "recto": "La gauche suédoise gouverne-t-elle ?",
+          "verso": "Non : elle gagne en sièges mais Magdalena Andersson renonce à former un gouvernement le 28 septembre."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-09-q01",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur RAFFINOR-BF, inaugurée le 28 septembre 2026, sont vraies ?",
+      "propositions": [
+        "C'est la première raffinerie d'or du Burkina Faso",
+        "Sa capacité annoncée en première phase est de 164 tonnes d'or par an",
+        "Sa capacité est de 515 tonnes d'or par an dès l'inauguration",
+        "Son investissement est d'un milliard FCFA"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : RAFFINOR-BF est la première raffinerie d'or du Burkina Faso, avec une capacité annoncée de 164 tonnes par an en première phase. C est fausse, car les 515 tonnes par an sont prévues à terme, avec la deuxième phase. D est fausse aussi : l'investissement dépasse 11 milliards FCFA, pas un milliard."
+    },
+    {
+      "id": "2026-09-q02",
+      "zone": "burkina",
+      "question": "Par quelle société d'État l'État burkinabè a-t-il notamment mobilisé l'investissement de RAFFINOR-BF ?",
+      "propositions": [
+        "La SONASP, Société nationale des substances précieuses",
+        "La SONABHY",
+        "La SONABEL",
+        "La SOFITEX"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. L'investissement de plus de 11 milliards FCFA a été mobilisé par l'État, notamment via la SONASP, avec des partenaires privés nationaux."
+    },
+    {
+      "id": "2026-09-q03",
+      "zone": "burkina",
+      "question": "En quelle année la première pierre de la raffinerie RAFFINOR-BF a-t-elle été posée ?",
+      "propositions": [
+        "2022",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La première pierre a été posée le 18 novembre 2023, et l'inauguration a eu lieu le 28 septembre 2026."
+    },
+    {
+      "id": "2026-09-q04",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le complexe TEXFORCES-BF inauguré le 9 septembre 2026 sont vraies ?",
+      "propositions": [
+        "Il confectionne les uniformes des Forces de défense et de sécurité",
+        "Il est implanté à Ouagadougou",
+        "Il produit aussi des vêtements pour les civils",
+        "Il représente un investissement de 70 milliards FCFA"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : TEXFORCES-BF confectionne les uniformes des Forces de défense et de sécurité, et aussi des vêtements pour les civils. B est fausse, car le complexe est à Logofourousso, à Bobo-Dioulasso, pas à Ouagadougou. D est fausse aussi : l'investissement est de 17 milliards FCFA, pas 70 milliards."
+    },
+    {
+      "id": "2026-09-q05",
+      "zone": "burkina",
+      "question": "Dans quelle ville le complexe TEXFORCES-BF est-il implanté ?",
+      "propositions": [
+        "Koudougou",
+        "Bobo-Dioulasso",
+        "Ouahigouya",
+        "Ouagadougou"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Le complexe est à Logofourousso, dans la commune de Bobo-Dioulasso. Il représente un investissement de 17 milliards FCFA."
+    },
+    {
+      "id": "2026-09-q06",
+      "zone": "burkina",
+      "question": "Quelle est la capacité globale du complexe d'amphithéâtres inauguré à l'Université Nazi-Boni ?",
+      "propositions": [
+        "1 200 personnes",
+        "2 100 personnes",
+        "2 540 personnes",
+        "4 000 personnes"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La capacité globale du complexe est d'environ 3 257 personnes ; les 1 200 places, c'est seulement le grand amphithéâtre."
+    },
+    {
+      "id": "2026-09-q07",
+      "zone": "burkina",
+      "question": "Quel objectif le projet d'électrification de plus de 104 milliards FCFA vise-t-il ?",
+      "propositions": [
+        "70 % de taux d'électrification à l'horizon 2030",
+        "50 % de taux d'électrification en 2028",
+        "70 % de taux d'électrification dès 2026",
+        "100 % de taux d'électrification en 2030"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. L'objectif annoncé est 70 % de taux d'électrification à l'horizon 2030, en renforçant la SONABEL et l'Agence Faso Vêenem."
+    },
+    {
+      "id": "2026-09-q08",
+      "zone": "burkina",
+      "question": "Où les campagnes de santé animale 2026 ont-elles été lancées le 19 septembre ?",
+      "propositions": [
+        "À Fada N'Gourma",
+        "À Dédougou",
+        "À Kaya",
+        "À Kombissiri"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. Le lancement conjoint a eu lieu à Kombissiri, par les ministres Ismaël Sombié et Amadou Dicko."
+    },
+    {
+      "id": "2026-09-q09",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur les campagnes de santé animale lancées le 19 septembre 2026 sont vraies ?",
+      "propositions": [
+        "Plus de 18 millions de volailles sont à vacciner",
+        "Elles ont été lancées à Ouagadougou",
+        "Elles coûtent au total 200 millions FCFA",
+        "5 millions de bovins sont ciblés par la vaccination"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D sont justes : plus de 18 millions de volailles et 5 millions de bovins sont ciblés par la vaccination. B est fausse, car le lancement a eu lieu à Kombissiri, pas à Ouagadougou. C est fausse aussi : le coût global dépasse 2 milliards FCFA, pas 200 millions."
+    },
+    {
+      "id": "2026-09-q10",
+      "zone": "burkina",
+      "question": "Quels pays étaient les invités spéciaux de la 16e édition du SITHO ?",
+      "propositions": [
+        "Le Mali et la Côte d'Ivoire",
+        "Le Niger et le Ghana",
+        "Le Sénégal et le Togo",
+        "L'Algérie et le Maroc"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Les invités spéciaux étaient le Mali et le Niger, les deux autres pays de l'AES, et la région du Guiriko était mise à l'honneur."
+    },
+    {
+      "id": "2026-09-q11",
+      "zone": "burkina",
+      "question": "Combien de personnes ont été reconnues Martyrs de la Nation par le décret du 24 septembre 2026 ?",
+      "propositions": [
+        "515 personnes",
+        "115 personnes",
+        "315 personnes",
+        "10 personnes"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. 315 Martyrs de la Nation et 10 Invalides de la Nation, en application de la loi du 10 juin 2022."
+    },
+    {
+      "id": "2026-09-q12",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'encadrement des ONG et associations de développement au Burkina Faso, décidé le 24 septembre 2026, sont vraies ?",
+      "propositions": [
+        "Au maximum 80 % de leurs ressources doivent aller directement au terrain",
+        "Au moins 80 % des ressources des ONG doivent aller directement aux investissements sur le terrain",
+        "Un accord-cadre est obligatoire pour les associations de droit burkinabè",
+        "Une convention de siège est obligatoire pour les associations de droit burkinabè"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C sont justes : au moins 80 % des ressources des ONG doivent aller directement aux investissements sur le terrain, et un accord-cadre est obligatoire pour les associations de droit burkinabè. A est fausse, car 80 % est un minimum à atteindre, pas un maximum. D est fausse aussi : la convention de siège concerne les entités étrangères, pas les associations burkinabè."
+    },
+    {
+      "id": "2026-09-q13",
+      "zone": "burkina",
+      "question": "Quel document une ONG étrangère doit-elle signer pour intervenir au Burkina Faso, selon les décrets de septembre 2026 ?",
+      "propositions": [
+        "Une convention de siège",
+        "Un contrat de concession",
+        "Un protocole additionnel",
+        "Un accord-cadre"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. La convention de siège régit les entités étrangères ; l'accord-cadre, lui, est pour les associations de droit burkinabè."
+    },
+    {
+      "id": "2026-09-q14",
+      "zone": "burkina",
+      "question": "De quelle année date le Code de la santé publique que le nouveau projet de loi veut remplacer ?",
+      "propositions": [
+        "2004",
+        "1994",
+        "2014",
+        "1984"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Le texte actuel date de la loi du 19 mai 1994, plus de trente ans avant la relecture de septembre 2026."
+    },
+    {
+      "id": "2026-09-q15",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le projet de nouveau Code de la santé publique adopté en Conseil des ministres le 24 septembre 2026 sont vraies ?",
+      "propositions": [
+        "Il doit remplacer la loi du 19 mai 1994",
+        "Il prévoit la création d'un corps de réserve sanitaire",
+        "Il prévoit un identifiant de santé unique pour chaque citoyen",
+        "Le nouveau code est déjà en vigueur depuis septembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : le projet doit remplacer la loi du 19 mai 1994, et il prévoit un corps de réserve sanitaire ainsi qu'un identifiant de santé unique pour chaque citoyen. D est fausse, car le texte doit encore passer devant l'Assemblée législative du Peuple avant d'entrer en vigueur."
+    },
+    {
+      "id": "2026-09-q16",
+      "zone": "burkina",
+      "question": "Quel a été le résultat des Étalons lors de leur premier match des éliminatoires de la CAN 2027 ?",
+      "propositions": [
+        "Défaite 0-1 contre le Bénin",
+        "Victoire 2-0 contre le Bénin",
+        "Match nul 1-1 contre le Bénin",
+        "Victoire 1-0 contre la Centrafrique lors de ce premier match"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C'est C. Le 25 septembre au stade du 4-Août, les Étalons ont fait match nul 1-1 contre le Bénin, les deux buts sur penalty."
+    },
+    {
+      "id": "2026-09-q17",
+      "zone": "burkina",
+      "question": "Qui a marqué le but de la victoire des Étalons contre la Centrafrique le 28 septembre 2026 ?",
+      "propositions": [
+        "Franck Lassina Traoré",
+        "Edmond Tapsoba",
+        "Georgi Minoungou",
+        "Issa Kaboré"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. Le buteur est Aboubacar Camara, entré en cours de jeu et buteur presque aussitôt, pour une victoire 1-0 à Casablanca."
+    },
+    {
+      "id": "2026-09-q18",
+      "zone": "region",
+      "question": "Quelles affirmations sur la direction de la CEDEAO en septembre 2026 sont vraies ?",
+      "propositions": [
+        "Birame Diop est devenu président de la Commission de la CEDEAO le 1er septembre 2026",
+        "Bassirou Diomaye Faye est le président de la Commission de la CEDEAO",
+        "Le mandat de Birame Diop court jusqu'en 2030",
+        "Birame Diop est entré en fonction au siège de la CEDEAO, à Abuja"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D sont justes : Birame Diop est entré en fonction comme président de la Commission de la CEDEAO le 1er septembre 2026 à Abuja, pour un mandat jusqu'en 2030. B est fausse, car Bassirou Diomaye Faye assure la présidence en exercice de la CEDEAO, ce qui est différent de la présidence de la Commission."
+    },
+    {
+      "id": "2026-09-q19",
+      "zone": "region",
+      "question": "Quelles affirmations sur la décision de la BCEAO du 9 septembre 2026 sont vraies ?",
+      "propositions": [
+        "Le taux directeur a été baissé à 2,50 %",
+        "Le taux directeur a été maintenu à 3,00 %",
+        "Le taux du guichet de prêt marginal a été maintenu à 3,00 %",
+        "Ces niveaux de taux sont en vigueur depuis le 16 mars 2026"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D sont justes : le taux directeur est maintenu à 3,00 %, un niveau en vigueur depuis le 16 mars 2026. A est fausse, car la BCEAO n'a pas baissé son taux directeur à 2,50 %. C est fausse aussi : le taux du guichet de prêt marginal est de 5,00 %, pas 3,00 %."
+    },
+    {
+      "id": "2026-09-q20",
+      "zone": "region",
+      "question": "À quel événement la première SEMH-AES était-elle couplée ?",
+      "propositions": [
+        "Au FESPACO",
+        "Au SIAO",
+        "À la Semaine nationale de la culture",
+        "À la 8e SAMAO, Semaine des activités minières d'Afrique de l'Ouest"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. La première Semaine de l'énergie, des mines et des hydrocarbures de l'AES était couplée à la 8e SAMAO, à Ouagadougou."
+    },
+    {
+      "id": "2026-09-q21",
+      "zone": "region",
+      "question": "Que crée la décision adoptée par les pays de l'AES sur leurs frontières communes ?",
+      "propositions": [
+        "Un cadre de concertation entre les autorités administratives des régions frontalières",
+        "Une monnaie commune",
+        "Une armée unique",
+        "Un passeport commun"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. En plus du protocole additionnel de coopération transfrontalière, les trois pays créent un cadre de concertation entre autorités des régions frontalières."
+    },
+    {
+      "id": "2026-09-q22",
+      "zone": "region",
+      "question": "Quelles affirmations sur les élections législatives marocaines du 23 septembre 2026 sont vraies ?",
+      "propositions": [
+        "Le PAM a obtenu à lui seul la majorité absolue des sièges",
+        "La participation a atteint environ 80 %",
+        "Le PAM est arrivé en tête avec 97 sièges sur 395",
+        "Le RNI est arrivé deuxième avec 66 sièges"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D sont justes : le PAM est arrivé en tête avec 97 sièges sur 395, devant le RNI et ses 66 sièges. A est fausse, car 97 sièges sont loin des 198 nécessaires pour la majorité absolue. B est fausse aussi : la participation est tombée à environ 38 %, pas 80 %."
+    },
+    {
+      "id": "2026-09-q23",
+      "zone": "region",
+      "question": "Quel a été le taux de participation aux législatives marocaines du 23 septembre 2026 ?",
+      "propositions": [
+        "50,86 %",
+        "46,5 %",
+        "42,27 %",
+        "35,1 %"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte. La participation s'est établie à environ 38 %, son plus bas niveau depuis des années."
+    },
+    {
+      "id": "2026-09-q24",
+      "zone": "region",
+      "question": "Quelles affirmations sur Fatima Ezzahra El Mansouri sont vraies ?",
+      "propositions": [
+        "Elle a été nommée Première ministre du Maroc le 29 septembre 2026",
+        "Elle est la première femme à diriger le gouvernement marocain",
+        "Elle est une dirigeante du PAM",
+        "Elle est maire de Marrakech"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : Fatima Ezzahra El Mansouri, dirigeante du PAM et maire de Marrakech, a été nommée Première ministre le 29 septembre 2026, devenant la première femme à diriger le gouvernement marocain."
+    },
+    {
+      "id": "2026-09-q25",
+      "zone": "region",
+      "question": "Où la délégation de l'AES a-t-elle organisé son événement de haut niveau le 25 septembre 2026 ?",
+      "propositions": [
+        "À Dakar",
+        "À Ouagadougou",
+        "À Addis-Abeba",
+        "En marge de l'Assemblée générale de l'ONU, à New York"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "C'est D. L'événement s'est tenu en marge de la 81e Assemblée générale de l'ONU, avec le Premier ministre nigérien Ali Mahaman Lamine Zeine et les ministres des Affaires étrangères des trois pays."
+    },
+    {
+      "id": "2026-09-q26",
+      "zone": "international",
+      "question": "Combien de sièges le bloc de gauche a-t-il remportés aux législatives suédoises du 13 septembre 2026 ?",
+      "propositions": [
+        "176 sièges",
+        "349 sièges",
+        "99 sièges",
+        "173 sièges"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est A. Le bloc de centre-gauche remporte 176 sièges sur 349, contre 173 pour le bloc de droite. Les 99 sièges, c'est le seul Parti social-démocrate."
+    },
+    {
+      "id": "2026-09-q27",
+      "zone": "international",
+      "question": "Quelles affirmations sur les hausses de taux de la BCE et de la Fed en septembre 2026 sont vraies ?",
+      "propositions": [
+        "La Fed a relevé ses taux avant la BCE",
+        "La BCE a relevé ses taux le 10 septembre 2026",
+        "La Fed a relevé ses taux le 16 septembre 2026, sa première hausse depuis 2023",
+        "Le taux de la facilité de dépôt de la BCE est passé à 2,50 %"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D sont justes : la BCE a relevé ses taux le 10 septembre, avec un taux de la facilité de dépôt passé à 2,50 %, puis la Fed a relevé les siens le 16 septembre, sa première hausse depuis 2023. A est fausse, car la BCE a bougé la première, six jours avant la Fed."
+    },
+    {
+      "id": "2026-09-q28",
+      "zone": "international",
+      "question": "Quel est le thème de la 81e session de l'Assemblée générale de l'ONU ?",
+      "propositions": [
+        "Le développement durable pour tous",
+        "Restaurer la confiance, gérer la transformation : une ONU au service de tous",
+        "Un monde sans armes nucléaires",
+        "L'Afrique que nous voulons"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "C'est B. Le thème complet : « Restaurer la confiance, gérer la transformation : une ONU au service de tous ». Le débat général s'est tenu du 22 au 28 septembre 2026."
+    }
+  ]
+}

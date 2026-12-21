@@ -769,3 +769,5 @@ main { padding: 16px 16px 24px; }
 }
 .fait-body .retenir-box h3 { margin-top: 0; }
 .fait-body p.source-line { font-size: 12.5px; }
+
+.q-consigne{margin:2px 0 10px;font-size:13px;color:var(--muted,#5c6b62)}

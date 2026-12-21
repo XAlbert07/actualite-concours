@@ -7,7 +7,8 @@ export const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 interface Props {
   q: Qcm;
   contexte: string;
-  selected: number | null;
+  /** Indices cochés (0-3), ou [4] pour « aucune » (exclusive). */
+  selected: number[];
   revealed: boolean;
   onSelect?: (i: number) => void;
 }
@@ -20,19 +21,26 @@ export default function QuestionCard({ q, contexte, selected, revealed, onSelect
         <b>{ZONE_LABEL[q.zone]}</b>{contexte ? ` · ${contexte}` : ''}
       </div>
       <p className="statement" style={{ marginTop: 8 }}>{q.question}</p>
+      {!revealed && (
+        <p className="q-consigne">Choisis toutes les réponses justes.</p>
+      )}
       {[...q.propositions, AUCUNE_LABEL].map((prop, i) => {
         let cls = 'opt';
         let mark: string | null = null;
+        const coche = selected.includes(i);
+        const juste = i === AUCUNE_INDEX
+          ? q.bonnesReponses.length === 0
+          : q.bonnesReponses.includes(i);
         if (revealed) {
-          if (i === q.bonneReponse) { cls += ' good'; mark = 'check'; }
-          else if (selected === i) { cls += ' bad'; mark = 'x'; }
+          if (juste) { cls += ' good'; mark = 'check'; }
+          else if (coche) { cls += ' bad'; mark = 'x'; }
           else cls += ' dim';
-        } else if (selected === i) cls += ' sel';
+        } else if (coche) cls += ' sel';
         const aucune = i === AUCUNE_INDEX;
         return (
           <button key={i} className={cls + (aucune ? ' opt-none' : '')}
             disabled={revealed || !onSelect}
-            aria-pressed={selected === i} onClick={() => onSelect?.(i)}>
+            aria-pressed={coche} onClick={() => onSelect?.(i)}>
             <span className={aucune ? 'letter none-letter' : 'letter'}>
               {aucune ? '—' : LETTERS[i]}
             </span>

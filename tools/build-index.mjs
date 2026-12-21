@@ -54,10 +54,19 @@ function checkEdition(ed, file) {
     if (new Set(q.propositions).size !== q.propositions.length) {
       err(`${file} : QCM ${q.id}, propositions en double`);
     }
-    // bonneReponse 0-3 = A-D ; 4 = « Aucune de ces réponses n'est correcte ».
-    if (!Number.isInteger(q.bonneReponse) || q.bonneReponse < 0
-      || q.bonneReponse > 4) {
-      err(`${file} : QCM ${q.id}, bonneReponse hors 0-4`);
+    // bonnesReponses : indices triés des propositions justes (0-3).
+    // Le nombre de justes varie : 0 (aucune correcte), 1, 2, 3 ou 4
+    // (toutes justes). Tableau vide = « Aucune de ces réponses n'est
+    // correcte » est la bonne réponse.
+    const br = q.bonnesReponses;
+    if (!Array.isArray(br) || br.length > 4
+      || br.some((v) => !Number.isInteger(v) || v < 0 || v > 3)
+      || new Set(br).size !== br.length
+      || [...br].sort((a, b) => a - b).join() !== br.join()) {
+      err(`${file} : QCM ${q.id}, bonnesReponses invalide (indices 0-3 triés, sans doublon)`);
+    }
+    if ('bonneReponse' in q) {
+      err(`${file} : QCM ${q.id}, ancien champ bonneReponse à migrer en bonnesReponses`);
     }
     if (!q.explication?.trim()) err(`${file} : QCM ${q.id}, explication vide`);
   }
@@ -67,11 +76,31 @@ function checkEdition(ed, file) {
   }
   // La proposition « aucune » doit être parfois la bonne réponse
   // (environ 15 à 20 % des QCM), jamais décorative ni envahissante.
-  const aucune = (ed.qcm ?? []).filter((q) => q.bonneReponse === 4).length;
-  const part = ed.qcm?.length ? aucune / ed.qcm.length : 0;
-  if (aucune === 0 || part > 0.4) {
-    err(`${file} : ${aucune} QCM « aucune correcte » sur ${ed.qcm?.length ?? 0}, `
-      + `proportion hors règle (environ 15 à 20 %)`);
+  // Répartition des cas 0/1/2/3/4 justes : majorité à 1, part réelle
+  // à 2 (environ 20-25 %), quelques 3 (environ 8-12 %), au moins une
+  // « toutes justes » quand la matière le permet, « aucune » 15-20 %.
+  const cas = [0, 0, 0, 0, 0];
+  for (const q of ed.qcm ?? []) {
+    if (Array.isArray(q.bonnesReponses)) cas[q.bonnesReponses.length] += 1;
+  }
+  const n = ed.qcm?.length ?? 0;
+  const part = (k) => (n ? cas[k] / n : 0);
+  if (n >= 10) {
+    if (part(0) < 0.08 || part(0) > 0.3) {
+      err(`${file} : ${cas[0]} QCM « aucune correcte » sur ${n}, hors règle (environ 15 à 20 %)`);
+    }
+    if (part(1) < 0.3 || part(1) > 0.75) {
+      err(`${file} : ${cas[1]} QCM à 1 juste sur ${n}, la majorité doit rester à 1 juste sans être exclusive`);
+    }
+    if (part(2) < 0.1 || part(2) > 0.4) {
+      err(`${file} : ${cas[2]} QCM à 2 justes sur ${n}, hors règle (environ 20 à 25 %)`);
+    }
+    if (cas[3] === 0 || part(3) > 0.25) {
+      err(`${file} : ${cas[3]} QCM à 3 justes sur ${n}, hors règle (environ 8 à 12 %)`);
+    }
+    if (cas[4] === 0) {
+      err(`${file} : aucun QCM « toutes justes », il en faut au moins un quand la matière le permet`);
+    }
   }
   for (const bloc of ed.revision ?? []) {
     if (!bloc.type || !Array.isArray(bloc.cartes)) err(`${file} : bloc de révision invalide`);
