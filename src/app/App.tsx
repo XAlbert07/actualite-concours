@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
-import { ZONE_LABEL } from '../domain/types';
+import { ZONE_LABEL, libelleBonneReponse } from '../domain/types';
 import {
   appliquerReponse, bilanSession, construireSession, editionSemaine, faitEssentiel,
   filtrerFaits, fmtDate, fmtDateCourt, grouperParTheme, melanger,
@@ -8,7 +8,7 @@ import {
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
-import QuestionCard, { LETTERS, Ring } from '../components/QuestionCard';
+import QuestionCard, { Ring } from '../components/QuestionCard';
 import { registerPwa } from '../pwa';
 
 type View = 'home' | 'actus' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan';
@@ -818,7 +818,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
           <>
             <div className={`verdict ${bonne ? 'ok' : 'ko'}`}>
               <span className="v-ic"><Icon name={bonne ? 'check' : 'x'} /></span>
-              {bonne ? 'Bonne réponse.' : `Pas tout à fait. La bonne réponse est ${LETTERS[q.bonneReponse]}.`}
+              {bonne ? 'Bonne réponse.' : `Pas tout à fait. La bonne réponse : ${libelleBonneReponse(q)}.`}
             </div>
             <div className="expl">
               <h3>Explication</h3>
@@ -883,7 +883,7 @@ function Bilan({ editions, etat, go, startTest }: {
             <div className="wrong-item" key={q.id}>
               <div className="w-statement">{q.question}</div>
               <div className="w-answer">
-                Bonne réponse {LETTERS[q.bonneReponse]} : {q.propositions[q.bonneReponse]}
+                Bonne réponse : {libelleBonneReponse(q)}
               </div>
               <div className="w-theme">{ZONE_LABEL[q.zone]}</div>
             </div>

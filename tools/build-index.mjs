@@ -47,17 +47,31 @@ function checkEdition(ed, file) {
     ids.add(q.id);
     if (!ZONES.includes(q.zone)) err(`${file} : QCM ${q.id}, zone inconnue`);
     if (!q.question?.trim()) err(`${file} : QCM ${q.id}, question vide`);
-    if (!Array.isArray(q.propositions) || q.propositions.length < 2) {
-      err(`${file} : QCM ${q.id}, moins de 2 propositions`);
+    if (!Array.isArray(q.propositions) || q.propositions.length !== 4) {
+      err(`${file} : QCM ${q.id}, il faut exactement 4 propositions A-D `
+        + `(la proposition « Aucune de ces réponses n'est correcte » est ajoutée par l'interface)`);
     }
     if (new Set(q.propositions).size !== q.propositions.length) {
       err(`${file} : QCM ${q.id}, propositions en double`);
     }
+    // bonneReponse 0-3 = A-D ; 4 = « Aucune de ces réponses n'est correcte ».
     if (!Number.isInteger(q.bonneReponse) || q.bonneReponse < 0
-      || q.bonneReponse >= q.propositions.length) {
-      err(`${file} : QCM ${q.id}, bonneReponse hors propositions`);
+      || q.bonneReponse > 4) {
+      err(`${file} : QCM ${q.id}, bonneReponse hors 0-4`);
     }
     if (!q.explication?.trim()) err(`${file} : QCM ${q.id}, explication vide`);
+  }
+  const questions = (ed.qcm ?? []).map((q) => q.question?.trim().toLowerCase());
+  if (new Set(questions).size !== questions.length) {
+    err(`${file} : questions QCM en double`);
+  }
+  // La proposition « aucune » doit être parfois la bonne réponse
+  // (environ 15 à 20 % des QCM), jamais décorative ni envahissante.
+  const aucune = (ed.qcm ?? []).filter((q) => q.bonneReponse === 4).length;
+  const part = ed.qcm?.length ? aucune / ed.qcm.length : 0;
+  if (aucune === 0 || part > 0.4) {
+    err(`${file} : ${aucune} QCM « aucune correcte » sur ${ed.qcm?.length ?? 0}, `
+      + `proportion hors règle (environ 15 à 20 %)`);
   }
   for (const bloc of ed.revision ?? []) {
     if (!bloc.type || !Array.isArray(bloc.cartes)) err(`${file} : bloc de révision invalide`);

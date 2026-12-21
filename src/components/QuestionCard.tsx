@@ -1,5 +1,5 @@
 import type { Qcm } from '../domain/types';
-import { ZONE_LABEL } from '../domain/types';
+import { AUCUNE_INDEX, AUCUNE_LABEL, ZONE_LABEL } from '../domain/types';
 import { Icon } from './icons';
 
 export const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -20,7 +20,7 @@ export default function QuestionCard({ q, contexte, selected, revealed, onSelect
         <b>{ZONE_LABEL[q.zone]}</b>{contexte ? ` · ${contexte}` : ''}
       </div>
       <p className="statement" style={{ marginTop: 8 }}>{q.question}</p>
-      {q.propositions.map((prop, i) => {
+      {[...q.propositions, AUCUNE_LABEL].map((prop, i) => {
         let cls = 'opt';
         let mark: string | null = null;
         if (revealed) {
@@ -28,10 +28,14 @@ export default function QuestionCard({ q, contexte, selected, revealed, onSelect
           else if (selected === i) { cls += ' bad'; mark = 'x'; }
           else cls += ' dim';
         } else if (selected === i) cls += ' sel';
+        const aucune = i === AUCUNE_INDEX;
         return (
-          <button key={i} className={cls} disabled={revealed || !onSelect}
+          <button key={i} className={cls + (aucune ? ' opt-none' : '')}
+            disabled={revealed || !onSelect}
             aria-pressed={selected === i} onClick={() => onSelect?.(i)}>
-            <span className="letter">{LETTERS[i]}</span>
+            <span className={aucune ? 'letter none-letter' : 'letter'}>
+              {aucune ? '—' : LETTERS[i]}
+            </span>
             <span className="opt-body">{prop}</span>
             {mark && <span className="mark"><Icon name={mark} /></span>}
           </button>

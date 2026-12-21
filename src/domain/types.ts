@@ -26,9 +26,23 @@ export interface Qcm {
   id: string;
   zone: Zone;
   question: string;
+  /** Exactement 4 propositions A-D. La proposition « Aucune de ces
+      réponses n'est correcte » est ajoutée par l'interface sur chaque
+      question, en ligne discrète sans lettre. */
   propositions: string[];
+  /** 0 à 3 : proposition A à D. 4 (AUCUNE_INDEX) : aucune des
+      propositions A-D n'est correcte. */
   bonneReponse: number;
   explication: string;
+}
+
+export const AUCUNE_INDEX = 4;
+export const AUCUNE_LABEL = "Aucune de ces réponses n'est correcte";
+
+/** Libellé complet de la bonne réponse, bilan et verdict compris. */
+export function libelleBonneReponse(q: Qcm): string {
+  if (q.bonneReponse === AUCUNE_INDEX) return AUCUNE_LABEL;
+  return `${'ABCD'[q.bonneReponse]} : ${q.propositions[q.bonneReponse]}`;
 }
 
 export interface CarteRevision { recto: string; verso: string }

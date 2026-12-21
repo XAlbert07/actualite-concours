@@ -602,12 +602,12 @@
       "zone": "burkina",
       "question": "Quelle est la production céréalière provisoire annoncée pour la campagne 2026 au Burkina Faso ?",
       "propositions": [
+        "5 786 610 tonnes",
         "7 142 484 tonnes",
-        "5 815 127 tonnes",
         "2 215 899 tonnes",
-        "5 786 610 tonnes"
+        "5 815 127 tonnes"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 3,
       "explication": "5 815 127 tonnes. C'est le chiffre provisoire 2026 annoncé le 17 décembre. Astuce : 7 142 484 tonnes, c'est la campagne précédente ; 2 215 899 tonnes, c'est le maïs seul."
     },
     {
@@ -615,12 +615,12 @@
       "zone": "burkina",
       "question": "Quelle céréale arrive en tête de la production 2026 ?",
       "propositions": [
-        "Le mil",
-        "Le riz",
+        "Le sorgho rouge",
         "Le maïs",
-        "Le sorgho rouge"
+        "Le riz",
+        "Le mil"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 1,
       "explication": "Le maïs. Avec 2 215 899 tonnes, devant le sorgho blanc (1 459 829 t) et le mil (920 562 t)."
     },
     {
@@ -628,12 +628,12 @@
       "zone": "burkina",
       "question": "Combien d'articles compte le nouveau Code de la presse adopté le 18 décembre 2026 ?",
       "propositions": [
-        "121 articles",
-        "186 articles",
         "274 articles",
-        "500 articles"
+        "500 articles",
+        "186 articles",
+        "121 articles"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 0,
       "explication": "274 articles. Répartis en 7 titres, adoptés à l'unanimité par l'ALP le 18 décembre. Astuce : 121, c'était le nombre d'amendements d'un autre texte la même semaine."
     },
     {
@@ -642,11 +642,11 @@
       "question": "Où se trouve le Centre de cancérologie inauguré le 16 décembre 2026 ?",
       "propositions": [
         "À Manga",
+        "À Bobo-Dioulasso",
         "À Tengandogo, commune de Komsilga",
-        "À Fada N'Gourma",
-        "À Bobo-Dioulasso"
+        "À Fada N'Gourma"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 2,
       "explication": "À Tengandogo, commune de Komsilga. Manga et Fada N'Gourma sont les deux autres hôpitaux de la semaine : ne pas mélanger les trois."
     },
     {
@@ -654,10 +654,10 @@
       "zone": "burkina",
       "question": "Quel est l'investissement annoncé pour ce Centre de cancérologie ?",
       "propositions": [
-        "21 milliards FCFA",
+        "81 milliards FCFA",
         "40 milliards FCFA",
         "57 milliards FCFA",
-        "81 milliards FCFA"
+        "21 milliards FCFA"
       ],
       "bonneReponse": 2,
       "explication": "57 milliards FCFA. Sur ressources propres de l'État. Astuce : 81 milliards, c'est le CHRU de Fada ; environ 21 milliards, le CHR de Manga."
@@ -668,9 +668,9 @@
       "question": "La Semaine du souvenir de l'esclavage et de la traite des Noirs aura lieu chaque année :",
       "propositions": [
         "Du 5 au 12 janvier",
+        "Du 1",
         "Du 14 au 20 décembre",
-        "Le 11 décembre seulement",
-        "Du 1"
+        "Le 11 décembre seulement"
       ],
       "bonneReponse": 0,
       "explication": "Du 5 au 12 janvier. Première édition du 5 au 12 janvier 2027, en lien avec l'IPN Farafina."
@@ -680,12 +680,12 @@
       "zone": "burkina",
       "question": "Au 30 novembre 2026, les recettes propres mobilisées représentaient quel pourcentage de la prévision annuelle ?",
       "propositions": [
-        "72,95 %",
-        "98,7 %",
         "102,18 %",
-        "140 %"
+        "98,7 %",
+        "140 %",
+        "72,95 %"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 0,
       "explication": "102,18 %. 3 717,92 milliards mobilisés au 30 novembre pour 3 638,53 milliards prévus sur l'année. Astuce : 140 %, c'est le Fonds de soutien patriotique."
     },
     {
@@ -693,12 +693,12 @@
       "zone": "burkina",
       "question": "Combien le Fonds de soutien patriotique avait-il mobilisé, pour un objectif de 200 milliards FCFA ?",
       "propositions": [
-        "200 milliards FCFA",
         "280 milliards FCFA",
         "3 717,92 milliards FCFA",
-        "72 milliards FCFA"
+        "72 milliards FCFA",
+        "200 milliards FCFA"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 0,
       "explication": "280 milliards FCFA. Soit 140 % de l'objectif de 200 milliards."
     },
     {
@@ -706,12 +706,12 @@
       "zone": "burkina",
       "question": "Quelle capacité est prévue pour le futur CHRU de Fada N'Gourma ?",
       "propositions": [
-        "167 lits",
-        "300 lits",
+        "4 500 lits",
         "500 lits",
-        "4 500 lits"
+        "300 lits",
+        "167 lits"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 1,
       "explication": "500 lits. Pour le CHRU de Fada N'Gourma seul. Astuce : 4 500 lits, c'est le programme complet des 9 CHRU."
     },
     {
@@ -719,12 +719,12 @@
       "zone": "burkina",
       "question": "Au CHR de Manga inauguré le 19 décembre 2026, combien de lits étaient opérationnels ?",
       "propositions": [
-        "167 lits",
         "300 lits",
         "500 lits",
+        "167 lits",
         "52 lits"
       ],
-      "bonneReponse": 0,
+      "bonneReponse": 2,
       "explication": "167 lits. Sur 300 lits de capacité prévue. C'est le piège classique capacité prévue / capacité opérationnelle."
     },
     {
@@ -732,12 +732,12 @@
       "zone": "region",
       "question": "Quand s'est ouverte la session confédérale du Conseil des ministres de l'AES à Ouagadougou ?",
       "propositions": [
-        "Le 14 décembre 2026",
-        "Le 17 décembre 2026",
+        "Le 12 janvier 2027",
         "Le 20 décembre 2026",
-        "Le 12 janvier 2027"
+        "Le 14 décembre 2026",
+        "Le 17 décembre 2026"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 1,
       "explication": "Le 20 décembre 2026. Le 17 décembre, c'était le Conseil des ministres national du Burkina Faso. C'est LE piège de la semaine."
     },
     {
@@ -745,12 +745,12 @@
       "zone": "region",
       "question": "La 3e session ordinaire du Collège des chefs d'État de l'AES est annoncée :",
       "propositions": [
-        "Le 23 décembre 2026 à Ouagadougou",
         "Le 12 janvier 2027 à Bamako",
-        "Le 30 juin 2027 à Abuja",
-        "Le 1"
+        "Le 1",
+        "Le 23 décembre 2026 à Ouagadougou",
+        "Le 30 juin 2027 à Abuja"
       ],
-      "bonneReponse": 0,
+      "bonneReponse": 2,
       "explication": "Le 23 décembre 2026 à Ouagadougou. Annoncé, pas encore réalisé au 20 décembre. Aucune source officielle pour un 12 janvier 2027."
     },
     {
@@ -759,11 +759,11 @@
       "question": "Où a eu lieu la première consultation diplomatique AES–Iran, le 14 décembre 2026 ?",
       "propositions": [
         "À Téhéran",
-        "À Ouagadougou",
+        "À Niamey",
         "À Bamako",
-        "À Niamey"
+        "À Ouagadougou"
       ],
-      "bonneReponse": 3,
+      "bonneReponse": 1,
       "explication": "À Niamey. La deuxième réunion est prévue à Téhéran en 2027 : ne pas inverser."
     },
     {
@@ -771,9 +771,9 @@
       "zone": "region",
       "question": "Jusqu'à quand le mandat de Lansana Kouyaté, négociateur de la CEDEAO avec l'AES, a-t-il été prolongé ?",
       "propositions": [
-        "Au 31 décembre 2026",
-        "Au 30 juin 2027",
         "À juillet 2030",
+        "Au 30 juin 2027",
+        "Au 31 décembre 2026",
         "Au 31 mars 2027"
       ],
       "bonneReponse": 1,
@@ -785,11 +785,11 @@
       "question": "À partir de quand la carte d'identité biométrique CEDEAO doit-elle être acceptée comme document de voyage ?",
       "propositions": [
         "Le 15 décembre 2026",
-        "Le 1",
+        "Vers 2030",
         "Le 30 juin 2027",
-        "Vers 2030"
+        "Le 1"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 3,
       "explication": "Le 1er janvier 2027. Aux frontières terrestres, aériennes et maritimes de la CEDEAO."
     },
     {
@@ -797,12 +797,12 @@
       "zone": "region",
       "question": "Selon la clarification de la CEDEAO, les billets et pièces de la monnaie ECO sont envisagés :",
       "propositions": [
-        "Dès janvier 2027",
-        "Dès juillet 2027",
+        "Ils circulent déjà",
         "Vers 2030",
-        "Ils circulent déjà"
+        "Dès juillet 2027",
+        "Dès janvier 2027"
       ],
-      "bonneReponse": 2,
+      "bonneReponse": 1,
       "explication": "Vers 2030. L'Agenda ECO 2027-2030 est progressif ; « ECO en 2027 » ne veut pas dire billets en 2027."
     },
     {
@@ -810,8 +810,8 @@
       "zone": "international",
       "question": "Quand se termine le mandat d'António Guterres, secrétaire général de l'ONU ?",
       "propositions": [
-        "Le 18 décembre 2026",
         "Le 21 décembre 2026",
+        "Le 18 décembre 2026",
         "Le 31 décembre 2026",
         "Le 31 mars 2027"
       ],
@@ -824,11 +824,11 @@
       "question": "Au 20 décembre 2026, quel était le statut exact de Catherine Pollard à l'ONU ?",
       "propositions": [
         "Secrétaire générale en titre",
-        "Pressentie pour un intérim, pas encore nommée",
         "Présidente du Conseil de sécurité",
+        "Pressentie pour un intérim, pas encore nommée",
         "Candidate élue par l'Assemblée générale"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 2,
       "explication": "Pressentie pour un intérim, pas encore nommée. Au 20 décembre, accord de principe seulement, formalisation attendue le 21 décembre."
     },
     {
@@ -836,12 +836,12 @@
       "zone": "international",
       "question": "Quel pays membre permanent du G20 n'a pas signé la Déclaration de Doral du 15 décembre 2026 ?",
       "propositions": [
-        "La France",
-        "Le Brésil",
         "Le Japon",
-        "L'Afrique du Sud"
+        "L'Afrique du Sud",
+        "La France",
+        "Le Brésil"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 3,
       "explication": "Le Brésil. Seul membre permanent à ne pas signer la Déclaration de Doral, qui ne mentionne ni climat ni Ukraine."
     },
     {
@@ -849,13 +849,117 @@
       "zone": "international",
       "question": "En quelle année la FINUL, force de l'ONU au Liban, a-t-elle été créée ?",
       "propositions": [
+        "En 2026",
         "En 1961",
-        "En 1978",
         "En 2006",
-        "En 2026"
+        "En 1978"
       ],
-      "bonneReponse": 1,
+      "bonneReponse": 3,
       "explication": "En 1978. La résolution 2844 du 18 décembre 2026 organise son retrait progressif en 2027, elle ne prolonge pas son mandat."
+    },
+    {
+      "bonneReponse": 0,
+      "explication": "Pingdwendé Gilbert Ouédraogo est le ministre chargé de la Communication. Aboubakar Nacanabo est chargé de l'Économie et des Finances, Ismaël Sombié de l'Agriculture, et Karamoko Jean Marie Traoré des Affaires étrangères.",
+      "id": "2026-12-14_20-q21",
+      "propositions": [
+        "Pingdwendé Gilbert Ouédraogo",
+        "Aboubakar Nacanabo",
+        "Ismaël Sombié",
+        "Karamoko Jean Marie Traoré"
+      ],
+      "question": "Qui est le ministre chargé de la Communication cité dans la fiche du nouveau Code de la presse ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : l'inscription a eu lieu à Xiamen, en Chine, le 2 décembre 2026. Ouagadougou est la ville où le gouvernement burkinabè en a été informé le 17 décembre, Niamey celle de la consultation AES–Iran du 14 décembre, Abuja celle des décisions de la CEDEAO, et New York celle des dossiers de l'ONU de la semaine. Les quatre propositions sont donc fausses.",
+      "id": "2026-12-14_20-q22",
+      "propositions": [
+        "Ouagadougou",
+        "Niamey",
+        "Abuja",
+        "New York"
+      ],
+      "question": "Dans quelle ville les pratiques de la parenté et de l'alliance à plaisanterie ont-elles été inscrites au patrimoine culturel immatériel de l'UNESCO, le 2 décembre 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonneReponse": 0,
+      "explication": "L'Agenda ECO 2027-2030 prévoit une introduction progressive, avec des billets et pièces seulement envisagés vers 2030. Il n'y aura donc pas de billets en circulation dès janvier 2027, la Commission a justement dit qu'on ne discutait pas de leur impression, et l'idée d'unité de compte dès 2027 n'était qu'une illustration, sans calendrier juridique arrêté.",
+      "id": "2026-12-14_20-q23",
+      "propositions": [
+        "La monnaie unique sera introduite progressivement, et les billets et pièces ne sont envisagés que vers 2030",
+        "Les billets ECO circuleront dès janvier 2027",
+        "L'ECO deviendra une unité de compte dès 2027, avec un calendrier juridique déjà arrêté",
+        "La Commission de la CEDEAO discute déjà de l'impression des billets ECO"
+      ],
+      "question": "Piège ECO : que faut-il comprendre de l'Agenda ECO 2027-2030 ?",
+      "zone": "region"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : le taux de dépôt de la BCE passe à 2,75 %. Les propositions sont des confusions de la semaine : 0,25 point, c'est l'ampleur de la hausse, pas le taux ; 2,90 %, c'est le taux de refinancement ; 2 %, c'est la cible d'inflation ; et 6,0 %, c'est la croissance prévue de l'UEMOA en 2026.",
+      "id": "2026-12-14_20-q24",
+      "propositions": [
+        "0,25 %",
+        "2,90 %",
+        "2 %",
+        "6,0 %"
+      ],
+      "question": "Après la hausse décidée le 17 décembre 2026, à combien s'élève le taux de dépôt de la BCE, applicable à partir du 23 décembre ?",
+      "zone": "international"
+    },
+    {
+      "bonneReponse": 3,
+      "explication": "Ismaël Sombié explique la baisse par le manque de pluie lié à El Niño, les poches de sécheresse, la chenille légionnaire et les oiseaux granivores. La production de 2026 reste au contraire 3,1 % au-dessus de la moyenne des cinq dernières années, le maïs reste la première céréale, et la campagne précédente avait été exceptionnelle avec 7 142 484 tonnes.",
+      "id": "2026-12-14_20-q25",
+      "propositions": [
+        "La campagne précédente avait été exceptionnellement faible",
+        "La production de 2026 est passée sous la moyenne des cinq dernières années",
+        "Le sorgho blanc a dépassé le maïs et est devenu la première céréale du pays",
+        "Le manque de pluie lié à El Niño, les poches de sécheresse, la chenille légionnaire et les oiseaux granivores"
+      ],
+      "question": "Selon le ministre Ismaël Sombié, qu'est-ce qui explique la baisse de la production céréalière en 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte. Retiens l'escalier : les hauts fonctionnaires ont préparé les dossiers du 16 au 18 décembre, les ministres se réunissent les 20 et 21 décembre pour évaluer l'An II et préparer l'An III, et le Collège des chefs d'État est annoncé le 23 décembre, pas déjà réuni le 20. Quant au 17 décembre, c'était le Conseil des ministres national du Burkina Faso, pas celui de l'AES. Les quatre propositions sont donc fausses.",
+      "id": "2026-12-14_20-q26",
+      "propositions": [
+        "Les hauts fonctionnaires se sont réunis les 20 et 21 décembre, puis les ministres du 16 au 18 décembre",
+        "Les ministres évaluent la feuille de route de l'An III et préparent celle de l'An IV",
+        "Le Collège des chefs d'État s'est déjà réuni le 20 décembre 2026",
+        "Le Conseil des ministres de l'AES du 17 décembre a institué la Semaine du souvenir de l'esclavage"
+      ],
+      "question": "Piège des réunions de l'AES à Ouagadougou : quelle affirmation est exacte ?",
+      "zone": "region"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : le président de la Commission de la CEDEAO cité dans la fiche est le général Birame Diop. Bassirou Diomaye Faye est le président en exercice de la CEDEAO, Lansana Kouyaté est son négociateur en chef avec l'AES, et Karamoko Jean Marie Traoré et Seyed Abbas Araghchi sont les co-présidents de la consultation diplomatique AES–Iran de Niamey. Les quatre propositions sont donc fausses.",
+      "id": "2026-12-14_20-q27",
+      "propositions": [
+        "Bassirou Diomaye Faye",
+        "Lansana Kouyaté",
+        "Karamoko Jean Marie Traoré",
+        "Seyed Abbas Araghchi"
+      ],
+      "question": "Qui est le président de la Commission de la CEDEAO cité dans la fiche de la 70e session ordinaire d'Abuja ?",
+      "zone": "region"
+    },
+    {
+      "id": "2026-12-14_20-q28",
+      "zone": "international",
+      "question": "À quelle date la « Déclaration de Doral » du G20 a-t-elle été adoptée ?",
+      "propositions": [
+        "Le 14 décembre 2026",
+        "Le 16 décembre 2026",
+        "Le 18 décembre 2026",
+        "Le 20 décembre 2026"
+      ],
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : la « Déclaration de Doral » a été adoptée le 15 décembre 2026, à Doral, près de Miami, sans la signature du Brésil. Les propositions sont d'autres dates de la semaine : le 14 décembre, la première consultation AES–Iran à Niamey ; le 16 décembre, l'inauguration du Centre de cancérologie de Tengandogo ; le 18 décembre, l'adoption du Code de la presse et la résolution 2844 sur la FINUL ; le 20 décembre, l'ouverture du Conseil des ministres confédéral de l'AES. Les quatre propositions sont donc fausses."
     }
   ]
 }

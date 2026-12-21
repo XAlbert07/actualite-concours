@@ -506,13 +506,13 @@
       "zone": "burkina",
       "question": "Combien de chiffres compte le numéro de l'identifiant unique électronique lancé le 11 novembre 2026 ?",
       "propositions": [
-        "10 chiffres",
-        "12 chiffres",
         "14 chiffres",
-        "16 chiffres"
+        "16 chiffres",
+        "12 chiffres",
+        "10 chiffres"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. Le numéro unique compte 12 chiffres, tirés au hasard : il ne révèle ni l'ethnie ni la région. L'enrôlement est gratuit et déployé via 160 sites."
+      "bonneReponse": 2,
+      "explication": "Le numéro unique compte 12 chiffres, tirés au hasard : il ne révèle ni l'ethnie ni la région. L'enrôlement est gratuit et déployé via 160 sites."
     },
     {
       "id": "2026-11-q02",
@@ -520,38 +520,38 @@
       "question": "Où l'Académie technologique du Faso a-t-elle été ouverte le 23 novembre 2026 ?",
       "propositions": [
         "À Koudougou",
-        "À Bobo-Dioulasso",
         "À Pabré",
+        "À Bobo-Dioulasso",
         "À Kaya"
       ],
-      "bonneReponse": 2,
-      "explication": "C'est C, Pabré, dans le Grand Ouagadougou. Construite en moins d'une année, elle accueille une première promotion de 250 étudiants dans 11 filières."
+      "bonneReponse": 1,
+      "explication": "Pabré, dans le Grand Ouagadougou. Construite en moins d'une année, elle accueille une première promotion de 250 étudiants dans 11 filières."
     },
     {
       "id": "2026-11-q03",
       "zone": "burkina",
       "question": "Comment les Étalons ont-ils validé leur qualification pour la CAN 2027 le 17 novembre 2026 ?",
       "propositions": [
-        "Victoire 1-0 contre le Bénin à Ouagadougou",
-        "Victoire 3-1 en Mauritanie",
+        "Victoire 2-0 contre la Mauritanie à Ouagadougou",
         "Match nul 1-1 en Mauritanie",
-        "Victoire 2-0 contre la Mauritanie à Ouagadougou"
+        "Victoire 1-0 contre le Bénin à Ouagadougou",
+        "Victoire 3-1 en Mauritanie"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. Victoire 3-1 à Nouakchott, qualification acquise à deux journées de la fin, pour la 15e phase finale de CAN du Burkina. Le sélectionneur est Amir Abdou."
+      "bonneReponse": 3,
+      "explication": "Victoire 3-1 à Nouakchott, qualification acquise à deux journées de la fin, pour la 15e phase finale de CAN du Burkina. Le sélectionneur est Amir Abdou."
     },
     {
       "id": "2026-11-q04",
       "zone": "burkina",
       "question": "Qui détient la mine de Perkouan relancée le 27 novembre 2026 ?",
       "propositions": [
-        "Une société étrangère majoritaire",
-        "L'État à 100 %, via la SOPAMIB",
         "La commune de Réo",
+        "L'État à 100 %, via la SOPAMIB",
+        "Une société étrangère majoritaire",
         "Un consortium privé burkinabè"
       ],
       "bonneReponse": 1,
-      "explication": "C'est B. La mine de zinc est détenue à 100 % par l'État, via la SOPAMIB. Le Conseil des ministres annonce 400 emplois directs et 850 indirects."
+      "explication": "La mine de zinc est détenue à 100 % par l'État, via la SOPAMIB. Le Conseil des ministres annonce 400 emplois directs et 850 indirects."
     },
     {
       "id": "2026-11-q05",
@@ -559,12 +559,12 @@
       "question": "Combien de Burkinabè avaient été rapatriés de Guinée au 18 novembre 2026 ?",
       "propositions": [
         "15 968",
-        "45 000 environ",
         "76 169",
-        "1 994"
+        "1 994",
+        "45 000 environ"
       ],
-      "bonneReponse": 2,
-      "explication": "C'est C, 76 169 personnes, dont 15 968 enfants inclus dans le total. Les 1 994, ce sont les ressortissants étrangers enregistrés à Bobo-Dioulasso."
+      "bonneReponse": 1,
+      "explication": "76 169 personnes, dont 15 968 enfants inclus dans le total. Les 1 994, ce sont les ressortissants étrangers enregistrés à Bobo-Dioulasso."
     },
     {
       "id": "2026-11-q06",
@@ -572,51 +572,51 @@
       "question": "Que prévoit la loi sur les initiatives carbone adoptée le 9 novembre 2026 ?",
       "propositions": [
         "Une taxe carbone immédiate de 300 milliards FCFA",
-        "Un cadre juridique du marché du carbone, 24 articles",
+        "La création d'une monnaie carbone",
         "L'interdiction des projets carbone",
-        "La création d'une monnaie carbone"
+        "Un cadre juridique du marché du carbone, 24 articles"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. La loi donne un cadre au marché du carbone, avec un répertoire national des projets. Les 300 milliards FCFA par an sont un potentiel estimé, pas une recette."
+      "bonneReponse": 3,
+      "explication": "La loi donne un cadre au marché du carbone, avec un répertoire national des projets. Les 300 milliards FCFA par an sont un potentiel estimé, pas une recette."
     },
     {
       "id": "2026-11-q07",
       "zone": "burkina",
       "question": "En quelle année le BBDA, qui a célébré ses 40 ans en novembre 2026, a-t-il été créé ?",
       "propositions": [
-        "1985",
         "1986",
+        "1985",
         "1990",
         "2000"
       ],
-      "bonneReponse": 0,
-      "explication": "C'est A, 1985. Les 40 ans ont été célébrés en 2026 avec la 8e Rentrée du droit d'auteur : ne déduis pas une création en 1986."
+      "bonneReponse": 1,
+      "explication": "1985. Les 40 ans ont été célébrés en 2026 avec la 8e Rentrée du droit d'auteur : ne déduis pas une création en 1986."
     },
     {
       "id": "2026-11-q08",
       "zone": "burkina",
       "question": "Combien de mandats d'arrêt le procureur général a-t-il annoncés le 13 novembre 2026 ?",
       "propositions": [
-        "7",
         "14",
+        "45",
         "21",
-        "45"
+        "7"
       ],
       "bonneReponse": 2,
-      "explication": "C'est C, 21 mandats : 14 avec demande d'extradition et 7 mandats simples. Ce sont des faits présumés, pas des condamnations."
+      "explication": "21 mandats : 14 avec demande d'extradition et 7 mandats simples. Ce sont des faits présumés, pas des condamnations."
     },
     {
       "id": "2026-11-q09",
       "zone": "region",
       "question": "Qui a présidé le Conseil des ministres extraordinaire de l'AES des 11 et 12 novembre 2026 ?",
       "propositions": [
-        "Ibrahim Traoré",
         "Célestin Simporé",
-        "Assimi Goïta",
-        "Rimtalba Jean Emmanuel Ouédraogo"
+        "Rimtalba Jean Emmanuel Ouédraogo",
+        "Ibrahim Traoré",
+        "Assimi Goïta"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B, le général de division Célestin Simporé, ministre d'État chargé de la Guerre. La session examinait la Feuille de route de l'An II."
+      "bonneReponse": 0,
+      "explication": "Le général de division Célestin Simporé, ministre d'État chargé de la Guerre. La session examinait la Feuille de route de l'An II."
     },
     {
       "id": "2026-11-q10",
@@ -624,51 +624,51 @@
       "question": "Qu'a préparé la réunion de la CEDEAO du 20 novembre 2026 à Abidjan ?",
       "propositions": [
         "Le lancement immédiat de l'Eco",
+        "Le choix définitif du siège de la banque centrale",
         "Un lancement progressif de l'Eco dès 2027, Agenda 2027-2030",
-        "La dissolution de la BCEAO",
-        "Le choix définitif du siège de la banque centrale"
+        "La dissolution de la BCEAO"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. Lancement progressif dès 2027, sans décision finale : les conclusions partent vers la Task Force présidentielle."
+      "bonneReponse": 2,
+      "explication": "Lancement progressif dès 2027, sans décision finale : les conclusions partent vers la Task Force présidentielle."
     },
     {
       "id": "2026-11-q11",
       "zone": "region",
       "question": "Combien de textes communs les ministres de la Fonction publique de l'AES ont-ils adoptés le 13 novembre 2026 ?",
       "propositions": [
-        "Deux",
-        "Trois",
         "Quatre",
-        "Sept"
+        "Deux",
+        "Sept",
+        "Trois"
       ],
-      "bonneReponse": 2,
-      "explication": "C'est C, quatre textes, dont l'accord sur la portabilité des prestations sociales : tes droits te suivent si tu travailles dans un autre pays de l'AES."
+      "bonneReponse": 0,
+      "explication": "Quatre textes, dont l'accord sur la portabilité des prestations sociales : tes droits te suivent si tu travailles dans un autre pays de l'AES."
     },
     {
       "id": "2026-11-q12",
       "zone": "region",
       "question": "Lequel de ces livrables santé AES a été adopté le 25 novembre 2026 ?",
       "propositions": [
-        "Un hôpital confédéral unique",
         "Une plateforme d'achats groupés de produits de santé",
-        "Un passeport santé AES",
-        "Une faculté de médecine confédérale"
+        "Un hôpital confédéral unique",
+        "Une faculté de médecine confédérale",
+        "Un passeport santé AES"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. Trois livrables : surveillance des maladies, politique harmonisée des médicaments, et achats groupés. Validation finale par les chefs d'État encore à venir."
+      "bonneReponse": 0,
+      "explication": "Trois livrables : surveillance des maladies, politique harmonisée des médicaments, et achats groupés. Validation finale par les chefs d'État encore à venir."
     },
     {
       "id": "2026-11-q13",
       "zone": "international",
       "question": "Comment s'est achevée la COP31 d'Antalya en novembre 2026 ?",
       "propositions": [
-        "Par un accord historique contraignant",
         "Sans accord final",
+        "Par un accord historique contraignant",
         "Par un report à 2027 sans réunion",
         "Par la création d'un fonds de 300 milliards"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B, sans accord final, après deux jours de prolongation. Le blocage portait sur la sortie des énergies fossiles. Président : Murat Kurum."
+      "bonneReponse": 0,
+      "explication": "Sans accord final, après deux jours de prolongation. Le blocage portait sur la sortie des énergies fossiles. Président : Murat Kurum."
     },
     {
       "id": "2026-11-q14",
@@ -676,25 +676,116 @@
       "question": "Quel a été le résultat des élections de mi-mandat américaines du 3 novembre 2026 ?",
       "propositions": [
         "Les républicains gardent les deux chambres",
-        "Les démocrates remportent les deux chambres",
         "Donald Trump est destitué",
-        "Le Sénat seul bascule"
+        "Le Sénat seul bascule",
+        "Les démocrates remportent les deux chambres"
       ],
-      "bonneReponse": 1,
-      "explication": "C'est B. Les démocrates remportent la Chambre des représentants et le Sénat : Donald Trump gouverne en cohabitation, mais reste président."
+      "bonneReponse": 3,
+      "explication": "Les démocrates remportent la Chambre des représentants et le Sénat : Donald Trump gouverne en cohabitation, mais reste président."
     },
     {
       "id": "2026-11-q15",
       "zone": "international",
       "question": "Qu'a décidé le 20e Sommet de la Francophonie à Phnom Penh en novembre 2026 ?",
       "propositions": [
-        "Réélire Louise Mushikiwabo pour cinq ans",
-        "Reporter d'un an l'élection du secrétaire général",
         "Supprimer le poste de secrétaire général",
-        "Déplacer le siège de l'OIF"
+        "Déplacer le siège de l'OIF",
+        "Reporter d'un an l'élection du secrétaire général",
+        "Réélire Louise Mushikiwabo pour cinq ans"
       ],
+      "bonneReponse": 2,
+      "explication": "Faute de consensus, l'élection est reportée d'un an et Louise Mushikiwabo reste en poste temporairement."
+    },
+    {
+      "bonneReponse": 0,
+      "explication": "Retiens le piège : l'identifiant unique donne un numéro de 12 chiffres, mais il ne remplace ni la CNIB ni le passeport. Dire qu'il remplace l'une de ces pièces, ou les deux, est faux.",
+      "id": "2026-11-q16",
+      "propositions": [
+        "Il ne remplace ni la CNIB ni le passeport",
+        "Il remplace le passeport",
+        "Il remplace la CNIB",
+        "Il remplace la CNIB, mais pas le passeport"
+      ],
+      "question": "Que faut-il retenir sur le lien entre l'identifiant unique électronique et les pièces d'identité existantes ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte. La qualification a été validée à Nouakchott, en Mauritanie, par une victoire 3-1. Ouagadougou est faux : c'est là qu'a eu lieu le match aller du 13 novembre, gagné 1-0. Bobo-Dioulasso est faux : cette ville est citée pour l'accueil des rapatriés de Guinée. Pabré est faux : c'est le lieu d'ouverture de l'Académie technologique du Faso. Abidjan est faux : c'est le lieu de la réunion de la CEDEAO sur l'Eco.",
+      "id": "2026-11-q17",
+      "propositions": [
+        "Ouagadougou",
+        "Bobo-Dioulasso",
+        "Pabré",
+        "Abidjan"
+      ],
+      "question": "Dans quelle ville les Étalons ont-ils validé leur qualification pour la CAN 2027 le 17 novembre 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 3,
+      "explication": "Le 19 novembre 2026. Ne confonds pas avec le 27 novembre : c'est la date de la cérémonie de relance de la mine, détenue à 100 % par l'État via la SOPAMIB.",
+      "id": "2026-11-q18",
+      "propositions": [
+        "Le 11 novembre 2026",
+        "Le 27 novembre 2026",
+        "Le 23 novembre 2026",
+        "Le 19 novembre 2026"
+      ],
+      "question": "À quelle date le permis d'exploitation de la mine de Perkouan a-t-il été accordé en Conseil des ministres ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte. La vraie cause : le 2 novembre, la Guinée a interdit l'exploitation illégale de l'or, et les orpailleurs étrangers ont dû partir. La première proposition est fausse car l'interdiction vise l'exploitation illégale, pas toutes les mines. La deuxième est fausse car le départ vient de la décision guinéenne, pas d'un rappel pour l'identifiant unique. La troisième est fausse car ce n'est pas un départ volontaire lié au prix de l'or. La quatrième est fausse car il ne s'agit pas d'un conflit frontalier.",
+      "id": "2026-11-q19",
+      "propositions": [
+        "Parce que la Guinée a fermé toutes ses mines, légales comme illégales",
+        "Parce que le Burkina Faso les a rappelés pour l'enrôlement à l'identifiant unique électronique",
+        "Parce qu'ils sont partis volontairement après une hausse du prix de l'or",
+        "Parce qu'un conflit frontalier entre la Guinée et le Burkina Faso les a forcés à fuir"
+      ],
+      "question": "Pourquoi des milliers de Burkinabè ont-ils dû quitter la Guinée en novembre 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte. La réunion était présidée par Adama Coulibaly, ministre ivoirien de l'Économie. Birame Diop est faux : il était présent comme président de la Commission de la CEDEAO, mais il ne présidait pas la réunion. Mathias Traoré est faux : c'est le ministre burkinabè cité pour les textes de la fonction publique AES. Célestin Simporé est faux : il a présidé le Conseil des ministres extraordinaire de l'AES à Ouagadougou. Murat Kurum est faux : c'est le président de la COP31 d'Antalya.",
+      "id": "2026-11-q20",
+      "propositions": [
+        "Birame Diop",
+        "Mathias Traoré",
+        "Célestin Simporé",
+        "Murat Kurum"
+      ],
+      "question": "Qui a présidé la réunion du Comité ministériel sur la monnaie unique Eco, le 20 novembre 2026 à Abidjan ?",
+      "zone": "region"
+    },
+    {
       "bonneReponse": 1,
-      "explication": "C'est B. Faute de consensus, l'élection est reportée d'un an et Louise Mushikiwabo reste en poste temporairement."
+      "explication": "La conférence a bien eu lieu à Antalya du 9 au 22 novembre, sous la présidence du ministre turc Murat Kurum, mais elle s'est achevée sans accord final. Le blocage principal portait sur l'absence de référence explicite à la sortie des énergies fossiles dans le projet de décision.",
+      "id": "2026-11-q21",
+      "propositions": [
+        "Parce qu'un accord final avait déjà été signé avant l'ouverture",
+        "Parce qu'il n'y a pas eu de consensus, notamment sur la référence explicite à la sortie des énergies fossiles",
+        "Parce que la conférence a été reportée sans avoir eu lieu",
+        "Parce que la Turquie, pays hôte, était absente des négociations"
+      ],
+      "question": "Pourquoi la COP31 d'Antalya s'est-elle achevée sans accord final ?",
+      "zone": "international"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte. La première promotion compte 250 étudiants, répartis dans 11 filières. Les 160 correspondent aux sites d'enrôlement à l'identifiant unique. Les 400 correspondent aux emplois directs annoncés pour la mine de Perkouan, et les 850 à ses emplois indirects. Les 100 renvoient à la détention de cette mine à 100 % par l'État, pas à un nombre d'étudiants.",
+      "id": "2026-11-q22",
+      "propositions": [
+        "160 étudiants",
+        "400 étudiants",
+        "850 étudiants",
+        "100 étudiants"
+      ],
+      "question": "Combien d'étudiants compte la première promotion de l'Académie technologique du Faso, ouverte à Pabré ?",
+      "zone": "burkina"
     }
   ]
 }

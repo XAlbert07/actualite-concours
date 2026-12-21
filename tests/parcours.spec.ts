@@ -102,22 +102,32 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await aucunMotInterne(page);
   await page.getByRole('button', { name: /Test de la semaine/ }).click();
-  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await expect(page.getByText('Question 1/28')).toBeVisible();
   await expect(page.getByText(/production céréalière provisoire/)).toBeVisible();
   await expect(page.getByText(/bonnes réponses/)).toHaveCount(0);
+  // Proposition « aucune correcte » toujours présente, ligne discrète.
+  await expect(page.locator('.opt-none')).toContainText(
+    "Aucune de ces réponses n'est correcte");
+  await page.screenshot({ path: 'captures/qcm-aucune.png' });
   await page.screenshot({ path: 'captures/refonte-07-qcm.png' });
-  const bonnes = ['B', 'C', 'C', 'B', 'C', 'A', 'C', 'B', 'C', 'A',
-    'C', 'A', 'D', 'B', 'B', 'C', 'C', 'B', 'B', 'B'];
-  for (let i = 0; i < 20; i++) {
-    const lettre = i === 0 ? 'A' : bonnes[i];
-    await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: lettre }) }).first().click();
+  const bonnes = [3, 1, 0, 2, 2, 0, 0, 0, 1, 2, 1, 2, 1, 1, 3, 1,
+    2, 2, 3, 3, 0, 4, 0, 4, 3, 4, 4, 4];
+  for (let i = 0; i < 28; i++) {
+    const choix = i === 0 ? 0 : bonnes[i]; // première volontairement fausse
+    if (choix === 4) {
+      await page.locator('.opt-none').click();
+    } else {
+      await page.locator('.opt').filter({
+        has: page.locator('.letter', { hasText: 'ABCD'[choix] }),
+      }).first().click();
+    }
     await page.getByRole('button', { name: 'Valider' }).click();
     await expect(page.getByText('Explication')).toBeVisible();
-    if (i === 0) await expect(page.getByText(/La bonne réponse est B/)).toBeVisible();
-    await page.getByRole('button', { name: i === 19 ? 'Voir le bilan' : 'Question suivante' }).click();
+    if (i === 0) await expect(page.getByText(/La bonne réponse : D/)).toBeVisible();
+    await page.getByRole('button', { name: i === 27 ? 'Voir le bilan' : 'Question suivante' }).click();
   }
-  await expect(page.getByText('95 %')).toBeVisible();
-  await expect(page.getByText('19 sur 20')).toBeVisible();
+  await expect(page.getByText('96 %')).toBeVisible();
+  await expect(page.getByText('27 sur 28')).toBeVisible();
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-08-bilan.png' });
 
@@ -127,7 +137,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await page.getByRole('button', { name: /Reprendre le test/ }).click();
   await expect(page.getByText('Question 1/1')).toBeVisible();
-  await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: 'B' }) }).first().click();
+  await page.locator('.opt').filter({ has: page.locator('.letter', { hasText: 'D' }) }).first().click();
   await page.getByRole('button', { name: 'Valider' }).click();
   await expect(page.getByText('Bonne réponse.')).toBeVisible();
   await page.getByRole('button', { name: 'Voir le bilan' }).click();
@@ -210,7 +220,66 @@ test('novembre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', a
   await page.screenshot({ path: 'captures/nov-04-qcm.png' });
 
   await page.getByRole('button', { name: /Test · Novembre 2026/ }).click();
-  await expect(page.getByText('Question 1/15')).toBeVisible();
+  await expect(page.getByText('Question 1/22')).toBeVisible();
+  await expect(page.locator('.opt-none')).toBeVisible();
+  await page.getByRole('button', { name: /Mettre en pause/ }).click();
+  await page.getByRole('button', { name: /Test cumulatif/ }).click();
+  await expect(page.getByText('Question 1/20')).toBeVisible();
+  await aucunMotInterne(page);
+});
+
+test('octobre 2026 : périodes précédentes, domaines, thèmes, fiche, QCM', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('20 faits à découvrir')).toBeVisible();
+  await expect(page.getByText('Octobre 2026')).toHaveCount(0);
+  await aucunMotInterne(page);
+
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.getByText('Périodes précédentes')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Novembre 2026/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Octobre 2026/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.getByRole('button', { name: /Octobre 2026/ }).scrollIntoViewIfNeeded();
+  await page.evaluate(() => { const el = document.scrollingElement; if (el) el.scrollTop += 420; });
+  await page.screenshot({ path: 'captures/oct-01-periodes-precedentes.png' });
+
+  await page.getByRole('button', { name: /Octobre 2026/ }).click();
+  await expect(page.getByText('Octobre 2026').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
+  await expect(page.getByText(/Agriculture et élevage/)).toBeVisible();
+  await expect(page.getByText(/Social, emploi et jeunesse/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/oct-02-domaines-themes.png' });
+
+  await page.getByRole('button', { name: /Burkina Faso/ }).click();
+  await expect(page.getByRole('heading', { name: 'Éducation' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sport' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Santé' })).toBeVisible();
+  await page.getByRole('button', { name: /Pacte NEKRE/ }).click();
+  await expect(page.getByText(/NEKRE veut dire/)).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('**');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/oct-03-fiche-nekre.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await page.getByRole('button', { name: /Tous les domaines/ }).click();
+
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Test · Octobre 2026/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Période suivante' }).click();
+  await expect(page.getByRole('button', { name: /Test · Novembre 2026/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Période précédente' }).click();
+  await expect(page.getByRole('button', { name: /Test · Octobre 2026/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Test cumulatif/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/oct-04-qcm.png' });
+
+  await page.getByRole('button', { name: /Test · Octobre 2026/ }).click();
+  await expect(page.getByText('Question 1/24')).toBeVisible();
+  await expect(page.locator('.opt-none')).toBeVisible();
   await page.getByRole('button', { name: /Mettre en pause/ }).click();
   await page.getByRole('button', { name: /Test cumulatif/ }).click();
   await expect(page.getByText('Question 1/20')).toBeVisible();

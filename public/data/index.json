@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T04:32:21.106Z",
+  "maj": "2026-12-21T04:51:13.383Z",
   "editions": [
     {
       "id": "2026-12-14_20",
@@ -10,7 +10,7 @@
       "numero": 1,
       "prototype": true,
       "faits": 20,
-      "qcm": 20,
+      "qcm": 28,
       "fichier": "/data/editions/2026-12-14_20.json"
     },
     {
@@ -22,13 +22,25 @@
       "numero": null,
       "prototype": false,
       "faits": 15,
-      "qcm": 15,
+      "qcm": 22,
       "fichier": "/data/editions/2026-11.json"
+    },
+    {
+      "id": "2026-10",
+      "type": "mois",
+      "titre": "Octobre 2026",
+      "debut": "2026-10-01",
+      "fin": "2026-10-31",
+      "numero": null,
+      "prototype": false,
+      "faits": 15,
+      "qcm": 24,
+      "fichier": "/data/editions/2026-10.json"
     }
   ],
   "totaux": {
-    "editions": 2,
-    "faits": 35,
-    "qcm": 35
+    "editions": 3,
+    "faits": 50,
+    "qcm": 74
   }
 }

@@ -37,6 +37,8 @@ QCM, rappel espacé, reprise exacte d'un test en cours.
   d'abord), retravailler les ratées, rappel
   espacé (ratée le lendemain, réussie après 1, 3, 7, 14 jours).
   Aucun score pendant la session, bilan graphique à la fin, comme Nebila.
+  Chaque question affiche en plus, en ligne discrète sans lettre,
+  « Aucune de ces réponses n'est correcte » (voir règle QCM ci-dessous).
 
 ## Thèmes : taxonomie stable et complète (21/12/2026)
 
@@ -63,7 +65,9 @@ catégorie inconnue retombe proprement sur son nom nettoyé.
 
 Édition hebdomadaire : `type: "semaine"`. Édition mensuelle d'une
 période précédente : `type: "mois"`, titre « Novembre 2026 »,
-12 à 15 faits, essentiel de 6 faits maximum, 15 QCM, même ton Nebila,
+faits selon la matière trouvée (ordre de grandeur 12 à 15, jamais un
+nombre figé), essentiel de 6 faits maximum, QCM en nombre variable
+(voir règle ci-dessous), même ton Nebila,
 même répartition Burkina 50 % / région 30 % / international 20 %,
 sélection dans tous les thèmes ci-dessus. Elle apparaît sous
 « Périodes précédentes » dans Actualités, avec son test de période,
@@ -118,6 +122,31 @@ Format d'une édition :
 }
 ```
 
+### Faits et QCM : nombres variables, « aucune correcte » (21/12/2026)
+
+Règle d'Albert, valable pour chaque semaine et chaque mois :
+
+- **Aucun nombre figé.** Le nombre de faits varie selon la matière
+  réellement trouvée et vérifiée ; on ne remplit pas pour atteindre
+  un quota, on ne coupe pas un fait majeur pour rentrer dans un quota.
+- **Les QCM ne sont pas obligés d'égaler le nombre de faits.** Un fait
+  majeur crée plusieurs QCM de types différents : date, nom/fonction,
+  chiffre, lieu, pourquoi, piège/confusion. Le total QCM d'une édition
+  est donc en général supérieur au nombre de faits, et différent d'une
+  édition à l'autre.
+- **« Aucune de ces réponses n'est correcte » toujours présente.**
+  Chaque QCM porte exactement 4 propositions A-D dans les données ;
+  l'interface ajoute cette proposition en ligne discrète sans lettre,
+  comme Nebila Prépa. `bonneReponse` vaut 0 à 3 pour A-D, et **4**
+  quand aucune des propositions A-D n'est correcte.
+- **Elle est parfois la bonne réponse** : environ 15 à 20 % des QCM
+  d'une édition ont `bonneReponse: 4`. Les quatre propositions sont
+  alors plausibles mais fausses, et l'explication donne la vraie
+  réponse et dit pourquoi les autres sont fausses. Jamais décorative.
+- Audit question par question : une seule bonne réponse, aucune autre
+  proposition défendable, explication alignée sur la réponse notée,
+  aucun QCM inventé hors des fiches et de leurs sources.
+
 ### Ton des fiches : Nebila, sans diluer (validé par Albert le 21/12/2026)
 
 Les champs `quoi` et `pourquoi` s'écrivent dans le ton et le style
@@ -144,9 +173,11 @@ ni universitaire :
 
 Règles vérifiées par `tools/build-index.mjs` : essentiel de 10 faits
 maximum, zones connues, aucun champ de fait vide, source nommée,
-probabilité entre 1 et 5, QCM avec propositions distinctes, bonne
-réponse dans les propositions, explication présente, cartes complètes,
-aucun id en double. Une édition invalide bloque la publication.
+probabilité entre 1 et 5, QCM avec exactement 4 propositions A-D
+distinctes, `bonneReponse` entre 0 et 4 (4 = aucune correcte),
+proportion « aucune correcte » réelle et non envahissante, questions
+sans doublon, explication présente, cartes complètes, aucun id en
+double. Une édition invalide bloque la publication.
 
 ## Mise à jour hebdomadaire du dimanche 00h00
 
@@ -154,7 +185,9 @@ Le cron Veille Actualité Concours produit le PDF chaque dimanche à
 00h00 (nuit du samedi au dimanche) et l'envoie sur WhatsApp. Dans le
 même passage, il met à jour l'application : ce n'est pas seulement
 écrire la même édition, c'est aussi mettre à jour les QCM et les tests
-(20 nouveaux QCM vérifiés = test de la semaine, test cumulatif
+(nouveaux QCM vérifiés en nombre variable selon la matière, plusieurs
+par fait majeur, environ 15 à 20 % avec « Aucune de ces réponses
+n'est correcte » comme bonne réponse = test de la semaine, test cumulatif
 grandissant sans doublon, révision éclair régénérée, progression,
 ratées et rappels préservés, totaux signalés).
 

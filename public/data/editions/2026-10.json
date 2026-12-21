@@ -1,0 +1,817 @@
+{
+  "id": "2026-10",
+  "type": "mois",
+  "titre": "Octobre 2026",
+  "debut": "2026-10-01",
+  "fin": "2026-10-31",
+  "numero": null,
+  "essentiel": [
+    {
+      "texte": "Nouveau Code pénal adopté le 20 octobre : 933 articles, peine de mort rétablie pour terrorisme, espionnage, trahison, parricide et produits périmés mortels.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Pacte NEKRE lancé le 17 octobre à Kaya : refonder l'école burkinabè, sept ordres de marche, 40 ans après l'Appel de Gaoua de Sankara.",
+      "probabilite": 5
+    },
+    {
+      "texte": "50 000 hectares irrigués supplémentaires lancés le 20 octobre à Niaogho, à livrer au plus tard le 31 octobre 2027.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO et AES à Dakar le 17 octobre : première session formelle, groupes de travail conjoints pour un accord-cadre, aucun accord signé.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Jeux olympiques de la jeunesse ouverts le 31 octobre à Diamniadio : première édition olympique en Afrique, 4e édition des JOJ.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Brésil : Lula réélu le 25 octobre avec 51,79 % au second tour, quatrième mandat, après avoir été devancé au premier tour.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-10-f01",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Nouveau Code pénal : la peine de mort rétablie",
+      "date": "2026-10-20",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord le retournement : abolie en 2018, la **peine de mort** revient dans le droit burkinabè. Le 20 octobre, les **71 membres** de l'Assemblée législative du peuple adoptent à l'unanimité le nouveau Code pénal, défendu par le ministre de la Justice, Me Edasso Rodrigue Bayala. Le texte compte **933 articles**. La peine capitale vise certains actes de terrorisme, l'espionnage, la trahison, le parricide et l'importation de produits périmés ou prohibés ayant entraîné la mort. La dernière exécution connue au Burkina remonte à 1988.",
+      "pourquoi": "C'est la réforme juridique majeure du mois, et elle touche au droit comme à la sécurité. Date, nombre d'articles et infractions concernées se demandent facilement.",
+      "aRetenir": "20 octobre 2026 · 71 votants, unanimité · 933 articles · peine de mort rétablie · abolie en 2018.",
+      "piege": "Adopté ne veut pas dire déjà appliqué : l'entrée en vigueur dépend de la promulgation et de la publication. Et la peine de mort ne vise pas tous les crimes, seulement les infractions listées.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/10/21/burkina-faso-le-nouveau-code-penal-reintroduit-la-peine-de-mort-pour-certaines-infractions/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f02",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Pacte NEKRE : refonder l'école burkinabè",
+      "date": "2026-10-17",
+      "lieu": "Kaya",
+      "quoi": "NEKRE veut dire **l'éveil** en mooré, et le nom dit l'ambition : réveiller l'école burkinabè. Le 17 octobre à Kaya, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo, représentant le président du Faso, lance le Pacte pour la refondation de l'école. La date n'est pas un hasard : **40 ans** plus tôt, le 17 octobre 1986, Thomas Sankara lançait l'Appel de Gaoua pour la qualité de l'enseignement. Le pacte fixe **sept ordres de marche** : aucun enfant laissé de côté, conditions d'apprentissage dignes, savoirs rapprochés des métiers, langues nationales et savoirs endogènes valorisés, place de l'enseignant renforcée, science et numérique au service de la souveraineté.",
+      "pourquoi": "L'éducation est au cœur de tes concours, et ce pacte relie école, langues nationales et héritage de Sankara. Lieu, date et nombre d'ordres de marche sont mémorisables.",
+      "aRetenir": "17 octobre 2026 · Kaya · NEKRE = éveil en mooré · sept ordres de marche · Appel de Gaoua 1986.",
+      "piege": "Le lancement est à Kaya, pas à Gaoua : Gaoua, c'est l'appel de Sankara en 1986. Et le Premier ministre représentait le président du Faso.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/pacte-nekre-un-engagement-collectif-pour-refonder-lecole-burkinabe/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f03",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "50 000 hectares irrigués : l'opération commando est lancée",
+      "date": "2026-10-20",
+      "lieu": "Niaogho, Nakambé",
+      "quoi": "Comprends l'enjeu avec un seul chiffre : le Burkina compte **moins de 30 000 hectares irrigués**. Le 20 octobre à Niaogho, sur un site pilote de 1 000 hectares, le Premier ministre lance une opération commando pour en aménager **50 000 de plus**. Les travaux de terrassement porteront sur 60 000 hectares entre novembre 2026 et avril 2027, pour livrer les périmètres au plus tard le **31 octobre 2027**. Le plan de mobilisation de l'eau est estimé à **254,79 milliards FCFA**, et environ **8 000 Volontaires pour la défense de la patrie agricole** participeront aux travaux. Le contexte : une campagne humide 2026 marquée par une pluie insuffisante.",
+      "pourquoi": "Maîtriser l'eau, c'est ne plus dépendre seulement de la pluie pour manger. Les chiffres 30 000, 50 000 et 254,79 milliards sont faits pour le QCM.",
+      "aRetenir": "20 octobre 2026 · Niaogho · moins de 30 000 ha actuels · +50 000 ha visés · livraison au plus tard 31 octobre 2027.",
+      "piege": "50 000 hectares, c'est l'objectif à livrer en 2027, pas une surface déjà aménagée en octobre 2026. Et les 254,79 milliards couvrent tout le plan de mobilisation de l'eau.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/offensive-agropastorale-le-premier-ministre-lance-lamenagement-de-50-000-hectares-irrigues/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f04",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Annonce officielle",
+      "titre": "Budget 2027 : 4 200 milliards de recettes, 4 800 milliards de dépenses",
+      "date": "2026-10-08",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 8 octobre, en Conseil des ministres présidé par le capitaine Ibrahim Traoré, le gouvernement adopte l'**avant-projet de loi de finances 2027**. Retiens les deux ordres de grandeur : **4 200 milliards FCFA de recettes** contre **4 800 milliards FCFA de dépenses**. Le ministre de l'Économie et des Finances, Aboubakar Nacanabo, rattache ce budget au plan **RELANCE** : agriculture, industrialisation, défense et secteurs sociaux de base. Des allègements fiscaux sont prévus, notamment pour la vente des œufs, les agences de voyages et les sociétés d'État.",
+      "pourquoi": "Le budget de l'État est un sujet permanent des concours. Les deux montants et l'écart entre recettes et dépenses se retiennent facilement.",
+      "aRetenir": "8 octobre 2026 · recettes 4 200 milliards · dépenses 4 800 milliards · Aboubakar Nacanabo · plan RELANCE.",
+      "piege": "C'est un avant-projet adopté en Conseil des ministres, pas encore le budget voté par l'Assemblée. Et ne inverse pas : les dépenses sont plus élevées que les recettes.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-conseil-des-ministres-du-jeudi-08-octobre-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f05",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "18e SIAO : l'artisanat africain vers l'industrialisation",
+      "date": "2026-10-30",
+      "lieu": "Ouagadougou",
+      "quoi": "Ouagadougou redevient la capitale de l'artisanat africain. Le 30 octobre, le président du Faso, le capitaine Ibrahim Traoré, ouvre la **18e édition du Salon international de l'artisanat de Ouagadougou**, le SIAO, prévue jusqu'au 8 novembre. Le thème : « Artisanat africain et industrialisation : quelle synergie pour une meilleure organisation et valorisation des produits locaux comme patrimoine culturel ? » Le **Ghana** est le pays invité d'honneur, le Mali et le Niger sont invités spéciaux, et des exposants de **plus de 30 pays** sont annoncés.",
+      "pourquoi": "Le SIAO fait partie des grandes vitrines du Burkina, avec le FESPACO et la SNC. Numéro d'édition, thème et pays invité d'honneur sont classiques au QCM.",
+      "aRetenir": "30 octobre 2026 · 18e édition · jusqu'au 8 novembre · Ghana invité d'honneur · plus de 30 pays.",
+      "piege": "Le Ghana est invité d'honneur ; le Mali et le Niger sont invités spéciaux. Et le salon commence en octobre mais se termine le 8 novembre.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/18e-edition-du-salon-international-de-lartisanat-de-ouagadougou-siao-le-capitaine-ibrahim-traore-appelle-a-une-revolution-creative-de-lartisanat/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f06",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Étalons battus 7-0 par l'Argentine en match amical",
+      "date": "2026-10-04",
+      "lieu": "Buenos Aires, Argentine",
+      "quoi": "Une nuit très difficile pour les Étalons. Dans la nuit du 3 au 4 octobre, au stade Monumental de Buenos Aires, l'Argentine bat le Burkina Faso **7-0** en match amical, avec déjà 5-0 à la pause. Le contexte compte pour comprendre : la délégation burkinabè, largement remaniée avec des joueurs de moins de 23 ans, avait été bloquée au Maroc par l'annulation de son vol et n'est arrivée que peu avant le match. Le sélectionneur est **Amir Abdou**. Au retour, les autorités ont salué le courage des joueurs malgré le score.",
+      "pourquoi": "Un score pareil marque les esprits et peut tomber en culture sportive, surtout avec le contraste de la qualification à la CAN un mois plus tard.",
+      "aRetenir": "Nuit du 3 au 4 octobre 2026 · Argentine 7-0 Burkina · stade Monumental, Buenos Aires · Amir Abdou.",
+      "piege": "C'était un match amical, pas un match d'éliminatoires de la CAN. Et l'équipe était largement remaniée, pas l'équipe type des Étalons.",
+      "source": {
+        "nom": "leFaso.net",
+        "url": "https://lefaso.net/Match-amical-international-Le-Burkina-Faso-s-incline-face-a-l-Argentine-7-0",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f07",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "39 ans après : hommage à Thomas Sankara au Mémorial",
+      "date": "2026-10-15",
+      "lieu": "Ouagadougou",
+      "quoi": "Le 15 octobre 2026, **39 ans** après l'assassinat de Thomas Sankara et de ses douze compagnons le 15 octobre 1987, le Burkina rend hommage au père de la Révolution au Mémorial Thomas Sankara. Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo préside la cérémonie en représentant le président du Faso. Deux chiffres montrent la place du lieu : depuis son ouverture au public le 19 mai 2025, le Mémorial a accueilli **plus de 200 000 visiteurs** au 30 septembre 2026, pour environ **130 millions FCFA** au profit de ses infrastructures. Une fresque, « Panthéon des figures panafricanistes et révolutionnaires », est dévoilée, et la cérémonie se conclut par une salve de **21 coups de canon**.",
+      "pourquoi": "Sankara est au centre de l'histoire et de l'identité burkinabè demandées aux concours. Anniversaire, visiteurs et cérémonial sont questionnables.",
+      "aRetenir": "15 octobre 2026 · 39e anniversaire · assassinat le 15 octobre 1987 · plus de 200 000 visiteurs · 21 coups de canon.",
+      "piege": "La cérémonie était présidée par le Premier ministre représentant le chef de l'État. Et les 200 000 visiteurs couvrent la période depuis mai 2025, pas le seul mois d'octobre.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/15-octobre-hommage-au-capitaine-thomas-sankara-et-ses-compagnons/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f08",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Paludisme : quatrième passage de la campagne CPS+",
+      "date": "2026-10-16",
+      "lieu": "Laye, district sanitaire de Boussé",
+      "quoi": "Le 16 octobre à Laye, le ministère de la Santé suit le **quatrième et dernier passage** de la campagne de Chimioprévention du Paludisme Saisonnier, la CPS+. L'idée est simple : donner un traitement préventif aux enfants pendant la saison où le paludisme frappe le plus. La cible principale : les enfants de **3 à 59 mois**, avec une extension aux 5 à 9 ans dans le Nazinon, soit environ **5,5 millions d'enfants** visés dans tout le pays. Le « + » ajoute le dépistage de la malnutrition, la destruction des gîtes larvaires et la prise en charge immédiate des enfants fébriles.",
+      "pourquoi": "Le paludisme reste la grande maladie des enfants au Burkina. Âges ciblés, nombre de passages et signification du « + » se prêtent au QCM.",
+      "aRetenir": "Octobre 2026 · 4e passage CPS+ · enfants de 3 à 59 mois · environ 5,5 millions d'enfants ciblés.",
+      "piege": "La CPS+ est une chimioprévention, pas une vaccination. Et 5,5 millions, c'est la cible de la campagne, pas un résultat final déjà atteint.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2026/10/16/lutte-contre-le-paludisme-le-ministere-de-la-sante-suit-la-campagne-de-cps-a-laye/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f09",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "CEDEAO et AES à Dakar : première session formelle",
+      "date": "2026-10-17",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "C'est une première depuis le retrait des trois pays sahéliens. Le 17 octobre à Dakar, la CEDEAO et la Confédération AES tiennent leur **première session ministérielle formelle** de dialogue sur la coopération. La réunion est coprésidée par Cheikh Niang, ministre sénégalais et président du Conseil des ministres de la CEDEAO, et **Karamoko Jean-Marie Traoré**, ministre burkinabè des Affaires étrangères et président du Comité ministériel de pilotage de l'AES. Décision concrète : créer des **groupes de travail thématiques conjoints** pour préparer un accord-cadre de coopération. La veille, les ministres de l'AES avaient arrêté leur approche commune à Ouagadougou.",
+      "pourquoi": "Les relations AES-CEDEAO sont le dossier régional numéro un pour les concours. Lieu, coprésidents et décision exacte comptent.",
+      "aRetenir": "17 octobre 2026 · Dakar · première session formelle · groupes de travail conjoints · accord-cadre à préparer.",
+      "piege": "Aucun accord n'est signé à Dakar, et ce n'est pas un retour de l'AES dans la CEDEAO. Les groupes de travail doivent d'abord préparer le texte.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/final-communique-first-session-of-the-ministerial-meeting-of-the-dialogue-on-cooperation-between-ecowas-and-the-aes-confederation-dakar-senegal-17-october-2026/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f10",
+      "zone": "region",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Jeux olympiques de la jeunesse Dakar 2026 : ouverture historique",
+      "date": "2026-10-31",
+      "lieu": "Diamniadio, Sénégal",
+      "quoi": "L'Afrique accueille pour la première fois un événement olympique. Le 31 octobre, au stade Abdoulaye Wade de **Diamniadio**, le président sénégalais Bassirou Diomaye Faye déclare ouverts les **Jeux olympiques de la jeunesse Dakar 2026**, prévus jusqu'au 13 novembre entre Dakar, Diamniadio et Saly. C'est la **4e édition** estivale des JOJ, après Singapour 2010, Nankin 2014 et Buenos Aires 2018. Le programme compte **25 sports de compétition** et 10 sports d'engagement, avec environ 2 650 jeunes athlètes de 204 comités nationaux olympiques.",
+      "pourquoi": "Première olympique en Afrique, chez un voisin de la région : lieu, édition et caractère historique sont des questions toutes faites.",
+      "aRetenir": "31 octobre 2026 · ouverture à Diamniadio · 4e édition des JOJ · première en Afrique · 25 sports de compétition.",
+      "piege": "Malgré le nom Dakar 2026, la cérémonie d'ouverture a eu lieu à Diamniadio. Et les Jeux commencent en octobre mais se terminent le 13 novembre.",
+      "source": {
+        "nom": "CIO / Olympics.com",
+        "url": "https://www.olympics.com/cio/news/les-jeux-olympiques-de-la-jeunesse-de-dakar-2026-officiellement-ouverts-marquant-une-premiere-historique-pour-l-afrique",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f11",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Conseil des ministres de l'UEMOA à Dakar, présidé par le Burkina",
+      "date": "2026-10-02",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "Le 2 octobre à Dakar, au siège de la BCEAO, se tient la **troisième session ordinaire** du Conseil des ministres de l'UEMOA pour 2026. Elle est présidée par **Aboubakar Nacanabo**, ministre burkinabè de l'Économie et des Finances. Trois décisions à retenir : la directive sur la réglementation communautaire des **marchés publics**, la Stratégie régionale de **protection sociale 2026-2035**, et un avis favorable à la participation de la BCEAO et des banques de l'UMOA au **PAPSS**, le Système panafricain de paiement et de règlement.",
+      "pourquoi": "L'UEMOA et la BCEAO structurent la monnaie et les finances du Burkina. Présidence burkinabè et décisions nommées précisément : matière de QCM.",
+      "aRetenir": "2 octobre 2026 · Dakar · présidence Aboubakar Nacanabo · marchés publics · protection sociale 2026-2035 · avis favorable au PAPSS.",
+      "piege": "Pour le PAPSS, c'est un avis favorable, pas une participation déjà effective le 2 octobre. Et la session se tient à Dakar, pas au siège de l'UEMOA à Ouagadougou.",
+      "source": {
+        "nom": "BCEAO, communiqué du Conseil des ministres de l'UEMOA",
+        "url": "https://downloads.bceao.int/sites/default/files/2026-10/Communiqu%C3%A9%20de%20presse%20-%20Conseil%20des%20Ministres%20du%202%20octobre%202026.pdf",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f12",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "Union africaine : 8e réunion de coordination à El-Alamein",
+      "date": "2026-10-04",
+      "lieu": "El-Alamein, Égypte",
+      "quoi": "Le 4 octobre à El-Alamein, en Égypte, l'Union africaine tient sa **8e réunion de coordination de mi-année** avec les communautés économiques régionales. Le président égyptien Abdel Fattah El-Sisi accueille la rencontre, avec Évariste Ndayishimiye, président du Burundi et président en exercice de l'UA, et **Mahmoud Ali Youssouf**, président de la Commission de l'UA. Le message central : accélérer l'intégration continentale de l'**Agenda 2063**, notamment la Zone de libre-échange continentale africaine, la **ZLECAf**, et clarifier qui fait quoi entre l'UA, les communautés régionales et les États.",
+      "pourquoi": "Agenda 2063, ZLECAf et dirigeants de l'UA reviennent souvent aux concours. Numéro de réunion, lieu et noms sont vérifiables.",
+      "aRetenir": "4 octobre 2026 · El-Alamein · 8e réunion de coordination · Agenda 2063 · ZLECAf · Mahmoud Ali Youssouf.",
+      "piege": "C'est une réunion de coordination UA-communautés régionales, pas le sommet ordinaire des chefs d'État de l'UA.",
+      "source": {
+        "nom": "Union africaine",
+        "url": "https://au.int/en/pressreleases/20261004/8th-au-mycm-reaffirms-commitment-continental-integration-and-agenda-2063",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f13",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Brésil : Lula réélu pour un quatrième mandat",
+      "date": "2026-10-25",
+      "lieu": "Brésil",
+      "quoi": "Le scénario était mal parti pour lui, et il renverse le match. Au premier tour, le 4 octobre, Flávio Bolsonaro arrive en tête avec **47,03 %** contre **45,16 %** pour Lula. Mais au second tour, le 25 octobre, Luiz Inácio Lula da Silva est réélu président du Brésil avec **51,79 % des suffrages valides**, contre 48,21 % pour Flávio Bolsonaro. C'est son **quatrième mandat** présidentiel, après 2003-2010 puis son retour en 2023. Environ 128,2 millions d'électeurs ont voté.",
+      "pourquoi": "Le Brésil est une grande puissance du Sud, partenaire des pays de l'AES. Résultat, pourcentages et nombre de mandats se demandent facilement.",
+      "aRetenir": "Second tour le 25 octobre 2026 · Lula 51,79 % · Flávio Bolsonaro 48,21 % · quatrième mandat.",
+      "piege": "Flávio Bolsonaro est le fils de Jair Bolsonaro, pas Jair lui-même. Et Lula a perdu le premier tour avant de gagner le second.",
+      "source": {
+        "nom": "Tribunal supérieur électoral du Brésil",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f14",
+      "zone": "international",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Prix Nobel de la paix 2026 : la Sud-Africaine Navi Pillay",
+      "date": "2026-10-09",
+      "lieu": "Oslo, Norvège",
+      "quoi": "Le 9 octobre à Oslo, le Comité Nobel norvégien attribue le **prix Nobel de la paix 2026** à la juriste sud-africaine **Navanethem « Navi » Pillay**, pour ses efforts en faveur de la paix et du droit international. Son parcours explique le choix : juge à la Haute Cour d'Afrique du Sud, au Tribunal pénal international pour le Rwanda et à la Cour pénale internationale, puis Haute-Commissaire des Nations unies aux droits de l'homme. Le comité souligne son rôle dans la reconnaissance des violences sexuelles systématiques comme crimes contre l'humanité et éléments de génocide. Au total, les six prix Nobel 2026 ont récompensé **10 lauréats**.",
+      "pourquoi": "Une lauréate africaine du Nobel de la paix, juriste des droits humains : nom, pays et motif officiel sont des questions classiques.",
+      "aRetenir": "9 octobre 2026 · Oslo · Navi Pillay, Afrique du Sud · paix et droit international · 10 lauréats Nobel en 2026.",
+      "piege": "Le 9 octobre est l'annonce ; la remise du prix de la paix a lieu le 10 décembre à Oslo. Les autres prix Nobel sont annoncés et remis à Stockholm.",
+      "source": {
+        "nom": "Prix Nobel, communiqué officiel",
+        "url": "https://www.nobelprize.org/prizes/peace/2026/press-release/",
+        "mention": ""
+      }
+    },
+    {
+      "id": "2026-10-f15",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Annonce officielle",
+      "titre": "FMI à Bangkok : croissance mondiale prévue à 3,1 % en 2026",
+      "date": "2026-10-13",
+      "lieu": "Bangkok, Thaïlande",
+      "quoi": "Du 12 au 18 octobre, les Assemblées annuelles du FMI et de la Banque mondiale se tiennent à **Bangkok**, en Thaïlande, qui ne les avait pas accueillies depuis 1991. Le 13 octobre, le FMI publie ses Perspectives de l'économie mondiale : croissance mondiale prévue à **3,1 % en 2026**, puis **3,4 % en 2027**, avec une inflation mondiale de **4,7 %** en 2026 avant un recul à 4,1 % en 2027. L'Afrique subsaharienne est attendue à **4,5 %** de croissance en 2026 comme en 2027, au-dessus de la moyenne mondiale.",
+      "pourquoi": "Les prévisions du FMI donnent les chiffres de référence de l'économie mondiale et africaine, souvent repris dans les épreuves d'actualité.",
+      "aRetenir": "Assemblées à Bangkok, 12-18 octobre 2026 · monde 3,1 % en 2026, 3,4 % en 2027 · Afrique subsaharienne 4,5 %.",
+      "piege": "Ce sont des prévisions publiées en octobre, pas des résultats déjà réalisés. Et Bangkok est l'exception : les assemblées se tiennent habituellement à Washington.",
+      "source": {
+        "nom": "FMI, Perspectives de l'économie mondiale, octobre 2026",
+        "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+        "mention": ""
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "2 oct. 2026",
+          "verso": "Conseil des ministres de l'UEMOA à Dakar, présidé par Aboubakar Nacanabo."
+        },
+        {
+          "recto": "4 oct. 2026",
+          "verso": "Étalons battus 7-0 par l'Argentine à Buenos Aires ; 8e réunion de coordination de l'UA à El-Alamein."
+        },
+        {
+          "recto": "8 oct. 2026",
+          "verso": "Avant-projet de budget 2027 adopté en Conseil des ministres."
+        },
+        {
+          "recto": "9 oct. 2026",
+          "verso": "Prix Nobel de la paix attribué à Navi Pillay, annoncé à Oslo."
+        },
+        {
+          "recto": "13 oct. 2026",
+          "verso": "Perspectives du FMI publiées à Bangkok : croissance mondiale 3,1 % en 2026."
+        },
+        {
+          "recto": "15 oct. 2026",
+          "verso": "39e anniversaire de l'assassinat de Thomas Sankara, hommage au Mémorial."
+        },
+        {
+          "recto": "17 oct. 2026",
+          "verso": "Pacte NEKRE lancé à Kaya ; première session formelle CEDEAO-AES à Dakar."
+        },
+        {
+          "recto": "20 oct. 2026",
+          "verso": "Nouveau Code pénal adopté ; lancement des 50 000 hectares irrigués à Niaogho."
+        },
+        {
+          "recto": "25 oct. 2026",
+          "verso": "Lula réélu président du Brésil au second tour."
+        },
+        {
+          "recto": "30-31 oct. 2026",
+          "verso": "Ouverture du 18e SIAO à Ouagadougou le 30 ; ouverture des JOJ Dakar 2026 à Diamniadio le 31."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Edasso Rodrigue Bayala",
+          "verso": "Ministre de la Justice, défenseur du nouveau Code pénal."
+        },
+        {
+          "recto": "Aboubakar Nacanabo",
+          "verso": "Ministre de l'Économie et des Finances, budget 2027 et présidence du Conseil des ministres de l'UEMOA."
+        },
+        {
+          "recto": "Amir Abdou",
+          "verso": "Sélectionneur des Étalons, battus 7-0 par l'Argentine en amical."
+        },
+        {
+          "recto": "Karamoko Jean-Marie Traoré",
+          "verso": "Ministre burkinabè des Affaires étrangères, coprésident de la session CEDEAO-AES de Dakar."
+        },
+        {
+          "recto": "Cheikh Niang",
+          "verso": "Ministre sénégalais, président du Conseil des ministres de la CEDEAO, coprésident à Dakar."
+        },
+        {
+          "recto": "Bassirou Diomaye Faye",
+          "verso": "Président du Sénégal, a déclaré ouverts les JOJ Dakar 2026."
+        },
+        {
+          "recto": "Mahmoud Ali Youssouf",
+          "verso": "Président de la Commission de l'Union africaine."
+        },
+        {
+          "recto": "Évariste Ndayishimiye",
+          "verso": "Président du Burundi et président en exercice de l'Union africaine en 2026."
+        },
+        {
+          "recto": "Navi Pillay",
+          "verso": "Juriste sud-africaine, prix Nobel de la paix 2026."
+        },
+        {
+          "recto": "Flávio Bolsonaro",
+          "verso": "Adversaire de Lula au second tour brésilien, fils de Jair Bolsonaro."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "933 articles, 71 votants",
+          "verso": "Nouveau Code pénal burkinabè adopté à l'unanimité."
+        },
+        {
+          "recto": "Sept ordres de marche",
+          "verso": "Pacte NEKRE pour refonder l'école burkinabè."
+        },
+        {
+          "recto": "50 000 hectares",
+          "verso": "Périmètres irrigués supplémentaires à livrer au plus tard le 31 octobre 2027."
+        },
+        {
+          "recto": "4 200 et 4 800 milliards",
+          "verso": "Recettes et dépenses de l'avant-projet de budget 2027, en FCFA."
+        },
+        {
+          "recto": "18e édition, plus de 30 pays",
+          "verso": "SIAO 2026 à Ouagadougou, Ghana invité d'honneur."
+        },
+        {
+          "recto": "7-0",
+          "verso": "Défaite des Étalons contre l'Argentine en match amical à Buenos Aires."
+        },
+        {
+          "recto": "39 ans, 200 000 visiteurs",
+          "verso": "Anniversaire de l'assassinat de Sankara et fréquentation du Mémorial depuis mai 2025."
+        },
+        {
+          "recto": "5,5 millions d'enfants",
+          "verso": "Cible de la campagne CPS+ contre le paludisme."
+        },
+        {
+          "recto": "51,79 % contre 48,21 %",
+          "verso": "Second tour brésilien : Lula devant Flávio Bolsonaro."
+        },
+        {
+          "recto": "3,1 % et 4,5 %",
+          "verso": "Croissance 2026 prévue par le FMI : monde et Afrique subsaharienne."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Peine de mort déjà appliquée ?",
+          "verso": "Non. Code pénal adopté le 20 octobre ; entrée en vigueur après promulgation et publication."
+        },
+        {
+          "recto": "NEKRE lancé à Gaoua ?",
+          "verso": "Non, à Kaya le 17 octobre 2026. Gaoua, c'est l'appel de Sankara en 1986."
+        },
+        {
+          "recto": "50 000 ha déjà aménagés ?",
+          "verso": "Non, objectif à livrer au plus tard le 31 octobre 2027."
+        },
+        {
+          "recto": "Budget 2027 déjà voté ?",
+          "verso": "Non, avant-projet adopté en Conseil des ministres le 8 octobre."
+        },
+        {
+          "recto": "Mali invité d'honneur du SIAO ?",
+          "verso": "Non, le Ghana. Mali et Niger sont invités spéciaux."
+        },
+        {
+          "recto": "7-0 en éliminatoires CAN ?",
+          "verso": "Non, match amical, équipe burkinabè largement remaniée."
+        },
+        {
+          "recto": "CPS+ = vaccination ?",
+          "verso": "Non, chimioprévention saisonnière contre le paludisme."
+        },
+        {
+          "recto": "Accord signé à Dakar ?",
+          "verso": "Non. Groupes de travail conjoints créés pour préparer un accord-cadre CEDEAO-AES."
+        },
+        {
+          "recto": "JOJ ouverts à Dakar ville ?",
+          "verso": "Non, cérémonie d'ouverture au stade Abdoulaye Wade de Diamniadio."
+        },
+        {
+          "recto": "Lula vainqueur du premier tour ?",
+          "verso": "Non, devancé par Flávio Bolsonaro au premier tour, vainqueur au second."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-10-q01",
+      "zone": "burkina",
+      "question": "Combien d'articles compte le nouveau Code pénal adopté le 20 octobre 2026 ?",
+      "propositions": [
+        "933 articles",
+        "1 033 articles",
+        "633 articles",
+        "733 articles"
+      ],
+      "bonneReponse": 0,
+      "explication": "933 articles, adoptés à l'unanimité des 71 membres de l'Assemblée législative du peuple. Le texte rétablit la peine de mort pour certaines infractions."
+    },
+    {
+      "id": "2026-10-q02",
+      "zone": "burkina",
+      "question": "Où le Pacte NEKRE a-t-il été lancé le 17 octobre 2026 ?",
+      "propositions": [
+        "À Bobo-Dioulasso",
+        "À Koudougou",
+        "À Kaya",
+        "À Gaoua"
+      ],
+      "bonneReponse": 2,
+      "explication": "Kaya. Gaoua est le piège : c'est là que Sankara avait lancé son appel le 17 octobre 1986, quarante ans plus tôt."
+    },
+    {
+      "id": "2026-10-q03",
+      "zone": "burkina",
+      "question": "Quelle superficie irriguée supplémentaire l'opération lancée à Niaogho doit-elle livrer ?",
+      "propositions": [
+        "10 000 hectares",
+        "30 000 hectares",
+        "100 000 hectares",
+        "50 000 hectares"
+      ],
+      "bonneReponse": 3,
+      "explication": "50 000 hectares supplémentaires, à livrer au plus tard le 31 octobre 2027. Le pays comptait moins de 30 000 hectares irrigués au lancement."
+    },
+    {
+      "id": "2026-10-q04",
+      "zone": "burkina",
+      "question": "Quels sont les montants de l'avant-projet de budget 2027 adopté le 8 octobre 2026 ?",
+      "propositions": [
+        "3 200 milliards de recettes, 3 800 milliards de dépenses",
+        "4 800 milliards de recettes, 4 200 milliards de dépenses",
+        "4 200 milliards de recettes, 4 800 milliards de dépenses",
+        "4 200 milliards de recettes et de dépenses"
+      ],
+      "bonneReponse": 2,
+      "explication": ": 4 200 milliards FCFA de recettes contre 4 800 milliards de dépenses. C'est un avant-projet, pas encore le budget voté."
+    },
+    {
+      "id": "2026-10-q05",
+      "zone": "burkina",
+      "question": "Quel pays était l'invité d'honneur du 18e SIAO ouvert le 30 octobre 2026 ?",
+      "propositions": [
+        "Le Ghana",
+        "Le Niger",
+        "Le Mali",
+        "La Côte d'Ivoire"
+      ],
+      "bonneReponse": 0,
+      "explication": "Le Ghana. Le Mali et le Niger étaient invités spéciaux. Le salon s'est tenu jusqu'au 8 novembre."
+    },
+    {
+      "id": "2026-10-q06",
+      "zone": "burkina",
+      "question": "Comment s'est terminé le match amical Argentine-Burkina Faso de la nuit du 3 au 4 octobre 2026 ?",
+      "propositions": [
+        "Victoire burkinabè 1-0",
+        "Défaite burkinabè 3-0",
+        "Match nul 2-2",
+        "Défaite burkinabè 7-0"
+      ],
+      "bonneReponse": 3,
+      "explication": "7-0 pour l'Argentine au stade Monumental de Buenos Aires, contre une équipe burkinabè largement remaniée et arrivée en retard après un voyage bloqué au Maroc."
+    },
+    {
+      "id": "2026-10-q07",
+      "zone": "burkina",
+      "question": "Combien de visiteurs le Mémorial Thomas Sankara avait-il accueillis au 30 septembre 2026 ?",
+      "propositions": [
+        "Plus d'un million",
+        "Plus de 100 000",
+        "Plus de 50 000",
+        "Plus de 200 000"
+      ],
+      "bonneReponse": 3,
+      "explication": "Plus de 200 000 visiteurs depuis l'ouverture au public le 19 mai 2025, chiffre annoncé lors du 39e anniversaire de l'assassinat de Sankara."
+    },
+    {
+      "id": "2026-10-q08",
+      "zone": "burkina",
+      "question": "Qui la campagne CPS+ contre le paludisme vise-t-elle principalement ?",
+      "propositions": [
+        "Les personnes âgées",
+        "Les femmes enceintes",
+        "Les voyageurs",
+        "Les enfants de 3 à 59 mois"
+      ],
+      "bonneReponse": 3,
+      "explication": "Les enfants de 3 à 59 mois, avec une extension aux 5 à 9 ans dans le Nazinon. Environ 5,5 millions d'enfants étaient ciblés."
+    },
+    {
+      "id": "2026-10-q09",
+      "zone": "region",
+      "question": "Qu'ont décidé la CEDEAO et l'AES à Dakar le 17 octobre 2026 ?",
+      "propositions": [
+        "La signature d'un accord-cadre",
+        "La dissolution de la CEDEAO",
+        "La création de groupes de travail conjoints",
+        "Le retour de l'AES dans la CEDEAO"
+      ],
+      "bonneReponse": 2,
+      "explication": "Les groupes de travail thématiques conjoints doivent préparer un accord-cadre de coopération. Aucun accord n'a été signé à Dakar."
+    },
+    {
+      "id": "2026-10-q10",
+      "zone": "region",
+      "question": "Où a eu lieu la cérémonie d'ouverture des Jeux olympiques de la jeunesse Dakar 2026 ?",
+      "propositions": [
+        "À Diamniadio",
+        "À Saly",
+        "À Dakar même",
+        "À Thiès"
+      ],
+      "bonneReponse": 0,
+      "explication": "Au stade Abdoulaye Wade de Diamniadio, le 31 octobre 2026. C'est la première édition olympique organisée en Afrique."
+    },
+    {
+      "id": "2026-10-q11",
+      "zone": "region",
+      "question": "Qui a présidé le Conseil des ministres de l'UEMOA du 2 octobre 2026 à Dakar ?",
+      "propositions": [
+        "Jean-Claude Kassi Brou",
+        "Adama Coulibaly",
+        "Aboubakar Nacanabo",
+        "Abdoulaye Bio Tchané"
+      ],
+      "bonneReponse": 2,
+      "explication": "Aboubakar Nacanabo, ministre burkinabè de l'Économie et des Finances. La session a adopté la directive sur les marchés publics et la stratégie de protection sociale 2026-2035."
+    },
+    {
+      "id": "2026-10-q12",
+      "zone": "region",
+      "question": "Qui préside la Commission de l'Union africaine en 2026 ?",
+      "propositions": [
+        "Mahmoud Ali Youssouf",
+        "Moussa Faki Mahamat",
+        "Abdel Fattah El-Sisi",
+        "Évariste Ndayishimiye"
+      ],
+      "bonneReponse": 0,
+      "explication": "Mahmoud Ali Youssouf. Évariste Ndayishimiye est président en exercice de l'UA, ce qui est différent de la présidence de la Commission."
+    },
+    {
+      "id": "2026-10-q13",
+      "zone": "international",
+      "question": "Avec quel score Lula a-t-il été réélu au second tour brésilien du 25 octobre 2026 ?",
+      "propositions": [
+        "48,21 %",
+        "45,16 %",
+        "51,79 %",
+        "47,03 %"
+      ],
+      "bonneReponse": 2,
+      "explication": "51,79 % des suffrages valides, contre 48,21 % pour Flávio Bolsonaro. Lula avait été devancé au premier tour."
+    },
+    {
+      "id": "2026-10-q14",
+      "zone": "international",
+      "question": "Qui a reçu le prix Nobel de la paix 2026 ?",
+      "propositions": [
+        "Louise Mushikiwabo",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee",
+        "Navi Pillay"
+      ],
+      "bonneReponse": 3,
+      "explication": "La juriste sud-africaine Navi Pillay, pour ses efforts en faveur de la paix et du droit international. Annonce le 9 octobre à Oslo."
+    },
+    {
+      "id": "2026-10-q15",
+      "zone": "international",
+      "question": "Quelle croissance mondiale le FMI prévoit-il pour 2026 dans ses Perspectives d'octobre 2026 ?",
+      "propositions": [
+        "1,1 %",
+        "3,1 %",
+        "4,5 %",
+        "2,3 %"
+      ],
+      "bonneReponse": 1,
+      "explication": "3,1 % pour le monde en 2026, puis 3,4 % en 2027. Les 4,5 %, c'est la prévision pour l'Afrique subsaharienne."
+    },
+    {
+      "bonneReponse": 1,
+      "explication": "Me Edasso Rodrigue Bayala, ministre de la Justice. Aboubakar Nacanabo est ministre de l'Économie et des Finances, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, et Rimtalba Jean Emmanuel Ouédraogo est Premier ministre.",
+      "id": "2026-10-q16",
+      "propositions": [
+        "Aboubakar Nacanabo",
+        "Me Edasso Rodrigue Bayala",
+        "Rimtalba Jean Emmanuel Ouédraogo",
+        "Karamoko Jean-Marie Traoré"
+      ],
+      "question": "Qui a défendu le nouveau Code pénal adopté le 20 octobre 2026 ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 1,
+      "explication": ": le 17 octobre 2026 marque 40 ans depuis l'Appel de Gaoua lancé par Thomas Sankara le 17 octobre 1986 pour la qualité de l'enseignement. L'assassinat de Sankara, lui, date du 15 octobre 1987.",
+      "id": "2026-10-q17",
+      "propositions": [
+        "Parce que c'est la date d'ouverture du Mémorial Thomas Sankara",
+        "Parce que 40 ans plus tôt, le 17 octobre 1986, Thomas Sankara lançait l'Appel de Gaoua",
+        "Parce que c'est l'anniversaire de l'assassinat de Thomas Sankara",
+        "Parce que c'est la date d'ouverture du SIAO"
+      ],
+      "question": "Pourquoi le Pacte NEKRE a-t-il été lancé un 17 octobre ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : la livraison est prévue au plus tard le 31 octobre 2027. Avril 2027 marque la fin des travaux de terrassement, pas la livraison. Le 31 octobre 2026 est le jour du lancement des Jeux olympiques de la jeunesse, le 8 novembre 2026 la fin du SIAO et le 13 novembre 2026 la fin de ces Jeux.",
+      "id": "2026-10-q18",
+      "propositions": [
+        "Le 31 octobre 2026",
+        "En avril 2027",
+        "Le 8 novembre 2026",
+        "Le 13 novembre 2026"
+      ],
+      "question": "Au plus tard à quelle date les 50 000 hectares irrigués supplémentaires lancés à Niaogho doivent-ils être livrés ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : c'est Aboubakar Nacanabo, ministre de l'Économie et des Finances. Me Edasso Rodrigue Bayala est ministre de la Justice, Karamoko Jean-Marie Traoré ministre des Affaires étrangères, Rimtalba Jean Emmanuel Ouédraogo Premier ministre et le capitaine Ibrahim Traoré président du Faso, qui présidait le Conseil des ministres.",
+      "id": "2026-10-q19",
+      "propositions": [
+        "Me Edasso Rodrigue Bayala",
+        "Karamoko Jean-Marie Traoré",
+        "Rimtalba Jean Emmanuel Ouédraogo",
+        "Le capitaine Ibrahim Traoré"
+      ],
+      "question": "Qui est le ministre de l'Économie et des Finances qui rattache l'avant-projet de budget 2027 au plan RELANCE ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 1,
+      "explication": "La 18e édition du Salon international de l'artisanat de Ouagadougou, prévue jusqu'au 8 novembre. La 4e édition concerne les Jeux olympiques de la jeunesse, la 8e la réunion de coordination de l'Union africaine et le 39e anniversaire l'hommage à Thomas Sankara.",
+      "id": "2026-10-q20",
+      "propositions": [
+        "La 4e édition",
+        "La 18e édition",
+        "La 39e édition",
+        "La 8e édition"
+      ],
+      "question": "Quelle édition du SIAO a été ouverte le 30 octobre 2026 à Ouagadougou ?",
+      "zone": "burkina"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : du côté de l'AES, c'était Karamoko Jean-Marie Traoré, ministre burkinabè des Affaires étrangères. Cheikh Niang coprésidait du côté de la CEDEAO, Aboubakar Nacanabo présidait le Conseil des ministres de l'UEMOA, Mahmoud Ali Youssouf préside la Commission de l'Union africaine et Évariste Ndayishimiye est président en exercice de l'Union africaine.",
+      "id": "2026-10-q21",
+      "propositions": [
+        "Cheikh Niang",
+        "Aboubakar Nacanabo",
+        "Mahmoud Ali Youssouf",
+        "Évariste Ndayishimiye"
+      ],
+      "question": "Qui coprésidait la première session formelle CEDEAO-AES de Dakar du côté de l'AES ?",
+      "zone": "region"
+    },
+    {
+      "bonneReponse": 1,
+      "explication": "25 sports de compétition. Attention au piège : les 10 autres sports du programme sont des sports d'engagement, pas de compétition.",
+      "id": "2026-10-q22",
+      "propositions": [
+        "39 sports",
+        "25 sports",
+        "10 sports",
+        "30 sports"
+      ],
+      "question": "Combien de sports de compétition comptait le programme des Jeux olympiques de la jeunesse Dakar 2026 ?",
+      "zone": "region"
+    },
+    {
+      "bonneReponse": 0,
+      "explication": ": au premier tour, Flávio Bolsonaro menait avec 47,03 % contre 45,16 % pour Lula, puis Lula a gagné le second tour avec 51,79 %. Son adversaire était Flávio Bolsonaro, le fils de Jair Bolsonaro, et c'est son quatrième mandat.",
+      "id": "2026-10-q23",
+      "propositions": [
+        "Devancé au premier tour, il a été réélu au second tour pour un quatrième mandat",
+        "Son adversaire au second tour était Jair Bolsonaro",
+        "Il a gagné le premier tour, puis le second tour",
+        "Il a été réélu pour un troisième mandat"
+      ],
+      "question": "Quelle affirmation décrit correctement le parcours de Lula à l'élection présidentielle brésilienne de 2026 ?",
+      "zone": "international"
+    },
+    {
+      "bonneReponse": 4,
+      "explication": "Aucune de ces réponses n'est correcte : le prix Nobel de la paix est remis à Oslo, le 10 décembre. Stockholm est le piège, car c'est là que sont remis les autres prix Nobel. Dakar, Bangkok et El-Alamein sont des lieux d'autres événements d'octobre 2026, sans rapport avec la remise du prix.",
+      "id": "2026-10-q24",
+      "propositions": [
+        "À Stockholm",
+        "À Dakar",
+        "À Bangkok",
+        "À El-Alamein"
+      ],
+      "question": "Dans quelle ville le prix Nobel de la paix est-il remis ?",
+      "zone": "international"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import {
   editionSemaine, faitEssentiel, grouperParTheme, progressionLecture, questionsDues,
   questionsRatees, themeFait,
 } from './logic';
-import { ETAT_VIDE, type Edition } from './types';
+import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, libelleBonneReponse, type Edition } from './types';
 
 function edition(id: string, debut: string, nq: number): Edition {
   return {
@@ -88,6 +88,23 @@ describe('bilanSession', () => {
     const b = bilanSession(s, [ed1]);
     expect(b).toMatchObject({ total: 20, ok: 19, ko: 1, pct: 95, tone: 'excellent' });
     expect(b.ratees.map((q) => q.id)).toEqual(['e1-q0']);
+  });
+});
+
+describe('proposition « aucune correcte »', () => {
+  it('bonneReponse 4 : bilan, ratées et libellé la gèrent', () => {
+    const ed = edition('e3', '2026-11-01', 2);
+    ed.qcm[0].bonneReponse = AUCUNE_INDEX;
+    ed.qcm[1].bonneReponse = AUCUNE_INDEX;
+    const s = construireSession('periode', [ed], ETAT_VIDE, 'e3')!;
+    s.reponses[ed.qcm[0].id] = AUCUNE_INDEX; // juste
+    s.reponses[ed.qcm[1].id] = 0; // faux : aucune était la bonne
+    const b = bilanSession(s, [ed]);
+    expect(b).toMatchObject({ total: 2, ok: 1, ko: 1 });
+    expect(b.ratees.map((q) => q.id)).toEqual([ed.qcm[1].id]);
+    expect(libelleBonneReponse(ed.qcm[0])).toBe(AUCUNE_LABEL);
+    expect(libelleBonneReponse({ ...ed.qcm[0], bonneReponse: 1 }))
+      .toBe('B : B');
   });
 });
 
