@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-21_27",
+  "type": "semaine",
+  "titre": "Semaine du 21 au 27 décembre 2026",
+  "debut": "2026-12-21",
+  "fin": "2026-12-27",
+  "numero": 2,
+  "prototype": false,
+  "note": "Semaine en cours : cette édition commence avec l'alerte majeure du lundi 21 décembre et sera complétée dimanche.",
+  "essentiel": [
+    {
+      "texte": "ONU : le Conseil de sécurité officialise Catherine Pollard pour l'intérim du 1er janvier au 28 février 2027, faute d'accord sur le successeur de Guterres.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-12-21_27-f01",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Choix officialisé par le Conseil de sécurité, formalisation par l'Assemblée générale à confirmer",
+      "titre": "ONU : Catherine Pollard choisie pour l'intérim après Guterres",
+      "date": "2026-12-21",
+      "lieu": "New York, États-Unis",
+      "quoi": "Retiens d'abord ceci : le mandat d'António Guterres se termine le **31 décembre 2026**, et les membres du Conseil de sécurité n'ont pas réussi à s'entendre sur son successeur, après **11 scrutins informels** sans consensus. Le **21 décembre 2026**, les quinze membres du Conseil ont donc officialisé le choix de **Catherine Pollard**, du **Guyana**, secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité, pour assurer l'intérim à la tête de l'ONU du **1er janvier au 28 février 2027**. Ce n'est pas encore le poste en titre : le projet de texte prévoit même que l'intérimaire ne pourra pas être candidate au poste de secrétaire générale en titre, et la formalisation par l'Assemblée générale restait à confirmer.",
+      "pourquoi": "C'est une nomination internationale directement questionnable : nom, pays, dates et procédure peuvent tomber tels quels. Le mécanisme à retenir est simple : le Conseil de sécurité recommande, l'Assemblée générale nomme.",
+      "aRetenir": "Catherine Pollard (Guyana), intérim ONU du 01/01 au 28/02/2027 ; Guterres finit le 31/12/2026 ; 11 scrutins informels sans consensus ; Conseil de sécurité recommande, Assemblée générale nomme.",
+      "piege": "Ne présente pas Catherine Pollard comme secrétaire générale en titre : c'est un intérim de deux mois, et le projet de texte l'exclut du poste en titre. Ne dis pas non plus que l'Assemblée générale l'a déjà nommée : sa formalisation restait à confirmer.",
+      "source": {
+        "nom": "Le Figaro",
+        "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+        "mention": "Sources recoupées : Le Figaro et Le Soleil de Dakar, 21/12/2026."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "21 déc. 2026",
+          "verso": "Le Conseil de sécurité de l'ONU officialise le choix de Catherine Pollard pour l'intérim."
+        },
+        {
+          "recto": "01/01 au 28/02/2027",
+          "verso": "Période d'intérim de Catherine Pollard à la tête de l'ONU."
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Catherine Pollard",
+          "verso": "Guyana, secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité, choisie pour l'intérim ONU."
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "11",
+          "verso": "Scrutins informels du Conseil de sécurité sans consensus sur le successeur de Guterres."
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Pollard, secrétaire générale en titre ?",
+          "verso": "Non : intérim de deux mois seulement, projet de texte l'excluant du poste en titre, formalisation par l'Assemblée générale à confirmer."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-12-21_27-q01",
+      "zone": "international",
+      "question": "Qui le Conseil de sécurité a-t-il choisi le 21 décembre 2026 pour assurer l'intérim à la tête de l'ONU ?",
+      "propositions": [
+        "Catherine Pollard, du Guyana",
+        "António Guterres, pour un nouveau mandat",
+        "La présidente de l'Assemblée générale",
+        "Le secrétaire général de l'Union africaine"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "A est juste : Catherine Pollard, du Guyana, a été choisie pour l'intérim. B est fausse : le mandat de Guterres se termine le 31 décembre 2026. C et D sont fausses : aucun de ces noms n'a été choisi."
+    },
+    {
+      "id": "2026-12-21_27-q02",
+      "zone": "international",
+      "question": "Quelles affirmations sur l'intérim de Catherine Pollard sont justes ?",
+      "propositions": [
+        "Il est prévu du 1er janvier au 28 février 2027",
+        "Il fait d'elle la secrétaire générale en titre",
+        "Le projet de texte l'exclut du poste en titre",
+        "Il commence dès le 21 décembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C sont justes : intérim du 01/01 au 28/02/2027, et le projet de texte prévoit qu'elle ne pourra pas être candidate au poste en titre. B est fausse : c'est un intérim, pas le poste en titre. D est fausse : le 21 décembre est le jour du choix, l'intérim commence le 1er janvier."
+    },
+    {
+      "id": "2026-12-21_27-q03",
+      "zone": "international",
+      "question": "Comment le secrétaire général de l'ONU est-il nommé ?",
+      "propositions": [
+        "Par le Conseil de sécurité seul, sans l'Assemblée générale",
+        "Par l'Assemblée générale sur recommandation du Conseil de sécurité",
+        "Par un vote direct des populations des États membres",
+        "Par le secrétaire général sortant"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "B est juste : le Conseil de sécurité recommande, l'Assemblée générale nomme. A est fausse : le Conseil ne nomme pas seul. C et D sont fausses : il n'y a ni vote des populations ni désignation par le sortant."
+    },
+    {
+      "id": "2026-12-21_27-q04",
+      "zone": "international",
+      "question": "Pourquoi un intérim a-t-il été décidé à la tête de l'ONU ?",
+      "propositions": [
+        "Guterres a démissionné avant la fin de son mandat",
+        "Le Conseil de sécurité a trouvé un successeur dès le premier scrutin",
+        "Onze scrutins informels n'ont dégagé aucun consensus sur le successeur",
+        "L'Assemblée générale a supprimé le poste de secrétaire général"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "C est juste : 11 scrutins informels sans consensus, d'où l'intérim. A est fausse : le mandat de Guterres va jusqu'au 31 décembre 2026. B est l'inverse de la situation. D est fausse : le poste n'a pas été supprimé."
+    },
+    {
+      "id": "2026-12-21_27-q05",
+      "zone": "international",
+      "question": "Au 21 décembre 2026, que peut-on affirmer sur la situation de Catherine Pollard ?",
+      "propositions": [
+        "Elle est déjà secrétaire générale en titre",
+        "L'Assemblée générale a déjà formalisé sa nomination en titre",
+        "Elle succède définitivement à Guterres pour cinq ans",
+        "Elle a été élue par les 193 États membres au premier tour"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le choix de l'intérim a été officialisé par le Conseil de sécurité, mais la formalisation par l'Assemblée générale restait à confirmer, et il s'agit d'un intérim de deux mois, pas du poste en titre."
+    }
+  ]
+}

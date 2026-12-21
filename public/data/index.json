@@ -1,6 +1,18 @@
 {
-  "maj": "2026-12-21T12:17:57.013Z",
+  "maj": "2026-12-21T20:51:26.987Z",
   "editions": [
+    {
+      "id": "2026-12-21_27",
+      "type": "semaine",
+      "titre": "Semaine du 21 au 27 décembre 2026",
+      "debut": "2026-12-21",
+      "fin": "2026-12-27",
+      "numero": 2,
+      "prototype": false,
+      "faits": 1,
+      "qcm": 5,
+      "fichier": "/data/editions/2026-12-21_27.json"
+    },
     {
       "id": "2026-12-14_20",
       "type": "semaine",
@@ -291,8 +303,8 @@
     }
   ],
   "totaux": {
-    "editions": 24,
-    "faits": 473,
-    "qcm": 681
+    "editions": 25,
+    "faits": 474,
+    "qcm": 686
   }
 }
