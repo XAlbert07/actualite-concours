@@ -1,0 +1,861 @@
+{
+  "id": "2026-12-14_20",
+  "titre": "Semaine du 14 au 20 décembre 2026",
+  "debut": "2026-12-14",
+  "fin": "2026-12-20",
+  "numero": 1,
+  "prototype": true,
+  "note": "Prototype n°1 validé par Albert le 21/12/2026. Deux rattrapages signalés : sommet CEDEAO du 13/12 et inscription UNESCO du 02/12 communiquée le 17/12.",
+  "essentiel": [
+    {
+      "texte": "AES à Ouagadougou : Conseil des ministres confédéral ouvert le 20 décembre ; Collège des chefs d'État annoncé le 23 décembre. Probabilité concours 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Céréales 2026 : production provisoire de 5 815 127 tonnes, en baisse d'environ 18,6 %, mais +3,1 % sur la moyenne des cinq dernières années. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Code de la presse : adopté le 18 décembre par l'ALP, 274 articles, 7 titres, à l'unanimité. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Cancérologie de Tengandogo : centre inauguré le 16 décembre, 57 milliards FCFA, cyclotron et PET-scan. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Recettes publiques : 102,18 % de l'objectif annuel déjà mobilisé au 30 novembre ; Fonds de soutien patriotique à 140 % de son objectif. 4/5.",
+      "probabilite": 4
+    },
+    {
+      "texte": "AES–Iran : première consultation diplomatique le 14 décembre à Niamey ; partenariat annoncé, accords sectoriels encore à conclure. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "CEDEAO–AES : négociateur Lansana Kouyaté prolongé jusqu'au 30 juin 2027 ; carte d'identité biométrique CEDEAO comme titre de voyage dès le 1er janvier 2027. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "Monnaie ECO : pas de billets en 2027 ; billets et pièces seulement envisagés vers 2030. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "ONU : mandat d'António Guterres terminé le 31 décembre 2026 ; Catherine Pollard pressentie pour un intérim, pas encore nommée au 20 décembre. 5/5.",
+      "probabilite": 5
+    },
+    {
+      "texte": "G20 de Miami : « Déclaration de Doral » du 15 décembre, sans la signature du Brésil, sans mention du climat ni de l'Ukraine. 5/5.",
+      "probabilite": 5
+    }
+  ],
+  "faits": [
+    {
+      "id": "2026-12-14_20-f01",
+      "zone": "burkina",
+      "categorie": "Agriculture",
+      "probabilite": 5,
+      "statut": "Confirmé (Chiffres Provisoires)",
+      "titre": "Campagne céréalière 2026 : 5 815 127 tonnes, en baisse",
+      "date": "2026-12-17",
+      "lieu": "Ouagadougou",
+      "quoi": "17 décembre 2026, Ouagadougou. En Conseil des ministres, le ministre d'État chargé de l'Agriculture, le commandant Ismaël Sombié, a annoncé une production céréalière provisoire de 5 815 127 tonnes pour la campagne humide 2026, contre 7 142 484 tonnes la campagne précédente, soit environ -18,6 %. Elle reste supérieure de 3,1 % à la moyenne des cinq dernières années. Causes citées : déficit de pluie lié à El Niño, poches de sécheresse, chenille légionnaire et oiseaux granivores. Le maïs arrive en tête avec 2 215 899 tonnes, devant le sorgho blanc et le mil.",
+      "pourquoi": "Souveraineté alimentaire, IPP3A et Offensive agropastorale sont des thèmes centraux des concours.",
+      "aRetenir": "5 815 127 tonnes (provisoire) ; -18,6 % ; +3,1 % sur la moyenne quinquennale ; maïs première céréale ; Ismaël Sombié.",
+      "piege": "Chiffres provisoires, pas définitifs. Ne pas confondre le total 2026 avec les 7 142 484 tonnes de la campagne précédente.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/12/17/conseil-des-ministres-du-17-decembre-2026-institution-dune-semaine-du-souvenir-de-lesclavage-et-de-la-traite-orientale-et-transatlantique-des-noirs/",
+        "mention": "Source : Sidwaya, compte rendu du Conseil des ministres ; recoupement APA News."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f02",
+      "zone": "burkina",
+      "categorie": "Médias / Droit",
+      "probabilite": 5,
+      "statut": "Adoption Confirmée",
+      "titre": "Nouveau Code de la presse et de la communication audiovisuelle",
+      "date": "2026-12-18",
+      "lieu": "Assemblée législative du peuple, Ouagadougou",
+      "quoi": "18 décembre 2026, Assemblée législative du peuple (ALP), Ouagadougou. Les députés ont adopté à l'unanimité la loi portant Code de la presse et de la communication audiovisuelle : 274 articles répartis en 7 titres, regroupant presse écrite, presse en ligne, radio et télévision. Le texte redéfinit les statuts du journaliste professionnel et du technicien de presse. Ministre chargé de la Communication : Pingdwendé Gilbert Ouédraogo.",
+      "pourquoi": "Réforme juridique majeure des médias, avec des chiffres très « QCM ».",
+      "aRetenir": "18 décembre 2026 ; ALP ; 274 articles ; 7 titres ; unanimité.",
+      "piege": "Adoption ne veut pas dire promulgation déjà intervenue ; aucune date d'entrée en vigueur vérifiée au 20 décembre.",
+      "source": {
+        "nom": "NetAfrique",
+        "url": "https://netafrique.net/burkina-faso-les-deputes-adoptent-a-lunanimite-le-nouveau-code-de-la-presse-compose-de-274-articles/",
+        "mention": "Sources : NetAfrique ; recoupement LibreInfo."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f03",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "Centre de cancérologie du CHU de Tengandogo inauguré",
+      "date": "2026-12-16",
+      "lieu": "Tengandogo, commune de Komsilga",
+      "quoi": "16 décembre 2026, Tengandogo, commune de Komsilga. Le président du Faso, le capitaine Ibrahim Traoré, a inauguré le Centre de cancérologie du CHU de Tengandogo, investissement annoncé de 57 milliards FCFA sur ressources propres de l'État. Le plateau technique comprend la radiothérapie, un cyclotron et un PET-scan.",
+      "pourquoi": "Infrastructure emblématique de la souveraineté sanitaire ; date, lieu, coût et équipements faciles à interroger.",
+      "aRetenir": "16 décembre 2026 ; Tengandogo/Komsilga ; 57 milliards FCFA ; cyclotron ; PET-scan.",
+      "piege": "Ne pas confondre Tengandogo avec les deux autres hôpitaux de la semaine, Manga et Fada N'Gourma.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/burkina-le-president-traore-inaugure-un-centre-de-cancerologie-de-pres-de-57-milliards-construit-sur-fonds-propres/",
+        "mention": "Sources : AIB ; Service d'information du gouvernement."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f04",
+      "zone": "burkina",
+      "categorie": "Finances Publiques",
+      "probabilite": 4,
+      "statut": "Chiffres Annoncés",
+      "titre": "Recettes publiques : objectif annuel déjà dépassé fin novembre",
+      "date": "2026-12-16",
+      "lieu": "Ouagadougou",
+      "quoi": "16 décembre 2026, Ouagadougou. Le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a annoncé 3 717,92 milliards FCFA de ressources propres mobilisées au 30 novembre 2026, pour une prévision annuelle de 3 638,53 milliards, soit 102,18 %. Le Fonds de soutien patriotique (FSP) a mobilisé 280 milliards pour un objectif de 200 milliards, soit 140 %.",
+      "pourquoi": "Mobilisation des ressources propres et FSP, thèmes récurrents.",
+      "aRetenir": "3 717,92 milliards au 30 novembre ; 102,18 % ; FSP 280/200 milliards = 140 %.",
+      "piege": "Résultats au 30 novembre, pas bilan définitif de l'année.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/12/16/ministere-de-leconomie-et-des-finances-3-71792-milliards-f-cfa-mobilises-au-30-novembre-2026/",
+        "mention": "Source : Sidwaya ; recoupement APA News."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f05",
+      "zone": "burkina",
+      "categorie": "Mémoire / Culture",
+      "probabilite": 4,
+      "statut": "Décision Confirmée, 1 Re Édition Annoncée",
+      "titre": "Une Semaine du souvenir de l'esclavage et de la traite des Noirs",
+      "date": "2026-12-17",
+      "lieu": "Ouagadougou",
+      "quoi": "17 décembre 2026, Ouagadougou. Le Conseil des ministres a institué une « Semaine du souvenir de l'esclavage et de la traite orientale et transatlantique des Noirs », prévue chaque année du 5 au 12 janvier, première édition du 5 au 12 janvier 2027, en lien avec l'Institut des Peuples Noirs – Farafina (IPN Farafina).",
+      "pourquoi": "La mémoire de l'esclavage et de la traite devient un rendez-vous officiel annuel, avec une date facile à interroger.",
+      "aRetenir": "décision du 17 décembre 2026 ; 5-12 janvier chaque année ; IPN Farafina.",
+      "piege": "La première édition est annoncée pour janvier 2027 : la décision de décembre 2026 ne veut pas dire que la semaine a déjà eu lieu.",
+      "source": {
+        "nom": "Burkina24 / Présidence",
+        "url": "",
+        "mention": "Sources : Burkina24 (Direction de la communication de la Présidence) ; Sidwaya."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f06",
+      "zone": "burkina",
+      "categorie": "Budget",
+      "probabilite": 4,
+      "statut": "Adoption Confirmée",
+      "titre": "Loi de règlement du budget 2025 adoptée",
+      "date": "2026-12-18",
+      "lieu": "Assemblée législative du peuple, Ouagadougou",
+      "quoi": "18 décembre 2026, ALP, Ouagadougou. Adoption à l'unanimité de la loi de règlement du budget de l'État, exercice 2025 : résultat comptable excédentaire de plus de 72 milliards FCFA, croissance de 5,3 % en 2025 et inflation de -0,54 % selon les chiffres relayés.",
+      "pourquoi": "La loi de règlement clôt l'exercice budgétaire 2025 et donne les chiffres de croissance et d'inflation relayés pour cette année.",
+      "aRetenir": "budget 2025 réglé en décembre 2026 ; excédent comptable > 72 milliards ; croissance 5,3 %.",
+      "piege": "« résultat comptable excédentaire » ne se résume pas à recettes moins dépenses ; manier le détail avec prudence.",
+      "source": {
+        "nom": "NetAfrique",
+        "url": "",
+        "mention": "Source : NetAfrique citant la DCRP du ministère de l'Économie et des Finances."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f07",
+      "zone": "burkina",
+      "categorie": "Santé / Régions",
+      "probabilite": 4,
+      "statut": "Lancement Confirmé",
+      "titre": "Première pierre du CHRU de Fada N'Gourma",
+      "date": "2026-12-15",
+      "lieu": "Fada N'Gourma",
+      "quoi": "15 décembre 2026, Fada N'Gourma. Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a lancé les travaux du futur Centre hospitalier régional universitaire : 500 lits, coût estimé 81 milliards FCFA hors taxes, site de 25 hectares. C'est le pilote d'un programme de 9 CHRU, soit 4 500 lits au total.",
+      "pourquoi": "C'est le pilote d'un programme de 9 CHRU : le lieu, les lits et le coût sont des repères de concours.",
+      "aRetenir": "Fada N'Gourma ; 500 lits ; 81 milliards FCFA ; programme de 9 CHRU.",
+      "piege": "Première pierre seulement, l'hôpital n'est pas encore fonctionnel.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/fada-ngourma-le-premier-ministre-lance-les-travaux-du-nouveau-chru-de-500-lits/",
+        "mention": "Sources : Primature du Burkina Faso ; AIB."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f08",
+      "zone": "burkina",
+      "categorie": "Santé / Régions",
+      "probabilite": 4,
+      "statut": "Réalisé",
+      "titre": "CHR de Manga officiellement inauguré",
+      "date": "2026-12-19",
+      "lieu": "Manga, région du Nazinon",
+      "quoi": "19 décembre 2026, Manga, région du Nazinon. Inauguration officielle du Centre hospitalier régional : 300 lits de capacité prévue, dont 167 opérationnels à l'inauguration, coût global de près de 21 milliards FCFA, financement de l'État, du Fonds saoudien et du Fonds koweïtien de développement. L'établissement accueille des patients depuis le 14 août 2024.",
+      "pourquoi": "L'inauguration officielle fixe la capacité du CHR de Manga et son coût global.",
+      "aRetenir": "Manga ; 300 lits prévus, 167 opérationnels ; environ 21 milliards FCFA.",
+      "piege": "Inauguration officielle en 2026, mais premiers patients en 2024 ; ne pas confondre capacité prévue et opérationnelle.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/acces-aux-soins-de-sante-le-premier-ministre-inaugure-le-centre-hospitalier-regional-de-manga/",
+        "mention": "Sources : Primature ; AIB."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f09",
+      "zone": "burkina",
+      "categorie": "Diaspora",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Premier congrès du HCBE et Forum de la diaspora AES",
+      "date": "2026-12-17",
+      "lieu": "Ouagadougou",
+      "quoi": "17 et 18 décembre 2026, Ouagadougou. Le ministre des Affaires étrangères, Karamoko Jean Marie Traoré, a ouvert le premier congrès du Haut Conseil des Burkinabè de l'extérieur (HCBE), créé en juin 2024 : 46 conseils de base et 186 délégués élus selon Sidwaya. Le lendemain s'est ouvert le Forum de la diaspora AES, réunissant les diasporas des trois pays.",
+      "pourquoi": "Le premier congrès du HCBE et le Forum de la diaspora AES montrent l'organisation des diasporas burkinabè et sahélienne.",
+      "aRetenir": "HCBE, premier congrès le 17 décembre 2026 ; Forum diaspora AES le 18 décembre.",
+      "piege": "HCBE = burkinabè seulement ; Forum = trois pays de l'AES.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/12/18/premier-congres-du-haut-conseil-des-burkinabe-de-lexterieur-lengagement-patriotique-au-service-de-la-construction-de-la-nation/",
+        "mention": "Source : Sidwaya."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f10",
+      "zone": "burkina",
+      "categorie": "Agriculture",
+      "probabilite": 3,
+      "statut": "Réalisé",
+      "titre": "Prix du mérite du monde rural : Siaka Traoré distingué",
+      "date": "2026-12-18",
+      "lieu": "Ouagadougou",
+      "quoi": "18 décembre 2026, Ouagadougou. Première édition du Prix du mérite du monde rural : le producteur Siaka Traoré, de la région des Tannounyan, remporte le Grand Prix national du mérite du monde rural « Capitaine Ibrahim Traoré ». Il exploite 84,5 hectares, notamment en maïs et riz.",
+      "pourquoi": "Première édition d'un prix national du monde rural, avec un lauréat et une région à retenir.",
+      "aRetenir": "Siaka Traoré ; Tannounyan ; première édition le 18 décembre 2026.",
+      "piege": "Ne pas confondre le Grand Prix national avec les autres distinctions de la cérémonie.",
+      "source": {
+        "nom": "Minute.bf",
+        "url": "https://www.minute.bf/monde-rural-siaka-traore-decroche-le-grand-prix-national-du-merite-et-le-prix-de-la-meilleure-production-agricole/",
+        "mention": "Sources : Minute.bf ; LibreInfo."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f11",
+      "zone": "region",
+      "categorie": "Aes / Institutions",
+      "probabilite": 5,
+      "statut": "En Cours + Sommet Annoncé",
+      "titre": "Conseil des ministres de l'AES à Ouagadougou, sommet annoncé le 23 décembre",
+      "date": "2026-12-20",
+      "lieu": "Ouagadougou",
+      "quoi": "20 décembre 2026, Ouagadougou. Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a ouvert la 2e session confédérale ordinaire du Conseil des ministres de l'AES (travaux les 20 et 21 décembre), après la réunion des hauts fonctionnaires du 16 au 18 décembre. Les ministres évaluent la feuille de route de l' An II et préparent celle de l' An III, ainsi que la 3e session ordinaire du Collège des chefs d'État, annoncée le 23 décembre à Ouagadougou. Trois piliers : défense et sécurité, diplomatie, développement.",
+      "pourquoi": "Fin de la présidence burkinabè de la Confédération, orientations de la troisième année.",
+      "aRetenir": "hauts fonctionnaires 16-18 décembre ; ministres 20-21 décembre ; chefs d'État annoncés le 23 décembre ; An II → An III.",
+      "piege": "Ne pas confondre les trois réunions, ni avec le Conseil des ministres national du Burkina Faso du 17 décembre. Le sommet du 23 décembre n'était pas encore réalisé au 20 décembre.",
+      "source": {
+        "nom": "AIB",
+        "url": "https://aib.bf/aes-les-ministres-preparent-a-ouagadougou-les-decisions-de-la-troisieme-session-du-college-des-chefs-detat/",
+        "mention": "Sources : AIB ; Burkina24 citant la DCRP/Primature."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f12",
+      "zone": "region",
+      "categorie": "Aes / Diplomatie",
+      "probabilite": 5,
+      "statut": "Réalisé, Partenariat Annoncé",
+      "titre": "Première consultation diplomatique AES–Iran à Niamey",
+      "date": "2026-12-14",
+      "lieu": "Niamey, Niger",
+      "quoi": "14 décembre 2026, Niamey, Niger. Les ministres des Affaires étrangères du Burkina Faso, du Mali, du Niger et de l'Iran ont tenu leur première réunion de consultations diplomatiques AES–Iran. Ils ont convenu d'un « partenariat stratégique, pragmatique et solidaire » en sécurité et défense et d'un renforcement de la Force unifiée de l'AES (FU-AES). Coopération aussi envisagée en commerce, mines, agriculture, santé, science et énergie ; comité technique de suivi et deuxième réunion prévue à Téhéran en 2027. Co-présidence : Karamoko Jean Marie Traoré et Seyed Abbas Araghchi.",
+      "pourquoi": "Premier cadre diplomatique formel entre l'AES et l'Iran, avec une suite annoncée à Téhéran en 2027.",
+      "aRetenir": "14 décembre 2026 ; Niamey ; première consultation AES–Iran ; suite à Téhéran en 2027.",
+      "piege": "Partenariat annoncé ne veut pas dire accords sectoriels déjà signés ni alliance militaire opérationnelle.",
+      "source": {
+        "nom": "Le Sahel, communiqué conjoint",
+        "url": "https://www.lesahel.org/communique-conjoint-de-la-premiere-reunion-de-consultations-diplomatiques-entre-la-confederation-des-etats-du-sahel-aes-et-la-republique-islamique-diran/",
+        "mention": "Source : communiqué conjoint publié par Le Sahel ; recoupement Sahel Tribune."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f13",
+      "zone": "region",
+      "categorie": "Cedeao",
+      "probabilite": 5,
+      "statut": "Décisions Confirmées, Mise En Œuvre Annoncée",
+      "titre": "CEDEAO : dialogue avec l'AES prolongé, carte biométrique dès 2027",
+      "date": "2026-12-13",
+      "lieu": "Abuja, Nigeria",
+      "quoi": "Sommet du 13 décembre 2026 à Abuja (rattrapage : communiqué final diffusé dans la période). La 70e session ordinaire de la Conférence des chefs d'État de la CEDEAO a prolongé jusqu'au 30 juin 2027 le mandat du négociateur en chef avec l'AES, l'ancien Premier ministre guinéen Lansana Kouyaté, pour conclure un accord-cadre de coopération d'ici la mi-2027. Déploiement progressif d'une brigade antiterroriste visé d'ici juillet 2027, quartier général au Nigeria. La carte nationale d'identité biométrique CEDEAO doit être acceptée comme document de voyage dès le 1er janvier 2027. Président en exercice : Bassirou Diomaye Faye (Sénégal) ; président de la Commission : général Birame Diop.",
+      "pourquoi": "Le dialogue CEDEAO–AES se prolonge et la carte biométrique devient un titre de voyage : deux dates très questionnables.",
+      "aRetenir": "70e session, Abuja ; Kouyaté jusqu'au 30 juin 2027 ; carte biométrique voyage le 1er janvier 2027.",
+      "piege": "Aucun accord-cadre CEDEAO–AES signé à Abuja ; la brigade n'est pas encore activée.",
+      "source": {
+        "nom": "CEDEAO, communiqué final officiel",
+        "url": "https://www.ecowas.int/final-communique-seventieth-70th-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/",
+        "mention": "Source : CEDEAO, communiqué final officiel."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f14",
+      "zone": "region",
+      "categorie": "Monnaie",
+      "probabilite": 5,
+      "statut": "Clarification Officielle",
+      "titre": "Monnaie ECO : pas de billets en 2027",
+      "date": "2026-12-17",
+      "lieu": "Abuja, Nigeria",
+      "quoi": "Communiqué de la Commission de la CEDEAO daté du 17 décembre 2026, Abuja. La Commission dément toute discussion sur l'impression de billets ECO : l' Agenda ECO 2027-2030 prévoit une introduction progressive, et billets et pièces physiques ne sont envisagés que vers 2030. L'idée d'utiliser l'ECO comme simple unité de compte dès 2027 a été citée à titre d'illustration, sans calendrier juridique arrêté.",
+      "pourquoi": "La clarification officielle met fin à l'idée de billets ECO dès 2027.",
+      "aRetenir": "Agenda ECO 2027-2030 ; billets vers 2030, pas en 2027.",
+      "piege": "« ECO en 2027 » ne signifie pas des billets ECO en circulation en 2027.",
+      "source": {
+        "nom": "Commission de la CEDEAO",
+        "url": "https://www.ecowas.int/eco-2027-ecowas-reaffirms-its-unity-and-confirms-progress-in-advancing-the-regional-single-currency-process/",
+        "mention": "Source : Commission de la CEDEAO."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f15",
+      "zone": "region",
+      "categorie": "Uemoa / Bceao",
+      "probabilite": 4,
+      "statut": "Prévisions Officielles",
+      "titre": "UEMOA : croissance de 6,0 % attendue en 2026",
+      "date": "2026-12-16",
+      "lieu": "UEMOA",
+      "quoi": "Rapport BCEAO publié le 16 décembre 2026. Croissance de l'UEMOA prévue à 6,0 % en 2026 et 5,8 % en 2027, après 6,5 % en 2025. Inflation moyenne prévue à 1,1 % en 2026 puis 2,7 % en 2027, dans la fourchette cible de la BCEAO ( 1 % à 3 % ). Déficit budgétaire projeté à 3,9 % du PIB en 2026.",
+      "pourquoi": "Les prévisions BCEAO donnent les ordres de grandeur de croissance et d'inflation de l'UEMOA.",
+      "aRetenir": "croissance 6,0 % (2026, prévision) ; cible d'inflation BCEAO 1-3 %.",
+      "piege": "Prévisions, pas résultats définitifs ; l'UEMOA comprend encore le Burkina Faso, le Mali et le Niger.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/publications/rapport-sur-la-politique-monetaire-dans-lumoa-decembre-2026",
+        "mention": "Source : BCEAO, Rapport sur la politique monétaire dans l'UMOA, décembre 2026."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f16",
+      "zone": "region",
+      "categorie": "Culture / Unesco",
+      "probabilite": 4,
+      "statut": "Inscription Réalisée",
+      "titre": "Parenté et alliance à plaisanterie au patrimoine immatériel de l'UNESCO",
+      "date": "2026-12-02",
+      "lieu": "Xiamen, Chine",
+      "quoi": "Inscription le 2 décembre 2026 à Xiamen, Chine (rattrapage) ; information portée au Conseil des ministres burkinabè le 17 décembre. Les « pratiques et expressions de la parenté et de l'alliance à plaisanterie au Niger, au Mali et au Burkina Faso » sont inscrites sur la Liste représentative du patrimoine culturel immatériel de l'humanité. Le Niger disposait déjà d'une inscription depuis 2014, élargie aux trois pays.",
+      "pourquoi": "Une pratique commune aux trois pays de l'AES entre au patrimoine culturel immatériel de l'humanité.",
+      "aRetenir": "patrimoine culturel immatériel ; trois pays de l'AES ; inscription le 2 décembre 2026.",
+      "piege": "Le 17 décembre est la date d'information du gouvernement, pas celle de l'inscription.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso",
+        "url": "https://gouvernement.gov.bf/conseil-des-ministres/culture-la-parente-et-lalliance-a-plaisanterie-des-pays-de-laes-inscrites-au-patrimoine-culturel-immateriel-de-lhumanite/",
+        "mention": "Source : Service d'information du gouvernement du Burkina Faso ; recoupement LeFaso.net."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f17",
+      "zone": "international",
+      "categorie": "Onu",
+      "probabilite": 5,
+      "statut": "Annoncé, Non Formalisé Au 20 Décembre",
+      "titre": "ONU : pas de successeur désigné à António Guterres",
+      "date": "2026-12-18",
+      "lieu": "New York, États-Unis",
+      "quoi": "Accord de principe le 18 décembre 2026, New York. Après 11 votes infructueux depuis juillet, une première depuis 1961, le Conseil de sécurité n'a pas désigné de nouveau secrétaire général. Les diplomates proposent une dirigeante intérimaire pour environ deux mois : le nom avancé est Catherine Pollard (Guyana), secrétaire générale adjointe depuis 2019. Le mandat de dix ans d' António Guterres se termine le 31 décembre 2026. Formalisation attendue le 21 décembre, puis décision de l'Assemblée générale.",
+      "pourquoi": "La succession à la tête de l'ONU est un sujet classique de culture générale et d'institutions.",
+      "aRetenir": "Guterres, fin le 31 décembre 2026 ; Pollard pressentie pour l'intérim ; nomination par l'Assemblée générale sur recommandation du Conseil de sécurité.",
+      "piege": "Catherine Pollard n'était pas encore nommée au 20 décembre ; ne pas la présenter comme secrétaire générale en titre.",
+      "source": {
+        "nom": "Al Jazeera (AP/Reuters)",
+        "url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+        "mention": "Sources : Al Jazeera reprenant AP et Reuters ; The Hindu."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f18",
+      "zone": "international",
+      "categorie": "G20",
+      "probabilite": 5,
+      "statut": "Réalisé",
+      "titre": "G20 de Miami : la « Déclaration de Doral » sans le Brésil",
+      "date": "2026-12-15",
+      "lieu": "Doral, près de Miami, États-Unis",
+      "quoi": "14 et 15 décembre 2026, Doral, près de Miami, États-Unis. La déclaration adoptée le 15 décembre n'a pas été signée par le Brésil, seul membre permanent à refuser le texte, et ne mentionne ni le changement climatique ni explicitement les guerres en Ukraine et en Iran. Le président brésilien Luiz Inácio Lula da Silva a dénoncé cette absence. Prochaines présidences du G20 : Royaume-Uni 2027, République de Corée 2028, Mexique 2029, Arabie saoudite 2030.",
+      "pourquoi": "La Déclaration de Doral et le refus du Brésil montrent les divisions du G20.",
+      "aRetenir": "Déclaration de Doral, 15 décembre 2026 ; Brésil non-signataire ; présidences 2027-2030.",
+      "piege": "Texte adopté mais pas de consensus complet.",
+      "source": {
+        "nom": "El País",
+        "url": "https://elpais.com/internacional/2026-12-15/el-g-20-aprueba-la-declaracion-de-doral-sin-el-respaldo-de-brasil-y-ninguna-mencion-a-ucrania.html",
+        "mention": "Sources : El País ; texte officiel, Département d'État américain."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f19",
+      "zone": "international",
+      "categorie": "Onu / Maintien De La Paix",
+      "probabilite": 4,
+      "statut": "Résolution Adoptée",
+      "titre": "Liban : le Conseil de sécurité encadre le retrait de la FINUL",
+      "date": "2026-12-18",
+      "lieu": "New York, États-Unis",
+      "quoi": "18 décembre 2026, New York. Le Conseil de sécurité a adopté par 13 voix pour et 2 abstentions (Chine, Russie) la résolution 2844 (2026), présentée par la France, qui aménage le retrait de la FINUL, créée en 1978 et forte d'environ 7 500 militaires. Son mandat expire le 31 décembre 2026, retrait progressif en 2027 ; décision sur le dispositif successeur au plus tard le 31 mars 2027.",
+      "pourquoi": "La résolution encadre la fin d'une mission de maintien de la paix créée en 1978.",
+      "aRetenir": "FINUL créée en 1978 ; résolution 2844 du 18 décembre 2026 ; fin de mandat le 31 décembre 2026.",
+      "piege": "La résolution ne prolonge pas le mandat, elle organise le retrait.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/12/1160041",
+        "mention": "Source : ONU Info ; recoupement Anadolu Agency."
+      }
+    },
+    {
+      "id": "2026-12-14_20-f20",
+      "zone": "international",
+      "categorie": "Économie / Bce",
+      "probabilite": 4,
+      "statut": "Décision Confirmée",
+      "titre": "BCE : troisième hausse de taux de 2026",
+      "date": "2026-12-17",
+      "lieu": "Francfort, Allemagne",
+      "quoi": "17 décembre 2026, Francfort. La Banque centrale européenne relève ses taux de 0,25 point pour la troisième fois en 2026 ; le taux de dépôt passe à 2,75 %, applicable à partir du 23 décembre. Sa présidente Christine Lagarde doit partir en février diriger le Forum économique mondial de Davos ; successeur annoncé : l'Espagnol Pablo Hernández de Cos.",
+      "pourquoi": "La décision de la BCE donne un taux de référence et une date d'application.",
+      "aRetenir": "17 décembre 2026 ; taux de dépôt 2,75 % ; cible d'inflation 2 %.",
+      "piege": "2,75 % est le taux de dépôt, pas celui du refinancement (2,90 %).",
+      "source": {
+        "nom": "AFP via Boursorama",
+        "url": "https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d",
+        "mention": "Sources : AFP via Boursorama ; Agence Europe."
+      }
+    }
+  ],
+  "revision": [
+    {
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "14 déc. 2026",
+          "verso": "Première consultation diplomatique AES–Iran, Niamey"
+        },
+        {
+          "recto": "15 déc. 2026",
+          "verso": "Déclaration de Doral (G20) ; première pierre du CHRU de Fada N'Gourma"
+        },
+        {
+          "recto": "16 déc. 2026",
+          "verso": "Inauguration du Centre de cancérologie de Tengandogo ; recettes à 102,18 % annoncées"
+        },
+        {
+          "recto": "17 déc. 2026",
+          "verso": "Conseil des ministres national du Burkina : céréales 2026, Semaine du souvenir instituée"
+        },
+        {
+          "recto": "18 déc. 2026",
+          "verso": "Code de la presse adopté (274 articles) ; résolution 2844 sur la FINUL"
+        },
+        {
+          "recto": "19 déc. 2026",
+          "verso": "Inauguration officielle du CHR de Manga"
+        },
+        {
+          "recto": "20 déc. 2026",
+          "verso": "Ouverture du Conseil des ministres confédéral de l'AES à Ouagadougou"
+        },
+        {
+          "recto": "23 déc. 2026",
+          "verso": "Collège des chefs d'État de l'AES annoncé à Ouagadougou"
+        },
+        {
+          "recto": "31 déc. 2026",
+          "verso": "Fin du mandat d'António Guterres ; fin du mandat de la FINUL"
+        },
+        {
+          "recto": "1 er janv. 2027",
+          "verso": "Carte biométrique CEDEAO acceptée comme titre de voyage"
+        },
+        {
+          "recto": "5-12 janv.",
+          "verso": "Semaine du souvenir de l'esclavage et de la traite des Noirs (chaque année)"
+        },
+        {
+          "recto": "30 juin 2027",
+          "verso": "Fin du mandat prolongé de Lansana Kouyaté, négociateur CEDEAO–AES"
+        }
+      ]
+    },
+    {
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Ismaël Sombié",
+          "verso": "Ministre d'État chargé de l'Agriculture (céréales 2026)"
+        },
+        {
+          "recto": "Pingdwendé Gilbert Ouédraogo",
+          "verso": "Ministre chargé de la Communication (Code de la presse)"
+        },
+        {
+          "recto": "Aboubakar Nacanabo",
+          "verso": "Ministre de l'Économie et des Finances (recettes, FSP)"
+        },
+        {
+          "recto": "Karamoko Jean Marie Traoré",
+          "verso": "Ministre des Affaires étrangères, co-président AES–Iran"
+        },
+        {
+          "recto": "Lansana Kouyaté",
+          "verso": "Négociateur en chef de la CEDEAO avec l'AES"
+        },
+        {
+          "recto": "Bassirou Diomaye Faye / Birame Diop",
+          "verso": "Président en exercice de la CEDEAO / président de sa Commission"
+        },
+        {
+          "recto": "António Guterres / Catherine Pollard",
+          "verso": "Secrétaire général de l'ONU sortant / intérim pressenti, non nommée"
+        },
+        {
+          "recto": "Siaka Traoré",
+          "verso": "Grand Prix national du mérite du monde rural 2026"
+        }
+      ]
+    },
+    {
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "5 815 127 t",
+          "verso": "Production céréalière provisoire 2026 (-18,6 %)"
+        },
+        {
+          "recto": "274 articles, 7 titres",
+          "verso": "Nouveau Code de la presse"
+        },
+        {
+          "recto": "57 milliards FCFA",
+          "verso": "Centre de cancérologie de Tengandogo"
+        },
+        {
+          "recto": "102,18 % / 140 %",
+          "verso": "Recettes propres fin novembre / Fonds de soutien patriotique"
+        },
+        {
+          "recto": "500 lits, 81 milliards",
+          "verso": "CHRU de Fada N'Gourma (programme : 9 CHRU, 4 500 lits)"
+        },
+        {
+          "recto": "300 / 167 lits",
+          "verso": "CHR de Manga : capacité prévue / opérationnelle"
+        },
+        {
+          "recto": "6,0 %",
+          "verso": "Croissance UEMOA prévue en 2026 (BCEAO)"
+        },
+        {
+          "recto": "2,75 %",
+          "verso": "Taux de dépôt de la BCE après la hausse du 17 décembre"
+        }
+      ]
+    },
+    {
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "17 décembre ≠ Conseil des ministres AES",
+          "verso": "c'était le Conseil national burkinabè ; l'AES s'est réunie à partir du 20 décembre."
+        },
+        {
+          "recto": "23 décembre 2026",
+          "verso": "est le sommet AES annoncé ; aucune source officielle pour un 12 janvier 2027."
+        },
+        {
+          "recto": "ECO 2027 ≠ billets ECO",
+          "verso": "billets seulement vers 2030."
+        },
+        {
+          "recto": "Catherine Pollard",
+          "verso": "pressentie pour l'intérim à l'ONU, pas nommée au 20 décembre."
+        },
+        {
+          "recto": "Code de la presse adopté ≠ promulgué",
+          "verso": "entrée en vigueur non vérifiée."
+        },
+        {
+          "recto": "Céréales",
+          "verso": "chiffres provisoires ; 5 815 127 t en 2026 contre 7 142 484 t la campagne précédente."
+        },
+        {
+          "recto": "CHR de Manga",
+          "verso": "300 lits prévus, 167 opérationnels ; patients depuis 2024, inauguration en 2026."
+        },
+        {
+          "recto": "UNESCO",
+          "verso": "inscription le 2 décembre, information du gouvernement le 17 décembre ; patrimoine immatériel."
+        }
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "2026-12-14_20-q01",
+      "zone": "burkina",
+      "question": "Quelle est la production céréalière provisoire annoncée pour la campagne 2026 au Burkina Faso ?",
+      "propositions": [
+        "7 142 484 tonnes",
+        "5 815 127 tonnes",
+        "2 215 899 tonnes",
+        "5 786 610 tonnes"
+      ],
+      "bonneReponse": 1,
+      "explication": "5 815 127 tonnes. C'est le chiffre provisoire 2026 annoncé le 17 décembre. Astuce : 7 142 484 tonnes, c'est la campagne précédente ; 2 215 899 tonnes, c'est le maïs seul."
+    },
+    {
+      "id": "2026-12-14_20-q02",
+      "zone": "burkina",
+      "question": "Quelle céréale arrive en tête de la production 2026 ?",
+      "propositions": [
+        "Le mil",
+        "Le riz",
+        "Le maïs",
+        "Le sorgho rouge"
+      ],
+      "bonneReponse": 2,
+      "explication": "Le maïs. Avec 2 215 899 tonnes, devant le sorgho blanc (1 459 829 t) et le mil (920 562 t)."
+    },
+    {
+      "id": "2026-12-14_20-q03",
+      "zone": "burkina",
+      "question": "Combien d'articles compte le nouveau Code de la presse adopté le 18 décembre 2026 ?",
+      "propositions": [
+        "121 articles",
+        "186 articles",
+        "274 articles",
+        "500 articles"
+      ],
+      "bonneReponse": 2,
+      "explication": "274 articles. Répartis en 7 titres, adoptés à l'unanimité par l'ALP le 18 décembre. Astuce : 121, c'était le nombre d'amendements d'un autre texte la même semaine."
+    },
+    {
+      "id": "2026-12-14_20-q04",
+      "zone": "burkina",
+      "question": "Où se trouve le Centre de cancérologie inauguré le 16 décembre 2026 ?",
+      "propositions": [
+        "À Manga",
+        "À Tengandogo, commune de Komsilga",
+        "À Fada N'Gourma",
+        "À Bobo-Dioulasso"
+      ],
+      "bonneReponse": 1,
+      "explication": "À Tengandogo, commune de Komsilga. Manga et Fada N'Gourma sont les deux autres hôpitaux de la semaine : ne pas mélanger les trois."
+    },
+    {
+      "id": "2026-12-14_20-q05",
+      "zone": "burkina",
+      "question": "Quel est l'investissement annoncé pour ce Centre de cancérologie ?",
+      "propositions": [
+        "21 milliards FCFA",
+        "40 milliards FCFA",
+        "57 milliards FCFA",
+        "81 milliards FCFA"
+      ],
+      "bonneReponse": 2,
+      "explication": "57 milliards FCFA. Sur ressources propres de l'État. Astuce : 81 milliards, c'est le CHRU de Fada ; environ 21 milliards, le CHR de Manga."
+    },
+    {
+      "id": "2026-12-14_20-q06",
+      "zone": "burkina",
+      "question": "La Semaine du souvenir de l'esclavage et de la traite des Noirs aura lieu chaque année :",
+      "propositions": [
+        "Du 5 au 12 janvier",
+        "Du 14 au 20 décembre",
+        "Le 11 décembre seulement",
+        "Du 1"
+      ],
+      "bonneReponse": 0,
+      "explication": "Du 5 au 12 janvier. Première édition du 5 au 12 janvier 2027, en lien avec l'IPN Farafina."
+    },
+    {
+      "id": "2026-12-14_20-q07",
+      "zone": "burkina",
+      "question": "Au 30 novembre 2026, les recettes propres mobilisées représentaient quel pourcentage de la prévision annuelle ?",
+      "propositions": [
+        "72,95 %",
+        "98,7 %",
+        "102,18 %",
+        "140 %"
+      ],
+      "bonneReponse": 2,
+      "explication": "102,18 %. 3 717,92 milliards mobilisés au 30 novembre pour 3 638,53 milliards prévus sur l'année. Astuce : 140 %, c'est le Fonds de soutien patriotique."
+    },
+    {
+      "id": "2026-12-14_20-q08",
+      "zone": "burkina",
+      "question": "Combien le Fonds de soutien patriotique avait-il mobilisé, pour un objectif de 200 milliards FCFA ?",
+      "propositions": [
+        "200 milliards FCFA",
+        "280 milliards FCFA",
+        "3 717,92 milliards FCFA",
+        "72 milliards FCFA"
+      ],
+      "bonneReponse": 1,
+      "explication": "280 milliards FCFA. Soit 140 % de l'objectif de 200 milliards."
+    },
+    {
+      "id": "2026-12-14_20-q09",
+      "zone": "burkina",
+      "question": "Quelle capacité est prévue pour le futur CHRU de Fada N'Gourma ?",
+      "propositions": [
+        "167 lits",
+        "300 lits",
+        "500 lits",
+        "4 500 lits"
+      ],
+      "bonneReponse": 2,
+      "explication": "500 lits. Pour le CHRU de Fada N'Gourma seul. Astuce : 4 500 lits, c'est le programme complet des 9 CHRU."
+    },
+    {
+      "id": "2026-12-14_20-q10",
+      "zone": "burkina",
+      "question": "Au CHR de Manga inauguré le 19 décembre 2026, combien de lits étaient opérationnels ?",
+      "propositions": [
+        "167 lits",
+        "300 lits",
+        "500 lits",
+        "52 lits"
+      ],
+      "bonneReponse": 0,
+      "explication": "167 lits. Sur 300 lits de capacité prévue. C'est le piège classique capacité prévue / capacité opérationnelle."
+    },
+    {
+      "id": "2026-12-14_20-q11",
+      "zone": "region",
+      "question": "Quand s'est ouverte la session confédérale du Conseil des ministres de l'AES à Ouagadougou ?",
+      "propositions": [
+        "Le 14 décembre 2026",
+        "Le 17 décembre 2026",
+        "Le 20 décembre 2026",
+        "Le 12 janvier 2027"
+      ],
+      "bonneReponse": 2,
+      "explication": "Le 20 décembre 2026. Le 17 décembre, c'était le Conseil des ministres national du Burkina Faso. C'est LE piège de la semaine."
+    },
+    {
+      "id": "2026-12-14_20-q12",
+      "zone": "region",
+      "question": "La 3e session ordinaire du Collège des chefs d'État de l'AES est annoncée :",
+      "propositions": [
+        "Le 23 décembre 2026 à Ouagadougou",
+        "Le 12 janvier 2027 à Bamako",
+        "Le 30 juin 2027 à Abuja",
+        "Le 1"
+      ],
+      "bonneReponse": 0,
+      "explication": "Le 23 décembre 2026 à Ouagadougou. Annoncé, pas encore réalisé au 20 décembre. Aucune source officielle pour un 12 janvier 2027."
+    },
+    {
+      "id": "2026-12-14_20-q13",
+      "zone": "region",
+      "question": "Où a eu lieu la première consultation diplomatique AES–Iran, le 14 décembre 2026 ?",
+      "propositions": [
+        "À Téhéran",
+        "À Ouagadougou",
+        "À Bamako",
+        "À Niamey"
+      ],
+      "bonneReponse": 3,
+      "explication": "À Niamey. La deuxième réunion est prévue à Téhéran en 2027 : ne pas inverser."
+    },
+    {
+      "id": "2026-12-14_20-q14",
+      "zone": "region",
+      "question": "Jusqu'à quand le mandat de Lansana Kouyaté, négociateur de la CEDEAO avec l'AES, a-t-il été prolongé ?",
+      "propositions": [
+        "Au 31 décembre 2026",
+        "Au 30 juin 2027",
+        "À juillet 2030",
+        "Au 31 mars 2027"
+      ],
+      "bonneReponse": 1,
+      "explication": "Au 30 juin 2027. Objectif : un accord-cadre CEDEAO–AES d'ici la mi-2027."
+    },
+    {
+      "id": "2026-12-14_20-q15",
+      "zone": "region",
+      "question": "À partir de quand la carte d'identité biométrique CEDEAO doit-elle être acceptée comme document de voyage ?",
+      "propositions": [
+        "Le 15 décembre 2026",
+        "Le 1",
+        "Le 30 juin 2027",
+        "Vers 2030"
+      ],
+      "bonneReponse": 1,
+      "explication": "Le 1er janvier 2027. Aux frontières terrestres, aériennes et maritimes de la CEDEAO."
+    },
+    {
+      "id": "2026-12-14_20-q16",
+      "zone": "region",
+      "question": "Selon la clarification de la CEDEAO, les billets et pièces de la monnaie ECO sont envisagés :",
+      "propositions": [
+        "Dès janvier 2027",
+        "Dès juillet 2027",
+        "Vers 2030",
+        "Ils circulent déjà"
+      ],
+      "bonneReponse": 2,
+      "explication": "Vers 2030. L'Agenda ECO 2027-2030 est progressif ; « ECO en 2027 » ne veut pas dire billets en 2027."
+    },
+    {
+      "id": "2026-12-14_20-q17",
+      "zone": "international",
+      "question": "Quand se termine le mandat d'António Guterres, secrétaire général de l'ONU ?",
+      "propositions": [
+        "Le 18 décembre 2026",
+        "Le 21 décembre 2026",
+        "Le 31 décembre 2026",
+        "Le 31 mars 2027"
+      ],
+      "bonneReponse": 2,
+      "explication": "Le 31 décembre 2026. Après dix ans de mandat. Même date que la fin du mandat de la FINUL : bon moyen de retenir les deux."
+    },
+    {
+      "id": "2026-12-14_20-q18",
+      "zone": "international",
+      "question": "Au 20 décembre 2026, quel était le statut exact de Catherine Pollard à l'ONU ?",
+      "propositions": [
+        "Secrétaire générale en titre",
+        "Pressentie pour un intérim, pas encore nommée",
+        "Présidente du Conseil de sécurité",
+        "Candidate élue par l'Assemblée générale"
+      ],
+      "bonneReponse": 1,
+      "explication": "Pressentie pour un intérim, pas encore nommée. Au 20 décembre, accord de principe seulement, formalisation attendue le 21 décembre."
+    },
+    {
+      "id": "2026-12-14_20-q19",
+      "zone": "international",
+      "question": "Quel pays membre permanent du G20 n'a pas signé la Déclaration de Doral du 15 décembre 2026 ?",
+      "propositions": [
+        "La France",
+        "Le Brésil",
+        "Le Japon",
+        "L'Afrique du Sud"
+      ],
+      "bonneReponse": 1,
+      "explication": "Le Brésil. Seul membre permanent à ne pas signer la Déclaration de Doral, qui ne mentionne ni climat ni Ukraine."
+    },
+    {
+      "id": "2026-12-14_20-q20",
+      "zone": "international",
+      "question": "En quelle année la FINUL, force de l'ONU au Liban, a-t-elle été créée ?",
+      "propositions": [
+        "En 1961",
+        "En 1978",
+        "En 2006",
+        "En 2026"
+      ],
+      "bonneReponse": 1,
+      "explication": "En 1978. La résolution 2844 du 18 décembre 2026 organise son retrait progressif en 2027, elle ne prolonge pas son mandat."
+    }
+  ]
+}

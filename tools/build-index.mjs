@@ -1,0 +1,102 @@
+#!/usr/bin/env node
+/**
+ * Valide les éditions hebdomadaires et régénère public/data/index.json.
+ *
+ * Ajout d'une édition (chaque dimanche, voir README) :
+ *   1. Déposer public/data/editions/AAAA-MM-JJ_JJ.json au format documenté.
+ *   2. Lancer `npm run data` : validation + index régénéré.
+ *   3. `npm test && npm run build`, puis push et redéploiement.
+ */
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const editionsDir = join(root, 'public/data/editions');
+const ZONES = ['burkina', 'region', 'international'];
+const errors = [];
+const err = (m) => errors.push(m);
+
+function checkEdition(ed, file) {
+  for (const k of ['id', 'titre', 'debut', 'fin']) {
+    if (!ed[k]) err(`${file} : champ « ${k} » manquant`);
+  }
+  if (!Array.isArray(ed.essentiel) || ed.essentiel.length === 0 || ed.essentiel.length > 10) {
+    err(`${file} : essentiel doit contenir 1 à 10 faits`);
+  }
+  if (!Array.isArray(ed.faits) || ed.faits.length === 0) err(`${file} : aucun fait`);
+  if (!Array.isArray(ed.qcm) || ed.qcm.length === 0) err(`${file} : aucun QCM`);
+  const ids = new Set();
+  for (const f of ed.faits ?? []) {
+    if (ids.has(f.id)) err(`${file} : id de fait en double ${f.id}`);
+    ids.add(f.id);
+    if (!ZONES.includes(f.zone)) err(`${file} : zone inconnue « ${f.zone} » (${f.id})`);
+    for (const k of ['titre', 'date', 'lieu', 'quoi', 'pourquoi', 'aRetenir', 'piege']) {
+      if (!f[k] || !String(f[k]).trim()) err(`${file} : fait ${f.id}, champ « ${k} » vide`);
+    }
+    if (!f.source?.nom) err(`${file} : fait ${f.id}, source sans nom`);
+    if (f.probabilite != null && (f.probabilite < 1 || f.probabilite > 5)) {
+      err(`${file} : fait ${f.id}, probabilité hors 1-5`);
+    }
+  }
+  for (const q of ed.qcm ?? []) {
+    if (ids.has(q.id)) err(`${file} : id de QCM en double ${q.id}`);
+    ids.add(q.id);
+    if (!ZONES.includes(q.zone)) err(`${file} : QCM ${q.id}, zone inconnue`);
+    if (!q.question?.trim()) err(`${file} : QCM ${q.id}, question vide`);
+    if (!Array.isArray(q.propositions) || q.propositions.length < 2) {
+      err(`${file} : QCM ${q.id}, moins de 2 propositions`);
+    }
+    if (new Set(q.propositions).size !== q.propositions.length) {
+      err(`${file} : QCM ${q.id}, propositions en double`);
+    }
+    if (!Number.isInteger(q.bonneReponse) || q.bonneReponse < 0
+      || q.bonneReponse >= q.propositions.length) {
+      err(`${file} : QCM ${q.id}, bonneReponse hors propositions`);
+    }
+    if (!q.explication?.trim()) err(`${file} : QCM ${q.id}, explication vide`);
+  }
+  for (const bloc of ed.revision ?? []) {
+    if (!bloc.type || !Array.isArray(bloc.cartes)) err(`${file} : bloc de révision invalide`);
+    for (const c of bloc.cartes ?? []) {
+      if (!c.recto?.trim() || !c.verso?.trim()) err(`${file} : carte de révision incomplète (${bloc.type})`);
+    }
+  }
+}
+
+const files = readdirSync(editionsDir).filter((f) => f.endsWith('.json')).sort();
+if (files.length === 0) err('Aucune édition dans public/data/editions/');
+const editions = files.map((file) => {
+  const ed = JSON.parse(readFileSync(join(editionsDir, file), 'utf8'));
+  checkEdition(ed, file);
+  return {
+    id: ed.id, titre: ed.titre, debut: ed.debut, fin: ed.fin,
+    numero: ed.numero ?? null, prototype: !!ed.prototype,
+    faits: ed.faits?.length ?? 0, qcm: ed.qcm?.length ?? 0,
+    fichier: `/data/editions/${file}`,
+  };
+}).sort((a, b) => b.debut.localeCompare(a.debut));
+
+const seen = new Set();
+for (const e of editions) {
+  if (seen.has(e.id)) err(`Édition en double : ${e.id}`);
+  seen.add(e.id);
+}
+
+if (errors.length) {
+  console.error('Validation des éditions échouée :');
+  for (const e of errors) console.error(' -', e);
+  process.exit(1);
+}
+
+const index = {
+  maj: new Date().toISOString(),
+  editions,
+  totaux: {
+    editions: editions.length,
+    faits: editions.reduce((a, e) => a + e.faits, 0),
+    qcm: editions.reduce((a, e) => a + e.qcm, 0),
+  },
+};
+writeFileSync(join(root, 'public/data/index.json'), JSON.stringify(index, null, 2) + '\n');
+console.log(`Index régénéré : ${index.totaux.editions} édition(s), ${index.totaux.faits} faits, ${index.totaux.qcm} QCM.`);

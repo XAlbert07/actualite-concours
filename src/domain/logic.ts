@@ -1,0 +1,158 @@
+import type { Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionQcm, Zone } from './types';
+
+export function fmtDate(iso: string): string {
+  const d = new Date(iso + 'T12:00:00');
+  return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+export function fmtDateCourt(iso: string): string {
+  const d = new Date(iso + 'T12:00:00');
+  return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+}
+export function moisLabel(iso: string): string {
+  const d = new Date(iso + 'T12:00:00');
+  const s = d.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+function sansAccents(s: string): string {
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+}
+
+export function filtrerFaits(faits: Fait[], zone: Zone | 'toutes', recherche: string): Fait[] {
+  const q = sansAccents(recherche.trim());
+  return faits.filter((f) => {
+    if (zone !== 'toutes' && f.zone !== zone) return false;
+    if (!q) return true;
+    const hay = sansAccents([
+      f.titre, f.categorie, f.lieu, f.date, fmtDate(f.date), f.quoi,
+      f.pourquoi, f.aRetenir, f.piege, f.source.nom,
+    ].join(' '));
+    return q.split(/\s+/).every((mot) => hay.includes(mot));
+  });
+}
+
+export function melanger<T>(arr: T[], rnd: () => number = Math.random): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+const JOUR = 24 * 3600 * 1000;
+/** Rappel espacé simple : ratée demain, puis 1, 3, 7, 14 jours selon la série. */
+export function prochaineEcheance(stat: QcmStat, maintenant: Date): string {
+  if (stat.dernierResultat === 'ko') return new Date(maintenant.getTime() + JOUR).toISOString();
+  const delais = [1, 3, 7, 14, 30];
+  const j = delais[Math.min(Math.max(stat.serie - 1, 0), delais.length - 1)];
+  return new Date(maintenant.getTime() + j * JOUR).toISOString();
+}
+
+export function appliquerReponse(
+  stat: QcmStat | undefined, bonne: boolean, maintenant = new Date(),
+): QcmStat {
+  const s: QcmStat = stat
+    ? { ...stat }
+    : { vues: 0, ok: 0, ko: 0, serie: 0, dernierResultat: null, derniereVue: null, prochaineRevision: null };
+  s.vues += 1;
+  if (bonne) { s.ok += 1; s.serie += 1; s.dernierResultat = 'ok'; }
+  else { s.ko += 1; s.serie = 0; s.dernierResultat = 'ko'; }
+  s.derniereVue = maintenant.toISOString();
+  s.prochaineRevision = prochaineEcheance(s, maintenant);
+  return s;
+}
+
+export function estDue(stat: QcmStat | undefined, maintenant = new Date()): boolean {
+  if (!stat || !stat.prochaineRevision) return false;
+  return new Date(stat.prochaineRevision).getTime() <= maintenant.getTime();
+}
+
+export function questionsRatees(editions: Edition[], etat: Etat): Qcm[] {
+  return editions.flatMap((e) => e.qcm)
+    .filter((q) => etat.qcm[q.id]?.dernierResultat === 'ko');
+}
+
+export function questionsDues(editions: Edition[], etat: Etat, maintenant = new Date()): Qcm[] {
+  return editions.flatMap((e) => e.qcm)
+    .filter((q) => estDue(etat.qcm[q.id], maintenant));
+}
+
+/**
+ * Construit une session sans doublon.
+ * - semaine : les QCM de l'édition choisie, dans l'ordre du PDF.
+ * - cumulatif : toutes les éditions, dues et ratées d'abord, puis le reste
+ *   mélangé, plafonné à 20 questions.
+ * - ratees / rappel : uniquement les questions concernées, mélangées.
+ */
+export function construireSession(
+  mode: ModeTest, editions: Edition[], etat: Etat,
+  editionId: string | null, rnd: () => number = Math.random,
+): SessionQcm | null {
+  let ids: string[] = [];
+  let titre = '';
+  if (mode === 'semaine') {
+    const ed = editions.find((e) => e.id === editionId) ?? editions[0];
+    if (!ed) return null;
+    ids = ed.qcm.map((q) => q.id);
+    titre = `Test de la semaine · ${ed.titre}`;
+    editionId = ed.id;
+  } else if (mode === 'cumulatif') {
+    const toutes = editions.flatMap((e) => e.qcm);
+    const prioritaires = toutes.filter((q) =>
+      etat.qcm[q.id]?.dernierResultat === 'ko' || estDue(etat.qcm[q.id]));
+    const reste = toutes.filter((q) => !prioritaires.includes(q));
+    const jamaisVues = reste.filter((q) => !etat.qcm[q.id]);
+    const dejaVues = reste.filter((q) => etat.qcm[q.id]);
+    ids = [
+      ...melanger(prioritaires, rnd),
+      ...melanger(jamaisVues, rnd),
+      ...melanger(dejaVues, rnd),
+    ].slice(0, 20).map((q) => q.id);
+    titre = 'Test cumulatif · toutes les éditions';
+  } else if (mode === 'ratees') {
+    ids = melanger(questionsRatees(editions, etat), rnd).map((q) => q.id);
+    titre = 'Retravailler les ratées';
+  } else {
+    ids = melanger(questionsDues(editions, etat), rnd).map((q) => q.id);
+    titre = 'Rappel espacé · questions dues';
+  }
+  ids = [...new Set(ids)];
+  if (ids.length === 0) return null;
+  return {
+    mode, editionId, titre, ids, index: 0, reponses: {}, validees: [],
+    demarreeLe: new Date().toISOString(), terminee: false,
+  };
+}
+
+export interface Bilan {
+  total: number; ok: number; ko: number; pct: number;
+  mention: string; suite: string; tone: string; ratees: Qcm[];
+}
+
+export function bilanSession(session: SessionQcm, editions: Edition[]): Bilan {
+  const parId = new Map(editions.flatMap((e) => e.qcm).map((q) => [q.id, q]));
+  let ok = 0;
+  const ratees: Qcm[] = [];
+  for (const id of session.ids) {
+    const q = parId.get(id);
+    if (!q) continue;
+    if (session.reponses[id] === q.bonneReponse) ok += 1;
+    else ratees.push(q);
+  }
+  const total = session.ids.length;
+  const pct = total ? Math.round((ok / total) * 100) : 0;
+  let mention: string, suite: string, tone: string;
+  if (pct >= 90) { mention = 'Excellent, c’est ancré.'; suite = 'Ces faits sont solides. Le rappel espacé les ramènera plus tard pour vérifier.'; tone = 'excellent'; }
+  else if (pct >= 75) { mention = 'Très bien, presque tout est retenu.'; suite = 'Retravaille les quelques ratées, puis passe à la semaine suivante.'; tone = 'tres-bien'; }
+  else if (pct >= 60) { mention = 'Bien, la base est là.'; suite = 'Relis les fiches des questions ratées, surtout les pièges, puis refais les ratées.'; tone = 'bien'; }
+  else if (pct >= 40) { mention = 'En progrès, l’effort compte.'; suite = 'Reprends la révision éclair dates, noms et chiffres, puis retravailler les ratées.'; tone = 'en-progres'; }
+  else { mention = 'C’est un début, on construit.'; suite = 'Relis l’essentiel et les fiches faits de la semaine, puis refais le test.'; tone = 'debut'; }
+  return { total, ok, ko: total - ok, pct, mention, suite, tone, ratees };
+}
+
+export function progressionLecture(edition: Edition, etat: Etat): { lus: number; total: number; pct: number } {
+  const lus = edition.faits.filter((f) => etat.lus.includes(f.id)).length;
+  const total = edition.faits.length;
+  return { lus, total, pct: total ? Math.round((lus / total) * 100) : 0 };
+}
