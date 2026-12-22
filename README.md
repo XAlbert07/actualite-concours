@@ -325,3 +325,8 @@ npm run preview    # prévisualiser le build
   QCM/tests, premier passage le 27/12/2026.
 - Reste : installation et test hors ligne sur le vrai téléphone
   d'Albert.
+- Maquette desktop en local (22/12/2026, en attente de validation,
+  rien déployé) : à partir de 1024 px, navigation à gauche, accueil
+  deux colonnes, domaines en trois, thèmes/périodes/QCM en deux,
+  fiche et QCM centrés, Réviser au clavier (Espace, flèches). Le
+  mobile est prouvé inchangé au pixel sur 7 écrans 390×844.

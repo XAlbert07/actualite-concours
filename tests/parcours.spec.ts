@@ -1466,3 +1466,71 @@ test('série et records QCM : ligne sobre, record battu, bilan, correction sans 
   });
   expect(apresFausse).toEqual({ actuelle: 0, record: 13 });
 });
+
+test('desktop 1440 : navigation gauche, accueil deux colonnes, clavier Réviser, mobile intact', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+  await expect(page.locator('.semaine-title')).toBeVisible();
+  // Navigation à gauche, pleine hauteur, en-tête mobile masqué.
+  const nav = await page.locator('nav.bottom').boundingBox();
+  expect(nav!.x).toBe(0);
+  expect(nav!.width).toBe(232);
+  expect(nav!.height).toBeGreaterThanOrEqual(900);
+  await expect(page.locator('header.top')).toBeHidden();
+  await expect(page.locator('.nav-brand')).toBeVisible();
+  // Accueil : coach à gauche, essentiel à droite, même hauteur de départ.
+  const coach = await page.locator('main .coach').boundingBox();
+  const essentiel = await page.locator('.home-col-essentiel').boundingBox();
+  expect(coach!.x).toBeLessThan(essentiel!.x);
+  await pasDeDebordement(page);
+  await aucunMotInterne(page);
+  await page.screenshot({ path: 'captures/desktop-01-accueil.png' });
+
+  // Actualités : trois domaines sur une ligne, période active visible.
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  const domaines = page.locator('.domaine-card');
+  await expect(domaines).toHaveCount(3);
+  const y = await Promise.all([0, 1, 2].map(async (i) => (await domaines.nth(i).boundingBox())!.y));
+  expect(Math.max(...y) - Math.min(...y)).toBeLessThan(2);
+  await expect(page.getByText(/Période affichée/)).toBeVisible();
+  await domaines.first().click();
+  await expect(page.locator('.actus-themes')).toBeVisible();
+  const themes = page.locator('.theme-block');
+  const t0 = await themes.nth(0).boundingBox();
+  const t1 = await themes.nth(1).boundingBox();
+  expect(t1!.x).toBeGreaterThan(t0!.x);
+  await pasDeDebordement(page);
+
+  // Réviser au clavier : Espace révèle, flèche droite note « Je sais ».
+  await page.getByRole('button', { name: 'Réviser', exact: true }).click();
+  await page.getByRole('button', { name: 'Réviser 10 cartes', exact: true }).click();
+  await expect(page.locator('.flash-card')).toBeVisible();
+  await expect(page.locator('.clavier-aide')).toBeVisible();
+  await page.keyboard.press('Space');
+  await expect(page.getByRole('button', { name: 'Je sais', exact: true })).toBeVisible();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.getByText('Carte 2/10')).toBeVisible({ timeout: 10_000 });
+
+  // QCM centré dans la zone de contenu.
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await page.locator('.action-row', { hasText: 'Par thématique' }).click();
+  await page.locator('.action-row', { hasText: 'Sport' }).first().click();
+  await page.locator('.action-row', { hasText: '10 questions' }).click();
+  await expect(page.locator('.statement')).toBeVisible();
+  const carte = await page.locator('main.view-test .card').first().boundingBox();
+  expect(carte!.x).toBeGreaterThan(232);
+  expect(carte!.width).toBeLessThanOrEqual(840);
+  await pasDeDebordement(page);
+
+  // Retour mobile : navigation basse, en-tête, aucun élément desktop.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await expect(page.locator('.semaine-title')).toBeVisible();
+  const navMobile = await page.locator('nav.bottom').boundingBox();
+  expect(navMobile!.width).toBe(390);
+  expect(navMobile!.y).toBeGreaterThan(700);
+  await expect(page.locator('header.top')).toBeVisible();
+  await expect(page.locator('.nav-brand')).toBeHidden();
+  await pasDeDebordement(page);
+});

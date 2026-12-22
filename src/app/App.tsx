@@ -393,7 +393,7 @@ export default function App() {
         </div>
       </header>
 
-      <main>
+      <main className={`view-${view}`}>
         {error && (
           <section className="card">
             <h2>Quelque chose a bloqué</h2>
@@ -518,6 +518,10 @@ export default function App() {
       </main>
 
       <nav className="bottom" aria-label="Navigation principale">
+        <div className="nav-brand" aria-hidden="true">
+          <span className="nav-brand-title">Actualité</span>
+          <span className="nav-brand-sub">Concours · Burkina Faso</span>
+        </div>
         {NAV.map(([v, label, ic]) => (
           <button key={v} className={active === v ? 'on' : ''} aria-label={label}
             onClick={() => allerOnglet(v)}>
@@ -633,6 +637,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
 
   return (
     <>
+      <div className="home-col-essentiel">
       <div className="semaine-head">
         <div className="kicker">Cette semaine</div>
         <h2 className="semaine-title">
@@ -699,13 +704,15 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
         </section>
       )}
 
+      </div>
+
       <Coach editions={editions} etat={etat} update={update}
         openFait={openFait} startTest={startTest}
         demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
         ouvrirChoixCoach={ouvrirChoixCoach} />
 
       {marques.length > 0 && (
-        <>
+        <div className="home-marques">
           <div className="section-label">Tes faits marqués</div>
           <section className="card list-card">
             {marques.map((f) => (
@@ -714,7 +721,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
                 onClick={() => openFait(f.id, 'home')} />
             ))}
           </section>
-        </>
+        </div>
       )}
     </>
   );
@@ -1143,6 +1150,7 @@ function Actus({ editions, majeurs, edition, etat, changerEdition, openFait, ouv
             <h2>{ZONE_LABEL[domaine]}</h2>
             <span>{lusDomaine}/{faitsDomaine.length} lus</span>
           </div>
+          <div className="actus-themes">
           {groupes.map((g) => (
             <section key={g.theme} className="theme-block">
               <div className="theme-label">
@@ -1157,6 +1165,7 @@ function Actus({ editions, majeurs, edition, etat, changerEdition, openFait, ouv
               </div>
             </section>
           ))}
+          </div>
         </>
       )}
     </>
@@ -1401,35 +1410,61 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
     setEcran('session');
   };
 
+  const carteCourante = session && !session.terminee
+    ? parId.get(session.ids[session.index]) : undefined;
+  const noter = (su: boolean) => {
+    if (reaction || !session || !carteCourante) return;
+    const carte = carteCourante;
+    const derniere = session.index >= session.ids.length - 1;
+    setReaction({
+      humeur: su ? 'cheer' : 'think',
+      phrase: su
+        ? `Oui${appel(nom)}, c’est su. Cette carte va s’espacer.`
+        : `Pas grave${appel(nom)}. Elle reviendra demain, on la retravaillera.`,
+      signal: Date.now(),
+    });
+    window.setTimeout(() => {
+      setReaction(null);
+      update((s) => {
+        s.cartes[carte.id] = appliquerResultatCarte(s.cartes[carte.id], su);
+        if (s.sessionCartes) {
+          s.sessionCartes.resultats[carte.id] = su;
+          if (derniere) s.sessionCartes.terminee = true;
+          else s.sessionCartes.index += 1;
+        }
+      });
+      if (derniere) setEcran('bilan');
+      else { setRevele(false); window.scrollTo(0, 0); }
+    }, 1150);
+  };
+  // Clavier (desktop) : Espace révèle, flèches notent. Aucun effet
+  // sur téléphone, où ces touches n'existent pas.
+  useEffect(() => {
+    if (ecran !== 'session' || !carteCourante) return;
+    const surTouche = (e: KeyboardEvent) => {
+      const cible = e.target as HTMLElement | null;
+      if (cible && (cible.tagName === 'INPUT' || cible.tagName === 'TEXTAREA')) return;
+      if (e.code === 'Space' && !revele) {
+        e.preventDefault();
+        setRevele(true);
+      } else if (revele && e.key === 'ArrowRight') {
+        e.preventDefault();
+        noter(true);
+      } else if (revele && e.key === 'ArrowLeft') {
+        e.preventDefault();
+        noter(false);
+      }
+    };
+    window.addEventListener('keydown', surTouche);
+    return () => window.removeEventListener('keydown', surTouche);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ecran, carteCourante?.id, revele, reaction]);
+
   if (ecran === 'session' && session && !session.terminee) {
-    const carte = parId.get(session.ids[session.index]);
+    const carte = carteCourante;
     if (carte) {
-      const noter = (su: boolean) => {
-        if (reaction) return;
-        const derniere = session.index >= session.ids.length - 1;
-        setReaction({
-          humeur: su ? 'cheer' : 'think',
-          phrase: su
-            ? `Oui${appel(nom)}, c’est su. Cette carte va s’espacer.`
-            : `Pas grave${appel(nom)}. Elle reviendra demain, on la retravaillera.`, 
-          signal: Date.now(),
-        });
-        window.setTimeout(() => {
-        setReaction(null);
-        update((s) => {
-          s.cartes[carte.id] = appliquerResultatCarte(s.cartes[carte.id], su);
-          if (s.sessionCartes) {
-            s.sessionCartes.resultats[carte.id] = su;
-            if (derniere) s.sessionCartes.terminee = true;
-            else s.sessionCartes.index += 1;
-          }
-        });
-        if (derniere) setEcran('bilan');
-        else { setRevele(false); window.scrollTo(0, 0); }
-        }, 1150);
-      };
       return (
-        <>
+        <div className="reviser-session">
           <button className="back-link" onClick={retourAccueil}>
             <Icon name="back" /> Mettre en pause
           </button>
@@ -1476,7 +1511,8 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
           ) : (
             <p className="qcm-note">Touche la carte quand tu as ta réponse.</p>
           )}
-        </>
+          <p className="clavier-aide">Clavier : Espace révèle la réponse · ← Pas encore · → Je sais</p>
+        </div>
       );
     }
   }
@@ -1721,7 +1757,7 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
             et tes questions dues du thème passent d’abord.
           </p>
         </div>
-        <section className="card list-card" aria-label="Thèmes de QCM">
+        <section className="card list-card themes-list" aria-label="Thèmes de QCM">
           {groupes.map((g) => (
             <ActionRow key={g.theme} icon="layers" titre={g.theme}
               sub={`${g.questions.length} questions`}
@@ -2009,7 +2045,7 @@ function Bilan({ editions, etat, go, startTest, startTestTheme }: {
           </p>
           <BilanSerie etat={etat} />
         </section>
-        <section className="card" aria-label="Correction complète">
+        <section className="card bilan-liste" aria-label="Correction complète">
           {lignes.map(({ q, repondue, juste }, i) => (
             <div className="wrong-item" key={q.id}>
               <div className="w-statement">{i + 1}. {q.question}</div>
@@ -2057,7 +2093,7 @@ function Bilan({ editions, etat, go, startTest, startTestTheme }: {
       </section>
 
       {b.ratees.length > 0 && (
-        <section className="card">
+        <section className="card bilan-liste">
           <h2>Questions ratées</h2>
           {b.ratees.map((q) => (
             <div className="wrong-item" key={q.id}>
