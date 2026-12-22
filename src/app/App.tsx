@@ -6,7 +6,8 @@ import {
   construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
   faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
-  planDuJour, progressionLecture, questionsDues,
+  planDuJour, progressionLecture, qcmParTheme, questionsDues,
+  construireSessionTheme,
   questionsRatees, themeFait, toutesCartes, type EtapePlan, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
@@ -39,6 +40,7 @@ const MODE_LABEL: Record<ModeTest, string> = {
   cumulatif: 'Test cumulatif',
   ratees: 'Questions ratées',
   rappel: 'Rappel espacé',
+  thematique: 'Par thématique',
 };
 
 /* Navigation : chaque écran est une route complète (onglet, période,
@@ -48,6 +50,7 @@ const MODE_LABEL: Record<ModeTest, string> = {
    dernière route, et la route courante est sauvée en session pour
    rouvrir exactement à la même place après une mise à jour. */
 type EcranReviser = 'accueil' | 'session' | 'bilan';
+type EcranQcm = 'accueil' | 'themes' | 'theme';
 interface Route {
   view: View;
   editionId: string | null;
@@ -58,6 +61,8 @@ interface Route {
   choixRetour: View;
   essentielPos: number;
   reviserEcran: EcranReviser;
+  qcmEcran: EcranQcm;
+  qcmTheme: string | null;
   carteRevelee: boolean;
   coachApercuId: string | null;
   scrollY: number;
@@ -65,7 +70,8 @@ interface Route {
 const ROUTE_DEFAUT: Route = {
   view: 'home', editionId: null, faitId: null, faitBack: 'actus',
   domaine: null, recherche: '', choixRetour: 'home', essentielPos: 0,
-  reviserEcran: 'accueil', carteRevelee: false, coachApercuId: null, scrollY: 0,
+  reviserEcran: 'accueil', qcmEcran: 'accueil', qcmTheme: null,
+  carteRevelee: false, coachApercuId: null, scrollY: 0,
 };
 const CLE_ROUTE = 'actualite-route-en-cours';
 const CLE_MAJ = 'actualite-mise-a-jour-en-cours';
@@ -101,6 +107,8 @@ export default function App() {
   const [recherche, setRecherche] = useState(routeInitiale.recherche);
   const [essentielPos, setEssentielPos] = useState(routeInitiale.essentielPos);
   const [reviserEcran, setReviserEcran] = useState<EcranReviser>(routeInitiale.reviserEcran);
+  const [qcmEcran, setQcmEcran] = useState<EcranQcm>(routeInitiale.qcmEcran);
+  const [qcmTheme, setQcmTheme] = useState<string | null>(routeInitiale.qcmTheme);
   const [carteRevelee, setCarteRevelee] = useState(routeInitiale.carteRevelee);
   const [choixRetour, setChoixRetour] = useState<View>(routeInitiale.choixRetour);
   const [coachApercuId, setCoachApercuId] = useState<string | null>(routeInitiale.coachApercuId);
@@ -157,7 +165,8 @@ export default function App() {
     setView(r.view); setEditionId(r.editionId); setFaitId(r.faitId);
     setFaitBack(r.faitBack); setDomaine(r.domaine); setRecherche(r.recherche);
     setChoixRetour(r.choixRetour); setEssentielPos(r.essentielPos);
-    setReviserEcran(r.reviserEcran); setCarteRevelee(r.carteRevelee);
+    setReviserEcran(r.reviserEcran); setQcmEcran(r.qcmEcran);
+    setQcmTheme(r.qcmTheme); setCarteRevelee(r.carteRevelee);
     setCoachApercuId(r.coachApercuId);
     window.scrollTo(0, r.scrollY);
     requestAnimationFrame(() => requestAnimationFrame(
@@ -192,7 +201,8 @@ export default function App() {
     const precedente = pileRef.current[profondeurRef.current - 1];
     const parentJuste = precedente
       && (!repli.view || precedente.view === repli.view)
-      && (!repli.reviserEcran || precedente.reviserEcran === repli.reviserEcran);
+      && (!repli.reviserEcran || precedente.reviserEcran === repli.reviserEcran)
+      && (!repli.qcmEcran || precedente.qcmEcran === repli.qcmEcran);
     if (profondeurRef.current > 0 && parentJuste) window.history.back();
     else naviguer(repli);
   }, [naviguer]);
@@ -313,6 +323,14 @@ export default function App() {
     naviguer({ view: 'test' });
   }, [editions, etat, edition, update, naviguer]);
 
+  const startTestTheme = useCallback((theme: string, taille?: number) => {
+    if (!editions) return;
+    const session = construireSessionTheme(theme, editions, etat, taille);
+    if (!session) return;
+    update((s) => { s.session = session; });
+    naviguer({ view: 'test' });
+  }, [editions, etat, update, naviguer]);
+
   const demarrerCartes = useCallback((
     mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string },
   ) => {
@@ -341,9 +359,11 @@ export default function App() {
       const racine: Partial<Route> = v === 'actus'
         ? { view: 'actus', domaine: null, recherche: '' }
         : v === 'reviser' ? { view: 'reviser', reviserEcran: 'accueil' }
+        : v === 'qcm' ? { view: 'qcm', qcmEcran: 'accueil' as EcranQcm }
         : { view: v };
       if (courante.view === v && (v !== 'actus' || courante.domaine == null)
-        && (v !== 'reviser' || courante.reviserEcran === 'accueil')) {
+        && (v !== 'reviser' || courante.reviserEcran === 'accueil')
+        && (v !== 'qcm' || courante.qcmEcran === 'accueil')) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
         return;
       }
@@ -471,6 +491,12 @@ export default function App() {
           <QcmHome editions={editions} periodes={editionsPeriodes(editions)}
             edition={edition} etat={etat}
             changerEdition={changerEdition} startTest={startTest}
+            startTestTheme={startTestTheme}
+            ecran={qcmEcran} themeChoisi={qcmTheme}
+            ouvrirThemes={() => naviguer({ qcmEcran: 'themes' })}
+            ouvrirTheme={(t) => naviguer({ qcmEcran: 'theme', qcmTheme: t })}
+            retourThemes={() => retour({ view: 'qcm', qcmEcran: 'themes' })}
+            retourAccueil={() => retour({ view: 'qcm', qcmEcran: 'accueil' })}
             reprendre={() => naviguer({ view: etat.session?.terminee ? 'bilan' : 'test' })} />
         )}
         {editions && view === 'test' && etat.session && (
@@ -487,7 +513,7 @@ export default function App() {
             goBack={() => retour({ view: choixRetour })} />
         )}
         {editions && view === 'bilan' && etat.session && (
-          <Bilan editions={editions} etat={etat} go={go} startTest={startTest} />
+          <Bilan editions={editions} etat={etat} go={go} startTest={startTest} startTestTheme={startTestTheme} />
         )}
       </main>
 
@@ -1628,14 +1654,85 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
 
 /* ================= QCM : accueil, test, bilan ================= */
 
-function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest, reprendre }: {
+function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest, startTestTheme, ecran, themeChoisi, ouvrirThemes, ouvrirTheme, retourThemes, retourAccueil, reprendre }: {
   editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
   changerEdition: (id: string) => void; startTest: (m: ModeTest) => void;
+  startTestTheme: (theme: string, taille?: number) => void;
+  ecran: EcranQcm; themeChoisi: string | null;
+  ouvrirThemes: () => void; ouvrirTheme: (t: string) => void;
+  retourThemes: () => void; retourAccueil: () => void;
   reprendre: () => void;
 }) {
   const dues = questionsDues(editions, etat).length;
   const ratees = questionsRatees(editions, etat).length;
   const session = etat.session;
+  const groupes = useMemo(() => qcmParTheme(editions), [editions]);
+  const totalThemes = groupes.reduce((n, g) => n + g.questions.length, 0);
+
+  if (ecran === 'themes') {
+    return (
+      <>
+        <button className="back-link" onClick={retourAccueil}>
+          <Icon name="back" /> QCM
+        </button>
+        <div className="theme-head">
+          <div className="kicker">Par thématique</div>
+          <div className="periode-title">Choisis un thème</div>
+          <p className="theme-note">
+            {totalThemes} questions, tous les mois mélangés. Tes ratées
+            et tes questions dues du thème passent d’abord.
+          </p>
+        </div>
+        <section className="card list-card" aria-label="Thèmes de QCM">
+          {groupes.map((g) => (
+            <ActionRow key={g.theme} icon="layers" titre={g.theme}
+              sub={`${g.questions.length} questions`}
+              onClick={() => ouvrirTheme(g.theme)} />
+          ))}
+        </section>
+      </>
+    );
+  }
+
+  if (ecran === 'theme' && themeChoisi) {
+    const groupe = groupes.find((g) => g.theme === themeChoisi);
+    const total = groupe?.questions.length ?? 0;
+    const rateesTheme = groupe?.questions.filter(
+      (q) => etat.qcm[q.id]?.dernierResultat === 'ko').length ?? 0;
+    return (
+      <>
+        <button className="back-link" onClick={retourThemes}>
+          <Icon name="back" /> Thèmes
+        </button>
+        <div className="theme-head">
+          <div className="kicker">Par thématique</div>
+          <div className="periode-title">{themeChoisi}</div>
+          <p className="theme-note">
+            {total} questions, tous les mois mélangés, sans doublon.
+            {rateesTheme > 0
+              ? ` Tes ${rateesTheme} ratée${rateesTheme > 1 ? 's' : ''} de ce thème passe${rateesTheme > 1 ? 'nt' : ''} d’abord.`
+              : ''}
+          </p>
+        </div>
+        <section className="card list-card" aria-label="Choisir la session">
+          <ActionRow icon="zap" titre="10 questions"
+            sub="Session courte"
+            onClick={() => startTestTheme(themeChoisi, 10)} />
+          <ActionRow icon="layers" titre="20 questions"
+            sub="Session complète"
+            onClick={() => startTestTheme(themeChoisi, 20)} />
+          <ActionRow icon="target" titre={`Tout le thème · ${total} questions`}
+            sub="À ton rythme, pause possible"
+            onClick={() => startTestTheme(themeChoisi)} />
+        </section>
+        <p className="qcm-note">
+          Aucun score pendant le test. Le bilan arrive à la fin, et les
+          questions ratées reviennent le lendemain.
+        </p>
+      </>
+    );
+  }
+
   return (
     <>
       <PeriodePicker editions={periodes} edition={edition} changerEdition={changerEdition} />
@@ -1654,6 +1751,9 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
             sub={`${edition.qcm.length} questions`}
             onClick={() => startTest('periode')} />
         )}
+        <ActionRow icon="layers" titre="Par thématique"
+          sub={`${totalThemes} questions · ${groupes.length} thèmes`}
+          onClick={ouvrirThemes} />
         <ActionRow icon="layers" titre="Test cumulatif"
           sub="Semaine et périodes précédentes, 20 questions"
           onClick={() => startTest('cumulatif')} />
@@ -1754,7 +1854,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
     <>
       <div className="q-head">
         <span className="q-count">Question {session.index + 1}/{session.ids.length}</span>
-        <span className="q-context">{MODE_LABEL[session.mode]}</span>
+        <span className="q-context">{session.mode === 'thematique' && session.theme ? session.theme : MODE_LABEL[session.mode]}</span>
       </div>
       <div className="q-progress" aria-hidden="true">
         <i style={{ width: `${((session.index + (revealed ? 1 : 0)) / session.ids.length) * 100}%` }} />
@@ -1824,9 +1924,10 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
   );
 }
 
-function Bilan({ editions, etat, go, startTest }: {
+function Bilan({ editions, etat, go, startTest, startTestTheme }: {
   editions: Edition[]; etat: Etat; go: (v: View) => void;
   startTest: (m: ModeTest) => void;
+  startTestTheme: (theme: string, taille?: number) => void;
 }) {
   const session = etat.session!;
   const b = bilanSession(session, editions);
@@ -1860,6 +1961,11 @@ function Bilan({ editions, etat, go, startTest }: {
         {ratees > 0 && (
           <button className="btn primary" onClick={() => startTest('ratees')}>
             Retravailler les ratées maintenant
+          </button>
+        )}
+        {session.mode === 'thematique' && session.theme && (
+          <button className="btn ghost" onClick={() => startTestTheme(session.theme!, 10)}>
+            Refaire ce thème · 10 questions
           </button>
         )}
         <button className="btn ghost" onClick={() => go('home')}>Retour à l’accueil</button>
@@ -1903,6 +2009,11 @@ function Bilan({ editions, etat, go, startTest }: {
       {ratees > 0 && (
         <button className="btn primary" onClick={() => startTest('ratees')}>
           Retravailler les ratées maintenant
+        </button>
+      )}
+      {session.mode === 'thematique' && session.theme && (
+        <button className="btn ghost" onClick={() => startTestTheme(session.theme!, 10)}>
+          Refaire ce thème · 10 questions
         </button>
       )}
       <button className="pause-btn" onClick={() => setToutVoir(true)}

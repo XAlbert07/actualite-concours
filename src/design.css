@@ -748,6 +748,8 @@ main { padding: 16px 16px 24px; }
 .flash-card { box-shadow: none; min-height: 228px; }
 .shuffle-btn { flex: 0 0 56px; width: 56px; justify-content: center; padding: 0; }
 .qcm-note { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 14px 2px 0; }
+.theme-head { margin: 2px 2px 14px; }
+.theme-note { color: var(--muted); font-size: 14px; line-height: 1.55; margin: 7px 0 0; }
 .domaines { grid-template-columns: minmax(0, 1fr); }
 .domaine-card { min-width: 0; }
 .domaine-themes { max-width: 100%; }

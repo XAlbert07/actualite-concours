@@ -1299,3 +1299,72 @@ test('navigation : onglets gardent leur place, retour téléphone, correction co
   await page.goBack();
   await expect(page.getByText(/Question 1\//)).toBeVisible();
 });
+
+test('QCM par thématique : thèmes comptés, session 10, bilan thème', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Par thématique/ })).toBeVisible();
+  await expect(page.getByText(/686 questions · 13 thèmes/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/thematique-01-entree-qcm.png' });
+
+  await page.getByRole('button', { name: /Par thématique/ }).click();
+  await expect(page.getByText('Choisis un thème')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Politique et institutions/ })).toBeVisible();
+  await expect(page.getByText('131 questions')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Sport/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/thematique-02-liste-themes.png' });
+
+  // Retour téléphone : thèmes -> accueil QCM, puis revenir.
+  await page.goBack();
+  await expect(page.getByRole('button', { name: /Test de la semaine/ })).toBeVisible();
+  await page.getByRole('button', { name: /Par thématique/ }).click();
+  await expect(page.getByText('Choisis un thème')).toBeVisible();
+
+  await page.getByRole('button', { name: /Sport/ }).click();
+  await expect(page.locator('.periode-title')).toHaveText('Sport');
+  await expect(page.getByText(/59 questions, tous les mois mélangés/)).toBeVisible();
+  await expect(page.getByRole('button', { name: /10 questions/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /20 questions/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Tout le thème · 59 questions/ })).toBeVisible();
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/thematique-03-choix-session.png' });
+
+  await page.getByRole('button', { name: /10 questions/ }).click();
+  await expect(page.getByText('Question 1/10')).toBeVisible();
+  await expect(page.locator('.q-head .q-context')).toHaveText('Sport');
+  const btnCorrection = page.getByRole('button', { name: 'Correction complète de toutes les questions' });
+  await expect(btnCorrection).toHaveText('Correction');
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/thematique-04-question.png' });
+
+  // Répondre juste aux 10 via les données réelles, bilan du thème.
+  const { readdirSync } = await import('node:fs');
+  const bonnes = new Map<string, number[]>();
+  for (const f of readdirSync('public/data/editions')) {
+    const ed = JSON.parse(readFileSync(`public/data/editions/${f}`, 'utf8'));
+    for (const q of ed.qcm) bonnes.set(q.id, q.bonnesReponses);
+  }
+  for (let i = 0; i < 10; i++) {
+    const id = await page.evaluate(() => {
+      const etat = JSON.parse(localStorage.getItem('actualite-concours-etat-v1') ?? '{}');
+      return etat.session.ids[etat.session.index] as string;
+    });
+    await cocher(page, bonnes.get(id) ?? []);
+    await page.getByRole('button', { name: 'Valider', exact: true }).click();
+    await expect(page.getByText(/Bonne réponse/)).toBeVisible();
+    await page.getByRole('button', { name: i < 9 ? 'Question suivante' : 'Voir le bilan' }).click();
+  }
+  await expect(page.getByText('Sport', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('10 sur 10')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Refaire ce thème · 10 questions/ })).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/thematique-05-bilan.png' });
+});

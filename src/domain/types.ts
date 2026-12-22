@@ -139,7 +139,7 @@ export interface QcmStat {
   prochaineRevision: string | null;
 }
 
-export type ModeTest = 'semaine' | 'periode' | 'cumulatif' | 'ratees' | 'rappel';
+export type ModeTest = 'semaine' | 'periode' | 'cumulatif' | 'ratees' | 'rappel' | 'thematique';
 
 export interface SessionQcm {
   mode: ModeTest;
@@ -157,6 +157,8 @@ export interface SessionQcm {
       non validées ne comptent ni juste ni fausse, aucune statistique
       ni échéance de révision n'est touchée pour elles. */
   consultation?: boolean;
+  /** Thème choisi pour une session par thématique. */
+  theme?: string;
 }
 
 export interface CarteStat {

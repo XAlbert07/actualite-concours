@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
+  construireSession, construireSessionCartes, construireSessionTheme, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
-  notificationsNonLues, planDuJour, progressionLecture, questionsDues, questionsRatees, themeFait, toutesCartes,
+  notificationsNonLues, planDuJour, progressionLecture, qcmParTheme, questionsDues, questionsRatees, themeFait, themeQcm, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, verdictQcm, type Edition } from './types';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from './coach';
@@ -79,6 +79,35 @@ describe('construireSession', () => {
     expect(construireSession('rappel', [ed1], ETAT_VIDE, null)).toBeNull();
     expect(questionsRatees([ed1], ETAT_VIDE)).toHaveLength(0);
     expect(questionsDues([ed1], ETAT_VIDE)).toHaveLength(0);
+  });
+});
+
+describe('QCM par thématique', () => {
+  it('rattache chaque QCM au thème de son fait et compte sans doublon', () => {
+    const ed = edition('et', '2026-12-14', 3);
+    for (const q of ed.qcm) {
+      q.question = 'Combien de lits opérationnels à l’hôpital de Manga ?';
+      q.explication = '167 lits opérationnels à Manga.';
+    }
+    expect(themeQcm(ed.qcm[0], ed)).toBe('Santé');
+    const groupes = qcmParTheme([ed]);
+    expect(groupes).toEqual([{ theme: 'Santé', questions: ed.qcm }]);
+  });
+  it('session thème : taille respectée, ratée prioritaire, sans doublon', () => {
+    const ed = edition('et', '2026-12-14', 20);
+    for (const q of ed.qcm) {
+      q.question = 'Combien de lits opérationnels à l’hôpital de Manga ?';
+      q.explication = '167 lits opérationnels à Manga.';
+    }
+    const etat = structuredClone(ETAT_VIDE);
+    etat.qcm['et-q7'] = appliquerReponse(undefined, false);
+    const s = construireSessionTheme('Santé', [ed], etat, 10, () => 0.5)!;
+    expect(s.mode).toBe('thematique');
+    expect(s.theme).toBe('Santé');
+    expect(s.ids).toHaveLength(10);
+    expect(new Set(s.ids).size).toBe(10);
+    expect(s.ids[0]).toBe('et-q7');
+    expect(construireSessionTheme('Sport', [ed], etat, 10)).toBeNull();
   });
 });
 

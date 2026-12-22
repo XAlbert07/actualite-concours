@@ -279,6 +279,78 @@ export function grouperParTheme(faits: Fait[]): GroupeTheme[] {
     });
 }
 
+/* ---------- QCM par thématique ----------
+   Les QCM n'ont pas de thème propre dans les données : on les rattache
+   au fait de leur édition dont le titre et le contenu recouvrent le
+   mieux la question et son explication, puis au thème normalisé de ce
+   fait. Sur les 686 QCM actuels, chacune obtient ainsi un thème de la
+   taxonomie, et la somme des thèmes égale le total. */
+
+export function themeQcm(q: Qcm, edition: Edition): string | null {
+  const mots = motsUtiles(`${q.question} ${q.explication}`);
+  let meilleur: Fait | null = null;
+  let meilleurScore = 0;
+  for (const f of edition.faits) {
+    const titre = motsUtiles(f.titre);
+    const corps = motsUtiles(`${f.aRetenir} ${f.quoi} ${f.piege}`);
+    let score = 0;
+    for (const m of mots) {
+      if (titre.has(m)) score += 3;
+      else if (corps.has(m)) score += 1;
+    }
+    if (score > meilleurScore) { meilleurScore = score; meilleur = f; }
+  }
+  return meilleur && meilleurScore >= 3 ? themeFait(meilleur.categorie) : null;
+}
+
+export interface GroupeQcmTheme { theme: string; questions: Qcm[] }
+
+/** QCM regroupés par thème, ordre fixe de la taxonomie, seuls les
+    thèmes présents. Toutes les éditions mélangées, mois récents et
+    anciens ensemble. */
+export function qcmParTheme(editions: Edition[]): GroupeQcmTheme[] {
+  const groupes = new Map<string, Qcm[]>();
+  for (const e of editions) {
+    for (const q of e.qcm) {
+      const t = themeQcm(q, e);
+      if (!t) continue;
+      groupes.set(t, [...(groupes.get(t) ?? []), q]);
+    }
+  }
+  return THEMES
+    .filter((t) => groupes.has(t))
+    .map((t) => ({ theme: t, questions: groupes.get(t)! }));
+}
+
+/** Session d'un thème : ratées et dues d'abord, puis jamais vues,
+    puis déjà vues, mélangées sans doublon, plafonnée à la taille
+    demandée (10, 20, ou tout le thème si taille absente). */
+export function construireSessionTheme(
+  theme: string, editions: Edition[], etat: Etat,
+  taille?: number, rnd: () => number = Math.random,
+): SessionQcm | null {
+  const groupe = qcmParTheme(editions).find((g) => g.theme === theme);
+  if (!groupe || groupe.questions.length === 0) return null;
+  const prioritaires = groupe.questions.filter((q) =>
+    etat.qcm[q.id]?.dernierResultat === 'ko' || estDue(etat.qcm[q.id]));
+  const reste = groupe.questions.filter((q) => !prioritaires.includes(q));
+  const jamaisVues = reste.filter((q) => !etat.qcm[q.id]);
+  const dejaVues = reste.filter((q) => etat.qcm[q.id]);
+  let ids = [
+    ...melanger(prioritaires, rnd),
+    ...melanger(jamaisVues, rnd),
+    ...melanger(dejaVues, rnd),
+  ].map((q) => q.id);
+  ids = [...new Set(ids)];
+  if (taille) ids = ids.slice(0, taille);
+  if (ids.length === 0) return null;
+  return {
+    mode: 'thematique', editionId: null, theme,
+    titre: theme, ids, index: 0, reponses: {}, validees: [],
+    demarreeLe: new Date().toISOString(), terminee: false,
+  };
+}
+
 /* ---------- Essentiel : relier chaque point au fait correspondant ----------
    L'essentiel d'une édition est une liste de phrases sans identifiant de
    fait. On relie chaque phrase au fait le plus proche par recouvrement de
