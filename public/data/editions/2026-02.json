@@ -174,9 +174,9 @@
       "titre": "FESPACO 2027 : l'appel à films de la 30e édition lancé",
       "date": "2026-02-24",
       "lieu": "Ouagadougou",
-      "quoi": "Le compte à rebours est lancé pour la **30e édition** du FESPACO, prévue du **27 février au 6 mars 2027**. L'Agence burkinabè de la cinématographie et de l'audiovisuel a ouvert l'appel à films jusqu'au **20 septembre 2026**, avec des frais d'inscription de **32 798 FCFA** sur la plateforme Faso Arzeka. Le bilan de l'édition 2025 a aussi été présenté : **235 films sélectionnés**, dont **48 films burkinabè**, et **625 projections**.",
+      "quoi": "Le compte à rebours est lancé pour la **30e édition** du FESPACO, prévue du **20 au 27 mars 2027**. L'Agence burkinabè de la cinématographie et de l'audiovisuel a ouvert l'appel à films jusqu'au **20 septembre 2026**, avec des frais d'inscription de **32 798 FCFA** sur la plateforme Faso Arzeka. Le bilan de l'édition 2025 a aussi été présenté : **235 films sélectionnés**, dont **48 films burkinabè**, et **625 projections**.",
       "pourquoi": "Le FESPACO est la vitrine culturelle du Burkina : son édition, ses dates et ses chiffres tombent régulièrement aux concours.",
-      "aRetenir": "Appel lancé le 24 février 2026 · 30e édition du 27 février au 6 mars 2027 · inscriptions jusqu'au 20 septembre 2026 · 48 films burkinabè en 2025.",
+      "aRetenir": "Appel lancé le 24 février 2026 · 30e édition du 20 au 27 mars 2027 · inscriptions jusqu'au 20 septembre 2026 · 48 films burkinabè en 2025.",
       "piege": "En février 2026, il n'y a pas de FESPACO : c'est le lancement des préparatifs de l'édition 2027, le festival étant biennal.",
       "source": {
         "nom": "leFaso.net",
@@ -563,7 +563,7 @@
         },
         {
           "recto": "FESPACO en 2026 ?",
-          "verso": "Non : février 2026 lance les préparatifs, la 30e édition a lieu du 27 février au 6 mars 2027."
+          "verso": "Non : février 2026 lance les préparatifs, la 30e édition a lieu du 20 au 27 mars 2027."
         }
       ]
     }
@@ -772,7 +772,7 @@
       "zone": "burkina",
       "question": "Quelles affirmations sur le FESPACO sont vraies ?",
       "propositions": [
-        "Elle se tiendra du 27 février au 6 mars 2027",
+        "Elle se tiendra du 20 au 27 mars 2027",
         "La 30e édition a lieu en février 2026",
         "Les inscriptions de l'appel à films courent jusqu'au 20 septembre 2026",
         "48 films burkinabè étaient programmés en 2025"
@@ -782,7 +782,7 @@
         2,
         3
       ],
-      "explication": "A, C et D sont justes : 30e édition du 27 février au 6 mars 2027, inscriptions jusqu'au 20 septembre 2026, 48 films burkinabè en 2025. B est fausse : en février 2026, c'est le lancement des préparatifs, pas le festival."
+      "explication": "A, C et D sont justes : 30e édition du 20 au 27 mars 2027, inscriptions jusqu'au 20 septembre 2026, 48 films burkinabè en 2025. B est fausse : en février 2026, c'est le lancement des préparatifs, pas le festival."
     },
     {
       "id": "2026-02-q15",
