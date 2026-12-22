@@ -141,6 +141,16 @@ export interface QcmStat {
 
 export type ModeTest = 'semaine' | 'periode' | 'cumulatif' | 'ratees' | 'rappel' | 'thematique';
 
+/** Série de bonnes réponses QCM d'affilée, toutes sessions confondues.
+    Une réponse juste compte seulement si l'ensemble exact est choisi ;
+    une question consultée sans réponse ne touche ni la série ni le
+    record. Aucune punition quand la série se casse : elle repart à
+    zéro, le record reste. */
+export interface SerieQcm {
+  actuelle: number;
+  record: number;
+}
+
 export interface SessionQcm {
   mode: ModeTest;
   editionId: string | null;
@@ -159,6 +169,16 @@ export interface SessionQcm {
   consultation?: boolean;
   /** Thème choisi pour une session par thématique. */
   theme?: string;
+  /** Plus longue série atteinte pendant cette session, série reportée
+      d'une session précédente comprise. Absent sur les anciennes
+      sessions sauvées avant la série : lu comme 0. */
+  serieMax?: number;
+  /** Record personnel au démarrage de la session : sert à ne fêter
+      qu'une fois le dépassement de l'ancien record. */
+  recordAvant?: number;
+  /** Question où l'ancien record a été dépassé, pour la réaction
+      courte et le bilan. Null si pas encore battu dans la session. */
+  recordBattuId?: string | null;
 }
 
 export interface CarteStat {
@@ -194,6 +214,8 @@ export interface Etat {
   qcm: Record<string, QcmStat>;
   cartes: Record<string, CarteStat>;
   session: SessionQcm | null;
+  /** Série et record personnels QCM, persistés sur le téléphone. */
+  serieQcm: SerieQcm;
   sessionCartes: SessionCartes | null;
   planJour: PlanJour | null;
   testsTermines: number;
@@ -211,6 +233,7 @@ export interface Etat {
 
 export const ETAT_VIDE: Etat = {
   lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
+  serieQcm: { actuelle: 0, record: 0 },
   sessionCartes: null, planJour: null, testsTermines: 0, derniereEditionVue: null,
   notificationsVues: [], notificationsTelephone: [],
   coachId: 'robo', nomUtilisateur: '',

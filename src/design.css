@@ -307,6 +307,12 @@ nav.bottom button.on::before {
 .expl { background: var(--card-2); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 var(--r-m) var(--r-m) 0; padding: 15px 17px; margin: 0 0 16px; font-size: 16px; line-height: 1.62; overflow-wrap: anywhere; animation: rise .3s .05s both; }
 .expl h3 { margin: 0 0 7px; font-size: 12.5px; font-weight: 720; letter-spacing: 1px; text-transform: uppercase; color: #9a6a1d; }
 .q-hint { font-size: 13.5px; color: var(--muted); margin: 2px 0 14px; }
+/* série et record QCM : une ligne de texte, aucun badge ni pilule */
+.serie-line { font-size: 13.5px; font-weight: 650; color: var(--brand); margin: -8px 2px 14px; font-variant-numeric: tabular-nums; }
+.serie-home { font-size: 14.5px; font-weight: 650; color: var(--brand); margin: 2px 2px 14px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.record-battu { border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 0 var(--r-m) var(--r-m) 0; padding: 12px 15px; margin: 0 0 12px; font-size: 15.5px; font-weight: 650; color: var(--ink); line-height: 1.5; animation: rise .3s both; }
+.bilan-serie { font-size: 14.5px; color: var(--ink-2); margin: 14px auto 0; max-width: 460px; line-height: 1.55; font-variant-numeric: tabular-nums; }
+.bilan-serie b { color: var(--brand); }
 
 /* ---------- mode nuit de l'écran leçon ---------- */
 .lesson-night { --ink: #ece7da; --ink-2: #cfc9b8; --muted: #a49d8c; --faint: #7e7869; --line: #33413b; --line-2: #2a3631; --bg: #101815; --card: #18211d; --card-2: #1d2823; --brand-soft: #1e332b; --brand-line: #2e4a3f; --accent-soft: #33291a; --ok-bg: #17301f; --ok-line: #27543a; --ko-bg: #3a1f1b; --ko-line: #5c322b; --warn-bg: #38300f; --shadow: none; --shadow-up: none; color: var(--ink); background: var(--bg); margin: -18px -16px -28px; padding: 18px 16px 28px; min-height: 70vh; }

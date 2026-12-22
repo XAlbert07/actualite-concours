@@ -36,7 +36,15 @@ QCM, rappel espacé, reprise exacte d'un test en cours.
   semaine + périodes précédentes (20 questions, dues et ratées
   d'abord), retravailler les ratées, rappel
   espacé (ratée le lendemain, réussie après 1, 3, 7, 14 jours).
-  Aucun score pendant la session, bilan graphique à la fin, comme Nebila.
+  Bilan graphique à la fin, comme Nebila. Série et record personnels
+  (maquette locale 22/12/2026, en attente de validation) : une ligne
+  sobre « Série 7 · Record 12 » pendant la session, record visible à
+  l'entrée QCM, réaction courte et coach au bilan quand l'ancien
+  record est dépassé, série la plus longue de la session au bilan.
+  La série suit toutes les sessions, une juste exige l'ensemble
+  exact, une fausse la casse sans punition ni « Série 0 » affiché,
+  une question consultée via la correction complète ne la touche pas.
+  Aucun badge, point ni confetti.
   Chaque question affiche en plus, en ligne discrète sans lettre,
   « Aucune de ces réponses n'est correcte » (voir règle QCM ci-dessous).
 

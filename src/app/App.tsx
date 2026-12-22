@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQcm } from '../domain/types';
 import {
-  appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
+  appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
   construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
   faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
@@ -1654,6 +1654,44 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
 
 /* ================= QCM : accueil, test, bilan ================= */
 
+/** Série et record personnels, en une ligne sobre. Rien tant que la
+    première bonne réponse n'a pas lancé la série ; pas de « Série 0 »
+    quand elle se casse, seul le record reste visible. */
+function LigneSerie({ etat, compacte = false }: { etat: Etat; compacte?: boolean }) {
+  const serie = etat.serieQcm ?? { actuelle: 0, record: 0 };
+  if (serie.actuelle === 0 && serie.record === 0) return null;
+  const texte = compacte
+    ? (serie.actuelle > 0
+      ? `Série ${serie.actuelle} · Record ${serie.record}`
+      : `Record ${serie.record}`)
+    : (serie.actuelle > 0
+      ? `Série en cours : ${serie.actuelle} bonne${serie.actuelle > 1 ? 's' : ''} réponse${serie.actuelle > 1 ? 's' : ''} d’affilée · Ton record : ${serie.record}`
+      : `Ton record : ${serie.record} bonne${serie.record > 1 ? 's' : ''} réponse${serie.record > 1 ? 's' : ''} d’affilée`);
+  return (
+    <p className={compacte ? 'serie-line' : 'serie-home'} aria-live="polite">
+      {texte}
+    </p>
+  );
+}
+
+/** Ligne série du bilan : maximum de la session et record personnel,
+    avec la mention du record battu quand il l'a été dans la session. */
+function BilanSerie({ etat }: { etat: Etat }) {
+  const session = etat.session;
+  const record = etat.serieQcm?.record ?? 0;
+  const serieMax = session?.serieMax ?? 0;
+  if (serieMax === 0 && record === 0) return null;
+  const battu = Boolean(session?.recordBattuId);
+  return (
+    <p className="bilan-serie">
+      {serieMax > 0 && <>Série la plus longue de la session : {serieMax}</>}
+      {serieMax > 0 && record > 0 && ' · '}
+      {record > 0 && <>Ton record : {record} bonne{record > 1 ? 's' : ''} réponse{record > 1 ? 's' : ''} d’affilée</>}
+      {battu && <><br /><b>Nouveau record battu pendant cette session.</b></>}
+    </p>
+  );
+}
+
 function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest, startTestTheme, ecran, themeChoisi, ouvrirThemes, ouvrirTheme, retourThemes, retourAccueil, reprendre }: {
   editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
   changerEdition: (id: string) => void; startTest: (m: ModeTest) => void;
@@ -1726,8 +1764,8 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
             onClick={() => startTestTheme(themeChoisi)} />
         </section>
         <p className="qcm-note">
-          Aucun score pendant le test. Le bilan arrive à la fin, et les
-          questions ratées reviennent le lendemain.
+          Ta série de bonnes réponses d’affilée suit toutes tes sessions.
+          Le bilan arrive à la fin, et les questions ratées reviennent le lendemain.
         </p>
       </>
     );
@@ -1736,6 +1774,7 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
   return (
     <>
       <PeriodePicker editions={periodes} edition={edition} changerEdition={changerEdition} />
+      <LigneSerie etat={etat} />
       {session && !session.terminee && (
         <button className="btn primary primary-action" onClick={reprendre}>
           Reprendre le test · question {session.index + 1}/{session.ids.length}
@@ -1769,8 +1808,8 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
         )}
       </section>
       <p className="qcm-note">
-        Aucun score pendant le test. Le bilan arrive à la fin, et les
-        questions ratées reviennent le lendemain.
+        Ta série de bonnes réponses d’affilée suit toutes tes sessions.
+        Le bilan arrive à la fin, et les questions ratées reviennent le lendemain.
       </p>
     </>
   );
@@ -1820,7 +1859,12 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
   const valider = () => update((s) => {
     if (!s.session || s.session.validees.includes(id)) return;
     s.session.validees.push(id);
-    s.qcm[id] = appliquerReponse(s.qcm[id], selectionJuste(s.session.reponses[id], q));
+    const bonneReponse = selectionJuste(s.session.reponses[id], q);
+    s.qcm[id] = appliquerReponse(s.qcm[id], bonneReponse);
+    // Série personnelle : toutes les sessions QCM passent ici.
+    // La correction complète ne valide rien, elle ne touche donc
+    // ni la série ni le record pour les questions consultées.
+    appliquerSerieQcm(s, id, bonneReponse);
   });
   const suivant = () => {
     if (derniere) {
@@ -1859,6 +1903,7 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
       <div className="q-progress" aria-hidden="true">
         <i style={{ width: `${((session.index + (revealed ? 1 : 0)) / session.ids.length) * 100}%` }} />
       </div>
+      <LigneSerie etat={etat} compacte />
       <section className="card">
         <QuestionCard q={q} contexte=""
           selected={selected} revealed={revealed}
@@ -1869,6 +1914,12 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
               <span className="v-ic"><Icon name={bonne ? 'check' : 'x'} /></span>
               {verdictQcm(selected, q)}
             </div>
+            {bonne && session.recordBattuId === id && (
+              <p className="record-battu" role="status">
+                Nouveau record : {(session.recordAvant ?? 0) + 1} bonnes
+                réponses d’affilée. Continue comme ça{appel(etat.nomUtilisateur)}.
+              </p>
+            )}
             <div className="expl">
               <h3>Explication</h3>
               {q.explication}
@@ -1933,18 +1984,30 @@ function Bilan({ editions, etat, go, startTest, startTestTheme }: {
   const b = bilanSession(session, editions);
   const ratees = questionsRatees(editions, etat).length;
   const [toutVoir, setToutVoir] = useState(false);
+  const perso = personnageCoach(etat.coachId);
+  // Réaction du coach réservée au record battu : sobre, une fois,
+  // au bilan. Pendant la session, seule la ligne série parle.
+  const coachRecord = session.recordBattuId ? (
+    <Suspense fallback={<div className="coach3d coach3d-petit" aria-hidden="true" />}>
+      <Coach3D personnage={perso} taille="petit" humeur="celebrate"
+        phrase={`Nouveau record${appel(etat.nomUtilisateur)} : ${etat.serieQcm?.record ?? session.serieMax} bonnes réponses d’affilée. C’est ton meilleur enchaînement.`} />
+    </Suspense>
+  ) : null;
   if (session.consultation || toutVoir) {
     const lignes = correctionComplete(session, editions);
     const repondues = lignes.filter((l) => l.repondue).length;
     return (
       <>
+        {coachRecord}
         <section className="card bilan-hero">
           <div className="bilan-kicker">{session.titre}</div>
           <p className="bilan-mention">Correction complète</p>
           <p className="bilan-next">
             {repondues} question{repondues > 1 ? 's' : ''} répondue{repondues > 1 ? 's' : ''} sur {lignes.length}.
-            Les autres sont consultées : elles ne comptent ni juste ni fausse.
+            Les autres sont consultées : elles ne comptent ni juste ni fausse,
+            et elles ne touchent pas ta série.
           </p>
+          <BilanSerie etat={etat} />
         </section>
         <section className="card" aria-label="Correction complète">
           {lignes.map(({ q, repondue, juste }, i) => (
@@ -1974,11 +2037,13 @@ function Bilan({ editions, etat, go, startTest, startTestTheme }: {
   }
   return (
     <>
+      {coachRecord}
       <section className="card bilan-hero">
         <div className="bilan-kicker">{session.titre}</div>
         <Ring pctVal={b.pct} size={150} label={`${b.pct} %`} sub={`${b.ok} sur ${b.total}`} tone={b.tone} />
         <p className="bilan-mention">{b.mention}</p>
         <p className="bilan-next">{b.suite}</p>
+        <BilanSerie etat={etat} />
         <div className="bilan-split">
           <div className="bilan-bar">
             <span className="seg-ok" style={{ width: `${b.pct}%` }} />

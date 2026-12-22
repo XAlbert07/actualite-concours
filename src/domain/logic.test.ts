@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  appliquerReponse, appliquerResultatCarte, bilanSession, cartesDues,
+  appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
   construireSession, construireSessionCartes, construireSessionTheme, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
   notificationsNonLues, planDuJour, progressionLecture, qcmParTheme, questionsDues, questionsRatees, themeFait, themeQcm, toutesCartes,
@@ -133,6 +133,66 @@ describe('correctionComplete', () => {
     expect(lignes).toHaveLength(20);
     expect(lignes[0]).toMatchObject({ repondue: true, juste: true });
     expect(lignes[1]).toMatchObject({ repondue: false, juste: false });
+  });
+});
+
+describe('série et record QCM', () => {
+  it('monte sur les justes, casse sans punition, record conservé', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    etat.session = construireSession('semaine', [ed1], etat, 'e1');
+    expect(etat.session).toMatchObject({ serieMax: 0, recordAvant: 0, recordBattuId: null });
+    // Première série : le record se construit, pas de fête à chaque pas.
+    expect(appliquerSerieQcm(etat, 'e1-q0', true)).toBe(false);
+    expect(appliquerSerieQcm(etat, 'e1-q1', true)).toBe(false);
+    expect(appliquerSerieQcm(etat, 'e1-q2', true)).toBe(false);
+    expect(etat.serieQcm).toEqual({ actuelle: 3, record: 3 });
+    expect(etat.session?.serieMax).toBe(3);
+    // Fausse : série à zéro, record et maximum de session intacts.
+    expect(appliquerSerieQcm(etat, 'e1-q3', false)).toBe(false);
+    expect(etat.serieQcm).toEqual({ actuelle: 0, record: 3 });
+    expect(etat.session?.serieMax).toBe(3);
+  });
+  it('se reporte d’une session à l’autre, record battu une seule fois', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    etat.serieQcm = { actuelle: 2, record: 3 };
+    etat.session = construireSession('cumulatif', [ed1], etat, null, () => 0.5);
+    expect(etat.session?.recordAvant).toBe(3);
+    // 3 : égalité avec l'ancien record, pas encore battu.
+    expect(appliquerSerieQcm(etat, 'a', true)).toBe(false);
+    expect(etat.session?.serieMax).toBe(3);
+    // 4 : dépassement, réaction unique sur cette question.
+    expect(appliquerSerieQcm(etat, 'b', true)).toBe(true);
+    expect(etat.session?.recordBattuId).toBe('b');
+    // 5 : le record monte encore, sans refêter.
+    expect(appliquerSerieQcm(etat, 'c', true)).toBe(false);
+    expect(etat.serieQcm).toEqual({ actuelle: 5, record: 5 });
+    expect(etat.session?.serieMax).toBe(5);
+  });
+  it('session thématique et ratées portent aussi la série', () => {
+    const ed = edition('es', '2026-12-14', 5);
+    for (const q of ed.qcm) {
+      q.question = 'Combien de lits opérationnels à l’hôpital de Manga ?';
+      q.explication = '167 lits opérationnels à Manga.';
+    }
+    const etat = structuredClone(ETAT_VIDE);
+    etat.serieQcm = { actuelle: 1, record: 4 };
+    etat.qcm['es-q0'] = appliquerReponse(undefined, false);
+    const theme = construireSessionTheme('Santé', [ed], etat, 5, () => 0.5)!;
+    expect(theme).toMatchObject({ serieMax: 0, recordAvant: 4, recordBattuId: null });
+    const ratees = construireSession('ratees', [ed], etat, null, () => 0.5)!;
+    expect(ratees).toMatchObject({ serieMax: 0, recordAvant: 4, recordBattuId: null });
+  });
+  it('migration : ancienne progression intacte, série à zéro, valeurs nettoyées', () => {
+    const ancien = migrerEtat({ lus: ['x'], testsTermines: 3, qcm: { a: { vues: 1 } } });
+    expect(ancien.serieQcm).toEqual({ actuelle: 0, record: 0 });
+    expect(ancien.lus).toEqual(['x']);
+    expect(ancien.testsTermines).toBe(3);
+    expect(migrerEtat({ serieQcm: { actuelle: 7, record: 12 } }).serieQcm)
+      .toEqual({ actuelle: 7, record: 12 });
+    expect(migrerEtat({ serieQcm: { actuelle: -2, record: 'x' } }).serieQcm)
+      .toEqual({ actuelle: 0, record: 0 });
+    expect(migrerEtat({ serieQcm: { actuelle: 5, record: 3 } }).serieQcm)
+      .toEqual({ actuelle: 5, record: 5 });
   });
 });
 

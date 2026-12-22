@@ -1368,3 +1368,101 @@ test('QCM par thématique : thèmes comptés, session 10, bilan thème', async (
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/thematique-05-bilan.png' });
 });
+
+test('série et records QCM : ligne sobre, record battu, bilan, correction sans effet', async ({ page }) => {
+  test.setTimeout(120_000);
+  // Progression existante : série 7 en cours, record 12.
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('actualite-concours-etat-v1')) {
+      localStorage.setItem('actualite-concours-etat-v1', JSON.stringify({
+        serieQcm: { actuelle: 7, record: 12 },
+        nomUtilisateur: 'Albert',
+      }));
+    }
+  });
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByText(/Série en cours : 7 bonnes réponses d’affilée · Ton record : 12/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/serie-01-entree-qcm.png' });
+
+  await page.getByRole('button', { name: /Test de la semaine/ }).click();
+  await expect(page.getByText('Question 1/28')).toBeVisible();
+  await expect(page.getByText('Série 7 · Record 12')).toBeVisible();
+  const bonnes = bonnesDe('2026-12-14_20.json');
+  // Q1 juste : série 8, toujours sous le record.
+  await cocher(page, bonnes[0]);
+  await page.getByRole('button', { name: 'Valider', exact: true }).click();
+  await expect(page.getByText(/Bonne réponse/)).toBeVisible();
+  await expect(page.getByText('Série 8 · Record 12')).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'captures/serie-02-session-en-cours.png' });
+
+  // Q2 à Q5 justes : série 12, égalité avec l'ancien record.
+  for (let i = 1; i < 5; i++) {
+    await page.getByRole('button', { name: 'Question suivante' }).click();
+    await cocher(page, bonnes[i]);
+    await page.getByRole('button', { name: 'Valider', exact: true }).click();
+    await expect(page.getByText(/Bonne réponse/)).toBeVisible();
+  }
+  await expect(page.getByText('Série 12 · Record 12')).toBeVisible();
+  await expect(page.getByText(/Nouveau record/)).toHaveCount(0);
+
+  // Q6 juste : 13, ancien record dépassé, réaction courte unique.
+  await page.getByRole('button', { name: 'Question suivante' }).click();
+  await cocher(page, bonnes[5]);
+  await page.getByRole('button', { name: 'Valider', exact: true }).click();
+  await expect(page.getByText('Série 13 · Record 13')).toBeVisible();
+  await expect(page.getByText(/Nouveau record : 13 bonnes réponses d’affilée/)).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/serie-03-record-battu.png' });
+
+  // Correction complète : les consultées ne cassent ni n'augmentent
+  // la série, le bilan montre maximum de session et record.
+  await page.getByRole('button', { name: 'Question suivante' }).click();
+  const btnCorrection = page.getByRole('button', { name: 'Correction complète de toutes les questions' });
+  await btnCorrection.scrollIntoViewIfNeeded();
+  await btnCorrection.click();
+  await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
+  await expect(page.getByText('Correction complète', { exact: true })).toBeVisible();
+  await expect(page.getByText(/6 questions répondue/)).toBeVisible();
+  await expect(page.getByText(/Série la plus longue de la session : 13/)).toBeVisible();
+  await expect(page.getByText(/Ton record : 13 bonnes réponses d’affilée/)).toBeVisible();
+  await expect(page.getByText(/Nouveau record battu pendant cette session/)).toBeVisible();
+  const apresCorrection = await page.evaluate(() => {
+    const etat = JSON.parse(localStorage.getItem('actualite-concours-etat-v1') ?? '{}');
+    return {
+      serie: etat.serieQcm,
+      serieMax: etat.session?.serieMax,
+      qcmVues: Object.keys(etat.qcm ?? {}).length,
+    };
+  });
+  expect(apresCorrection).toEqual({
+    serie: { actuelle: 13, record: 13 }, serieMax: 13, qcmVues: 6,
+  });
+  await expect(page.locator('[data-coach3d="pret"]')).toBeVisible({ timeout: 20_000 });
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/serie-04-bilan.png' });
+
+  // Nouvelle session, première réponse fausse : série cassée sans
+  // punition affichée, record conservé.
+  await page.getByRole('button', { name: 'QCM', exact: true }).click();
+  await expect(page.getByText(/Série en cours : 13/)).toBeVisible();
+  await page.getByRole('button', { name: /Test de la semaine/ }).click();
+  const fausse = bonnes[0].length === 0 ? [0] : [[0, 1, 2, 3].find((i) => !bonnes[0].includes(i))!];
+  await cocher(page, fausse);
+  await page.getByRole('button', { name: 'Valider', exact: true }).click();
+  await expect(page.getByText('Record 13', { exact: true })).toBeVisible();
+  await expect(page.getByText(/Série 0/)).toHaveCount(0);
+  const apresFausse = await page.evaluate(() => {
+    const etat = JSON.parse(localStorage.getItem('actualite-concours-etat-v1') ?? '{}');
+    return etat.serieQcm;
+  });
+  expect(apresFausse).toEqual({ actuelle: 0, record: 13 });
+});

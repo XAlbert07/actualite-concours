@@ -68,6 +68,56 @@ export function appliquerReponse(
   return s;
 }
 
+/** Champs série d'une nouvelle session : la série en cours se reporte
+    d'une session à l'autre, le record d'avant sert de seuil à battre. */
+function serieSession(etat: Etat): Pick<SessionQcm, 'serieMax' | 'recordAvant' | 'recordBattuId'> {
+  const serie = etat.serieQcm ?? { actuelle: 0, record: 0 };
+  return {
+    // Maximum atteint par une réponse de cette session ; la série
+    // reportée y entre dès la première bonne réponse.
+    serieMax: 0,
+    recordAvant: serie.record,
+    recordBattuId: null,
+  };
+}
+
+/** Enregistre une réponse QCM validée dans la série personnelle.
+    Juste (ensemble exact) : la série monte, le record suit.
+    Fausse ou incomplète : la série repart à zéro, sans punition,
+    le record et le maximum de session restent.
+    À n'appeler que pour une question réellement validée : une
+    question consultée via la correction complète ne passe jamais
+    ici, elle ne casse ni n'augmente rien.
+    Retourne vrai seulement à la question qui dépasse l'ancien
+    record de la session, pour une réaction courte unique. */
+export function appliquerSerieQcm(etat: Etat, questionId: string, bonne: boolean): boolean {
+  if (!etat.serieQcm || typeof etat.serieQcm !== 'object') {
+    etat.serieQcm = { actuelle: 0, record: 0 };
+  }
+  const session = etat.session;
+  if (session && session.recordAvant === undefined) {
+    // Ancienne session sauvée avant la série : le seuil à battre est
+    // le record connu au moment de la reprise.
+    session.recordAvant = etat.serieQcm.record;
+    session.serieMax = session.serieMax ?? 0;
+    session.recordBattuId = session.recordBattuId ?? null;
+  }
+  if (!bonne) {
+    etat.serieQcm.actuelle = 0;
+    return false;
+  }
+  etat.serieQcm.actuelle += 1;
+  etat.serieQcm.record = Math.max(etat.serieQcm.record, etat.serieQcm.actuelle);
+  if (!session) return false;
+  session.serieMax = Math.max(session.serieMax ?? 0, etat.serieQcm.actuelle);
+  const seuil = session.recordAvant ?? 0;
+  if (seuil > 0 && etat.serieQcm.actuelle === seuil + 1 && !session.recordBattuId) {
+    session.recordBattuId = questionId;
+    return true;
+  }
+  return false;
+}
+
 export function estDue(stat: QcmStat | undefined, maintenant = new Date()): boolean {
   if (!stat || !stat.prochaineRevision) return false;
   return new Date(stat.prochaineRevision).getTime() <= maintenant.getTime();
@@ -128,6 +178,7 @@ export function construireSession(
   return {
     mode, editionId, titre, ids, index: 0, reponses: {}, validees: [],
     demarreeLe: new Date().toISOString(), terminee: false,
+    ...serieSession(etat),
   };
 }
 
@@ -348,6 +399,7 @@ export function construireSessionTheme(
     mode: 'thematique', editionId: null, theme,
     titre: theme, ids, index: 0, reponses: {}, validees: [],
     demarreeLe: new Date().toISOString(), terminee: false,
+    ...serieSession(etat),
   };
 }
 
@@ -829,6 +881,17 @@ export function migrerEtat(brut: unknown): Etat {
     || !Array.isArray(etat.planJour.faites)) etat.planJour = null;
   if (!Array.isArray(etat.notificationsVues)) etat.notificationsVues = [];
   if (!Array.isArray(etat.notificationsTelephone)) etat.notificationsTelephone = [];
+  // Série QCM : absente des anciennes progressions, elle démarre à
+  // zéro sans toucher au reste. Valeurs corrompues ramenées à des
+  // entiers positifs, record jamais sous la série en cours.
+  const entierPositif = (v: unknown): number =>
+    typeof v === 'number' && Number.isFinite(v) ? Math.max(0, Math.floor(v)) : 0;
+  const serieBrute = (etat.serieQcm && typeof etat.serieQcm === 'object')
+    ? etat.serieQcm : { actuelle: 0, record: 0 };
+  etat.serieQcm = {
+    actuelle: entierPositif(serieBrute.actuelle),
+    record: Math.max(entierPositif(serieBrute.record), entierPositif(serieBrute.actuelle)),
+  };
   if (!COACHS.some((c) => c.id === etat.coachId)) etat.coachId = COACH_DEFAUT;
   etat.nomUtilisateur = nettoyerNom(etat.nomUtilisateur);
   if (etat.session?.reponses) {
