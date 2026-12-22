@@ -1,1032 +1,1032 @@
 {
- "id": "2025-09",
- "type": "mois",
- "titre": "Septembre 2025",
- "debut": "2025-09-01",
- "fin": "2025-09-30",
- "numero": null,
- "essentiel": [
-  {
-   "texte": "Nouveau Code des personnes et de la famille : adopté le 1er septembre, promulgué le 25, 1 113 articles, mariage à 18 ans pour les deux sexes.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Première immersion patriotique clôturée à Koudougou : 59 179 bacheliers ; extension au BEPC, CAP et BEP annoncée pour 2026.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Visa gratuit pour les ressortissants africains décidé le 11 septembre, mais la demande de visa reste obligatoire.",
-   "probabilite": 5
-  },
-  {
-   "texte": "L'AES annonce le 22 septembre son retrait du Statut de Rome de la CPI ; l'article 127 prévoit en principe un effet un an après notification.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Guinée : nouvelle Constitution approuvée par référendum le 21 septembre, 89,38 % de oui, mandat présidentiel porté à sept ans.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Reconnaissances de l'État de Palestine : Royaume-Uni, Canada, Portugal et Australie le 21 septembre, la France le 22 à l'ONU.",
-   "probabilite": 5
-  }
- ],
- "faits": [
-  {
-   "id": "2025-09-f01",
-   "zone": "burkina",
-   "categorie": "Médias, droit et justice",
-   "probabilite": 5,
-   "statut": "Adopté puis promulgué",
-   "titre": "Nouveau Code des personnes et de la famille",
-   "date": "2025-09-01",
-   "lieu": "Ouagadougou",
-   "quoi": "Retiens deux dates. Le **1er septembre**, l'Assemblée législative de Transition adopte le nouveau Code des personnes et de la famille à l'unanimité des **71 députés présents**. Le texte, défendu par le ministre de la Justice **Me Edasso Rodrigue Bayala**, compte **1 113 articles** et remplace un code vieux de plus de trente ans. Il est promulgué le **25 septembre** comme **loi n°012-2025/ALT**. Parmi les nouveautés : majorité et âge légal du mariage à **18 ans** pour les deux sexes, reconnaissance des mariages coutumiers et religieux, numérisation de l'état civil.",
-   "pourquoi": "C'est un texte de société majeur : adoption, promulgation, nombre d'articles et âge du mariage sont des questions toutes prêtes pour un concours.",
-   "aRetenir": "1er septembre 2025 adoption, 25 septembre promulgation · loi n°012-2025/ALT · 1 113 articles · mariage à 18 ans.",
-   "piege": "Ne confonds pas adoption le 1er septembre et promulgation le 25 septembre. Et 18 ans vaut pour les filles comme pour les garçons, sauf dispense exceptionnelle d'un juge, jamais avant 16 ans.",
-   "source": {
-    "nom": "Queen Mafa",
-    "url": "https://www.queenmafa.net/2025/09/01/burkina-faso-lassemblee-legislative-de-transition-adopte-le-nouveau-code-des-personnes-et-de-la-famille/",
-    "mention": "Adoption recoupée ; promulgation du 25 septembre rapportée par Burkina24. Certaines reprises ultérieures parlent de 1 115 articles : 1 113 est le chiffre de l'adoption."
-   }
-  },
-  {
-   "id": "2025-09-f02",
-   "zone": "burkina",
-   "categorie": "Social, emploi et jeunesse",
-   "probabilite": 4,
-   "statut": "Décision réalisée",
-   "titre": "21 agents révoqués pour faux diplômes, clause de servir l'État 15 ans",
-   "date": "2025-09-04",
-   "lieu": "Ouagadougou",
-   "quoi": "Le Conseil des ministres révoque **21 agents publics** qui avaient falsifié des diplômes pour leur recrutement ou leur promotion, selon le ministre de la Fonction publique **Mathias Traoré**. Même séance, une règle nouvelle : une **clause prioritaire de servir l'État** oblige l'agent à rester à disposition de l'État au moins **15 ans**. Petit détail qui peut tomber : à compter de septembre 2025, le Conseil des ministres se tient le **jeudi**, et non plus le mercredi.",
-   "pourquoi": "Gouvernance et fonction publique : le chiffre 21, la durée de 15 ans et le changement de jour du Conseil sont trois repères simples à questionner.",
-   "aRetenir": "4 septembre 2025 · 21 agents révoqués · Mathias Traoré · servir l'État au moins 15 ans · Conseil le jeudi.",
-   "piege": "Révocation, pas simple suspension. Un titre de presse a parlé de 20 agents : le compte rendu officiel et les reprises concordent sur 21.",
-   "source": {
-    "nom": "Sidwaya",
-    "url": "https://www.sidwaya.info/2025/09/04/burkina-faso-revocation-de-21-agents-pour-usage-de-faux-diplomes/",
-    "mention": "Compte rendu de la Présidence repris par Sidwaya ; recoupé par Burkina24 et LeFaso.net. Divergence d'un titre AIB à 20 agents signalée."
-   }
-  },
-  {
-   "id": "2025-09-f03",
-   "zone": "burkina",
-   "categorie": "Médias, droit et justice",
-   "probabilite": 4,
-   "statut": "Projets adoptés en Conseil, pas encore des lois votées",
-   "titre": "« Faso Bu Kaooré » et 129 pupilles de la Nation",
-   "date": "2025-09-04",
-   "lieu": "Ouagadougou",
-   "quoi": "Deux décisions du même Conseil des ministres. D'abord un **projet de loi** « **Faso Bu Kaooré** » pour organiser les mécanismes traditionnels de règlement des différends, avec une instance dans chaque secteur et village. Ensuite, l'adoption comme **pupilles de la Nation de 129 enfants mineurs** de VDP, sapeurs-pompiers et membres des forces de sécurité tombés lors d'attaques terroristes, selon la loi n°003-2022/ALT du 10 juin 2022.",
-   "pourquoi": "Justice traditionnelle et solidarité nationale : le nom en mooré et le chiffre 129 sont les deux repères à retenir.",
-   "aRetenir": "4 septembre 2025 · projet de loi Faso Bu Kaooré · 129 pupilles de la Nation · loi de référence du 10 juin 2022.",
-   "piege": "En septembre 2025, Faso Bu Kaooré est un projet adopté en Conseil des ministres, pas encore une loi votée. Ne l'antidate pas.",
-   "source": {
-    "nom": "Ouaga24",
-    "url": "https://ouaga24.com/conseil-des-ministres-compte-rendu-du-04-septembre-2025/",
-    "mention": "Compte rendu du Conseil des ministres du 4 septembre 2025 ; recoupé par Burkina Média."
-   }
-  },
-  {
-   "id": "2025-09-f04",
-   "zone": "burkina",
-   "categorie": "Agriculture et élevage",
-   "probabilite": 3,
-   "statut": "Visite réalisée, objectifs annoncés",
-   "titre": "Offensive agro-pastorale : le Premier ministre dans les Tannounyan",
-   "date": "2025-09-08",
-   "lieu": "Région des Tannounyan",
-   "quoi": "Le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** visite des sites de l'Offensive agro-pastorale et halieutique : la ferme piscicole **KELEM**, qui vise au moins **1 200 000 alevins par an**, puis la plaine rizicole de **Karfiguéla**, **350 hectares** travaillés par plus de **900 producteurs dont 151 femmes**. Comprends bien : les alevins, c'est un objectif annoncé ; la plaine et ses producteurs, c'est ce qui existe sur le terrain.",
-   "pourquoi": "L'agriculture et la souveraineté alimentaire reviennent souvent aux concours : lieu, surface et nombre de producteurs sont questionnables.",
-   "aRetenir": "8 septembre 2025 · Tannounyan · Karfiguéla 350 hectares, plus de 900 producteurs · KELEM objectif au moins 1 200 000 alevins par an.",
-   "piege": "1 200 000 alevins par an, c'est l'objectif annoncé de la ferme, pas une production déjà constatée.",
-   "source": {
-    "nom": "Gouvernement du Burkina Faso (SIG)",
-    "url": "https://gouvernement.gov.bf/actualites/region-des-tannounyan-le-premier-ministres-en-visite-sur-des-sites-strategiques-de-loffensive-agro-pastorale-et-halieutique/",
-    "mention": "Source officielle unique retrouvée pour cette visite ; chiffres d'exploitation non audités indépendamment."
-   }
-  },
-  {
-   "id": "2025-09-f05",
-   "zone": "burkina",
-   "categorie": "Éducation",
-   "probabilite": 5,
-   "statut": "Clôture réalisée, extension annoncée",
-   "titre": "Première immersion patriotique : 59 179 bacheliers",
-   "date": "2025-09-09",
-   "lieu": "Koudougou",
-   "quoi": "La première immersion patriotique obligatoire des bacheliers se termine par une cérémonie à **Koudougou**. Au total **59 179 bacheliers**, **28 515 garçons et 30 664 filles**, répartis sur **136 sites dans 23 localités**, après environ un mois de formation au civisme et à l'engagement citoyen. Le Premier ministre annonce que la deuxième édition, en **2026**, concernera aussi les admis au **BEPC, au CAP et au BEP**.",
-   "pourquoi": "C'est un fait d'éducation et de jeunesse très visible : effectif national, lieu de clôture et extension annoncée peuvent tous tomber.",
-   "aRetenir": "9 septembre 2025 · Koudougou · 59 179 bacheliers · 136 sites, 23 localités · extension BEPC, CAP, BEP en 2026.",
-   "piege": "L'effectif national est 59 179, pas celui d'une seule région. Et l'immersion a été créée par décret en juin 2025, pas en septembre : septembre, c'est la clôture de la première édition.",
-   "source": {
-    "nom": "Primature du Burkina Faso",
-    "url": "https://primature.gov.bf/%F0%9D%90%88%F0%9D%90%A6%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AD/",
-    "mention": "Source officielle ; effectifs nationaux recoupés par LeFaso.net."
-   }
-  },
-  {
-   "id": "2025-09-f06",
-   "zone": "burkina",
-   "categorie": "Sport",
-   "probabilite": 4,
-   "statut": "Résultats réalisés",
-   "titre": "Étalons : 6-0 contre Djibouti, 0-0 contre l'Égypte au stade du 4-Août",
-   "date": "2025-09-09",
-   "lieu": "Ouagadougou",
-   "quoi": "En éliminatoires de la Coupe du monde 2026, les Étalons battent **Djibouti 6-0 le 5 septembre à Bissau**, puis font **match nul 0-0 contre l'Égypte le 9 septembre au stade du 4-Août**, sous le sélectionneur **Brama Traoré**. Le point à retenir : le retour des Étalons dans leur stade à Ouagadougou, mais la qualification directe s'éloigne.",
-   "pourquoi": "Sport national : scores, dates et lieux sont des questions classiques, avec le piège du match « à domicile » joué à l'étranger.",
-   "aRetenir": "5 septembre 2025 : Djibouti 0-6 Burkina à Bissau · 9 septembre : Burkina 0-0 Égypte au stade du 4-Août · Brama Traoré.",
-   "piege": "Le match contre Djibouti ne s'est pas joué à Ouagadougou mais à Bissau, en Guinée-Bissau.",
-   "source": {
-    "nom": "Sidwaya",
-    "url": "https://www.sidwaya.info/2025/09/10/eliminatoires-coupe-du-monde-2026-burkina-egypte-0-0-les-pharaons-frustrent-les-etalons-au-4-aout/",
-    "mention": "Scores et lieux recoupés par Burkina24 pour le match de Djibouti."
-   }
-  },
-  {
-   "id": "2025-09-f07",
-   "zone": "burkina",
-   "categorie": "Sécurité et défense",
-   "probabilite": 4,
-   "statut": "Lancement réalisé",
-   "titre": "Brigade motorisée de sécurité et d'intervention lancée",
-   "date": "2025-09-10",
-   "lieu": "Ouagadougou",
-   "quoi": "La Police nationale lance la **Brigade motorisée de sécurité et d'intervention**, la **BMSI**, sous la Brigade anti-criminalité. Le Directeur général de la Police, l'inspecteur général **Thierry Dofizouho Tuina**, la présente comme une force de patrouilles jour et nuit contre l'insécurité urbaine, avec escortes, protection d'institutions et lutte contre l'incivisme routier. Les numéros d'urgence rappelés : **17 et 1010**.",
-   "pourquoi": "Sécurité intérieure : le sigle, le chef de la police et les numéros d'urgence sont des repères concrets.",
-   "aRetenir": "10 septembre 2025 · BMSI · Thierry Dofizouho Tuina · numéros 17 et 1010.",
-   "piege": "La BMSI est placée sous la BAC, ce n'est pas la BAC elle-même. Et ne la confonds pas avec le commissariat mobile lancé début septembre.",
-   "source": {
-    "nom": "Police nationale du Burkina Faso",
-    "url": "https://police.gov.bf/index.php/toute-l-actualite/item/623-accroissement-de-l-offre-securitaire-en-milieu-urbain-la-police-nationale-lance-la-brigade-motorisee-de-securite-et-d-intervention-bmsi",
-    "mention": "Source officielle ; recoupée par Burkina24 et LeFaso.net."
-   }
-  },
-  {
-   "id": "2025-09-f08",
-   "zone": "burkina",
-   "categorie": "Diplomatie",
-   "probabilite": 5,
-   "statut": "Décision adoptée, mise en œuvre progressive",
-   "titre": "Visa gratuit pour les ressortissants africains",
-   "date": "2025-09-11",
-   "lieu": "Ouagadougou",
-   "quoi": "Le Conseil des ministres décide la **gratuité des frais de visa pour les ressortissants des pays africains**. Le ministre de la Sécurité, **Mahamadou Sana**, précise le point essentiel : **gratuit ne veut pas dire sans visa**. La demande, en ligne, et son approbation restent obligatoires ; c'est le paiement qui disparaît.",
-   "pourquoi": "Intégration africaine et diplomatie : c'est un fait simple, marquant, et son piège est parfait pour un concours.",
-   "aRetenir": "11 septembre 2025 · gratuité des frais de visa pour les Africains · Mahamadou Sana · demande toujours obligatoire.",
-   "piege": "Visa gratuit n'est pas entrée sans visa. La demande et l'approbation restent requises.",
-   "source": {
-    "nom": "Burkina24",
-    "url": "https://burkina24.com/2025/09/11/burkina-faso-gratuite-de-visa-pour-les-ressortissants-africains/",
-    "mention": "Compte rendu de la Présidence repris par Burkina24 ; décision recoupée par l'AIB. Effectivité technique progressive signalée à l'époque."
-   }
-  },
-  {
-   "id": "2025-09-f09",
-   "zone": "burkina",
-   "categorie": "Médias, droit et justice",
-   "probabilite": 4,
-   "statut": "Libération réalisée",
-   "titre": "Les journalistes Adama Bayala et Alain Traoré libérés",
-   "date": "2025-09-17",
-   "lieu": "Ouagadougou",
-   "quoi": "Après plus d'un an de privation de liberté, le chroniqueur **Adama Bayala** et le journaliste **Alain Traoré** retrouvent leurs familles dans la **nuit du 16 au 17 septembre**. Bayala avait disparu le 28 juin 2024, Alain Traoré avait été enlevé le 13 juillet 2024. Reporters sans frontières demande alors la libération d'**Atiana Serge Oulon**, présenté comme le dernier journaliste encore réquisitionné.",
-   "pourquoi": "Médias et libertés : les deux noms, la date et le nom du journaliste encore détenu forment un ensemble questionnable.",
-   "aRetenir": "Nuit du 16 au 17 septembre 2025 · Adama Bayala et Alain Traoré libérés · Atiana Serge Oulon encore réquisitionné selon RSF.",
-   "piege": "Ne confonds pas avec les libérations de juillet 2025, comme celle de Kalifara Séré. Et Oulon, lui, n'est pas libéré en septembre.",
-   "source": {
-    "nom": "Reporters sans frontières via IFEX",
-    "url": "https://ifex.org/burkinabe-journalists-adama-bayala-and-alain-traore-finally-free/",
-    "mention": "RSF, MFWA et AFP concordants ; aucune source officielle burkinabè retrouvée."
-   }
-  },
-  {
-   "id": "2025-09-f10",
-   "zone": "burkina",
-   "categorie": "Économie et finances",
-   "probabilite": 4,
-   "statut": "Décret adopté",
-   "titre": "L'État prend le contrôle total de la SN SOSUCO",
-   "date": "2025-09-18",
-   "lieu": "Ouagadougou",
-   "quoi": "Le Conseil des ministres adopte un décret d'expropriation des **37 actionnaires minoritaires** de la Société sucrière de la Comoé, la **SN SOSUCO**, qui détenaient encore **305 actions, soit 0,0375 % du capital**, sans réagir à l'offre de rachat. Avec ce dernier pas, après la dénonciation des accords en **octobre 2023** et le rachat de la part de l'actionnaire majoritaire **Sucre Participation**, **l'État contrôle totalement** l'entreprise sucrière.",
-   "pourquoi": "Souveraineté économique : entreprise, mécanisme et chiffres de la dernière étape sont des repères précis.",
-   "aRetenir": "18 septembre 2025 · SN SOSUCO · 37 actionnaires expropriés · 305 actions, 0,0375 % du capital.",
-   "piege": "37 actionnaires expropriés, pas 45 : 45, c'était le portefeuille résiduel de départ. Le contrôle total s'achève en septembre 2025, pas en 2023.",
-   "source": {
-    "nom": "LeFaso.net",
-    "url": "https://lefaso.net/?page=impression&id_article=140904",
-    "mention": "D'après le Conseil des ministres du 18 septembre 2025 ; recoupé par Ouest Info."
-   }
-  },
-  {
-   "id": "2025-09-f11",
-   "zone": "burkina",
-   "categorie": "Culture et société",
-   "probabilite": 3,
-   "statut": "Événement réalisé, chiffres d'avant-ouverture annoncés",
-   "titre": "15e SITHO : le tourisme et l'intégration des peuples du Sahel",
-   "date": "2025-09-25",
-   "lieu": "Ouagadougou",
-   "quoi": "Le **Salon international du tourisme et de l'hôtellerie de Ouagadougou**, le **SITHO**, tient sa **15e édition du 25 au 28 septembre** au Parc d'exposition du SIAO, sur le thème « **Tourisme et intégration des peuples du Sahel** ». Le **Ghana** est le pays invité d'honneur, le **Mali et le Niger** sont invités spéciaux, et la région du **Nakambé** est la région invitée d'honneur.",
-   "pourquoi": "Culture et tourisme : édition, thème et invités d'honneur sont les repères à retenir.",
-   "aRetenir": "25 au 28 septembre 2025 · 15e SITHO · Ghana invité d'honneur · Mali et Niger invités spéciaux · Nakambé région invitée.",
-   "piege": "SITHO, c'est le tourisme ; SIAO, c'est l'artisanat, même si le salon se tient dans son parc. Les visiteurs attendus ne sont pas le bilan final.",
-   "source": {
-    "nom": "Burkina24",
-    "url": "https://burkina24.com/2025/09/22/sitho-2025-le-ghana-invite-dhonneur-le-nakambe-region-vedette/",
-    "mention": "Dates, thème et invités confirmés par Burkina24 avant l'ouverture ; ouverture le 25 septembre et clôture le 28 recoupées par Sidwaya et la presse nationale. Les visiteurs attendus annoncés avant l'ouverture ne sont pas le bilan final."
-   }
-  },
-  {
-   "id": "2025-09-f12",
-   "zone": "region",
-   "categorie": "Sécurité et défense",
-   "probabilite": 5,
-   "statut": "Annonce suivie d'attaques, bilans attribués",
-   "titre": "Le JNIM annonce un blocus du carburant au Mali",
-   "date": "2025-09-03",
-   "lieu": "Mali",
-   "quoi": "Le groupe armé **JNIM**, affilié à Al-Qaïda, annonce le **3 septembre** un blocus sur **Kayes et Nioro**, les corridors par lesquels le carburant et les marchandises entrent au Mali depuis le Sénégal, la Guinée et la Côte d'Ivoire. Le **14 septembre**, un convoi de plus de 100 véhicules sous escorte est attaqué et au moins **40 camions-citernes** sont détruits, selon le suivi d'International IDEA. Résultat : pénuries et hausses de prix au Mali.",
-   "pourquoi": "C'est le fait sécuritaire régional du mois, avec des effets directs sur l'économie malienne et les corridors de la région.",
-   "aRetenir": "3 septembre 2025 annonce du blocus · Kayes et Nioro · 14 septembre au moins 40 citernes détruites selon International IDEA.",
-   "piege": "Ne rétroprojette pas les bilans d'octobre et novembre sur septembre : l'annonce date du 3 septembre, l'aggravation vient après.",
-   "source": {
-    "nom": "International IDEA",
-    "url": "https://www.idea.int/democracytracker/country/mali",
-    "mention": "Annonce du groupe armé recoupée par les attaques rapportées ; chiffres attribués à leurs sources."
-   }
-  },
-  {
-   "id": "2025-09-f13",
-   "zone": "region",
-   "categorie": "Environnement",
-   "probabilite": 4,
-   "statut": "Sommet réalisé, déclaration adoptée",
-   "titre": "Deuxième Sommet africain sur le climat à Addis-Abeba",
-   "date": "2025-09-08",
-   "lieu": "Addis-Abeba, Éthiopie",
-   "quoi": "Le **deuxième Sommet africain sur le climat** se tient du **8 au 10 septembre** à **Addis-Abeba**, organisé par l'Éthiopie et la Commission de l'Union africaine, pour porter les priorités africaines avant la COP30 de Belém. Les dirigeants adoptent la **Déclaration d'Addis-Abeba**, qui fait de l'adaptation au changement climatique une priorité. Le premier sommet avait eu lieu à **Nairobi en 2023**.",
-   "pourquoi": "Union africaine et climat : numéro d'édition, ville, dates et déclaration adoptée sont questionnables.",
-   "aRetenir": "8 au 10 septembre 2025 · Addis-Abeba · 2e sommet après Nairobi 2023 · Déclaration d'Addis-Abeba.",
-   "piege": "C'est le deuxième sommet, pas le premier. Et les montants de financement annoncés sont des objectifs, pas de l'argent déjà versé.",
-   "source": {
-    "nom": "Union africaine",
-    "url": "https://au.int/fr/node/45134",
-    "mention": "Page officielle de l'UA pour l'organisation ; adoption de la déclaration recoupée par l'OIF."
-   }
-  },
-  {
-   "id": "2025-09-f14",
-   "zone": "region",
-   "categorie": "Diplomatie",
-   "probabilite": 5,
-   "statut": "Visite réalisée",
-   "titre": "Le président en exercice de la CEDEAO à Ouagadougou",
-   "date": "2025-09-16",
-   "lieu": "Ouagadougou",
-   "quoi": "**Julius Maada Bio**, président de la Sierra Leone et **président en exercice de la CEDEAO**, effectue une visite de travail d'une journée à Ouagadougou, accueilli par le capitaine **Ibrahim Traoré**. Au menu : coopération entre la CEDEAO et les pays de l'AES et défis sécuritaires régionaux. Selon la présidence sierra-léonaise, c'est la première visite d'un président en exercice de la CEDEAO dans un pays de l'AES depuis la création de l'AES.",
-   "pourquoi": "Relations CEDEAO-AES : nom, fonction, date et caractère inédit de la visite sont des repères forts.",
-   "aRetenir": "16 septembre 2025 · Julius Maada Bio · président de la Sierra Leone et président en exercice de la CEDEAO · Ouagadougou.",
-   "piege": "Cela ne signifie pas un retour des pays de l'AES dans la CEDEAO. Et c'est sa première visite en cette qualité, pas sa première visite au Burkina Faso.",
-   "source": {
-    "nom": "Présidence de la Sierra Leone",
-    "url": "https://statehouse.gov.sl/chairman-of-ecowas-authority-president-julius-maada-bio-welcomed-by-head-of-state-captain-ibrahim-traore-on-arrival-in-burkina-faso-for-one-day-working-visit/",
-    "mention": "Source officielle sierra-léonaise ; recoupée par le Service d'information du gouvernement du Burkina Faso."
-   }
-  },
-  {
-   "id": "2025-09-f15",
-   "zone": "region",
-   "categorie": "Politique et institutions",
-   "probabilite": 5,
-   "statut": "Référendum tenu, Constitution promulguée",
-   "titre": "La Guinée approuve une nouvelle Constitution",
-   "date": "2025-09-21",
-   "lieu": "Guinée",
-   "quoi": "Les Guinéens approuvent une nouvelle Constitution par référendum le **21 septembre**, avec **89,38 % de oui** selon les résultats provisoires officiels annoncés le 23 septembre. La Constitution est confirmée et promulguée le **26 septembre**. Elle remplace la Charte de la transition, porte le mandat présidentiel à **sept ans**, crée un **Sénat** et supprime l'interdiction faite aux membres de la junte de se présenter aux élections.",
-   "pourquoi": "Pays voisin en transition : dates, pourcentage du oui et nouveautés du texte sont très questionnables.",
-   "aRetenir": "21 septembre 2025 vote · 89,38 % de oui · 26 septembre promulgation · mandat présidentiel de sept ans · création d'un Sénat.",
-   "piege": "Trois dates à ne pas mélanger : vote le 21, résultats provisoires le 23, promulgation le 26. Le taux de participation varie selon le stade des résultats.",
-   "source": {
-    "nom": "International IDEA",
-    "url": "https://www.idea.int/democracytracker/report/guinea/september-2025",
-    "mention": "Suivi de septembre 2025 ; résultats provisoires officiels recoupés par la presse. Participation variable selon le stade, non questionnée au chiffre près."
-   }
-  },
-  {
-   "id": "2025-09-f16",
-   "zone": "region",
-   "categorie": "Diplomatie",
-   "probabilite": 5,
-   "statut": "Annonce officielle, effet juridique différé",
-   "titre": "L'AES annonce son retrait du Statut de Rome de la CPI",
-   "date": "2025-09-22",
-   "lieu": "Bamako, Mali",
-   "quoi": "Le Burkina Faso, le Mali et le Niger annoncent dans un communiqué conjoint, signé à Bamako par le général **Assimi Goïta**, président de la Confédération AES, leur décision de se retirer du **Statut de Rome de la Cour pénale internationale**, « avec effet immédiat » selon leurs termes. Le communiqué rappelle les ratifications : **Mali 2000, Niger 2002, Burkina Faso le 16 avril 2004**. Les trois États veulent recourir à des mécanismes endogènes de justice.",
-   "pourquoi": "C'est un fait diplomatique et juridique majeur pour l'AES, avec un piège de droit très utile en concours.",
-   "aRetenir": "22 septembre 2025 · communiqué conjoint AES · retrait annoncé du Statut de Rome · Burkina Faso ratification le 16 avril 2004.",
-   "piege": "« Effet immédiat » est la formule du communiqué. L'article 127 du Statut de Rome prévoit en principe un effet un an après notification à l'ONU. Ne confonds pas CPI et Cour internationale de Justice.",
-   "source": {
-    "nom": "Le Sahel",
-    "url": "https://www.lesahel.org/communique-conjoint-des-etats-de-la-confederation-aes-relatif-au-retrait-du-statut-de-rome-de-la-cour-penale-internationale/",
-    "mention": "Texte du communiqué conjoint ; annonce à Ouagadougou recoupée par LeFaso.net. Effet juridique immédiat contestable, distingué dans la fiche."
-   }
-  },
-  {
-   "id": "2025-09-f17",
-   "zone": "region",
-   "categorie": "Économie et finances",
-   "probabilite": 4,
-   "statut": "Lancement réalisé, déploiement progressif",
-   "titre": "La BCEAO lance la plateforme de paiement instantané PI-SPI",
-   "date": "2025-09-30",
-   "lieu": "Dakar, Sénégal",
-   "quoi": "La **BCEAO** lance officiellement la **Plateforme interopérable du système de paiement instantané**, **PI-SPI**, pour les **huit pays de l'UEMOA**. L'idée simple : payer et transférer instantanément, en continu, d'un compte ou d'un portefeuille à un autre, même entre établissements différents. Au lancement, **45 établissements** sont autorisés à ouvrir le service au public, selon les comptes rendus de la cérémonie.",
-   "pourquoi": "Finance numérique régionale : sigle, signification, date et nombre de pays sont des repères nets.",
-   "aRetenir": "30 septembre 2025 · Dakar · PI-SPI · huit pays de l'UEMOA · paiement instantané interopérable.",
-   "piege": "PI-SPI est une infrastructure de paiement, pas une nouvelle monnaie. Et le lancement date du 30 septembre, même si des articles paraissent le 1er octobre.",
-   "source": {
-    "nom": "BCEAO",
-    "url": "https://www.bceao.int/fr/content/lancement-officiel-de-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi",
-    "mention": "Source officielle BCEAO ; nombre d'établissements autorisés selon les comptes rendus du lancement, recoupés par LeFaso.net."
-   }
-  },
-  {
-   "id": "2025-09-f18",
-   "zone": "international",
-   "categorie": "Diplomatie",
-   "probabilite": 5,
-   "statut": "Reconnaissances annoncées",
-   "titre": "Vague de reconnaissances de l'État de Palestine à l'ONU",
-   "date": "2025-09-22",
-   "lieu": "New York, États-Unis",
-   "quoi": "En deux jours, **11 pays occidentaux** reconnaissent l'État de Palestine. Le **21 septembre** : le Royaume-Uni, le Canada, le Portugal et l'Australie. Le **22 septembre**, **Emmanuel Macron** annonce à la tribune de l'ONU que la **France** reconnaît l'État de Palestine, lors d'une conférence coprésidée avec l'Arabie saoudite ; le même jour, l'Andorre, la Belgique, le Luxembourg, Malte, Monaco et Saint-Marin annoncent aussi leur reconnaissance. La Palestine reste un État non membre observateur à l'ONU, sans droit de vote à l'Assemblée générale.",
-   "pourquoi": "Diplomatie mondiale : séquence des dates et pays concernés sont des questions classiques.",
-   "aRetenir": "21 septembre 2025 : Royaume-Uni, Canada, Portugal, Australie · 22 septembre : France, Andorre, Belgique, Luxembourg, Malte, Monaco, Saint-Marin · 11 pays occidentaux en deux jours.",
-   "piege": "Toutes les reconnaissances ne datent pas du 22 septembre, et reconnaître la Palestine ne lui donne pas immédiatement le statut de membre à part entière de l'ONU.",
-   "source": {
-    "nom": "ONU Info",
-    "url": "https://news.un.org/fr/story/2025/09/1157534",
-    "mention": "Source officielle ONU ; séquence recoupée par l'AFP. La reconnaissance belge annoncée le 22 septembre devait encore être formalisée par un arrêté royal. Total mondial des reconnaissances variable selon les sources, non questionné."
-   }
-  },
-  {
-   "id": "2025-09-f19",
-   "zone": "international",
-   "categorie": "Économie et finances",
-   "probabilite": 4,
-   "statut": "Décision officielle effective",
-   "titre": "La Réserve fédérale américaine baisse ses taux",
-   "date": "2025-09-17",
-   "lieu": "Washington, États-Unis",
-   "quoi": "La **Réserve fédérale américaine**, présidée par **Jerome Powell**, baisse sa fourchette de taux de **0,25 point**, à **4,00 % - 4,25 %**. C'est sa **première baisse depuis décembre 2024**, votée par **11 voix contre 1**. Comprends l'effet : emprunter en dollars devient un peu moins cher, ce qui influence les marchés du monde entier.",
-   "pourquoi": "Économie mondiale : date, ampleur de la baisse et fourchette obtenue sont les trois repères.",
-   "aRetenir": "17 septembre 2025 · baisse de 0,25 point · fourchette 4,00 % - 4,25 % · Jerome Powell · première baisse depuis décembre 2024.",
-   "piege": "Décision le 17 septembre, effet le 18. Et ce sont les taux américains, pas ceux de la BCEAO ni de la Banque centrale européenne.",
-   "source": {
-    "nom": "Réserve fédérale américaine",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
-    "mention": "Communiqué officiel ; recoupé par Al Jazeera."
-   }
-  },
-  {
-   "id": "2025-09-f20",
-   "zone": "international",
-   "categorie": "Science et technologie",
-   "probabilite": 4,
-   "statut": "Résultat publié, interprétation non confirmée",
-   "titre": "Possible biosignature ancienne sur Mars",
-   "date": "2025-09-10",
-   "lieu": "Annonce de la NASA, échantillon du cratère Jezero",
-   "quoi": "La **NASA** annonce qu'un échantillon prélevé par le rover **Perseverance** sur Mars, nommé « **Sapphire Canyon** », contient de **possibles biosignatures**, des traces qui pourraient venir d'une vie ancienne. L'étude est publiée dans la revue **Nature** le **10 septembre**. Attention au mot important : possible. Ce n'est **pas une preuve de vie** sur Mars, et il faudrait analyser l'échantillon sur Terre pour trancher.",
-   "pourquoi": "Science et espace : nom de l'échantillon, rover, revue et prudence du résultat sont questionnables.",
-   "aRetenir": "10 septembre 2025 · NASA · Perseverance · échantillon Sapphire Canyon · étude dans Nature · biosignature possible, non prouvée.",
-   "piege": "Possible biosignature ne veut pas dire vie découverte. L'échantillon a été prélevé en 2024 ; septembre 2025, c'est la publication.",
-   "source": {
-    "nom": "NASA",
-    "url": "https://science.nasa.gov/mars/the-mars-report/2025-september-special-edition/",
-    "mention": "Source officielle NASA ; recoupée par NPR."
-   }
-  },
-  {
-   "id": "2025-09-f21",
-   "zone": "international",
-   "categorie": "Sport",
-   "probabilite": 4,
-   "statut": "Palmarès officiel définitif",
-   "titre": "Ballon d'Or 2025 : Dembélé et Bonmatí",
-   "date": "2025-09-22",
-   "lieu": "Paris, France",
-   "quoi": "Au Théâtre du Châtelet à Paris, **Ousmane Dembélé**, du Paris Saint-Germain, remporte le **Ballon d'Or masculin** devant Lamine Yamal, lors de la **69e édition**. Chez les femmes, **Aitana Bonmatí**, du FC Barcelone, gagne pour la **troisième année consécutive**, une première pour une joueuse.",
-   "pourquoi": "Sport mondial : lauréats, clubs, édition et record de Bonmatí sont des repères simples.",
-   "aRetenir": "22 septembre 2025 · Paris · 69e édition · Ousmane Dembélé (PSG) · Aitana Bonmatí (Barcelone), troisième fois de suite.",
-   "piege": "Dembélé succède à Rodri, lauréat 2024. Bonmatí avait déjà gagné en 2023 et 2024 : 2025 est son troisième Ballon d'Or consécutif.",
-   "source": {
-    "nom": "UEFA",
-    "url": "https://fr.uefa.com/news-media/news/029d-1ec991ac1406-b86a72ade3f5-1000--aitana-bonmati-et-ousmane-dembele-remportent-le-ballon-d-or/",
-    "mention": "Source officielle UEFA, co-organisatrice ; recoupée par l'AFP."
-   }
-  }
- ],
- "revision": [
-  {
-   "type": "Dates à retenir",
-   "cartes": [
+  "id": "2025-09",
+  "type": "mois",
+  "titre": "Septembre 2025",
+  "debut": "2025-09-01",
+  "fin": "2025-09-30",
+  "numero": null,
+  "essentiel": [
     {
-     "recto": "1er septembre 2025 ?",
-     "verso": "Adoption du nouveau Code des personnes et de la famille par l'ALT."
+      "texte": "Nouveau Code des personnes et de la famille : adopté le 1er septembre, promulgué le 25, 1 113 articles, mariage à 18 ans pour les deux sexes.",
+      "probabilite": 5
     },
     {
-     "recto": "3 septembre 2025 ?",
-     "verso": "Le JNIM annonce le blocus du carburant entrant au Mali."
+      "texte": "Première immersion patriotique clôturée à Koudougou : 59 179 bacheliers ; extension au BEPC, CAP et BEP annoncée pour 2026.",
+      "probabilite": 5
     },
     {
-     "recto": "9 septembre 2025 ?",
-     "verso": "Clôture de la première immersion patriotique à Koudougou ; Étalons 0-0 contre l'Égypte au stade du 4-Août."
+      "texte": "Visa gratuit pour les ressortissants africains décidé le 11 septembre, mais la demande de visa reste obligatoire.",
+      "probabilite": 5
     },
     {
-     "recto": "11 septembre 2025 ?",
-     "verso": "Gratuité des frais de visa pour les ressortissants africains décidée."
+      "texte": "L'AES annonce le 22 septembre son retrait du Statut de Rome de la CPI ; l'article 127 prévoit en principe un effet un an après notification.",
+      "probabilite": 5
     },
     {
-     "recto": "16 septembre 2025 ?",
-     "verso": "Julius Maada Bio, président en exercice de la CEDEAO, en visite à Ouagadougou."
+      "texte": "Guinée : nouvelle Constitution approuvée par référendum le 21 septembre, 89,38 % de oui, mandat présidentiel porté à sept ans.",
+      "probabilite": 5
     },
     {
-     "recto": "21 septembre 2025 ?",
-     "verso": "Référendum constitutionnel en Guinée ; premières reconnaissances de la Palestine de la vague de septembre."
-    },
-    {
-     "recto": "22 septembre 2025 ?",
-     "verso": "L'AES annonce son retrait du Statut de Rome ; la France reconnaît l'État de Palestine ; Ballon d'Or à Paris."
-    },
-    {
-     "recto": "25 septembre 2025 ?",
-     "verso": "Promulgation du Code des personnes et de la famille ; ouverture du 15e SITHO."
-    },
-    {
-     "recto": "30 septembre 2025 ?",
-     "verso": "Lancement de la plateforme de paiement instantané PI-SPI par la BCEAO."
+      "texte": "Reconnaissances de l'État de Palestine : Royaume-Uni, Canada, Portugal et Australie le 21 septembre, la France le 22 à l'ONU.",
+      "probabilite": 5
     }
-   ]
-  },
-  {
-   "type": "Noms et fonctions",
-   "cartes": [
+  ],
+  "faits": [
     {
-     "recto": "Edasso Rodrigue Bayala ?",
-     "verso": "Ministre de la Justice, défenseur du nouveau Code des personnes et de la famille."
+      "id": "2025-09-f01",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 5,
+      "statut": "Adopté puis promulgué",
+      "titre": "Nouveau Code des personnes et de la famille",
+      "date": "2025-09-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens deux dates. Le **1er septembre**, l'Assemblée législative de Transition adopte le nouveau Code des personnes et de la famille à l'unanimité des **71 députés présents**. Le texte, défendu par le ministre de la Justice **Me Edasso Rodrigue Bayala**, compte **1 113 articles** et remplace un code vieux de plus de trente ans. Il est promulgué le **25 septembre** comme **loi n°012-2025/ALT**. Parmi les nouveautés : majorité et âge légal du mariage à **18 ans** pour les deux sexes, reconnaissance des mariages coutumiers et religieux, numérisation de l'état civil.",
+      "pourquoi": "C'est un texte de société majeur : adoption, promulgation, nombre d'articles et âge du mariage sont des questions toutes prêtes pour un concours.",
+      "aRetenir": "1er septembre 2025 adoption, 25 septembre promulgation · loi n°012-2025/ALT · 1 113 articles · mariage à 18 ans.",
+      "piege": "Ne confonds pas adoption le 1er septembre et promulgation le 25 septembre. Et 18 ans vaut pour les filles comme pour les garçons, sauf dispense exceptionnelle d'un juge, jamais avant 16 ans.",
+      "source": {
+        "nom": "Queen Mafa",
+        "url": "https://www.queenmafa.net/2025/09/01/burkina-faso-lassemblee-legislative-de-transition-adopte-le-nouveau-code-des-personnes-et-de-la-famille/",
+        "mention": "Adoption recoupée ; promulgation du 25 septembre rapportée par Burkina24. Certaines reprises ultérieures parlent de 1 115 articles : 1 113 est le chiffre de l'adoption."
+      }
     },
     {
-     "recto": "Mathias Traoré ?",
-     "verso": "Ministre de la Fonction publique, annonce des 21 agents révoqués."
+      "id": "2025-09-f02",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Décision réalisée",
+      "titre": "21 agents révoqués pour faux diplômes, clause de servir l'État 15 ans",
+      "date": "2025-09-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres révoque **21 agents publics** qui avaient falsifié des diplômes pour leur recrutement ou leur promotion, selon le ministre de la Fonction publique **Mathias Traoré**. Même séance, une règle nouvelle : une **clause prioritaire de servir l'État** oblige l'agent à rester à disposition de l'État au moins **15 ans**. Petit détail qui peut tomber : à compter de septembre 2025, le Conseil des ministres se tient le **jeudi**, et non plus le mercredi.",
+      "pourquoi": "Gouvernance et fonction publique : le chiffre 21, la durée de 15 ans et le changement de jour du Conseil sont trois repères simples à questionner.",
+      "aRetenir": "4 septembre 2025 · 21 agents révoqués · Mathias Traoré · servir l'État au moins 15 ans · Conseil le jeudi.",
+      "piege": "Révocation, pas simple suspension. Un titre de presse a parlé de 20 agents : le compte rendu officiel et les reprises concordent sur 21.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/09/04/burkina-faso-revocation-de-21-agents-pour-usage-de-faux-diplomes/",
+        "mention": "Compte rendu de la Présidence repris par Sidwaya ; recoupé par Burkina24 et LeFaso.net. Divergence d'un titre AIB à 20 agents signalée."
+      }
     },
     {
-     "recto": "Thierry Dofizouho Tuina ?",
-     "verso": "Directeur général de la Police nationale, lancement de la BMSI."
+      "id": "2025-09-f03",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Projets adoptés en Conseil, pas encore des lois votées",
+      "titre": "« Faso Bu Kaooré » et 129 pupilles de la Nation",
+      "date": "2025-09-04",
+      "lieu": "Ouagadougou",
+      "quoi": "Deux décisions du même Conseil des ministres. D'abord un **projet de loi** « **Faso Bu Kaooré** » pour organiser les mécanismes traditionnels de règlement des différends, avec une instance dans chaque secteur et village. Ensuite, l'adoption comme **pupilles de la Nation de 129 enfants mineurs** de VDP, sapeurs-pompiers et membres des forces de sécurité tombés lors d'attaques terroristes, selon la loi n°003-2022/ALT du 10 juin 2022.",
+      "pourquoi": "Justice traditionnelle et solidarité nationale : le nom en mooré et le chiffre 129 sont les deux repères à retenir.",
+      "aRetenir": "4 septembre 2025 · projet de loi Faso Bu Kaooré · 129 pupilles de la Nation · loi de référence du 10 juin 2022.",
+      "piege": "En septembre 2025, Faso Bu Kaooré est un projet adopté en Conseil des ministres, pas encore une loi votée. Ne l'antidate pas.",
+      "source": {
+        "nom": "Ouaga24",
+        "url": "https://ouaga24.com/conseil-des-ministres-compte-rendu-du-04-septembre-2025/",
+        "mention": "Compte rendu du Conseil des ministres du 4 septembre 2025 ; recoupé par Burkina Média."
+      }
     },
     {
-     "recto": "Mahamadou Sana ?",
-     "verso": "Ministre de la Sécurité, gratuité des visas pour les Africains."
+      "id": "2025-09-f04",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 3,
+      "statut": "Visite réalisée, objectifs annoncés",
+      "titre": "Offensive agro-pastorale : le Premier ministre dans les Tannounyan",
+      "date": "2025-09-08",
+      "lieu": "Région des Tannounyan",
+      "quoi": "Le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** visite des sites de l'Offensive agro-pastorale et halieutique : la ferme piscicole **KELEM**, qui vise au moins **1 200 000 alevins par an**, puis la plaine rizicole de **Karfiguéla**, **350 hectares** travaillés par plus de **900 producteurs dont 151 femmes**. Comprends bien : les alevins, c'est un objectif annoncé ; la plaine et ses producteurs, c'est ce qui existe sur le terrain.",
+      "pourquoi": "L'agriculture et la souveraineté alimentaire reviennent souvent aux concours : lieu, surface et nombre de producteurs sont questionnables.",
+      "aRetenir": "8 septembre 2025 · Tannounyan · Karfiguéla 350 hectares, plus de 900 producteurs · KELEM objectif au moins 1 200 000 alevins par an.",
+      "piege": "1 200 000 alevins par an, c'est l'objectif annoncé de la ferme, pas une production déjà constatée.",
+      "source": {
+        "nom": "Gouvernement du Burkina Faso (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/region-des-tannounyan-le-premier-ministres-en-visite-sur-des-sites-strategiques-de-loffensive-agro-pastorale-et-halieutique/",
+        "mention": "Source officielle unique retrouvée pour cette visite ; chiffres d'exploitation non audités indépendamment."
+      }
     },
     {
-     "recto": "Julius Maada Bio ?",
-     "verso": "Président de la Sierra Leone et président en exercice de la CEDEAO."
+      "id": "2025-09-f05",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 5,
+      "statut": "Clôture réalisée, extension annoncée",
+      "titre": "Première immersion patriotique : 59 179 bacheliers",
+      "date": "2025-09-09",
+      "lieu": "Koudougou",
+      "quoi": "La première immersion patriotique obligatoire des bacheliers se termine par une cérémonie à **Koudougou**. Au total **59 179 bacheliers**, **28 515 garçons et 30 664 filles**, répartis sur **136 sites dans 23 localités**, après environ un mois de formation au civisme et à l'engagement citoyen. Le Premier ministre annonce que la deuxième édition, en **2026**, concernera aussi les admis au **BEPC, au CAP et au BEP**.",
+      "pourquoi": "C'est un fait d'éducation et de jeunesse très visible : effectif national, lieu de clôture et extension annoncée peuvent tous tomber.",
+      "aRetenir": "9 septembre 2025 · Koudougou · 59 179 bacheliers · 136 sites, 23 localités · extension BEPC, CAP, BEP en 2026.",
+      "piege": "L'effectif national est 59 179, pas celui d'une seule région. Et l'immersion a été créée par décret en juin 2025, pas en septembre : septembre, c'est la clôture de la première édition.",
+      "source": {
+        "nom": "Primature du Burkina Faso",
+        "url": "https://primature.gov.bf/%F0%9D%90%88%F0%9D%90%A6%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AD/",
+        "mention": "Source officielle ; effectifs nationaux recoupés par LeFaso.net."
+      }
     },
     {
-     "recto": "Assimi Goïta ?",
-     "verso": "Président de la transition du Mali et président de la Confédération AES, signataire du communiqué sur la CPI."
+      "id": "2025-09-f06",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Résultats réalisés",
+      "titre": "Étalons : 6-0 contre Djibouti, 0-0 contre l'Égypte au stade du 4-Août",
+      "date": "2025-09-09",
+      "lieu": "Ouagadougou",
+      "quoi": "En éliminatoires de la Coupe du monde 2026, les Étalons battent **Djibouti 6-0 le 5 septembre à Bissau**, puis font **match nul 0-0 contre l'Égypte le 9 septembre au stade du 4-Août**, sous le sélectionneur **Brama Traoré**. Le point à retenir : le retour des Étalons dans leur stade à Ouagadougou, mais la qualification directe s'éloigne.",
+      "pourquoi": "Sport national : scores, dates et lieux sont des questions classiques, avec le piège du match « à domicile » joué à l'étranger.",
+      "aRetenir": "5 septembre 2025 : Djibouti 0-6 Burkina à Bissau · 9 septembre : Burkina 0-0 Égypte au stade du 4-Août · Brama Traoré.",
+      "piege": "Le match contre Djibouti ne s'est pas joué à Ouagadougou mais à Bissau, en Guinée-Bissau.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/09/10/eliminatoires-coupe-du-monde-2026-burkina-egypte-0-0-les-pharaons-frustrent-les-etalons-au-4-aout/",
+        "mention": "Scores et lieux recoupés par Burkina24 pour le match de Djibouti."
+      }
     },
     {
-     "recto": "Jerome Powell ?",
-     "verso": "Président de la Réserve fédérale américaine."
+      "id": "2025-09-f07",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Lancement réalisé",
+      "titre": "Brigade motorisée de sécurité et d'intervention lancée",
+      "date": "2025-09-10",
+      "lieu": "Ouagadougou",
+      "quoi": "La Police nationale lance la **Brigade motorisée de sécurité et d'intervention**, la **BMSI**, sous la Brigade anti-criminalité. Le Directeur général de la Police, l'inspecteur général **Thierry Dofizouho Tuina**, la présente comme une force de patrouilles jour et nuit contre l'insécurité urbaine, avec escortes, protection d'institutions et lutte contre l'incivisme routier. Les numéros d'urgence rappelés : **17 et 1010**.",
+      "pourquoi": "Sécurité intérieure : le sigle, le chef de la police et les numéros d'urgence sont des repères concrets.",
+      "aRetenir": "10 septembre 2025 · BMSI · Thierry Dofizouho Tuina · numéros 17 et 1010.",
+      "piege": "La BMSI est placée sous la BAC, ce n'est pas la BAC elle-même. Et ne la confonds pas avec le commissariat mobile lancé début septembre.",
+      "source": {
+        "nom": "Police nationale du Burkina Faso",
+        "url": "https://police.gov.bf/index.php/toute-l-actualite/item/623-accroissement-de-l-offre-securitaire-en-milieu-urbain-la-police-nationale-lance-la-brigade-motorisee-de-securite-et-d-intervention-bmsi",
+        "mention": "Source officielle ; recoupée par Burkina24 et LeFaso.net."
+      }
     },
     {
-     "recto": "Brama Traoré ?",
-     "verso": "Sélectionneur des Étalons en septembre 2025."
+      "id": "2025-09-f08",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Décision adoptée, mise en œuvre progressive",
+      "titre": "Visa gratuit pour les ressortissants africains",
+      "date": "2025-09-11",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres décide la **gratuité des frais de visa pour les ressortissants des pays africains**. Le ministre de la Sécurité, **Mahamadou Sana**, précise le point essentiel : **gratuit ne veut pas dire sans visa**. La demande, en ligne, et son approbation restent obligatoires ; c'est le paiement qui disparaît.",
+      "pourquoi": "Intégration africaine et diplomatie : c'est un fait simple, marquant, et son piège est parfait pour un concours.",
+      "aRetenir": "11 septembre 2025 · gratuité des frais de visa pour les Africains · Mahamadou Sana · demande toujours obligatoire.",
+      "piege": "Visa gratuit n'est pas entrée sans visa. La demande et l'approbation restent requises.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/09/11/burkina-faso-gratuite-de-visa-pour-les-ressortissants-africains/",
+        "mention": "Compte rendu de la Présidence repris par Burkina24 ; décision recoupée par l'AIB. Effectivité technique progressive signalée à l'époque."
+      }
+    },
+    {
+      "id": "2025-09-f09",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 4,
+      "statut": "Libération réalisée",
+      "titre": "Les journalistes Adama Bayala et Alain Traoré libérés",
+      "date": "2025-09-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Après plus d'un an de privation de liberté, le chroniqueur **Adama Bayala** et le journaliste **Alain Traoré** retrouvent leurs familles dans la **nuit du 16 au 17 septembre**. Bayala avait disparu le 28 juin 2024, Alain Traoré avait été enlevé le 13 juillet 2024. Reporters sans frontières demande alors la libération d'**Atiana Serge Oulon**, présenté comme le dernier journaliste encore réquisitionné.",
+      "pourquoi": "Médias et libertés : les deux noms, la date et le nom du journaliste encore détenu forment un ensemble questionnable.",
+      "aRetenir": "Nuit du 16 au 17 septembre 2025 · Adama Bayala et Alain Traoré libérés · Atiana Serge Oulon encore réquisitionné selon RSF.",
+      "piege": "Ne confonds pas avec les libérations de juillet 2025, comme celle de Kalifara Séré. Et Oulon, lui, n'est pas libéré en septembre.",
+      "source": {
+        "nom": "Reporters sans frontières via IFEX",
+        "url": "https://ifex.org/burkinabe-journalists-adama-bayala-and-alain-traore-finally-free/",
+        "mention": "RSF, MFWA et AFP concordants ; aucune source officielle burkinabè retrouvée."
+      }
+    },
+    {
+      "id": "2025-09-f10",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Décret adopté",
+      "titre": "L'État prend le contrôle total de la SN SOSUCO",
+      "date": "2025-09-18",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Conseil des ministres adopte un décret d'expropriation des **37 actionnaires minoritaires** de la Société sucrière de la Comoé, la **SN SOSUCO**, qui détenaient encore **305 actions, soit 0,0375 % du capital**, sans réagir à l'offre de rachat. Avec ce dernier pas, après la dénonciation des accords en **octobre 2023** et le rachat de la part de l'actionnaire majoritaire **Sucre Participation**, **l'État contrôle totalement** l'entreprise sucrière.",
+      "pourquoi": "Souveraineté économique : entreprise, mécanisme et chiffres de la dernière étape sont des repères précis.",
+      "aRetenir": "18 septembre 2025 · SN SOSUCO · 37 actionnaires expropriés · 305 actions, 0,0375 % du capital.",
+      "piege": "37 actionnaires expropriés, pas 45 : 45, c'était le portefeuille résiduel de départ. Le contrôle total s'achève en septembre 2025, pas en 2023.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/?page=impression&id_article=140904",
+        "mention": "D'après le Conseil des ministres du 18 septembre 2025 ; recoupé par Ouest Info."
+      }
+    },
+    {
+      "id": "2025-09-f11",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Événement réalisé, chiffres d'avant-ouverture annoncés",
+      "titre": "15e SITHO : le tourisme et l'intégration des peuples du Sahel",
+      "date": "2025-09-25",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **Salon international du tourisme et de l'hôtellerie de Ouagadougou**, le **SITHO**, tient sa **15e édition du 25 au 28 septembre** au Parc d'exposition du SIAO, sur le thème « **Tourisme et intégration des peuples du Sahel** ». Le **Ghana** est le pays invité d'honneur, le **Mali et le Niger** sont invités spéciaux, et la région du **Nakambé** est la région invitée d'honneur.",
+      "pourquoi": "Culture et tourisme : édition, thème et invités d'honneur sont les repères à retenir.",
+      "aRetenir": "25 au 28 septembre 2025 · 15e SITHO · Ghana invité d'honneur · Mali et Niger invités spéciaux · Nakambé région invitée.",
+      "piege": "SITHO, c'est le tourisme ; SIAO, c'est l'artisanat, même si le salon se tient dans son parc. Les visiteurs attendus ne sont pas le bilan final.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/09/22/sitho-2025-le-ghana-invite-dhonneur-le-nakambe-region-vedette/",
+        "mention": "Dates, thème et invités confirmés par Burkina24 avant l'ouverture ; ouverture le 25 septembre et clôture le 28 recoupées par Sidwaya et la presse nationale. Les visiteurs attendus annoncés avant l'ouverture ne sont pas le bilan final."
+      }
+    },
+    {
+      "id": "2025-09-f12",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Annonce suivie d'attaques, bilans attribués",
+      "titre": "Le JNIM annonce un blocus du carburant au Mali",
+      "date": "2025-09-03",
+      "lieu": "Mali",
+      "quoi": "Le groupe armé **JNIM**, affilié à Al-Qaïda, annonce le **3 septembre** un blocus sur **Kayes et Nioro**, les corridors par lesquels le carburant et les marchandises entrent au Mali depuis le Sénégal, la Guinée et la Côte d'Ivoire. Le **14 septembre**, un convoi de plus de 100 véhicules sous escorte est attaqué et au moins **40 camions-citernes** sont détruits, selon le suivi d'International IDEA. Résultat : pénuries et hausses de prix au Mali.",
+      "pourquoi": "C'est le fait sécuritaire régional du mois, avec des effets directs sur l'économie malienne et les corridors de la région.",
+      "aRetenir": "3 septembre 2025 annonce du blocus · Kayes et Nioro · 14 septembre au moins 40 citernes détruites selon International IDEA.",
+      "piege": "Ne rétroprojette pas les bilans d'octobre et novembre sur septembre : l'annonce date du 3 septembre, l'aggravation vient après.",
+      "source": {
+        "nom": "International IDEA",
+        "url": "https://www.idea.int/democracytracker/country/mali",
+        "mention": "Annonce du groupe armé recoupée par les attaques rapportées ; chiffres attribués à leurs sources."
+      }
+    },
+    {
+      "id": "2025-09-f13",
+      "zone": "region",
+      "categorie": "Environnement",
+      "probabilite": 4,
+      "statut": "Sommet réalisé, déclaration adoptée",
+      "titre": "Deuxième Sommet africain sur le climat à Addis-Abeba",
+      "date": "2025-09-08",
+      "lieu": "Addis-Abeba, Éthiopie",
+      "quoi": "Le **deuxième Sommet africain sur le climat** se tient du **8 au 10 septembre** à **Addis-Abeba**, organisé par l'Éthiopie et la Commission de l'Union africaine, pour porter les priorités africaines avant la COP30 de Belém. Les dirigeants adoptent la **Déclaration d'Addis-Abeba**, qui fait de l'adaptation au changement climatique une priorité. Le premier sommet avait eu lieu à **Nairobi en 2023**.",
+      "pourquoi": "Union africaine et climat : numéro d'édition, ville, dates et déclaration adoptée sont questionnables.",
+      "aRetenir": "8 au 10 septembre 2025 · Addis-Abeba · 2e sommet après Nairobi 2023 · Déclaration d'Addis-Abeba.",
+      "piege": "C'est le deuxième sommet, pas le premier. Et les montants de financement annoncés sont des objectifs, pas de l'argent déjà versé.",
+      "source": {
+        "nom": "Union africaine",
+        "url": "https://au.int/fr/node/45134",
+        "mention": "Page officielle de l'UA pour l'organisation ; adoption de la déclaration recoupée par l'OIF."
+      }
+    },
+    {
+      "id": "2025-09-f14",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Visite réalisée",
+      "titre": "Le président en exercice de la CEDEAO à Ouagadougou",
+      "date": "2025-09-16",
+      "lieu": "Ouagadougou",
+      "quoi": "**Julius Maada Bio**, président de la Sierra Leone et **président en exercice de la CEDEAO**, effectue une visite de travail d'une journée à Ouagadougou, accueilli par le capitaine **Ibrahim Traoré**. Au menu : coopération entre la CEDEAO et les pays de l'AES et défis sécuritaires régionaux. Selon la présidence sierra-léonaise, c'est la première visite d'un président en exercice de la CEDEAO dans un pays de l'AES depuis la création de l'AES.",
+      "pourquoi": "Relations CEDEAO-AES : nom, fonction, date et caractère inédit de la visite sont des repères forts.",
+      "aRetenir": "16 septembre 2025 · Julius Maada Bio · président de la Sierra Leone et président en exercice de la CEDEAO · Ouagadougou.",
+      "piege": "Cela ne signifie pas un retour des pays de l'AES dans la CEDEAO. Et c'est sa première visite en cette qualité, pas sa première visite au Burkina Faso.",
+      "source": {
+        "nom": "Présidence de la Sierra Leone",
+        "url": "https://statehouse.gov.sl/chairman-of-ecowas-authority-president-julius-maada-bio-welcomed-by-head-of-state-captain-ibrahim-traore-on-arrival-in-burkina-faso-for-one-day-working-visit/",
+        "mention": "Source officielle sierra-léonaise ; recoupée par le Service d'information du gouvernement du Burkina Faso."
+      }
+    },
+    {
+      "id": "2025-09-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Référendum tenu, Constitution promulguée",
+      "titre": "La Guinée approuve une nouvelle Constitution",
+      "date": "2025-09-21",
+      "lieu": "Guinée",
+      "quoi": "Les Guinéens approuvent une nouvelle Constitution par référendum le **21 septembre**, avec **89,38 % de oui** selon les résultats provisoires officiels annoncés le 23 septembre. La Constitution est confirmée et promulguée le **26 septembre**. Elle remplace la Charte de la transition, porte le mandat présidentiel à **sept ans**, crée un **Sénat** et supprime l'interdiction faite aux membres de la junte de se présenter aux élections.",
+      "pourquoi": "Pays voisin en transition : dates, pourcentage du oui et nouveautés du texte sont très questionnables.",
+      "aRetenir": "21 septembre 2025 vote · 89,38 % de oui · 26 septembre promulgation · mandat présidentiel de sept ans · création d'un Sénat.",
+      "piege": "Trois dates à ne pas mélanger : vote le 21, résultats provisoires le 23, promulgation le 26. Le taux de participation varie selon le stade des résultats.",
+      "source": {
+        "nom": "International IDEA",
+        "url": "https://www.idea.int/democracytracker/report/guinea/september-2025",
+        "mention": "Suivi de septembre 2025 ; résultats provisoires officiels recoupés par la presse. Participation variable selon le stade, non questionnée au chiffre près."
+      }
+    },
+    {
+      "id": "2025-09-f16",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Annonce officielle, effet juridique différé",
+      "titre": "L'AES annonce son retrait du Statut de Rome de la CPI",
+      "date": "2025-09-22",
+      "lieu": "Bamako, Mali",
+      "quoi": "Le Burkina Faso, le Mali et le Niger annoncent dans un communiqué conjoint, signé à Bamako par le général **Assimi Goïta**, président de la Confédération AES, leur décision de se retirer du **Statut de Rome de la Cour pénale internationale**, « avec effet immédiat » selon leurs termes. Le communiqué rappelle les ratifications : **Mali 2000, Niger 2002, Burkina Faso le 16 avril 2004**. Les trois États veulent recourir à des mécanismes endogènes de justice.",
+      "pourquoi": "C'est un fait diplomatique et juridique majeur pour l'AES, avec un piège de droit très utile en concours.",
+      "aRetenir": "22 septembre 2025 · communiqué conjoint AES · retrait annoncé du Statut de Rome · Burkina Faso ratification le 16 avril 2004.",
+      "piege": "« Effet immédiat » est la formule du communiqué. L'article 127 du Statut de Rome prévoit en principe un effet un an après notification à l'ONU. Ne confonds pas CPI et Cour internationale de Justice.",
+      "source": {
+        "nom": "Le Sahel",
+        "url": "https://www.lesahel.org/communique-conjoint-des-etats-de-la-confederation-aes-relatif-au-retrait-du-statut-de-rome-de-la-cour-penale-internationale/",
+        "mention": "Texte du communiqué conjoint ; annonce à Ouagadougou recoupée par LeFaso.net. Effet juridique immédiat contestable, distingué dans la fiche."
+      }
+    },
+    {
+      "id": "2025-09-f17",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Lancement réalisé, déploiement progressif",
+      "titre": "La BCEAO lance la plateforme de paiement instantané PI-SPI",
+      "date": "2025-09-30",
+      "lieu": "Dakar, Sénégal",
+      "quoi": "La **BCEAO** lance officiellement la **Plateforme interopérable du système de paiement instantané**, **PI-SPI**, pour les **huit pays de l'UEMOA**. L'idée simple : payer et transférer instantanément, en continu, d'un compte ou d'un portefeuille à un autre, même entre établissements différents. Au lancement, **45 établissements** sont autorisés à ouvrir le service au public, selon les comptes rendus de la cérémonie.",
+      "pourquoi": "Finance numérique régionale : sigle, signification, date et nombre de pays sont des repères nets.",
+      "aRetenir": "30 septembre 2025 · Dakar · PI-SPI · huit pays de l'UEMOA · paiement instantané interopérable.",
+      "piege": "PI-SPI est une infrastructure de paiement, pas une nouvelle monnaie. Et le lancement date du 30 septembre, même si des articles paraissent le 1er octobre.",
+      "source": {
+        "nom": "BCEAO",
+        "url": "https://www.bceao.int/fr/content/lancement-officiel-de-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi",
+        "mention": "Source officielle BCEAO ; nombre d'établissements autorisés selon les comptes rendus du lancement, recoupés par LeFaso.net."
+      }
+    },
+    {
+      "id": "2025-09-f18",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Reconnaissances annoncées",
+      "titre": "Vague de reconnaissances de l'État de Palestine à l'ONU",
+      "date": "2025-09-22",
+      "lieu": "New York, États-Unis",
+      "quoi": "En deux jours, **11 pays occidentaux** reconnaissent l'État de Palestine. Le **21 septembre** : le Royaume-Uni, le Canada, le Portugal et l'Australie. Le **22 septembre**, **Emmanuel Macron** annonce à la tribune de l'ONU que la **France** reconnaît l'État de Palestine, lors d'une conférence coprésidée avec l'Arabie saoudite ; le même jour, l'Andorre, la Belgique, le Luxembourg, Malte, Monaco et Saint-Marin annoncent aussi leur reconnaissance. La Palestine reste un État non membre observateur à l'ONU, sans droit de vote à l'Assemblée générale.",
+      "pourquoi": "Diplomatie mondiale : séquence des dates et pays concernés sont des questions classiques.",
+      "aRetenir": "21 septembre 2025 : Royaume-Uni, Canada, Portugal, Australie · 22 septembre : France, Andorre, Belgique, Luxembourg, Malte, Monaco, Saint-Marin · 11 pays occidentaux en deux jours.",
+      "piege": "Toutes les reconnaissances ne datent pas du 22 septembre, et reconnaître la Palestine ne lui donne pas immédiatement le statut de membre à part entière de l'ONU.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2025/09/1157534",
+        "mention": "Source officielle ONU ; séquence recoupée par l'AFP. La reconnaissance belge annoncée le 22 septembre devait encore être formalisée par un arrêté royal. Total mondial des reconnaissances variable selon les sources, non questionné."
+      }
+    },
+    {
+      "id": "2025-09-f19",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Décision officielle effective",
+      "titre": "La Réserve fédérale américaine baisse ses taux",
+      "date": "2025-09-17",
+      "lieu": "Washington, États-Unis",
+      "quoi": "La **Réserve fédérale américaine**, présidée par **Jerome Powell**, baisse sa fourchette de taux de **0,25 point**, à **4,00 % - 4,25 %**. C'est sa **première baisse depuis décembre 2024**, votée par **11 voix contre 1**. Comprends l'effet : emprunter en dollars devient un peu moins cher, ce qui influence les marchés du monde entier.",
+      "pourquoi": "Économie mondiale : date, ampleur de la baisse et fourchette obtenue sont les trois repères.",
+      "aRetenir": "17 septembre 2025 · baisse de 0,25 point · fourchette 4,00 % - 4,25 % · Jerome Powell · première baisse depuis décembre 2024.",
+      "piege": "Décision le 17 septembre, effet le 18. Et ce sont les taux américains, pas ceux de la BCEAO ni de la Banque centrale européenne.",
+      "source": {
+        "nom": "Réserve fédérale américaine",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+        "mention": "Communiqué officiel ; recoupé par Al Jazeera."
+      }
+    },
+    {
+      "id": "2025-09-f20",
+      "zone": "international",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Résultat publié, interprétation non confirmée",
+      "titre": "Possible biosignature ancienne sur Mars",
+      "date": "2025-09-10",
+      "lieu": "Annonce de la NASA, échantillon du cratère Jezero",
+      "quoi": "La **NASA** annonce qu'un échantillon prélevé par le rover **Perseverance** sur Mars, nommé « **Sapphire Canyon** », contient de **possibles biosignatures**, des traces qui pourraient venir d'une vie ancienne. L'étude est publiée dans la revue **Nature** le **10 septembre**. Attention au mot important : possible. Ce n'est **pas une preuve de vie** sur Mars, et il faudrait analyser l'échantillon sur Terre pour trancher.",
+      "pourquoi": "Science et espace : nom de l'échantillon, rover, revue et prudence du résultat sont questionnables.",
+      "aRetenir": "10 septembre 2025 · NASA · Perseverance · échantillon Sapphire Canyon · étude dans Nature · biosignature possible, non prouvée.",
+      "piege": "Possible biosignature ne veut pas dire vie découverte. L'échantillon a été prélevé en 2024 ; septembre 2025, c'est la publication.",
+      "source": {
+        "nom": "NASA",
+        "url": "https://science.nasa.gov/mars/the-mars-report/2025-september-special-edition/",
+        "mention": "Source officielle NASA ; recoupée par NPR."
+      }
+    },
+    {
+      "id": "2025-09-f21",
+      "zone": "international",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Palmarès officiel définitif",
+      "titre": "Ballon d'Or 2025 : Dembélé et Bonmatí",
+      "date": "2025-09-22",
+      "lieu": "Paris, France",
+      "quoi": "Au Théâtre du Châtelet à Paris, **Ousmane Dembélé**, du Paris Saint-Germain, remporte le **Ballon d'Or masculin** devant Lamine Yamal, lors de la **69e édition**. Chez les femmes, **Aitana Bonmatí**, du FC Barcelone, gagne pour la **troisième année consécutive**, une première pour une joueuse.",
+      "pourquoi": "Sport mondial : lauréats, clubs, édition et record de Bonmatí sont des repères simples.",
+      "aRetenir": "22 septembre 2025 · Paris · 69e édition · Ousmane Dembélé (PSG) · Aitana Bonmatí (Barcelone), troisième fois de suite.",
+      "piege": "Dembélé succède à Rodri, lauréat 2024. Bonmatí avait déjà gagné en 2023 et 2024 : 2025 est son troisième Ballon d'Or consécutif.",
+      "source": {
+        "nom": "UEFA",
+        "url": "https://fr.uefa.com/news-media/news/029d-1ec991ac1406-b86a72ade3f5-1000--aitana-bonmati-et-ousmane-dembele-remportent-le-ballon-d-or/",
+        "mention": "Source officielle UEFA, co-organisatrice ; recoupée par l'AFP."
+      }
     }
-   ]
-  },
-  {
-   "type": "Chiffres à retenir",
-   "cartes": [
+  ],
+  "revision": [
     {
-     "recto": "1 113 ?",
-     "verso": "Nombre d'articles du nouveau Code des personnes et de la famille."
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er septembre 2025 ?",
+          "verso": "Adoption du nouveau Code des personnes et de la famille par l'ALT."
+        },
+        {
+          "recto": "3 septembre 2025 ?",
+          "verso": "Le JNIM annonce le blocus du carburant entrant au Mali."
+        },
+        {
+          "recto": "9 septembre 2025 ?",
+          "verso": "Clôture de la première immersion patriotique à Koudougou ; Étalons 0-0 contre l'Égypte au stade du 4-Août."
+        },
+        {
+          "recto": "11 septembre 2025 ?",
+          "verso": "Gratuité des frais de visa pour les ressortissants africains décidée."
+        },
+        {
+          "recto": "16 septembre 2025 ?",
+          "verso": "Julius Maada Bio, président en exercice de la CEDEAO, en visite à Ouagadougou."
+        },
+        {
+          "recto": "21 septembre 2025 ?",
+          "verso": "Référendum constitutionnel en Guinée ; premières reconnaissances de la Palestine de la vague de septembre."
+        },
+        {
+          "recto": "22 septembre 2025 ?",
+          "verso": "L'AES annonce son retrait du Statut de Rome ; la France reconnaît l'État de Palestine ; Ballon d'Or à Paris."
+        },
+        {
+          "recto": "25 septembre 2025 ?",
+          "verso": "Promulgation du Code des personnes et de la famille ; ouverture du 15e SITHO."
+        },
+        {
+          "recto": "30 septembre 2025 ?",
+          "verso": "Lancement de la plateforme de paiement instantané PI-SPI par la BCEAO."
+        }
+      ]
     },
     {
-     "recto": "59 179 ?",
-     "verso": "Bacheliers de la première immersion patriotique obligatoire."
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Edasso Rodrigue Bayala ?",
+          "verso": "Ministre de la Justice, défenseur du nouveau Code des personnes et de la famille."
+        },
+        {
+          "recto": "Mathias Traoré ?",
+          "verso": "Ministre de la Fonction publique, annonce des 21 agents révoqués."
+        },
+        {
+          "recto": "Thierry Dofizouho Tuina ?",
+          "verso": "Directeur général de la Police nationale, lancement de la BMSI."
+        },
+        {
+          "recto": "Mahamadou Sana ?",
+          "verso": "Ministre de la Sécurité, gratuité des visas pour les Africains."
+        },
+        {
+          "recto": "Julius Maada Bio ?",
+          "verso": "Président de la Sierra Leone et président en exercice de la CEDEAO."
+        },
+        {
+          "recto": "Assimi Goïta ?",
+          "verso": "Président de la transition du Mali et président de la Confédération AES, signataire du communiqué sur la CPI."
+        },
+        {
+          "recto": "Jerome Powell ?",
+          "verso": "Président de la Réserve fédérale américaine."
+        },
+        {
+          "recto": "Brama Traoré ?",
+          "verso": "Sélectionneur des Étalons en septembre 2025."
+        }
+      ]
     },
     {
-     "recto": "21 et 15 ans ?",
-     "verso": "21 agents révoqués pour faux diplômes ; clause de servir l'État au moins 15 ans."
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "1 113 ?",
+          "verso": "Nombre d'articles du nouveau Code des personnes et de la famille."
+        },
+        {
+          "recto": "59 179 ?",
+          "verso": "Bacheliers de la première immersion patriotique obligatoire."
+        },
+        {
+          "recto": "21 et 15 ans ?",
+          "verso": "21 agents révoqués pour faux diplômes ; clause de servir l'État au moins 15 ans."
+        },
+        {
+          "recto": "129 ?",
+          "verso": "Enfants adoptés comme pupilles de la Nation le 4 septembre 2025."
+        },
+        {
+          "recto": "89,38 % ?",
+          "verso": "Part du oui au référendum constitutionnel guinéen, résultats provisoires officiels."
+        },
+        {
+          "recto": "305 actions, 0,0375 % ?",
+          "verso": "Part des 37 actionnaires minoritaires expropriés de la SN SOSUCO."
+        },
+        {
+          "recto": "4,00 % - 4,25 % ?",
+          "verso": "Fourchette de taux de la Réserve fédérale après la baisse du 17 septembre 2025."
+        },
+        {
+          "recto": "11 pays ?",
+          "verso": "Pays occidentaux ayant reconnu l'État de Palestine les 21 et 22 septembre 2025."
+        }
+      ]
     },
     {
-     "recto": "129 ?",
-     "verso": "Enfants adoptés comme pupilles de la Nation le 4 septembre 2025."
-    },
-    {
-     "recto": "89,38 % ?",
-     "verso": "Part du oui au référendum constitutionnel guinéen, résultats provisoires officiels."
-    },
-    {
-     "recto": "305 actions, 0,0375 % ?",
-     "verso": "Part des 37 actionnaires minoritaires expropriés de la SN SOSUCO."
-    },
-    {
-     "recto": "4,00 % - 4,25 % ?",
-     "verso": "Fourchette de taux de la Réserve fédérale après la baisse du 17 septembre 2025."
-    },
-    {
-     "recto": "11 pays ?",
-     "verso": "Pays occidentaux ayant reconnu l'État de Palestine les 21 et 22 septembre 2025."
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "Visa gratuit = entrée sans visa ?",
+          "verso": "Non. Les frais disparaissent, la demande et l'approbation restent obligatoires."
+        },
+        {
+          "recto": "Retrait de la CPI « effet immédiat » ?",
+          "verso": "Formule du communiqué AES ; l'article 127 prévoit en principe un effet un an après notification à l'ONU."
+        },
+        {
+          "recto": "Adoption ou promulgation du Code de la famille ?",
+          "verso": "Adoption le 1er septembre, promulgation le 25 septembre 2025."
+        },
+        {
+          "recto": "Faso Bu Kaooré, loi en septembre 2025 ?",
+          "verso": "Non, projet de loi adopté en Conseil des ministres le 4 septembre 2025."
+        },
+        {
+          "recto": "SITHO ou SIAO ?",
+          "verso": "SITHO tourisme, SIAO artisanat ; le SITHO se tient au parc du SIAO."
+        },
+        {
+          "recto": "Biosignature sur Mars = vie prouvée ?",
+          "verso": "Non, possible biosignature seulement, interprétation non confirmée."
+        },
+        {
+          "recto": "PI-SPI, une nouvelle monnaie ?",
+          "verso": "Non, une plateforme de paiement instantané interopérable de l'UEMOA."
+        },
+        {
+          "recto": "Match Djibouti-Burkina à Ouagadougou ?",
+          "verso": "Non, à Bissau. Le stade du 4-Août a accueilli Burkina-Égypte."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "type": "Pièges et confusions",
-   "cartes": [
+  ],
+  "qcm": [
     {
-     "recto": "Visa gratuit = entrée sans visa ?",
-     "verso": "Non. Les frais disparaissent, la demande et l'approbation restent obligatoires."
+      "id": "2025-09-q01",
+      "zone": "burkina",
+      "question": "À propos du nouveau Code des personnes et de la famille, quelles affirmations sont justes ?",
+      "propositions": [
+        "Il a été adopté par l'ALT le 1er septembre 2025",
+        "Il a été promulgué le 25 septembre 2025",
+        "Il fixe l'âge légal du mariage à 16 ans pour les filles",
+        "Il compte 1 113 articles"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "A, B et D : adoption le 1er septembre, promulgation le 25 septembre, 1 113 articles. C : l'âge légal du mariage est de 18 ans pour les deux sexes."
     },
     {
-     "recto": "Retrait de la CPI « effet immédiat » ?",
-     "verso": "Formule du communiqué AES ; l'article 127 prévoit en principe un effet un an après notification à l'ONU."
+      "id": "2025-09-q02",
+      "zone": "burkina",
+      "question": "Quel est l'âge légal du mariage dans le nouveau Code des personnes et de la famille ?",
+      "propositions": [
+        "15 ans pour les filles, 18 ans pour les garçons",
+        "16 ans pour les deux sexes",
+        "21 ans pour les deux sexes",
+        "18 ans pour les deux sexes"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "18 ans pour les filles comme pour les garçons. Ce ne sont pas les âges retenus par le nouveau code."
     },
     {
-     "recto": "Adoption ou promulgation du Code de la famille ?",
-     "verso": "Adoption le 1er septembre, promulgation le 25 septembre 2025."
+      "id": "2025-09-q03",
+      "zone": "burkina",
+      "question": "Combien d'agents publics le Conseil des ministres du 4 septembre 2025 a-t-il révoqués pour faux diplômes ?",
+      "propositions": [
+        "30 agents",
+        "12 agents",
+        "45 agents",
+        "15 agents"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : ce sont 21 agents qui ont été révoqués. A, B, C et D donnent toutes un autre nombre."
     },
     {
-     "recto": "Faso Bu Kaooré, loi en septembre 2025 ?",
-     "verso": "Non, projet de loi adopté en Conseil des ministres le 4 septembre 2025."
+      "id": "2025-09-q04",
+      "zone": "burkina",
+      "question": "Quelles décisions le Conseil des ministres du 4 septembre 2025 a-t-il prises ?",
+      "propositions": [
+        "Supprimer le ministère de la Fonction publique",
+        "Instituer une clause de servir l'État au moins 15 ans",
+        "Tenir désormais ses sessions le jeudi",
+        "Réduire l'âge de la retraite à 50 ans"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C : clause de 15 ans et Conseil désormais le jeudi. A et D : aucune de ces deux décisions n'a été prise."
     },
     {
-     "recto": "SITHO ou SIAO ?",
-     "verso": "SITHO tourisme, SIAO artisanat ; le SITHO se tient au parc du SIAO."
+      "id": "2025-09-q05",
+      "zone": "burkina",
+      "question": "Quel est le statut de « Faso Bu Kaooré » en septembre 2025 ?",
+      "propositions": [
+        "Un projet de loi adopté en Conseil des ministres",
+        "Une loi déjà votée et promulguée",
+        "Un décret du Président du Faso",
+        "Une convention signée avec la CEDEAO"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est un projet de loi adopté en Conseil des ministres le 4 septembre 2025. La loi n'est pas encore votée en septembre. C et D sont fausses aussi."
     },
     {
-     "recto": "Biosignature sur Mars = vie prouvée ?",
-     "verso": "Non, possible biosignature seulement, interprétation non confirmée."
+      "id": "2025-09-q06",
+      "zone": "burkina",
+      "question": "Combien d'enfants ont été adoptés comme pupilles de la Nation le 4 septembre 2025 ?",
+      "propositions": [
+        "150 enfants",
+        "100 enfants",
+        "200 enfants",
+        "120 enfants"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : ce sont 129 enfants mineurs. A, B, C et D donnent toutes un autre nombre."
     },
     {
-     "recto": "PI-SPI, une nouvelle monnaie ?",
-     "verso": "Non, une plateforme de paiement instantané interopérable de l'UEMOA."
+      "id": "2025-09-q07",
+      "zone": "burkina",
+      "question": "À propos de la visite du Premier ministre dans les Tannounyan le 8 septembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "La plaine rizicole de Karfiguéla couvre 350 hectares",
+        "La ferme KELEM produisait déjà 1 200 000 alevins par an",
+        "La visite a eu lieu dans la région du Kadiogo",
+        "Plus de 900 producteurs y travaillent"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D : 350 hectares et plus de 900 producteurs à Karfiguéla. B : 1 200 000 alevins par an est un objectif annoncé, pas une production constatée. C : la visite est dans les Tannounyan."
     },
     {
-     "recto": "Match Djibouti-Burkina à Ouagadougou ?",
-     "verso": "Non, à Bissau. Le stade du 4-Août a accueilli Burkina-Égypte."
+      "id": "2025-09-q08",
+      "zone": "burkina",
+      "question": "Combien de bacheliers ont terminé la première immersion patriotique obligatoire en septembre 2025 ?",
+      "propositions": [
+        "59 179",
+        "39 179",
+        "69 179",
+        "49 179"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "59 179 bacheliers, 28 515 garçons et 30 664 filles."
+    },
+    {
+      "id": "2025-09-q09",
+      "zone": "burkina",
+      "question": "À propos de la deuxième édition de l'immersion patriotique annoncée à la clôture de la première, quelles affirmations sont justes ?",
+      "propositions": [
+        "Elle est prévue en 2026",
+        "Elle concernera aussi les admis au BEPC",
+        "Elle concernera aussi les admis au CAP",
+        "Elle concernera aussi les admis au BEP"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D : la deuxième édition, prévue en 2026, concernera aussi les admis au BEPC, au CAP et au BEP, en plus des bacheliers."
+    },
+    {
+      "id": "2025-09-q10",
+      "zone": "burkina",
+      "question": "Quels ont été les résultats des Étalons en septembre 2025 en éliminatoires de la Coupe du monde 2026 ?",
+      "propositions": [
+        "Victoire 2-1 contre l'Égypte",
+        "Défaite 0-1 contre Djibouti",
+        "Victoire 6-0 contre Djibouti",
+        "Match nul 0-0 contre l'Égypte"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D : 6-0 contre Djibouti le 5 septembre, 0-0 contre l'Égypte le 9 septembre."
+    },
+    {
+      "id": "2025-09-q11",
+      "zone": "burkina",
+      "question": "Où s'est joué le match Djibouti-Burkina Faso du 5 septembre 2025 ?",
+      "propositions": [
+        "Au stade du 4-Août à Ouagadougou",
+        "À Djibouti-ville",
+        "À Abidjan, en Côte d'Ivoire",
+        "À Bissau, en Guinée-Bissau"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "Le match s'est joué à Bissau. Le stade du 4-Août a accueilli le match contre l'Égypte le 9 septembre."
+    },
+    {
+      "id": "2025-09-q12",
+      "zone": "burkina",
+      "question": "Qui dirige la Police nationale lors du lancement de la BMSI le 10 septembre 2025 ?",
+      "propositions": [
+        "Mahamadou Sana",
+        "Thierry Dofizouho Tuina",
+        "Mathias Traoré",
+        "Edasso Rodrigue Bayala"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "L'Inspecteur général Thierry Dofizouho Tuina. Mahamadou Sana est ministre de la Sécurité. Ce sont les ministres de la Fonction publique et de la Justice."
+    },
+    {
+      "id": "2025-09-q13",
+      "zone": "burkina",
+      "question": "Que signifie la gratuité des visas décidée le 11 septembre 2025 pour les ressortissants africains ?",
+      "propositions": [
+        "Ils entrent au Burkina Faso sans aucune demande de visa",
+        "Seuls les commerçants sont concernés",
+        "Ils ne paient plus les frais, mais la demande de visa reste obligatoire",
+        "La mesure concerne uniquement les pays de l'AES"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "Les frais disparaissent, la demande et son approbation restent obligatoires. C'est le piège classique. La mesure vise les ressortissants des pays africains."
+    },
+    {
+      "id": "2025-09-q14",
+      "zone": "burkina",
+      "question": "Quels journalistes ont été libérés dans la nuit du 16 au 17 septembre 2025 ?",
+      "propositions": [
+        "Adama Bayala",
+        "Atiana Serge Oulon",
+        "Alain Traoré",
+        "Kalifara Séré"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C : Adama Bayala et Alain Traoré. B : Atiana Serge Oulon était encore réquisitionné selon RSF. D : Kalifara Séré avait été libéré en juillet 2025."
+    },
+    {
+      "id": "2025-09-q15",
+      "zone": "burkina",
+      "question": "Combien d'actionnaires minoritaires de la SN SOSUCO ont été expropriés en septembre 2025 ?",
+      "propositions": [
+        "8 actionnaires",
+        "45 actionnaires",
+        "100 actionnaires",
+        "37 actionnaires"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "37 actionnaires détenant 305 actions. 45 était le nombre du portefeuille résiduel de départ."
+    },
+    {
+      "id": "2025-09-q16",
+      "zone": "burkina",
+      "question": "Quels pays étaient invités spéciaux au SITHO 2025 ?",
+      "propositions": [
+        "Le Ghana et le Nigeria",
+        "Le Sénégal et la Côte d'Ivoire",
+        "La Guinée et la Sierra Leone",
+        "Le Bénin et le Togo"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : les invités spéciaux étaient le Mali et le Niger. Le Ghana, lui, était le pays invité d'honneur. A, B, C et D sont donc fausses."
+    },
+    {
+      "id": "2025-09-q17",
+      "zone": "region",
+      "question": "Quand le JNIM a-t-il annoncé le blocus du carburant entrant au Mali ?",
+      "propositions": [
+        "Le 3 septembre 2025",
+        "Le 14 septembre 2025",
+        "Le 22 septembre 2025",
+        "Le 30 septembre 2025"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "L'annonce date du 3 septembre 2025. Le 14 septembre est la date de l'attaque d'un convoi."
+    },
+    {
+      "id": "2025-09-q18",
+      "zone": "region",
+      "question": "À propos du Sommet africain sur le climat de septembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Il s'est tenu à Belém, au Brésil",
+        "C'était la deuxième édition",
+        "Il s'est tenu à Addis-Abeba",
+        "Le premier sommet avait eu lieu à Nairobi en 2023"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D : deuxième édition, à Addis-Abeba, après Nairobi en 2023. A : Belém accueille la COP30, pas ce sommet africain."
+    },
+    {
+      "id": "2025-09-q19",
+      "zone": "region",
+      "question": "Qui est Julius Maada Bio, en visite à Ouagadougou le 16 septembre 2025 ?",
+      "propositions": [
+        "Le président de la Commission de l'Union africaine",
+        "Le président de la Sierra Leone",
+        "Le président de la Confédération AES",
+        "Le président en exercice de la CEDEAO"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D : président de la Sierra Leone et président en exercice de la CEDEAO. A et C : ce ne sont pas ses fonctions."
+    },
+    {
+      "id": "2025-09-q20",
+      "zone": "region",
+      "question": "À propos du référendum constitutionnel guinéen de septembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Le vote a eu lieu le 21 septembre 2025",
+        "La Constitution a été promulguée le 21 septembre 2025",
+        "Le oui a obtenu 89,38 % selon les résultats provisoires officiels",
+        "La nouvelle Constitution porte le mandat présidentiel à sept ans"
+      ],
+      "bonnesReponses": [
+        0,
+        2,
+        3
+      ],
+      "explication": "A, C et D : vote le 21 septembre, 89,38 % de oui, mandat présidentiel de sept ans. B : la promulgation a eu lieu le 26 septembre."
+    },
+    {
+      "id": "2025-09-q21",
+      "zone": "region",
+      "question": "En quelle année le Burkina Faso a-t-il ratifié le Statut de Rome de la CPI, selon le communiqué conjoint de l'AES ?",
+      "propositions": [
+        "En 2000",
+        "En 2004",
+        "En 2002",
+        "En 2025"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Le Burkina Faso a ratifié le 16 avril 2004. 2000 est l'année du Mali. 2002 est celle du Niger. 2025 est l'année de l'annonce de retrait."
+    },
+    {
+      "id": "2025-09-q22",
+      "zone": "region",
+      "question": "Selon l'article 127 du Statut de Rome, dans quel délai un retrait prend-il en principe effet après notification à l'ONU ?",
+      "propositions": [
+        "Après six mois",
+        "Immédiatement",
+        "Après cinq ans",
+        "Après deux ans"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : l'article 127 prévoit en principe un effet un an après la notification. B reprend la formule du communiqué de l'AES, pas la règle du Statut."
+    },
+    {
+      "id": "2025-09-q23",
+      "zone": "region",
+      "question": "Que signifie PI-SPI, lancée par la BCEAO le 30 septembre 2025 ?",
+      "propositions": [
+        "Programme intégré de soutien aux petites industries",
+        "Plateforme internationale de supervision des paiements interbancaires",
+        "Projet d'infrastructure du secteur privé ivoirien",
+        "Plateforme interopérable du système de paiement instantané"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "Plateforme interopérable du système de paiement instantané, pour les huit pays de l'UEMOA."
+    },
+    {
+      "id": "2025-09-q24",
+      "zone": "international",
+      "question": "Quel pays a reconnu l'État de Palestine le 22 septembre 2025 à la tribune de l'ONU ?",
+      "propositions": [
+        "Le Royaume-Uni",
+        "Le Canada",
+        "La France",
+        "L'Australie"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "Emmanuel Macron a annoncé la reconnaissance par la France le 22 septembre. Ces pays avaient reconnu la Palestine la veille, le 21 septembre."
+    },
+    {
+      "id": "2025-09-q25",
+      "zone": "international",
+      "question": "Quels pays ont reconnu l'État de Palestine le 21 septembre 2025 ?",
+      "propositions": [
+        "La Belgique",
+        "La France",
+        "Malte",
+        "Monaco"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune de ces réponses n'est correcte : le 21 septembre, ce sont le Royaume-Uni, le Canada, le Portugal et l'Australie. A, B, C et D correspondent à des reconnaissances annoncées le 22 septembre."
+    },
+    {
+      "id": "2025-09-q26",
+      "zone": "international",
+      "question": "À propos de la décision de la Réserve fédérale américaine du 17 septembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Elle a baissé sa fourchette de taux de 0,25 point",
+        "Elle a augmenté ses taux de 0,25 point",
+        "La nouvelle fourchette est de 4,00 % à 4,25 %",
+        "C'était sa troisième baisse de l'année 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C : baisse de 0,25 point, fourchette de 4,00 % à 4,25 %. B : c'est une baisse. D : c'était la première baisse depuis décembre 2024."
+    },
+    {
+      "id": "2025-09-q27",
+      "zone": "international",
+      "question": "Comment s'appelle l'échantillon martien dont la NASA a annoncé de possibles biosignatures en septembre 2025 ?",
+      "propositions": [
+        "Sapphire Canyon",
+        "Cheyava Falls",
+        "Jezero Canyon",
+        "Perseverance Canyon"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "L'échantillon « Sapphire Canyon », prélevé par Perseverance dans le cratère Jezero. Cheyava Falls est le nom de la roche d'où vient l'échantillon."
+    },
+    {
+      "id": "2025-09-q28",
+      "zone": "international",
+      "question": "À propos du Ballon d'Or 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Aitana Bonmatí a remporté le Ballon d'Or féminin pour la deuxième année consécutive",
+        "Ousmane Dembélé a remporté le Ballon d'Or masculin",
+        "La cérémonie a eu lieu à Madrid",
+        "Lamine Yamal a remporté le Ballon d'Or masculin"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Ousmane Dembélé a remporté le Ballon d'Or masculin. Aitana Bonmatí l'a remporté pour la troisième année consécutive. La cérémonie a eu lieu à Paris. Lamine Yamal était deuxième."
+    },
+    {
+      "id": "2025-09-q29",
+      "zone": "burkina",
+      "question": "À propos de la SN SOSUCO en septembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "L'entreprise produit du coton",
+        "L'État prend le contrôle total de l'entreprise",
+        "Les 37 actionnaires expropriés détenaient 305 actions",
+        "Le contrôle total date d'octobre 2023"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C : contrôle total de l'État et 305 actions détenues par les 37 expropriés. A : la SN SOSUCO est une entreprise sucrière. D : octobre 2023 est la dénonciation des accords avec l'ancien majoritaire ; le contrôle total s'achève en septembre 2025."
     }
-   ]
-  }
- ],
- "qcm": [
-  {
-   "id": "2025-09-q01",
-   "zone": "burkina",
-   "question": "À propos du nouveau Code des personnes et de la famille, quelles affirmations sont justes ?",
-   "propositions": [
-    "Il a été adopté par l'ALT le 1er septembre 2025",
-    "Il a été promulgué le 25 septembre 2025",
-    "Il fixe l'âge légal du mariage à 16 ans pour les filles",
-    "Il compte 1 113 articles"
-   ],
-   "bonnesReponses": [
-    0,
-    1,
-    3
-   ],
-   "explication": "A, B et D sont justes : adoption le 1er septembre, promulgation le 25 septembre, 1 113 articles. C est fausse : l'âge légal du mariage est de 18 ans pour les deux sexes."
-  },
-  {
-   "id": "2025-09-q02",
-   "zone": "burkina",
-   "question": "Quel est l'âge légal du mariage dans le nouveau Code des personnes et de la famille ?",
-   "propositions": [
-    "15 ans pour les filles, 18 ans pour les garçons",
-    "16 ans pour les deux sexes",
-    "21 ans pour les deux sexes",
-    "18 ans pour les deux sexes"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : 18 ans pour les filles comme pour les garçons. A, B et C sont fausses, ce ne sont pas les âges retenus par le nouveau code."
-  },
-  {
-   "id": "2025-09-q03",
-   "zone": "burkina",
-   "question": "Combien d'agents publics le Conseil des ministres du 4 septembre 2025 a-t-il révoqués pour faux diplômes ?",
-   "propositions": [
-    "30 agents",
-    "12 agents",
-    "45 agents",
-    "15 agents"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune de ces réponses n'est correcte : ce sont 21 agents qui ont été révoqués. A, B, C et D donnent toutes un autre nombre."
-  },
-  {
-   "id": "2025-09-q04",
-   "zone": "burkina",
-   "question": "Quelles décisions le Conseil des ministres du 4 septembre 2025 a-t-il prises ?",
-   "propositions": [
-    "Supprimer le ministère de la Fonction publique",
-    "Instituer une clause de servir l'État au moins 15 ans",
-    "Tenir désormais ses sessions le jeudi",
-    "Réduire l'âge de la retraite à 50 ans"
-   ],
-   "bonnesReponses": [
-    1,
-    2
-   ],
-   "explication": "B et C sont justes : clause de 15 ans et Conseil désormais le jeudi. A et D sont fausses, aucune de ces deux décisions n'a été prise."
-  },
-  {
-   "id": "2025-09-q05",
-   "zone": "burkina",
-   "question": "Quel est le statut de « Faso Bu Kaooré » en septembre 2025 ?",
-   "propositions": [
-    "Un projet de loi adopté en Conseil des ministres",
-    "Une loi déjà votée et promulguée",
-    "Un décret du Président du Faso",
-    "Une convention signée avec la CEDEAO"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : c'est un projet de loi adopté en Conseil des ministres le 4 septembre 2025. B est fausse, la loi n'est pas encore votée en septembre. C et D sont fausses aussi."
-  },
-  {
-   "id": "2025-09-q06",
-   "zone": "burkina",
-   "question": "Combien d'enfants ont été adoptés comme pupilles de la Nation le 4 septembre 2025 ?",
-   "propositions": [
-    "150 enfants",
-    "100 enfants",
-    "200 enfants",
-    "120 enfants"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune de ces réponses n'est correcte : ce sont 129 enfants mineurs. A, B, C et D donnent toutes un autre nombre."
-  },
-  {
-   "id": "2025-09-q07",
-   "zone": "burkina",
-   "question": "À propos de la visite du Premier ministre dans les Tannounyan le 8 septembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "La plaine rizicole de Karfiguéla couvre 350 hectares",
-    "La ferme KELEM produisait déjà 1 200 000 alevins par an",
-    "La visite a eu lieu dans la région du Kadiogo",
-    "Plus de 900 producteurs y travaillent"
-   ],
-   "bonnesReponses": [
-    0,
-    3
-   ],
-   "explication": "A et D sont justes : 350 hectares et plus de 900 producteurs à Karfiguéla. B est fausse, 1 200 000 alevins par an est un objectif annoncé, pas une production constatée. C est fausse, la visite est dans les Tannounyan."
-  },
-  {
-   "id": "2025-09-q08",
-   "zone": "burkina",
-   "question": "Combien de bacheliers ont terminé la première immersion patriotique obligatoire en septembre 2025 ?",
-   "propositions": [
-    "59 179",
-    "39 179",
-    "69 179",
-    "49 179"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : 59 179 bacheliers, 28 515 garçons et 30 664 filles. B, C et D sont fausses."
-  },
-  {
-   "id": "2025-09-q09",
-   "zone": "burkina",
-   "question": "À propos de la deuxième édition de l'immersion patriotique annoncée à la clôture de la première, quelles affirmations sont justes ?",
-   "propositions": [
-    "Elle est prévue en 2026",
-    "Elle concernera aussi les admis au BEPC",
-    "Elle concernera aussi les admis au CAP",
-    "Elle concernera aussi les admis au BEP"
-   ],
-   "bonnesReponses": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "explication": "A, B, C et D sont justes : la deuxième édition, prévue en 2026, concernera aussi les admis au BEPC, au CAP et au BEP, en plus des bacheliers."
-  },
-  {
-   "id": "2025-09-q10",
-   "zone": "burkina",
-   "question": "Quels ont été les résultats des Étalons en septembre 2025 en éliminatoires de la Coupe du monde 2026 ?",
-   "propositions": [
-    "Victoire 2-1 contre l'Égypte",
-    "Défaite 0-1 contre Djibouti",
-    "Victoire 6-0 contre Djibouti",
-    "Match nul 0-0 contre l'Égypte"
-   ],
-   "bonnesReponses": [
-    2,
-    3
-   ],
-   "explication": "C et D sont justes : 6-0 contre Djibouti le 5 septembre, 0-0 contre l'Égypte le 9 septembre. A et B sont fausses."
-  },
-  {
-   "id": "2025-09-q11",
-   "zone": "burkina",
-   "question": "Où s'est joué le match Djibouti-Burkina Faso du 5 septembre 2025 ?",
-   "propositions": [
-    "Au stade du 4-Août à Ouagadougou",
-    "À Djibouti-ville",
-    "À Abidjan, en Côte d'Ivoire",
-    "À Bissau, en Guinée-Bissau"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : le match s'est joué à Bissau. A est fausse, le stade du 4-Août a accueilli le match contre l'Égypte le 9 septembre. B et C sont fausses."
-  },
-  {
-   "id": "2025-09-q12",
-   "zone": "burkina",
-   "question": "Qui dirige la Police nationale lors du lancement de la BMSI le 10 septembre 2025 ?",
-   "propositions": [
-    "Mahamadou Sana",
-    "Thierry Dofizouho Tuina",
-    "Mathias Traoré",
-    "Edasso Rodrigue Bayala"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : l'Inspecteur général Thierry Dofizouho Tuina. A est fausse, Mahamadou Sana est ministre de la Sécurité. C et D sont fausses, ce sont les ministres de la Fonction publique et de la Justice."
-  },
-  {
-   "id": "2025-09-q13",
-   "zone": "burkina",
-   "question": "Que signifie la gratuité des visas décidée le 11 septembre 2025 pour les ressortissants africains ?",
-   "propositions": [
-    "Ils entrent au Burkina Faso sans aucune demande de visa",
-    "Seuls les commerçants sont concernés",
-    "Ils ne paient plus les frais, mais la demande de visa reste obligatoire",
-    "La mesure concerne uniquement les pays de l'AES"
-   ],
-   "bonnesReponses": [
-    2
-   ],
-   "explication": "C est juste : les frais disparaissent, la demande et son approbation restent obligatoires. A est fausse, c'est le piège classique. B et D sont fausses, la mesure vise les ressortissants des pays africains."
-  },
-  {
-   "id": "2025-09-q14",
-   "zone": "burkina",
-   "question": "Quels journalistes ont été libérés dans la nuit du 16 au 17 septembre 2025 ?",
-   "propositions": [
-    "Adama Bayala",
-    "Atiana Serge Oulon",
-    "Alain Traoré",
-    "Kalifara Séré"
-   ],
-   "bonnesReponses": [
-    0,
-    2
-   ],
-   "explication": "A et C sont justes : Adama Bayala et Alain Traoré. B est fausse, Atiana Serge Oulon était encore réquisitionné selon RSF. D est fausse, Kalifara Séré avait été libéré en juillet 2025."
-  },
-  {
-   "id": "2025-09-q15",
-   "zone": "burkina",
-   "question": "Combien d'actionnaires minoritaires de la SN SOSUCO ont été expropriés en septembre 2025 ?",
-   "propositions": [
-    "8 actionnaires",
-    "45 actionnaires",
-    "100 actionnaires",
-    "37 actionnaires"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : 37 actionnaires détenant 305 actions. B est fausse, 45 était le nombre du portefeuille résiduel de départ. A et C sont fausses."
-  },
-  {
-   "id": "2025-09-q16",
-   "zone": "burkina",
-   "question": "Quels pays étaient invités spéciaux au SITHO 2025 ?",
-   "propositions": [
-    "Le Ghana et le Nigeria",
-    "Le Sénégal et la Côte d'Ivoire",
-    "La Guinée et la Sierra Leone",
-    "Le Bénin et le Togo"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune de ces réponses n'est correcte : les invités spéciaux étaient le Mali et le Niger. Le Ghana, lui, était le pays invité d'honneur. A, B, C et D sont donc fausses."
-  },
-  {
-   "id": "2025-09-q17",
-   "zone": "region",
-   "question": "Quand le JNIM a-t-il annoncé le blocus du carburant entrant au Mali ?",
-   "propositions": [
-    "Le 3 septembre 2025",
-    "Le 14 septembre 2025",
-    "Le 22 septembre 2025",
-    "Le 30 septembre 2025"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : l'annonce date du 3 septembre 2025. B est fausse, le 14 septembre est la date de l'attaque d'un convoi. C et D sont fausses."
-  },
-  {
-   "id": "2025-09-q18",
-   "zone": "region",
-   "question": "À propos du Sommet africain sur le climat de septembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Il s'est tenu à Belém, au Brésil",
-    "C'était la deuxième édition",
-    "Il s'est tenu à Addis-Abeba",
-    "Le premier sommet avait eu lieu à Nairobi en 2023"
-   ],
-   "bonnesReponses": [
-    1,
-    2,
-    3
-   ],
-   "explication": "B, C et D sont justes : deuxième édition, à Addis-Abeba, après Nairobi en 2023. A est fausse, Belém accueille la COP30, pas ce sommet africain."
-  },
-  {
-   "id": "2025-09-q19",
-   "zone": "region",
-   "question": "Qui est Julius Maada Bio, en visite à Ouagadougou le 16 septembre 2025 ?",
-   "propositions": [
-    "Le président de la Commission de l'Union africaine",
-    "Le président de la Sierra Leone",
-    "Le président de la Confédération AES",
-    "Le président en exercice de la CEDEAO"
-   ],
-   "bonnesReponses": [
-    1,
-    3
-   ],
-   "explication": "B et D sont justes : président de la Sierra Leone et président en exercice de la CEDEAO. A et C sont fausses, ce ne sont pas ses fonctions."
-  },
-  {
-   "id": "2025-09-q20",
-   "zone": "region",
-   "question": "À propos du référendum constitutionnel guinéen de septembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Le vote a eu lieu le 21 septembre 2025",
-    "La Constitution a été promulguée le 21 septembre 2025",
-    "Le oui a obtenu 89,38 % selon les résultats provisoires officiels",
-    "La nouvelle Constitution porte le mandat présidentiel à sept ans"
-   ],
-   "bonnesReponses": [
-    0,
-    2,
-    3
-   ],
-   "explication": "A, C et D sont justes : vote le 21 septembre, 89,38 % de oui, mandat présidentiel de sept ans. B est fausse : la promulgation a eu lieu le 26 septembre."
-  },
-  {
-   "id": "2025-09-q21",
-   "zone": "region",
-   "question": "En quelle année le Burkina Faso a-t-il ratifié le Statut de Rome de la CPI, selon le communiqué conjoint de l'AES ?",
-   "propositions": [
-    "En 2000",
-    "En 2004",
-    "En 2002",
-    "En 2025"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : le Burkina Faso a ratifié le 16 avril 2004. A est fausse, 2000 est l'année du Mali. C est fausse, 2002 est celle du Niger. D est fausse, 2025 est l'année de l'annonce de retrait."
-  },
-  {
-   "id": "2025-09-q22",
-   "zone": "region",
-   "question": "Selon l'article 127 du Statut de Rome, dans quel délai un retrait prend-il en principe effet après notification à l'ONU ?",
-   "propositions": [
-    "Après six mois",
-    "Immédiatement",
-    "Après cinq ans",
-    "Après deux ans"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune de ces réponses n'est correcte : l'article 127 prévoit en principe un effet un an après la notification. B reprend la formule du communiqué de l'AES, pas la règle du Statut. A, C et D sont fausses."
-  },
-  {
-   "id": "2025-09-q23",
-   "zone": "region",
-   "question": "Que signifie PI-SPI, lancée par la BCEAO le 30 septembre 2025 ?",
-   "propositions": [
-    "Programme intégré de soutien aux petites industries",
-    "Plateforme internationale de supervision des paiements interbancaires",
-    "Projet d'infrastructure du secteur privé ivoirien",
-    "Plateforme interopérable du système de paiement instantané"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : Plateforme interopérable du système de paiement instantané, pour les huit pays de l'UEMOA. A, B et C sont fausses."
-  },
-  {
-   "id": "2025-09-q24",
-   "zone": "international",
-   "question": "Quel pays a reconnu l'État de Palestine le 22 septembre 2025 à la tribune de l'ONU ?",
-   "propositions": [
-    "Le Royaume-Uni",
-    "Le Canada",
-    "La France",
-    "L'Australie"
-   ],
-   "bonnesReponses": [
-    2
-   ],
-   "explication": "C est juste : Emmanuel Macron a annoncé la reconnaissance par la France le 22 septembre. A, B et D sont fausses, ces pays avaient reconnu la Palestine la veille, le 21 septembre."
-  },
-  {
-   "id": "2025-09-q25",
-   "zone": "international",
-   "question": "Quels pays ont reconnu l'État de Palestine le 21 septembre 2025 ?",
-   "propositions": [
-    "La Belgique",
-    "La France",
-    "Malte",
-    "Monaco"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune de ces réponses n'est correcte : le 21 septembre, ce sont le Royaume-Uni, le Canada, le Portugal et l'Australie. A, B, C et D correspondent à des reconnaissances annoncées le 22 septembre."
-  },
-  {
-   "id": "2025-09-q26",
-   "zone": "international",
-   "question": "À propos de la décision de la Réserve fédérale américaine du 17 septembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Elle a baissé sa fourchette de taux de 0,25 point",
-    "Elle a augmenté ses taux de 0,25 point",
-    "La nouvelle fourchette est de 4,00 % à 4,25 %",
-    "C'était sa troisième baisse de l'année 2025"
-   ],
-   "bonnesReponses": [
-    0,
-    2
-   ],
-   "explication": "A et C sont justes : baisse de 0,25 point, fourchette de 4,00 % à 4,25 %. B est fausse, c'est une baisse. D est fausse, c'était la première baisse depuis décembre 2024."
-  },
-  {
-   "id": "2025-09-q27",
-   "zone": "international",
-   "question": "Comment s'appelle l'échantillon martien dont la NASA a annoncé de possibles biosignatures en septembre 2025 ?",
-   "propositions": [
-    "Sapphire Canyon",
-    "Cheyava Falls",
-    "Jezero Canyon",
-    "Perseverance Canyon"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : l'échantillon « Sapphire Canyon », prélevé par Perseverance dans le cratère Jezero. B est fausse, Cheyava Falls est le nom de la roche d'où vient l'échantillon. C et D sont fausses."
-  },
-  {
-   "id": "2025-09-q28",
-   "zone": "international",
-   "question": "À propos du Ballon d'Or 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Aitana Bonmatí a remporté le Ballon d'Or féminin pour la deuxième année consécutive",
-    "Ousmane Dembélé a remporté le Ballon d'Or masculin",
-    "La cérémonie a eu lieu à Madrid",
-    "Lamine Yamal a remporté le Ballon d'Or masculin"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : Ousmane Dembélé a remporté le Ballon d'Or masculin. A est fausse, Aitana Bonmatí l'a remporté pour la troisième année consécutive. C est fausse, la cérémonie a eu lieu à Paris. D est fausse, Lamine Yamal était deuxième."
-  },
-  {
-   "id": "2025-09-q29",
-   "zone": "burkina",
-   "question": "À propos de la SN SOSUCO en septembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "L'entreprise produit du coton",
-    "L'État prend le contrôle total de l'entreprise",
-    "Les 37 actionnaires expropriés détenaient 305 actions",
-    "Le contrôle total date d'octobre 2023"
-   ],
-   "bonnesReponses": [
-    1,
-    2
-   ],
-   "explication": "B et C sont justes : contrôle total de l'État et 305 actions détenues par les 37 expropriés. A est fausse, la SN SOSUCO est une entreprise sucrière. D est fausse, octobre 2023 est la dénonciation des accords avec l'ancien majoritaire ; le contrôle total s'achève en septembre 2025."
-  }
- ]
+  ]
 }

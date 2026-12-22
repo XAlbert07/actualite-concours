@@ -584,7 +584,7 @@
         2,
         3
       ],
-      "explication": "B, C et D sont justes : vote à l'unanimité des 69 votants, abrogation de la charte de 2001 et de la loi de financement de 2009. A est fausse : aucun parti unique n'est créé, ce sont les textes régissant les partis qui sont abrogés."
+      "explication": "B, C et D : vote à l'unanimité des 69 votants, abrogation de la charte de 2001 et de la loi de financement de 2009. A : aucun parti unique n'est créé, ce sont les textes régissant les partis qui sont abrogés."
     },
     {
       "id": "2026-02-q02",
@@ -612,7 +612,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : la séance était présidée par le Dr Ousmane Bougouma, président de l'ALT. A est fausse, Émile Zerbo défendait le projet pour le gouvernement. C et D sont fausses aussi : Bassolma Bazié préside la Commission nationale AES et Rimtalba Jean Emmanuel Ouédraogo est Premier ministre."
+      "explication": "La séance était présidée par le Dr Ousmane Bougouma, président de l'ALT. Émile Zerbo défendait le projet pour le gouvernement. C et D sont fausses aussi : Bassolma Bazié préside la Commission nationale AES et Rimtalba Jean Emmanuel Ouédraogo est Premier ministre."
     },
     {
       "id": "2026-02-q04",
@@ -628,7 +628,7 @@
         0,
         2
       ],
-      "explication": "A et C sont justes : environ -67 % pour certaines formes de comprimés et 3 milliards FCFA portés par l'État. B est fausse, les sirops baissent de 20 %, les quelque 73 % concernent certains consommables. D est fausse aussi : l'effet commence le 1er mars 2026."
+      "explication": "A et C : environ -67 % pour certaines formes de comprimés et 3 milliards FCFA portés par l'État. B : les sirops baissent de 20 %, les quelque 73 % concernent certains consommables. D : l'effet commence le 1er mars 2026."
     },
     {
       "id": "2026-02-q05",
@@ -643,7 +643,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : c'est le ministre de la Santé, Dr Robert Lucien Jean-Claude Kargougou. A, B et C sont fausses : ce sont respectivement les ministres de l'Économie et des Finances, de l'Administration territoriale et du Commerce."
+      "explication": "C'est le ministre de la Santé, Dr Robert Lucien Jean-Claude Kargougou. Ce sont respectivement les ministres de l'Économie et des Finances, de l'Administration territoriale et du Commerce."
     },
     {
       "id": "2026-02-q06",
@@ -660,7 +660,7 @@
         1,
         3
       ],
-      "explication": "A, B et D sont justes : 332 km sur 100 m de large, chantier lancé le 16 décembre 2025 à Yimdi. C est fausse : seul le déblayage est achevé, le terrassement est l'étape suivante."
+      "explication": "A, B et D : 332 km sur 100 m de large, chantier lancé le 16 décembre 2025 à Yimdi. C : seul le déblayage est achevé, le terrassement est l'étape suivante."
     },
     {
       "id": "2026-02-q07",
@@ -689,7 +689,7 @@
         1,
         3
       ],
-      "explication": "B et D sont justes : 496,966 milliards FCFA mobilisés de 2023 à 2025 et un objectif 2026 de 200 milliards. A est fausse, le fonds a été lancé en 2023. C est fausse aussi : au 15 février 2026, 15 milliards étaient mobilisés, pas 50."
+      "explication": "B et D : 496,966 milliards FCFA mobilisés de 2023 à 2025 et un objectif 2026 de 200 milliards. A : le fonds a été lancé en 2023. C : au 15 février 2026, 15 milliards étaient mobilisés, pas 50."
     },
     {
       "id": "2026-02-q09",
@@ -704,7 +704,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : le fonds soutient les Volontaires pour la défense de la patrie et l'équipement des forces de sécurité. A, C et D sont fausses : ce n'est ni un fonds électoral, ni une caisse de salaires, ni un fonds d'infrastructures sportives."
+      "explication": "Le fonds soutient les Volontaires pour la défense de la patrie et l'équipement des forces de sécurité. Ce n'est ni un fonds électoral, ni une caisse de salaires, ni un fonds d'infrastructures sportives."
     },
     {
       "id": "2026-02-q10",
@@ -720,7 +720,7 @@
         0,
         3
       ],
-      "explication": "A et D sont justes : -32,17 % de cas et des décès passés de 3 523 à 1 979. B est fausse : le compte rendu détaillé donne -43,83 %, les -48 % viennent d'arrondis de synthèse. C est fausse aussi : chez les moins de cinq ans, les cas baissent de 38,60 %."
+      "explication": "A et D : -32,17 % de cas et des décès passés de 3 523 à 1 979. B : le compte rendu détaillé donne -43,83 %, les -48 % viennent d'arrondis de synthèse. C : chez les moins de cinq ans, les cas baissent de 38,60 %."
     },
     {
       "id": "2026-02-q11",
@@ -735,7 +735,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : l'objectif affiché est l'élimination du paludisme à l'horizon 2030. A, B et D sont fausses."
+      "explication": "L'objectif affiché est l'élimination du paludisme à l'horizon 2030."
     },
     {
       "id": "2026-02-q12",
@@ -750,7 +750,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : 64 camions remis en une fois pour le CONASUR, alors qu'il n'avait jamais disposé de plus de dix camions. B, C et D sont fausses."
+      "explication": "64 camions remis en une fois pour le CONASUR, alors qu'il n'avait jamais disposé de plus de dix camions."
     },
     {
       "id": "2026-02-q13",
@@ -765,7 +765,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : l'échéance est le 1er octobre 2026. A, B et D sont fausses."
+      "explication": "L'échéance est le 1er octobre 2026."
     },
     {
       "id": "2026-02-q14",
@@ -782,7 +782,7 @@
         2,
         3
       ],
-      "explication": "A, C et D sont justes : 30e édition du 20 au 27 mars 2027, inscriptions jusqu'au 20 septembre 2026, 48 films burkinabè en 2025. B est fausse : en février 2026, c'est le lancement des préparatifs, pas le festival."
+      "explication": "A, C et D : 30e édition du 20 au 27 mars 2027, inscriptions jusqu'au 20 septembre 2026, 48 films burkinabè en 2025. B : en février 2026, c'est le lancement des préparatifs, pas le festival."
     },
     {
       "id": "2026-02-q15",
@@ -797,7 +797,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : l'annonce vient de la ministre des Sports, Annick Pikbougoum, le 13 février 2026. A, C et D sont fausses."
+      "explication": "L'annonce vient de la ministre des Sports, Annick Pikbougoum, le 13 février 2026."
     },
     {
       "id": "2026-02-q16",
@@ -812,7 +812,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : 350 tonnes par an de chips et frites surgelées. D est fausse, les 5 000 tonnes sont la capacité de la chambre froide. A et B sont fausses aussi."
+      "explication": "350 tonnes par an de chips et frites surgelées. Les 5 000 tonnes sont la capacité de la chambre froide. A et B sont fausses aussi."
     },
     {
       "id": "2026-02-q17",
@@ -828,7 +828,7 @@
         1,
         2
       ],
-      "explication": "B et C sont justes : réunion à Ouagadougou, projet finalisé à soumettre au Collège des chefs d'État. A est fausse, l'adoption définitive revient aux chefs d'État. D est fausse aussi : la réunion était présidée par le général Célestin Simporé."
+      "explication": "B et C : réunion à Ouagadougou, projet finalisé à soumettre au Collège des chefs d'État. A : l'adoption définitive revient aux chefs d'État. D : la réunion était présidée par le général Célestin Simporé."
     },
     {
       "id": "2026-02-q18",
@@ -856,7 +856,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : Évariste Ndayishimiye, président du Burundi, succède à João Lourenço. A est donc le sortant, B préside la Commission de l'UA et C, président du Ghana, est premier vice-président du bureau."
+      "explication": "Évariste Ndayishimiye, président du Burundi, succède à João Lourenço. A est donc le sortant, B préside la Commission de l'UA et C, président du Ghana, est premier vice-président du bureau."
     },
     {
       "id": "2026-02-q20",
@@ -871,7 +871,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : Société de patrimoine minier du Mali, au capital détenu à 100 % par l'État. A, B et C sont fausses."
+      "explication": "Société de patrimoine minier du Mali, au capital détenu à 100 % par l'État."
     },
     {
       "id": "2026-02-q21",
@@ -886,7 +886,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : le ministre de la Justice Alio Daouda a installé le comité le 4 février 2026 à Niamey. B est ministre de la Défense du Niger, C est le président du Niger et D préside la Commission nationale AES du Burkina."
+      "explication": "Le ministre de la Justice Alio Daouda a installé le comité le 4 février 2026 à Niamey. B est ministre de la Défense du Niger, C est le président du Niger et D préside la Commission nationale AES du Burkina."
     },
     {
       "id": "2026-02-q22",
@@ -915,7 +915,7 @@
         0,
         2
       ],
-      "explication": "A et C sont justes : frappes contre l'Iran et riposte iranienne par missiles le même jour. B est fausse, c'est une opération conjointe israélo-américaine. D est fausse aussi : le round de Genève s'était terminé sans accord."
+      "explication": "A et C : frappes contre l'Iran et riposte iranienne par missiles le même jour. B : c'est une opération conjointe israélo-américaine. D : le round de Genève s'était terminé sans accord."
     },
     {
       "id": "2026-02-q24",
@@ -944,7 +944,7 @@
         2,
         3
       ],
-      "explication": "C et D sont justes : 212 sièges pour la coalition du BNP de Tarique Rahman, dont 209 pour le BNP seul. A est fausse, la participation était de 59,44 %, les quelque 42 % datent de 2024. B est fausse aussi : l'alliance du Jamaat-e-Islami a obtenu 77 sièges."
+      "explication": "C et D : 212 sièges pour la coalition du BNP de Tarique Rahman, dont 209 pour le BNP seul. A : la participation était de 59,44 %, les quelque 42 % datent de 2024. B : l'alliance du Jamaat-e-Islami a obtenu 77 sièges."
     },
     {
       "id": "2026-02-q26",
@@ -959,7 +959,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : Muhammad Yunus dirigeait le gouvernement intérimaire depuis août 2024. A avait été renversée en 2024, B dirige le BNP vainqueur et D le Jamaat-e-Islami."
+      "explication": "Muhammad Yunus dirigeait le gouvernement intérimaire depuis août 2024. A avait été renversée en 2024, B dirige le BNP vainqueur et D le Jamaat-e-Islami."
     },
     {
       "id": "2026-02-q27",
@@ -977,7 +977,7 @@
         2,
         3
       ],
-      "explication": "Toutes les réponses sont justes : Jeux à Milan-Cortina du 6 au 22 février 2026, Norvège première avec un record de 18 médailles d'or et 41 au total, et six titres pour Johannes Høsflot Klæbo."
+      "explication": "Jeux à Milan-Cortina du 6 au 22 février 2026, Norvège première avec un record de 18 médailles d'or et 41 au total, et six titres pour Johannes Høsflot Klæbo."
     },
     {
       "id": "2026-02-q28",
@@ -993,7 +993,7 @@
         0,
         1
       ],
-      "explication": "A et B sont justes : adoption à l'unanimité et promulgation par la présidente par intérim Delcy Rodríguez. C est fausse, seules treize périodes précises sont couvertes. D est fausse aussi : les violations graves des droits de l'homme sont exclues."
+      "explication": "A et B : adoption à l'unanimité et promulgation par la présidente par intérim Delcy Rodríguez. C : seules treize périodes précises sont couvertes. D : les violations graves des droits de l'homme sont exclues."
     }
   ]
 }

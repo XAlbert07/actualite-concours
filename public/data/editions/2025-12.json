@@ -1,998 +1,998 @@
 {
- "id": "2025-12",
- "type": "mois",
- "titre": "Décembre 2025",
- "debut": "2025-12-01",
- "fin": "2025-12-31",
- "numero": null,
- "essentiel": [
-  {
-   "texte": "Sommet AES à Bamako le 23 décembre : Ibrahim Traoré prend la présidence tournante pour un an, quatre protocoles adoptés.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Bénin : tentative de coup d'État déjouée le 7 décembre, appui du Nigeria et troupes de la CEDEAO.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Budget 2026 adopté le 27 décembre : 3 431,5 milliards de recettes, 3 918,3 de dépenses, déficit de 486,8 milliards.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Campagne agricole : 7 142 484 tonnes de céréales, couverture des besoins à 126,6 %.",
-   "probabilite": 5
-  },
-  {
-   "texte": "CHU de Pala inauguré à Bobo-Dioulasso le 24 décembre : 500 lits, plus de 70 milliards FCFA, partenariat avec la Chine.",
-   "probabilite": 5
-  },
-  {
-   "texte": "Carte d'identité biométrique AES lancée le 1er décembre : 3 500 FCFA, 10 ans, production de masse annoncée en janvier 2026.",
-   "probabilite": 4
-  }
- ],
- "faits": [
-  {
-   "id": "2025-12-f01",
-   "zone": "burkina",
-   "categorie": "Politique et institutions",
-   "probabilite": 5,
-   "statut": "Lancement réalisé, production de masse annoncée",
-   "titre": "Carte d'identité biométrique AES : Traoré reçoit la première",
-   "date": "2025-12-01",
-   "lieu": "Ouagadougou",
-   "quoi": "Retiens l'idée simple : les trois pays de l'AES veulent une même carte d'identité pour circuler dans leur espace commun. Le capitaine **Ibrahim Traoré** a reçu la première **Carte d'identité biométrique AES (CIB-AES)** des mains du ministre de la Sécurité, **Mahamadou Sana**. Elle coûte **3 500 FCFA**, vaut **10 ans**, peut être délivrée dès **5 ans** et devient obligatoire à partir de **13 ans**. L'Office national d'identification devait lancer la production de masse en **janvier 2026**.",
-   "pourquoi": "C'est un fait d'intégration très questionnable : le sigle, le prix, la validité et les âges se prêtent bien aux QCM. Comprends la logique : un document commun pour un espace commun.",
-   "aRetenir": "1er décembre 2025 · CIB-AES · 3 500 FCFA · 10 ans · dès 5 ans, obligatoire à 13 ans · production de masse annoncée en janvier 2026.",
-   "piege": "Ne confonds pas lancement et production de masse : la première carte est remise le 1er décembre, la production pour tous est annoncée pour janvier 2026. La CNIB actuelle reste valable pendant la transition, jusqu'en janvier 2031. Et ce n'est pas le passeport AES, lancé plus tôt.",
-   "source": {
-    "nom": "Sidwaya",
-    "url": "https://www.sidwaya.info/2026/01/04/retro-2025-carte-et-passeport-aes-larsenal-identitaire-de-lespace-sahelien-operationnel/",
-    "mention": "Rétrospective Sidwaya du lancement du 1er décembre 2025 ; recoupé par Minute.bf et l'AIB."
-   }
-  },
-  {
-   "id": "2025-12-f02",
-   "zone": "burkina",
-   "categorie": "Culture et société",
-   "probabilite": 3,
-   "statut": "Confirmé",
-   "titre": "Ka Cora couronnée au Festival SICA en Guinée équatoriale",
-   "date": "2025-12-03",
-   "lieu": "Ouagadougou",
-   "quoi": "La chanteuse burkinabè **Ka Cora**, de son vrai nom Reine Ka Cora Alobou, est rentrée de **Malabo**, en Guinée équatoriale, avec le **Prix SICA des Arts et de la Culture**. La **19e édition** du Festival des Stars de l'Intégration Culturelle Africaine s'y est tenue du **24 au 30 novembre 2025**. Elle y a présenté ses titres **Adjikogo** et **Galagala**, enracinés dans le terroir kassena.",
-   "pourquoi": "La culture burkinabè qui gagne à l'étranger, c'est le genre de fait qu'un examinateur aime : un nom, un prix, un pays, une édition.",
-   "aRetenir": "Ka Cora · Prix SICA des Arts et de la Culture · 19e édition · Malabo, Guinée équatoriale · retour le 3 décembre 2025.",
-   "piege": "Le festival a eu lieu fin novembre à Malabo ; le 3 décembre, c'est la date de son retour triomphal à Ouagadougou.",
-   "source": {
-    "nom": "Infos Culture du Faso",
-    "url": "https://www.infosculturedufaso.net/ka-cora-fierte-nationale-brille-au-festival-sica-guinee-equatoriale-2025/",
-    "mention": "Média culturel burkinabè ; recoupé par Queen Mafa."
-   }
-  },
-  {
-   "id": "2025-12-f03",
-   "zone": "burkina",
-   "categorie": "Culture et société",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "11-Décembre 2025 : 65e anniversaire sous le signe de la souveraineté",
-   "date": "2025-12-11",
-   "lieu": "Ouagadougou",
-   "quoi": "Le Burkina Faso a commémoré le **65e anniversaire** de son accession à l'indépendance, dans les régions, avec remises de décorations. Le thème retenu dit l'ambiance du moment : **« Sacrifice de nos martyrs, flamme de notre résistance : ensemble pour une souveraineté totale et assumée »**. À Ouagadougou, **222 personnes** du Kadiogo ont été distinguées.",
-   "pourquoi": "Le 11-Décembre revient souvent au concours : retiens l'année, le numéro de l'anniversaire et le thème, qui résume le discours officiel de souveraineté.",
-   "aRetenir": "11 décembre 2025 · 65e anniversaire · thème : sacrifice des martyrs, souveraineté totale et assumée.",
-   "piege": "Piège classique : la fête nationale est le 11 décembre, mais l'indépendance a été proclamée le 5 août 1960. Le 65e anniversaire se compte depuis 1960.",
-   "source": {
-    "nom": "Sidwaya",
-    "url": "https://www.sidwaya.info/2025/12/12/commemoration-du-11-decembre-2025-la-region-du-kadiogo-honore-222-personnes/",
-    "mention": "Quotidien public ; thème recoupé dans plusieurs régions."
-   }
-  },
-  {
-   "id": "2025-12-f04",
-   "zone": "burkina",
-   "categorie": "Agriculture et élevage",
-   "probabilite": 5,
-   "statut": "Résultats provisoires officiels",
-   "titre": "Campagne agricole 2025/2026 : 7,14 millions de tonnes de céréales",
-   "date": "2025-12-17",
-   "lieu": "Ouagadougou",
-   "quoi": "Comprends d'abord le sens du chiffre : le pays a récolté plus de céréales que l'année d'avant. Le Conseil des ministres a annoncé une production céréalière provisoire de **7 142 484 tonnes**, en hausse de **17,63 %** par rapport à la campagne précédente et de **37,19 %** par rapport à la moyenne des cinq dernières années. Le taux de couverture des besoins céréaliers atteint **126,6 %**, contre 111,5 % l'année précédente.",
-   "pourquoi": "C'est le bilan agricole de référence de l'année : un gros chiffre rond à retenir, 7,14 millions de tonnes, et une couverture au-dessus de 100 %, donc des besoins couverts sur le papier.",
-   "aRetenir": "17 décembre 2025 · 7 142 484 tonnes de céréales · +17,63 % sur un an · couverture des besoins 126,6 %.",
-   "piege": "Ce sont des résultats provisoires annoncés en Conseil des ministres, pas encore les chiffres définitifs. Et 126,6 % est le taux de couverture, pas la hausse de production.",
-   "source": {
-    "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
-    "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
-    "mention": "Compte rendu officiel relayé ; chiffres recoupés par plusieurs médias."
-   }
-  },
-  {
-   "id": "2025-12-f05",
-   "zone": "burkina",
-   "categorie": "Sécurité et défense",
-   "probabilite": 5,
-   "statut": "Décision officielle, effet annoncé",
-   "titre": "Fonds de soutien patriotique renouvelé pour 2026",
-   "date": "2025-12-17",
-   "lieu": "Ouagadougou",
-   "quoi": "Le **Fonds de soutien patriotique (FSP)**, créé le **23 janvier 2023** pour financer la lutte contre le terrorisme, est renouvelé pour **une année supplémentaire à compter du 1er janvier 2026**. Le Conseil des ministres l'a décidé après trois années de mise en œuvre, le fonds ayant déjà été reconduit en 2024 et 2025.",
-   "pourquoi": "Le FSP est un sigle que tu dois connaître : son origine, son rôle dans l'effort de guerre et ses renouvellements annuels sont très questionnables.",
-   "aRetenir": "FSP créé le 23 janvier 2023 · renouvelé le 17 décembre 2025 · effet au 1er janvier 2026, pour un an.",
-   "piege": "Ne confonds pas la date de décision, 17 décembre 2025, et la date d'effet, 1er janvier 2026. Le fonds n'est pas créé en décembre 2025, il est renouvelé.",
-   "source": {
-    "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
-    "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
-    "mention": "Compte rendu officiel relayé."
-   }
-  },
-  {
-   "id": "2025-12-f06",
-   "zone": "burkina",
-   "categorie": "Science et technologie",
-   "probabilite": 4,
-   "statut": "Décision officielle, construction annoncée",
-   "titre": "Académie technologique du Faso : le chantier de Pabré acté",
-   "date": "2025-12-17",
-   "lieu": "Pabré",
-   "quoi": "Le Conseil des ministres a adopté le rapport de construction de l'**Académie technologique du Faso**, sur environ **60 hectares** dans la commune rurale de **Pabré**. La première phase coûte **37 369 648 089 FCFA**, financée par le budget de l'État, pour former des ingénieurs en métallurgie, énergie, nucléaire, aéronautique, digital et cybersécurité, entre autres.",
-   "pourquoi": "C'est le projet d'école d'ingénieurs du pays : retiens le lieu, la superficie et le coût de la première phase, trois chiffres faciles à questionner.",
-   "aRetenir": "Pabré · 60 hectares · première phase 37,37 milliards FCFA · budget de l'État.",
-   "piege": "En décembre 2025, c'est la décision de construction qui est actée, pas l'ouverture de l'académie ni l'arrivée des étudiants.",
-   "source": {
-    "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
-    "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
-    "mention": "Compte rendu officiel relayé."
-   }
-  },
-  {
-   "id": "2025-12-f07",
-   "zone": "burkina",
-   "categorie": "Santé",
-   "probabilite": 5,
-   "statut": "Confirmé",
-   "titre": "CHU de Pala inauguré à Bobo-Dioulasso : 500 lits",
-   "date": "2025-12-24",
-   "lieu": "Bobo-Dioulasso",
-   "quoi": "Le capitaine **Ibrahim Traoré** a inauguré le **Centre hospitalier universitaire (CHU) de Pala** et son centre de radiothérapie. L'hôpital compte **500 lits**, **90 salles de consultation** et un plateau d'imagerie moderne avec IRM et scanner. Il a coûté **plus de 70 milliards FCFA** et il est le fruit du partenariat avec la **Chine**. Neuf autres CHU de haut standing ont été annoncés.",
-   "pourquoi": "Un hôpital de cette taille hors de la capitale, c'est un fait majeur de santé : lieu, lits, coût et partenaire sont les quatre points à retenir.",
-   "aRetenir": "24 décembre 2025 · Bobo-Dioulasso, Pala · 500 lits · plus de 70 milliards FCFA · partenariat avec la Chine.",
-   "piege": "La première pierre date de 2020, sous un autre gouvernement ; décembre 2025, c'est l'inauguration. Et les neuf autres CHU sont annoncés, pas construits.",
-   "source": {
-    "nom": "Présidence du Faso",
-    "url": "https://www.presidencedufaso.bf/amelioration-de-loffre-et-de-la-qualite-des-soins-de-sante/",
-    "mention": "Source officielle ; recoupé par Sidwaya et Burkina24."
-   }
-  },
-  {
-   "id": "2025-12-f08",
-   "zone": "burkina",
-   "categorie": "Sport",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "CAN 2025 : les Étalons renversent la Guinée équatoriale 2-1",
-   "date": "2025-12-24",
-   "lieu": "Casablanca (Maroc)",
-   "quoi": "Menés **0-1** à la 85e minute par un but de **Marvin Anieboh**, les Étalons ont renversé la Guinée équatoriale dans le temps additionnel : égalisation de **Georgi Minoungou**, puis tête victorieuse d'**Edmond Tapsoba**. Score final **2-1**, au stade Mohammed V de **Casablanca**, pour leur entrée dans la CAN 2025 au Maroc.",
-   "pourquoi": "Un retournement pareil marque les esprits et les QCM de sport : score, adversaire, buteurs et lieu suffisent.",
-   "aRetenir": "24 décembre 2025 · Burkina Faso 2-1 Guinée équatoriale · Minoungou et Tapsoba buteurs · Casablanca.",
-   "piege": "Les Étalons n'ont pas mené au score : ils étaient menés jusqu'au temps additionnel. Et la CAN se joue au Maroc, pas au Burkina.",
-   "source": {
-    "nom": "Actualité.bf",
-    "url": "https://www.actualite.bf/can-2025-le-burkina-faso-renverse-la-guinee-equatoriale-au-bout-du-suspense-2-1/",
-    "mention": "Média burkinabè ; score et buteurs recoupés par Burkina24 et Anadolu."
-   }
-  },
-  {
-   "id": "2025-12-f09",
-   "zone": "burkina",
-   "categorie": "Économie et finances",
-   "probabilite": 5,
-   "statut": "Confirmé, prévisions budgétaires",
-   "titre": "Budget 2026 adopté : 3 431,5 milliards de recettes prévues",
-   "date": "2025-12-27",
-   "lieu": "Ouagadougou",
-   "quoi": "L'Assemblée législative de transition a adopté la loi de finances 2026. Retiens le trio de chiffres : **3 431,5 milliards FCFA** de recettes prévues, **3 918,3 milliards** de dépenses, donc un déficit de **486,8 milliards**, soit **2,6 % du PIB**. Le ministre de l'Économie et des Finances est **Aboubakar Nacanabo** et la séance était présidée par **Ousmane Bougouma**.",
-   "pourquoi": "Le budget de l'État est un classique de concours : recettes, dépenses, déficit et noms des deux responsables.",
-   "aRetenir": "27 décembre 2025 · recettes 3 431,5 milliards · dépenses 3 918,3 milliards · déficit 486,8 milliards, 2,6 % du PIB.",
-   "piege": "Ne confonds pas recettes et dépenses : les dépenses sont le chiffre le plus grand, d'où le déficit. Ce sont des prévisions pour 2026, pas des résultats.",
-   "source": {
-    "nom": "Assemblée législative de transition",
-    "url": "https://www.an.bf/528",
-    "mention": "Source officielle de l'Assemblée ; chiffres recoupés par Sidwaya."
-   }
-  },
-  {
-   "id": "2025-12-f10",
-   "zone": "burkina",
-   "categorie": "Éducation",
-   "probabilite": 4,
-   "statut": "Lancement réalisé, appuis annoncés",
-   "titre": "Éducation des filles : le projet Deenmousso Kalan Yiriwa lancé",
-   "date": "2025-12-29",
-   "lieu": "Ouahigouya",
-   "quoi": "Le ministre de l'Enseignement secondaire, **Boubakar Savadogo**, a lancé à Ouahigouya le sous-projet **« Deenmousso Kalan Yiriwa »**, dans le programme régional **SWEDD+**, pour garder les filles à l'école. Les appuis annoncés sont concrets : **108 000 filles** recevront des kits scolaires, **135 000** des cours d'appui, **5 400** des vélos et **16 875** des subventions d'hébergement, dans **12 régions**.",
-   "pourquoi": "C'est un fait d'éducation chiffré et nommé : le nom du projet, le programme SWEDD+ et la ville de lancement sont à retenir.",
-   "aRetenir": "29 décembre 2025 · Ouahigouya · Deenmousso Kalan Yiriwa · SWEDD+ · 12 régions.",
-   "piege": "Les kits, vélos et cours d'appui sont des appuis annoncés au lancement, pas encore des résultats comptés.",
-   "source": {
-    "nom": "Burkina24",
-    "url": "https://burkina24.com/2025/12/29/education-des-filles-au-burkina-faso-le-projet-deenmousso-kalan-yiriwa-officiellement-lance-a-ouahigouya/",
-    "mention": "Média burkinabè reconnu."
-   }
-  },
-  {
-   "id": "2025-12-f11",
-   "zone": "region",
-   "categorie": "Politique et institutions",
-   "probabilite": 5,
-   "statut": "Confirmé",
-   "titre": "Bénin : tentative de coup d'État déjouée le 7 décembre",
-   "date": "2025-12-07",
-   "lieu": "Cotonou (Bénin)",
-   "quoi": "Des militaires du **Comité militaire pour la refondation**, menés par le lieutenant-colonel **Pascal Tigri**, ont annoncé à la télévision la destitution du président **Patrice Talon**. Quelques heures plus tard, le gouvernement a annoncé le putsch déjoué. À la demande du Bénin, le **Nigeria** a mené des frappes, et la **CEDEAO** a ordonné le déploiement immédiat d'éléments de sa **Force en attente**, avec des contingents annoncés du Nigeria, de la Sierra Leone, de la Côte d'Ivoire et du Ghana, pour préserver l'ordre constitutionnel.",
-   "pourquoi": "C'est le fait politique régional du mois : un coup d'État manqué dans un pays réputé stable, et une intervention régionale rapide, du jamais vu sous cette forme.",
-   "aRetenir": "7 décembre 2025 · Cotonou · Patrice Talon visé · Pascal Tigri meneur annoncé · frappes nigérianes · déploiement CEDEAO ordonné.",
-   "piege": "Le coup d'État a échoué le jour même : Talon est resté au pouvoir. Ne confonds pas avec le coup d'État réussi de Guinée-Bissau fin novembre.",
-   "source": {
-    "nom": "SRTB, télévision publique du Bénin",
-    "url": "https://srtb.bj/coup-detat-dejoue-du-7-decembre-le-fil-des-evenements-selon-le-gouvernement/",
-    "mention": "Récit officiel du gouvernement béninois ; recoupé par l'AFP."
-   }
-  },
-  {
-   "id": "2025-12-f12",
-   "zone": "region",
-   "categorie": "Diplomatie",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "CEDEAO : 68e sommet à Abuja sous le signe de la tolérance zéro",
-   "date": "2025-12-14",
-   "lieu": "Abuja (Nigeria)",
-   "quoi": "Les chefs d'État de la CEDEAO ont tenu leur **68e session ordinaire** à Abuja, sous la présidence de **Julius Maada Bio**, président de la Sierra Leone. Ils ont condamné la tentative de coup d'État au Bénin et le coup d'État en Guinée-Bissau, exigé une transition courte et inclusive à Bissau, et chargé la Commission de renforcer la **Force en attente** de la CEDEAO.",
-   "pourquoi": "Retiens le numéro de session, la ville, le président en exercice et la doctrine affichée : tolérance zéro pour les coups d'État.",
-   "aRetenir": "14 décembre 2025 · Abuja · 68e session · Julius Maada Bio président en exercice.",
-   "piege": "Le sommet se tient à Abuja au Nigeria, mais le président en exercice de la CEDEAO est le Sierra-Léonais Julius Maada Bio, pas le président nigérian.",
-   "source": {
-    "nom": "CEDEAO",
-    "url": "https://www.ecowas.int/les-chefs-detat-de-la-cedeao-reaffirment-leur-engagement-en-faveur-de-la-democratie-de-la-paix-et-de-la-stabilite-regionale-lors-de-leur-68e-sommet-a-abuja/?lang=fr",
-    "mention": "Source officielle de la CEDEAO."
-   }
-  },
-  {
-   "id": "2025-12-f13",
-   "zone": "region",
-   "categorie": "Diplomatie",
-   "probabilite": 5,
-   "statut": "Confirmé",
-   "titre": "Sommet AES à Bamako : Traoré prend la présidence tournante",
-   "date": "2025-12-23",
-   "lieu": "Bamako (Mali)",
-   "quoi": "La **2e session ordinaire** du Collège des chefs d'État de l'AES a réuni à Bamako **Assimi Goïta**, **Ibrahim Traoré** et **Abdourahamane Tiani**. Quatre protocoles additionnels ont été adoptés : défense et sécurité, coordination diplomatique, développement, sessions confédérales des parlements. Le capitaine **Ibrahim Traoré** a été désigné président tournant de la Confédération pour **un an**, en succession d'Assimi Goïta.",
-   "pourquoi": "C'est le sommet qui fait passer l'AES à l'an II, avec un Burkinabè à sa tête : date, ville, protocoles et présidence tournante sont très questionnables.",
-   "aRetenir": "23 décembre 2025 · Bamako · 2e session · 4 protocoles · Traoré président tournant pour un an.",
-   "piege": "Ne confonds pas les deux sessions : la première s'est tenue à Niamey le 6 juillet 2024, la deuxième à Bamako le 23 décembre 2025. Et Traoré est désigné président tournant pour un an, il ne devient pas président du Mali ou du Niger.",
-   "source": {
-    "nom": "AMAP, agence malienne de presse",
-    "url": "https://amap.ml/2025/12/23/le-sommet-de-la-confederation-des-etats-du-sahel-confie-au-capitaine-ibrahim-traore-la-presidence-tournante-communique-final/",
-    "mention": "Compte rendu du communiqué final ; recoupé par plusieurs médias régionaux."
-   }
-  },
-  {
-   "id": "2025-12-f14",
-   "zone": "region",
-   "categorie": "Politique et institutions",
-   "probabilite": 4,
-   "statut": "Résultats provisoires officiels",
-   "titre": "Côte d'Ivoire : le RHDP remporte les législatives avec 197 sièges",
-   "date": "2025-12-27",
-   "lieu": "Abidjan (Côte d'Ivoire)",
-   "quoi": "Aux élections législatives, le **RHDP**, parti du président **Alassane Ouattara**, a remporté **197 sièges sur 255** à l'Assemblée nationale, selon les résultats provisoires de la Commission électorale indépendante. Le **PDCI** obtient **32 sièges** et les indépendants **23**. La participation est de **35,04 %**.",
-   "pourquoi": "Le voisin ivoirien compte pour le concours : parti vainqueur, sièges et faible participation sont les trois repères.",
-   "aRetenir": "27 décembre 2025 · RHDP 197 sièges sur 255 · PDCI 32 · participation 35,04 %.",
-   "piege": "Ce sont des résultats provisoires proclamés le 29 décembre, avant validation définitive. Et 197, c'est le nombre de sièges, pas de circonscriptions.",
-   "source": {
-    "nom": "AIP, Agence ivoirienne de presse",
-    "url": "https://www.aip.ci/cote-divoire-aip-legislatives-2025-la-cei-publie-les-resultats-provisoires-avec-3504-de-participation/",
-    "mention": "Agence publique ivoirienne relayant la CEI."
-   }
-  },
-  {
-   "id": "2025-12-f15",
-   "zone": "region",
-   "categorie": "Politique et institutions",
-   "probabilite": 5,
-   "statut": "Résultats provisoires officiels",
-   "titre": "Guinée : Mamadi Doumbouya élu président avec 86,72 %",
-   "date": "2025-12-28",
-   "lieu": "Conakry (Guinée)",
-   "quoi": "La Guinée a tenu sa première élection présidentielle depuis le coup d'État de 2021. Le général **Mamadi Doumbouya**, au pouvoir depuis ce coup d'État, l'a emporté dès le premier tour avec **86,72 %** des voix, devant **Abdoulaye Yéro Baldé** à 6,59 %, selon les résultats provisoires de la Direction générale des élections annoncés le 30 décembre. Les principaux opposants n'avaient pas pu se présenter.",
-   "pourquoi": "C'est la sortie de transition guinéenne : un nom, une date et un score écrasant, avec la réserve sur l'inclusivité du scrutin.",
-   "aRetenir": "28 décembre 2025 · Mamadi Doumbouya élu · 86,72 % · premier tour.",
-   "piege": "Le scrutin a lieu le 28 décembre, les résultats provisoires sont annoncés le 30. Et Doumbouya était déjà au pouvoir : il passe de chef de transition à président élu.",
-   "source": {
-    "nom": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2025/12/30/guinea-coup-leader-mamdi-doumbouya-wins-presidential-election",
-    "mention": "Média international ; chiffres de la Direction générale des élections."
-   }
-  },
-  {
-   "id": "2025-12-f16",
-   "zone": "international",
-   "categorie": "Culture et société",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "Nobel de la paix : Maria Corina Machado absente, sa fille reçoit le prix",
-   "date": "2025-12-10",
-   "lieu": "Oslo (Norvège)",
-   "quoi": "Le prix Nobel de la paix 2025 revient à l'opposante vénézuélienne **Maria Corina Machado**, distinguée pour sa lutte pour une transition démocratique au Venezuela. Vivant cachée, elle n'a pas pu arriver à temps à Oslo : c'est sa fille, **Ana Corina Sosa**, qui a reçu le prix et lu son discours le **10 décembre**. Le prix avait été annoncé le **10 octobre**.",
-   "pourquoi": "Le Nobel de la paix tombe chaque année au concours : lauréate, pays, ville et particularité de l'absence sont à retenir.",
-   "aRetenir": "Maria Corina Machado · Venezuela · cérémonie le 10 décembre 2025 à Oslo · prix reçu par sa fille Ana Corina Sosa.",
-   "piege": "Ne confonds pas annonce du prix, le 10 octobre, et cérémonie de remise, le 10 décembre. Et ce n'est pas Machado qui a lu le discours, mais sa fille.",
-   "source": {
-    "nom": "AP via WAMC",
-    "url": "https://www.wamc.org/2025-12-10/the-daughter-of-venezuelas-machado-accepts-the-nobel-peace-prize-in-her-absence",
-    "mention": "Dépêche AP relayée."
-   }
-  },
-  {
-   "id": "2025-12-f17",
-   "zone": "international",
-   "categorie": "Économie et finances",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "La Fed baisse ses taux pour la troisième fois d'affilée",
-   "date": "2025-12-10",
-   "lieu": "Washington (États-Unis)",
-   "quoi": "La Réserve fédérale américaine a baissé son taux directeur d'un **quart de point**, pour la **troisième fois consécutive**, dans une fourchette de **3,50 % à 3,75 %**, au plus bas depuis 2022. La décision n'était pas unanime : deux responsables voulaient ne pas baisser, un voulait une baisse d'un demi-point.",
-   "pourquoi": "La Fed donne le ton de l'argent mondial : retiens le sens, l'ampleur et la fourchette, trois éléments faciles à questionner.",
-   "aRetenir": "10 décembre 2025 · baisse d'un quart de point · fourchette 3,50 %-3,75 % · troisième baisse d'affilée.",
-   "piege": "C'est une baisse, pas une hausse. Et un quart de point, c'est 0,25 point de pourcentage, pas 25 %.",
-   "source": {
-    "nom": "Le Temps avec l'AFP",
-    "url": "https://www.letemps.ch/economie/la-fed-reduit-ses-taux-d-interet-d-un-quart-de-point-troisieme-baisse-d-affilee-malgre-l-opposition-de-plusieurs-responsables",
-    "mention": "Dépêche AFP relayée ; décision recoupée par la Réserve fédérale."
-   }
-  },
-  {
-   "id": "2025-12-f18",
-   "zone": "international",
-   "categorie": "Politique et institutions",
-   "probabilite": 4,
-   "statut": "Confirmé",
-   "titre": "Chili : José Antonio Kast élu président au second tour",
-   "date": "2025-12-14",
-   "lieu": "Santiago (Chili)",
-   "quoi": "Le candidat de droite **José Antonio Kast** a remporté le second tour de la présidentielle chilienne avec environ **58 %** des voix, contre **42 %** pour **Jeannette Jara**, candidate de la coalition de gauche. Il succédera à **Gabriel Boric** et prendra ses fonctions en **mars 2026**, avec un programme centré sur la sécurité et l'immigration.",
-   "pourquoi": "C'est le basculement politique latino-américain du mois : vainqueur, vaincue, score et date de prise de fonction.",
-   "aRetenir": "14 décembre 2025 · José Antonio Kast élu · environ 58 % contre 42 % · fonctions en mars 2026.",
-   "piege": "Kast est élu en décembre 2025 mais ne gouverne qu'à partir de mars 2026. Au premier tour, c'est Jara qui était légèrement devant.",
-   "source": {
-    "nom": "Le Temps avec l'AFP",
-    "url": "https://www.letemps.ch/monde/le-candidat-d-extreme-droite-jose-antonio-kast-devient-le-nouveau-president-du-chili",
-    "mention": "Dépêche AFP relayée."
-   }
-  },
-  {
-   "id": "2025-12-f19",
-   "zone": "international",
-   "categorie": "Diplomatie",
-   "probabilite": 4,
-   "statut": "Confirmé, blocus annoncé",
-   "titre": "Venezuela : les États-Unis saisissent un pétrolier et annoncent un blocus",
-   "date": "2025-12-10",
-   "lieu": "Mer des Caraïbes",
-   "quoi": "Les États-Unis ont saisi le pétrolier **Skipper**, chargé de pétrole vénézuélien, au large du Venezuela, dans leur campagne de pression contre le président **Nicolás Maduro**. Caracas a dénoncé un acte de piraterie internationale. Le **16 décembre**, Donald Trump a annoncé un **blocus total** des pétroliers sanctionnés entrant ou sortant du Venezuela.",
-   "pourquoi": "C'est la crise internationale du mois, liée au Nobel de Machado : un navire saisi, un blocus annoncé, deux noms à retenir, Skipper et Maduro.",
-   "aRetenir": "10 décembre 2025 · pétrolier Skipper saisi · 16 décembre · blocus des pétroliers sanctionnés annoncé.",
-   "piege": "La saisie a lieu le 10 décembre ; le blocus est annoncé le 16, ce n'est pas le même jour. Et le navire, sous sanctions américaines, transportait du pétrole vénézuélien.",
-   "source": {
-    "nom": "CNN",
-    "url": "https://www.cnn.com/2025/12/10/politics/oil-tanker-seized-venezuela?cid=external-feeds_iluminar_meta",
-    "mention": "Média international ; recoupé par l'AP."
-   }
-  }
- ],
- "revision": [
-  {
-   "type": "Dates à retenir",
-   "cartes": [
+  "id": "2025-12",
+  "type": "mois",
+  "titre": "Décembre 2025",
+  "debut": "2025-12-01",
+  "fin": "2025-12-31",
+  "numero": null,
+  "essentiel": [
     {
-     "recto": "1er décembre 2025",
-     "verso": "Lancement de la carte d'identité biométrique AES au Burkina Faso"
+      "texte": "Sommet AES à Bamako le 23 décembre : Ibrahim Traoré prend la présidence tournante pour un an, quatre protocoles adoptés.",
+      "probabilite": 5
     },
     {
-     "recto": "7 décembre 2025",
-     "verso": "Tentative de coup d'État déjouée au Bénin"
+      "texte": "Bénin : tentative de coup d'État déjouée le 7 décembre, appui du Nigeria et troupes de la CEDEAO.",
+      "probabilite": 5
     },
     {
-     "recto": "11 décembre 2025",
-     "verso": "65e anniversaire de l'indépendance du Burkina Faso"
+      "texte": "Budget 2026 adopté le 27 décembre : 3 431,5 milliards de recettes, 3 918,3 de dépenses, déficit de 486,8 milliards.",
+      "probabilite": 5
     },
     {
-     "recto": "14 décembre 2025",
-     "verso": "68e sommet de la CEDEAO à Abuja ; Kast élu président du Chili"
+      "texte": "Campagne agricole : 7 142 484 tonnes de céréales, couverture des besoins à 126,6 %.",
+      "probabilite": 5
     },
     {
-     "recto": "17 décembre 2025",
-     "verso": "Bilan agricole, FSP renouvelé, Académie technologique actée"
+      "texte": "CHU de Pala inauguré à Bobo-Dioulasso le 24 décembre : 500 lits, plus de 70 milliards FCFA, partenariat avec la Chine.",
+      "probabilite": 5
     },
     {
-     "recto": "23 décembre 2025",
-     "verso": "Sommet AES à Bamako, Traoré président tournant"
-    },
-    {
-     "recto": "24 décembre 2025",
-     "verso": "CHU de Pala inauguré ; Étalons battent la Guinée équatoriale 2-1"
-    },
-    {
-     "recto": "27 décembre 2025",
-     "verso": "Budget 2026 adopté au Burkina ; législatives en Côte d'Ivoire"
-    },
-    {
-     "recto": "28 décembre 2025",
-     "verso": "Présidentielle en Guinée, Doumbouya élu"
-    },
-    {
-     "recto": "29 décembre 2025",
-     "verso": "Lancement Deenmousso Kalan Yiriwa à Ouahigouya"
+      "texte": "Carte d'identité biométrique AES lancée le 1er décembre : 3 500 FCFA, 10 ans, production de masse annoncée en janvier 2026.",
+      "probabilite": 4
     }
-   ]
-  },
-  {
-   "type": "Noms et fonctions",
-   "cartes": [
+  ],
+  "faits": [
     {
-     "recto": "Mahamadou Sana",
-     "verso": "Ministre de la Sécurité, remet la première CIB-AES"
+      "id": "2025-12-f01",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Lancement réalisé, production de masse annoncée",
+      "titre": "Carte d'identité biométrique AES : Traoré reçoit la première",
+      "date": "2025-12-01",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens l'idée simple : les trois pays de l'AES veulent une même carte d'identité pour circuler dans leur espace commun. Le capitaine **Ibrahim Traoré** a reçu la première **Carte d'identité biométrique AES (CIB-AES)** des mains du ministre de la Sécurité, **Mahamadou Sana**. Elle coûte **3 500 FCFA**, vaut **10 ans**, peut être délivrée dès **5 ans** et devient obligatoire à partir de **13 ans**. L'Office national d'identification devait lancer la production de masse en **janvier 2026**.",
+      "pourquoi": "C'est un fait d'intégration très questionnable : le sigle, le prix, la validité et les âges se prêtent bien aux QCM. Comprends la logique : un document commun pour un espace commun.",
+      "aRetenir": "1er décembre 2025 · CIB-AES · 3 500 FCFA · 10 ans · dès 5 ans, obligatoire à 13 ans · production de masse annoncée en janvier 2026.",
+      "piege": "Ne confonds pas lancement et production de masse : la première carte est remise le 1er décembre, la production pour tous est annoncée pour janvier 2026. La CNIB actuelle reste valable pendant la transition, jusqu'en janvier 2031. Et ce n'est pas le passeport AES, lancé plus tôt.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/01/04/retro-2025-carte-et-passeport-aes-larsenal-identitaire-de-lespace-sahelien-operationnel/",
+        "mention": "Rétrospective Sidwaya du lancement du 1er décembre 2025 ; recoupé par Minute.bf et l'AIB."
+      }
     },
     {
-     "recto": "Ka Cora",
-     "verso": "Chanteuse burkinabè, Prix SICA 2025 à Malabo"
+      "id": "2025-12-f02",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 3,
+      "statut": "Confirmé",
+      "titre": "Ka Cora couronnée au Festival SICA en Guinée équatoriale",
+      "date": "2025-12-03",
+      "lieu": "Ouagadougou",
+      "quoi": "La chanteuse burkinabè **Ka Cora**, de son vrai nom Reine Ka Cora Alobou, est rentrée de **Malabo**, en Guinée équatoriale, avec le **Prix SICA des Arts et de la Culture**. La **19e édition** du Festival des Stars de l'Intégration Culturelle Africaine s'y est tenue du **24 au 30 novembre 2025**. Elle y a présenté ses titres **Adjikogo** et **Galagala**, enracinés dans le terroir kassena.",
+      "pourquoi": "La culture burkinabè qui gagne à l'étranger, c'est le genre de fait qu'un examinateur aime : un nom, un prix, un pays, une édition.",
+      "aRetenir": "Ka Cora · Prix SICA des Arts et de la Culture · 19e édition · Malabo, Guinée équatoriale · retour le 3 décembre 2025.",
+      "piege": "Le festival a eu lieu fin novembre à Malabo ; le 3 décembre, c'est la date de son retour triomphal à Ouagadougou.",
+      "source": {
+        "nom": "Infos Culture du Faso",
+        "url": "https://www.infosculturedufaso.net/ka-cora-fierte-nationale-brille-au-festival-sica-guinee-equatoriale-2025/",
+        "mention": "Média culturel burkinabè ; recoupé par Queen Mafa."
+      }
     },
     {
-     "recto": "Patrice Talon",
-     "verso": "Président du Bénin, visé par le putsch manqué du 7 décembre"
+      "id": "2025-12-f03",
+      "zone": "burkina",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "11-Décembre 2025 : 65e anniversaire sous le signe de la souveraineté",
+      "date": "2025-12-11",
+      "lieu": "Ouagadougou",
+      "quoi": "Le Burkina Faso a commémoré le **65e anniversaire** de son accession à l'indépendance, dans les régions, avec remises de décorations. Le thème retenu dit l'ambiance du moment : **« Sacrifice de nos martyrs, flamme de notre résistance : ensemble pour une souveraineté totale et assumée »**. À Ouagadougou, **222 personnes** du Kadiogo ont été distinguées.",
+      "pourquoi": "Le 11-Décembre revient souvent au concours : retiens l'année, le numéro de l'anniversaire et le thème, qui résume le discours officiel de souveraineté.",
+      "aRetenir": "11 décembre 2025 · 65e anniversaire · thème : sacrifice des martyrs, souveraineté totale et assumée.",
+      "piege": "Piège classique : la fête nationale est le 11 décembre, mais l'indépendance a été proclamée le 5 août 1960. Le 65e anniversaire se compte depuis 1960.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2025/12/12/commemoration-du-11-decembre-2025-la-region-du-kadiogo-honore-222-personnes/",
+        "mention": "Quotidien public ; thème recoupé dans plusieurs régions."
+      }
     },
     {
-     "recto": "Pascal Tigri",
-     "verso": "Meneur annoncé des putschistes béninois"
+      "id": "2025-12-f04",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 5,
+      "statut": "Résultats provisoires officiels",
+      "titre": "Campagne agricole 2025/2026 : 7,14 millions de tonnes de céréales",
+      "date": "2025-12-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Comprends d'abord le sens du chiffre : le pays a récolté plus de céréales que l'année d'avant. Le Conseil des ministres a annoncé une production céréalière provisoire de **7 142 484 tonnes**, en hausse de **17,63 %** par rapport à la campagne précédente et de **37,19 %** par rapport à la moyenne des cinq dernières années. Le taux de couverture des besoins céréaliers atteint **126,6 %**, contre 111,5 % l'année précédente.",
+      "pourquoi": "C'est le bilan agricole de référence de l'année : un gros chiffre rond à retenir, 7,14 millions de tonnes, et une couverture au-dessus de 100 %, donc des besoins couverts sur le papier.",
+      "aRetenir": "17 décembre 2025 · 7 142 484 tonnes de céréales · +17,63 % sur un an · couverture des besoins 126,6 %.",
+      "piege": "Ce sont des résultats provisoires annoncés en Conseil des ministres, pas encore les chiffres définitifs. Et 126,6 % est le taux de couverture, pas la hausse de production.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
+        "mention": "Compte rendu officiel relayé ; chiffres recoupés par plusieurs médias."
+      }
     },
     {
-     "recto": "Julius Maada Bio",
-     "verso": "Président en exercice de la CEDEAO, président de la Sierra Leone"
+      "id": "2025-12-f05",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 5,
+      "statut": "Décision officielle, effet annoncé",
+      "titre": "Fonds de soutien patriotique renouvelé pour 2026",
+      "date": "2025-12-17",
+      "lieu": "Ouagadougou",
+      "quoi": "Le **Fonds de soutien patriotique (FSP)**, créé le **23 janvier 2023** pour financer la lutte contre le terrorisme, est renouvelé pour **une année supplémentaire à compter du 1er janvier 2026**. Le Conseil des ministres l'a décidé après trois années de mise en œuvre, le fonds ayant déjà été reconduit en 2024 et 2025.",
+      "pourquoi": "Le FSP est un sigle que tu dois connaître : son origine, son rôle dans l'effort de guerre et ses renouvellements annuels sont très questionnables.",
+      "aRetenir": "FSP créé le 23 janvier 2023 · renouvelé le 17 décembre 2025 · effet au 1er janvier 2026, pour un an.",
+      "piege": "Ne confonds pas la date de décision, 17 décembre 2025, et la date d'effet, 1er janvier 2026. Le fonds n'est pas créé en décembre 2025, il est renouvelé.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
+        "mention": "Compte rendu officiel relayé."
+      }
     },
     {
-     "recto": "Mamadi Doumbouya",
-     "verso": "Président élu de Guinée, 86,72 %"
+      "id": "2025-12-f06",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Décision officielle, construction annoncée",
+      "titre": "Académie technologique du Faso : le chantier de Pabré acté",
+      "date": "2025-12-17",
+      "lieu": "Pabré",
+      "quoi": "Le Conseil des ministres a adopté le rapport de construction de l'**Académie technologique du Faso**, sur environ **60 hectares** dans la commune rurale de **Pabré**. La première phase coûte **37 369 648 089 FCFA**, financée par le budget de l'État, pour former des ingénieurs en métallurgie, énergie, nucléaire, aéronautique, digital et cybersécurité, entre autres.",
+      "pourquoi": "C'est le projet d'école d'ingénieurs du pays : retiens le lieu, la superficie et le coût de la première phase, trois chiffres faciles à questionner.",
+      "aRetenir": "Pabré · 60 hectares · première phase 37,37 milliards FCFA · budget de l'État.",
+      "piege": "En décembre 2025, c'est la décision de construction qui est actée, pas l'ouverture de l'académie ni l'arrivée des étudiants.",
+      "source": {
+        "nom": "Compte rendu du Conseil des ministres via LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-17-decembre-2025",
+        "mention": "Compte rendu officiel relayé."
+      }
     },
     {
-     "recto": "Maria Corina Machado",
-     "verso": "Nobel de la paix 2025, opposante vénézuélienne"
+      "id": "2025-12-f07",
+      "zone": "burkina",
+      "categorie": "Santé",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "CHU de Pala inauguré à Bobo-Dioulasso : 500 lits",
+      "date": "2025-12-24",
+      "lieu": "Bobo-Dioulasso",
+      "quoi": "Le capitaine **Ibrahim Traoré** a inauguré le **Centre hospitalier universitaire (CHU) de Pala** et son centre de radiothérapie. L'hôpital compte **500 lits**, **90 salles de consultation** et un plateau d'imagerie moderne avec IRM et scanner. Il a coûté **plus de 70 milliards FCFA** et il est le fruit du partenariat avec la **Chine**. Neuf autres CHU de haut standing ont été annoncés.",
+      "pourquoi": "Un hôpital de cette taille hors de la capitale, c'est un fait majeur de santé : lieu, lits, coût et partenaire sont les quatre points à retenir.",
+      "aRetenir": "24 décembre 2025 · Bobo-Dioulasso, Pala · 500 lits · plus de 70 milliards FCFA · partenariat avec la Chine.",
+      "piege": "La première pierre date de 2020, sous un autre gouvernement ; décembre 2025, c'est l'inauguration. Et les neuf autres CHU sont annoncés, pas construits.",
+      "source": {
+        "nom": "Présidence du Faso",
+        "url": "https://www.presidencedufaso.bf/amelioration-de-loffre-et-de-la-qualite-des-soins-de-sante/",
+        "mention": "Source officielle ; recoupé par Sidwaya et Burkina24."
+      }
     },
     {
-     "recto": "Ana Corina Sosa",
-     "verso": "Fille de Machado, reçoit le Nobel en son absence"
+      "id": "2025-12-f08",
+      "zone": "burkina",
+      "categorie": "Sport",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "CAN 2025 : les Étalons renversent la Guinée équatoriale 2-1",
+      "date": "2025-12-24",
+      "lieu": "Casablanca (Maroc)",
+      "quoi": "Menés **0-1** à la 85e minute par un but de **Marvin Anieboh**, les Étalons ont renversé la Guinée équatoriale dans le temps additionnel : égalisation de **Georgi Minoungou**, puis tête victorieuse d'**Edmond Tapsoba**. Score final **2-1**, au stade Mohammed V de **Casablanca**, pour leur entrée dans la CAN 2025 au Maroc.",
+      "pourquoi": "Un retournement pareil marque les esprits et les QCM de sport : score, adversaire, buteurs et lieu suffisent.",
+      "aRetenir": "24 décembre 2025 · Burkina Faso 2-1 Guinée équatoriale · Minoungou et Tapsoba buteurs · Casablanca.",
+      "piege": "Les Étalons n'ont pas mené au score : ils étaient menés jusqu'au temps additionnel. Et la CAN se joue au Maroc, pas au Burkina.",
+      "source": {
+        "nom": "Actualité.bf",
+        "url": "https://www.actualite.bf/can-2025-le-burkina-faso-renverse-la-guinee-equatoriale-au-bout-du-suspense-2-1/",
+        "mention": "Média burkinabè ; score et buteurs recoupés par Burkina24 et Anadolu."
+      }
     },
     {
-     "recto": "José Antonio Kast",
-     "verso": "Président élu du Chili"
+      "id": "2025-12-f09",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Confirmé, prévisions budgétaires",
+      "titre": "Budget 2026 adopté : 3 431,5 milliards de recettes prévues",
+      "date": "2025-12-27",
+      "lieu": "Ouagadougou",
+      "quoi": "L'Assemblée législative de transition a adopté la loi de finances 2026. Retiens le trio de chiffres : **3 431,5 milliards FCFA** de recettes prévues, **3 918,3 milliards** de dépenses, donc un déficit de **486,8 milliards**, soit **2,6 % du PIB**. Le ministre de l'Économie et des Finances est **Aboubakar Nacanabo** et la séance était présidée par **Ousmane Bougouma**.",
+      "pourquoi": "Le budget de l'État est un classique de concours : recettes, dépenses, déficit et noms des deux responsables.",
+      "aRetenir": "27 décembre 2025 · recettes 3 431,5 milliards · dépenses 3 918,3 milliards · déficit 486,8 milliards, 2,6 % du PIB.",
+      "piege": "Ne confonds pas recettes et dépenses : les dépenses sont le chiffre le plus grand, d'où le déficit. Ce sont des prévisions pour 2026, pas des résultats.",
+      "source": {
+        "nom": "Assemblée législative de transition",
+        "url": "https://www.an.bf/528",
+        "mention": "Source officielle de l'Assemblée ; chiffres recoupés par Sidwaya."
+      }
     },
     {
-     "recto": "Boubakar Savadogo",
-     "verso": "Ministre de l'Enseignement secondaire, lance Deenmousso Kalan Yiriwa"
+      "id": "2025-12-f10",
+      "zone": "burkina",
+      "categorie": "Éducation",
+      "probabilite": 4,
+      "statut": "Lancement réalisé, appuis annoncés",
+      "titre": "Éducation des filles : le projet Deenmousso Kalan Yiriwa lancé",
+      "date": "2025-12-29",
+      "lieu": "Ouahigouya",
+      "quoi": "Le ministre de l'Enseignement secondaire, **Boubakar Savadogo**, a lancé à Ouahigouya le sous-projet **« Deenmousso Kalan Yiriwa »**, dans le programme régional **SWEDD+**, pour garder les filles à l'école. Les appuis annoncés sont concrets : **108 000 filles** recevront des kits scolaires, **135 000** des cours d'appui, **5 400** des vélos et **16 875** des subventions d'hébergement, dans **12 régions**.",
+      "pourquoi": "C'est un fait d'éducation chiffré et nommé : le nom du projet, le programme SWEDD+ et la ville de lancement sont à retenir.",
+      "aRetenir": "29 décembre 2025 · Ouahigouya · Deenmousso Kalan Yiriwa · SWEDD+ · 12 régions.",
+      "piege": "Les kits, vélos et cours d'appui sont des appuis annoncés au lancement, pas encore des résultats comptés.",
+      "source": {
+        "nom": "Burkina24",
+        "url": "https://burkina24.com/2025/12/29/education-des-filles-au-burkina-faso-le-projet-deenmousso-kalan-yiriwa-officiellement-lance-a-ouahigouya/",
+        "mention": "Média burkinabè reconnu."
+      }
+    },
+    {
+      "id": "2025-12-f11",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Bénin : tentative de coup d'État déjouée le 7 décembre",
+      "date": "2025-12-07",
+      "lieu": "Cotonou (Bénin)",
+      "quoi": "Des militaires du **Comité militaire pour la refondation**, menés par le lieutenant-colonel **Pascal Tigri**, ont annoncé à la télévision la destitution du président **Patrice Talon**. Quelques heures plus tard, le gouvernement a annoncé le putsch déjoué. À la demande du Bénin, le **Nigeria** a mené des frappes, et la **CEDEAO** a ordonné le déploiement immédiat d'éléments de sa **Force en attente**, avec des contingents annoncés du Nigeria, de la Sierra Leone, de la Côte d'Ivoire et du Ghana, pour préserver l'ordre constitutionnel.",
+      "pourquoi": "C'est le fait politique régional du mois : un coup d'État manqué dans un pays réputé stable, et une intervention régionale rapide, du jamais vu sous cette forme.",
+      "aRetenir": "7 décembre 2025 · Cotonou · Patrice Talon visé · Pascal Tigri meneur annoncé · frappes nigérianes · déploiement CEDEAO ordonné.",
+      "piege": "Le coup d'État a échoué le jour même : Talon est resté au pouvoir. Ne confonds pas avec le coup d'État réussi de Guinée-Bissau fin novembre.",
+      "source": {
+        "nom": "SRTB, télévision publique du Bénin",
+        "url": "https://srtb.bj/coup-detat-dejoue-du-7-decembre-le-fil-des-evenements-selon-le-gouvernement/",
+        "mention": "Récit officiel du gouvernement béninois ; recoupé par l'AFP."
+      }
+    },
+    {
+      "id": "2025-12-f12",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "CEDEAO : 68e sommet à Abuja sous le signe de la tolérance zéro",
+      "date": "2025-12-14",
+      "lieu": "Abuja (Nigeria)",
+      "quoi": "Les chefs d'État de la CEDEAO ont tenu leur **68e session ordinaire** à Abuja, sous la présidence de **Julius Maada Bio**, président de la Sierra Leone. Ils ont condamné la tentative de coup d'État au Bénin et le coup d'État en Guinée-Bissau, exigé une transition courte et inclusive à Bissau, et chargé la Commission de renforcer la **Force en attente** de la CEDEAO.",
+      "pourquoi": "Retiens le numéro de session, la ville, le président en exercice et la doctrine affichée : tolérance zéro pour les coups d'État.",
+      "aRetenir": "14 décembre 2025 · Abuja · 68e session · Julius Maada Bio président en exercice.",
+      "piege": "Le sommet se tient à Abuja au Nigeria, mais le président en exercice de la CEDEAO est le Sierra-Léonais Julius Maada Bio, pas le président nigérian.",
+      "source": {
+        "nom": "CEDEAO",
+        "url": "https://www.ecowas.int/les-chefs-detat-de-la-cedeao-reaffirment-leur-engagement-en-faveur-de-la-democratie-de-la-paix-et-de-la-stabilite-regionale-lors-de-leur-68e-sommet-a-abuja/?lang=fr",
+        "mention": "Source officielle de la CEDEAO."
+      }
+    },
+    {
+      "id": "2025-12-f13",
+      "zone": "region",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé",
+      "titre": "Sommet AES à Bamako : Traoré prend la présidence tournante",
+      "date": "2025-12-23",
+      "lieu": "Bamako (Mali)",
+      "quoi": "La **2e session ordinaire** du Collège des chefs d'État de l'AES a réuni à Bamako **Assimi Goïta**, **Ibrahim Traoré** et **Abdourahamane Tiani**. Quatre protocoles additionnels ont été adoptés : défense et sécurité, coordination diplomatique, développement, sessions confédérales des parlements. Le capitaine **Ibrahim Traoré** a été désigné président tournant de la Confédération pour **un an**, en succession d'Assimi Goïta.",
+      "pourquoi": "C'est le sommet qui fait passer l'AES à l'an II, avec un Burkinabè à sa tête : date, ville, protocoles et présidence tournante sont très questionnables.",
+      "aRetenir": "23 décembre 2025 · Bamako · 2e session · 4 protocoles · Traoré président tournant pour un an.",
+      "piege": "Ne confonds pas les deux sessions : la première s'est tenue à Niamey le 6 juillet 2024, la deuxième à Bamako le 23 décembre 2025. Et Traoré est désigné président tournant pour un an, il ne devient pas président du Mali ou du Niger.",
+      "source": {
+        "nom": "AMAP, agence malienne de presse",
+        "url": "https://amap.ml/2025/12/23/le-sommet-de-la-confederation-des-etats-du-sahel-confie-au-capitaine-ibrahim-traore-la-presidence-tournante-communique-final/",
+        "mention": "Compte rendu du communiqué final ; recoupé par plusieurs médias régionaux."
+      }
+    },
+    {
+      "id": "2025-12-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Résultats provisoires officiels",
+      "titre": "Côte d'Ivoire : le RHDP remporte les législatives avec 197 sièges",
+      "date": "2025-12-27",
+      "lieu": "Abidjan (Côte d'Ivoire)",
+      "quoi": "Aux élections législatives, le **RHDP**, parti du président **Alassane Ouattara**, a remporté **197 sièges sur 255** à l'Assemblée nationale, selon les résultats provisoires de la Commission électorale indépendante. Le **PDCI** obtient **32 sièges** et les indépendants **23**. La participation est de **35,04 %**.",
+      "pourquoi": "Le voisin ivoirien compte pour le concours : parti vainqueur, sièges et faible participation sont les trois repères.",
+      "aRetenir": "27 décembre 2025 · RHDP 197 sièges sur 255 · PDCI 32 · participation 35,04 %.",
+      "piege": "Ce sont des résultats provisoires proclamés le 29 décembre, avant validation définitive. Et 197, c'est le nombre de sièges, pas de circonscriptions.",
+      "source": {
+        "nom": "AIP, Agence ivoirienne de presse",
+        "url": "https://www.aip.ci/cote-divoire-aip-legislatives-2025-la-cei-publie-les-resultats-provisoires-avec-3504-de-participation/",
+        "mention": "Agence publique ivoirienne relayant la CEI."
+      }
+    },
+    {
+      "id": "2025-12-f15",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Résultats provisoires officiels",
+      "titre": "Guinée : Mamadi Doumbouya élu président avec 86,72 %",
+      "date": "2025-12-28",
+      "lieu": "Conakry (Guinée)",
+      "quoi": "La Guinée a tenu sa première élection présidentielle depuis le coup d'État de 2021. Le général **Mamadi Doumbouya**, au pouvoir depuis ce coup d'État, l'a emporté dès le premier tour avec **86,72 %** des voix, devant **Abdoulaye Yéro Baldé** à 6,59 %, selon les résultats provisoires de la Direction générale des élections annoncés le 30 décembre. Les principaux opposants n'avaient pas pu se présenter.",
+      "pourquoi": "C'est la sortie de transition guinéenne : un nom, une date et un score écrasant, avec la réserve sur l'inclusivité du scrutin.",
+      "aRetenir": "28 décembre 2025 · Mamadi Doumbouya élu · 86,72 % · premier tour.",
+      "piege": "Le scrutin a lieu le 28 décembre, les résultats provisoires sont annoncés le 30. Et Doumbouya était déjà au pouvoir : il passe de chef de transition à président élu.",
+      "source": {
+        "nom": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/12/30/guinea-coup-leader-mamdi-doumbouya-wins-presidential-election",
+        "mention": "Média international ; chiffres de la Direction générale des élections."
+      }
+    },
+    {
+      "id": "2025-12-f16",
+      "zone": "international",
+      "categorie": "Culture et société",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Nobel de la paix : Maria Corina Machado absente, sa fille reçoit le prix",
+      "date": "2025-12-10",
+      "lieu": "Oslo (Norvège)",
+      "quoi": "Le prix Nobel de la paix 2025 revient à l'opposante vénézuélienne **Maria Corina Machado**, distinguée pour sa lutte pour une transition démocratique au Venezuela. Vivant cachée, elle n'a pas pu arriver à temps à Oslo : c'est sa fille, **Ana Corina Sosa**, qui a reçu le prix et lu son discours le **10 décembre**. Le prix avait été annoncé le **10 octobre**.",
+      "pourquoi": "Le Nobel de la paix tombe chaque année au concours : lauréate, pays, ville et particularité de l'absence sont à retenir.",
+      "aRetenir": "Maria Corina Machado · Venezuela · cérémonie le 10 décembre 2025 à Oslo · prix reçu par sa fille Ana Corina Sosa.",
+      "piege": "Ne confonds pas annonce du prix, le 10 octobre, et cérémonie de remise, le 10 décembre. Et ce n'est pas Machado qui a lu le discours, mais sa fille.",
+      "source": {
+        "nom": "AP via WAMC",
+        "url": "https://www.wamc.org/2025-12-10/the-daughter-of-venezuelas-machado-accepts-the-nobel-peace-prize-in-her-absence",
+        "mention": "Dépêche AP relayée."
+      }
+    },
+    {
+      "id": "2025-12-f17",
+      "zone": "international",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "La Fed baisse ses taux pour la troisième fois d'affilée",
+      "date": "2025-12-10",
+      "lieu": "Washington (États-Unis)",
+      "quoi": "La Réserve fédérale américaine a baissé son taux directeur d'un **quart de point**, pour la **troisième fois consécutive**, dans une fourchette de **3,50 % à 3,75 %**, au plus bas depuis 2022. La décision n'était pas unanime : deux responsables voulaient ne pas baisser, un voulait une baisse d'un demi-point.",
+      "pourquoi": "La Fed donne le ton de l'argent mondial : retiens le sens, l'ampleur et la fourchette, trois éléments faciles à questionner.",
+      "aRetenir": "10 décembre 2025 · baisse d'un quart de point · fourchette 3,50 %-3,75 % · troisième baisse d'affilée.",
+      "piege": "C'est une baisse, pas une hausse. Et un quart de point, c'est 0,25 point de pourcentage, pas 25 %.",
+      "source": {
+        "nom": "Le Temps avec l'AFP",
+        "url": "https://www.letemps.ch/economie/la-fed-reduit-ses-taux-d-interet-d-un-quart-de-point-troisieme-baisse-d-affilee-malgre-l-opposition-de-plusieurs-responsables",
+        "mention": "Dépêche AFP relayée ; décision recoupée par la Réserve fédérale."
+      }
+    },
+    {
+      "id": "2025-12-f18",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé",
+      "titre": "Chili : José Antonio Kast élu président au second tour",
+      "date": "2025-12-14",
+      "lieu": "Santiago (Chili)",
+      "quoi": "Le candidat de droite **José Antonio Kast** a remporté le second tour de la présidentielle chilienne avec environ **58 %** des voix, contre **42 %** pour **Jeannette Jara**, candidate de la coalition de gauche. Il succédera à **Gabriel Boric** et prendra ses fonctions en **mars 2026**, avec un programme centré sur la sécurité et l'immigration.",
+      "pourquoi": "C'est le basculement politique latino-américain du mois : vainqueur, vaincue, score et date de prise de fonction.",
+      "aRetenir": "14 décembre 2025 · José Antonio Kast élu · environ 58 % contre 42 % · fonctions en mars 2026.",
+      "piege": "Kast est élu en décembre 2025 mais ne gouverne qu'à partir de mars 2026. Au premier tour, c'est Jara qui était légèrement devant.",
+      "source": {
+        "nom": "Le Temps avec l'AFP",
+        "url": "https://www.letemps.ch/monde/le-candidat-d-extreme-droite-jose-antonio-kast-devient-le-nouveau-president-du-chili",
+        "mention": "Dépêche AFP relayée."
+      }
+    },
+    {
+      "id": "2025-12-f19",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Confirmé, blocus annoncé",
+      "titre": "Venezuela : les États-Unis saisissent un pétrolier et annoncent un blocus",
+      "date": "2025-12-10",
+      "lieu": "Mer des Caraïbes",
+      "quoi": "Les États-Unis ont saisi le pétrolier **Skipper**, chargé de pétrole vénézuélien, au large du Venezuela, dans leur campagne de pression contre le président **Nicolás Maduro**. Caracas a dénoncé un acte de piraterie internationale. Le **16 décembre**, Donald Trump a annoncé un **blocus total** des pétroliers sanctionnés entrant ou sortant du Venezuela.",
+      "pourquoi": "C'est la crise internationale du mois, liée au Nobel de Machado : un navire saisi, un blocus annoncé, deux noms à retenir, Skipper et Maduro.",
+      "aRetenir": "10 décembre 2025 · pétrolier Skipper saisi · 16 décembre · blocus des pétroliers sanctionnés annoncé.",
+      "piege": "La saisie a lieu le 10 décembre ; le blocus est annoncé le 16, ce n'est pas le même jour. Et le navire, sous sanctions américaines, transportait du pétrole vénézuélien.",
+      "source": {
+        "nom": "CNN",
+        "url": "https://www.cnn.com/2025/12/10/politics/oil-tanker-seized-venezuela?cid=external-feeds_iluminar_meta",
+        "mention": "Média international ; recoupé par l'AP."
+      }
     }
-   ]
-  },
-  {
-   "type": "Chiffres à retenir",
-   "cartes": [
+  ],
+  "revision": [
     {
-     "recto": "3 500 FCFA",
-     "verso": "Prix de la carte d'identité biométrique AES, valable 10 ans"
+      "type": "Dates à retenir",
+      "cartes": [
+        {
+          "recto": "1er décembre 2025",
+          "verso": "Lancement de la carte d'identité biométrique AES au Burkina Faso"
+        },
+        {
+          "recto": "7 décembre 2025",
+          "verso": "Tentative de coup d'État déjouée au Bénin"
+        },
+        {
+          "recto": "11 décembre 2025",
+          "verso": "65e anniversaire de l'indépendance du Burkina Faso"
+        },
+        {
+          "recto": "14 décembre 2025",
+          "verso": "68e sommet de la CEDEAO à Abuja ; Kast élu président du Chili"
+        },
+        {
+          "recto": "17 décembre 2025",
+          "verso": "Bilan agricole, FSP renouvelé, Académie technologique actée"
+        },
+        {
+          "recto": "23 décembre 2025",
+          "verso": "Sommet AES à Bamako, Traoré président tournant"
+        },
+        {
+          "recto": "24 décembre 2025",
+          "verso": "CHU de Pala inauguré ; Étalons battent la Guinée équatoriale 2-1"
+        },
+        {
+          "recto": "27 décembre 2025",
+          "verso": "Budget 2026 adopté au Burkina ; législatives en Côte d'Ivoire"
+        },
+        {
+          "recto": "28 décembre 2025",
+          "verso": "Présidentielle en Guinée, Doumbouya élu"
+        },
+        {
+          "recto": "29 décembre 2025",
+          "verso": "Lancement Deenmousso Kalan Yiriwa à Ouahigouya"
+        }
+      ]
     },
     {
-     "recto": "7 142 484 tonnes",
-     "verso": "Production céréalière provisoire 2025/2026 du Burkina Faso"
+      "type": "Noms et fonctions",
+      "cartes": [
+        {
+          "recto": "Mahamadou Sana",
+          "verso": "Ministre de la Sécurité, remet la première CIB-AES"
+        },
+        {
+          "recto": "Ka Cora",
+          "verso": "Chanteuse burkinabè, Prix SICA 2025 à Malabo"
+        },
+        {
+          "recto": "Patrice Talon",
+          "verso": "Président du Bénin, visé par le putsch manqué du 7 décembre"
+        },
+        {
+          "recto": "Pascal Tigri",
+          "verso": "Meneur annoncé des putschistes béninois"
+        },
+        {
+          "recto": "Julius Maada Bio",
+          "verso": "Président en exercice de la CEDEAO, président de la Sierra Leone"
+        },
+        {
+          "recto": "Mamadi Doumbouya",
+          "verso": "Président élu de Guinée, 86,72 %"
+        },
+        {
+          "recto": "Maria Corina Machado",
+          "verso": "Nobel de la paix 2025, opposante vénézuélienne"
+        },
+        {
+          "recto": "Ana Corina Sosa",
+          "verso": "Fille de Machado, reçoit le Nobel en son absence"
+        },
+        {
+          "recto": "José Antonio Kast",
+          "verso": "Président élu du Chili"
+        },
+        {
+          "recto": "Boubakar Savadogo",
+          "verso": "Ministre de l'Enseignement secondaire, lance Deenmousso Kalan Yiriwa"
+        }
+      ]
     },
     {
-     "recto": "126,6 %",
-     "verso": "Taux de couverture des besoins céréaliers"
+      "type": "Chiffres à retenir",
+      "cartes": [
+        {
+          "recto": "3 500 FCFA",
+          "verso": "Prix de la carte d'identité biométrique AES, valable 10 ans"
+        },
+        {
+          "recto": "7 142 484 tonnes",
+          "verso": "Production céréalière provisoire 2025/2026 du Burkina Faso"
+        },
+        {
+          "recto": "126,6 %",
+          "verso": "Taux de couverture des besoins céréaliers"
+        },
+        {
+          "recto": "37,37 milliards FCFA",
+          "verso": "Première phase de l'Académie technologique du Faso à Pabré"
+        },
+        {
+          "recto": "500 lits",
+          "verso": "Capacité du CHU de Pala à Bobo-Dioulasso"
+        },
+        {
+          "recto": "3 431,5 milliards FCFA",
+          "verso": "Recettes prévues du budget 2026 du Burkina Faso"
+        },
+        {
+          "recto": "486,8 milliards FCFA",
+          "verso": "Déficit prévu du budget 2026, 2,6 % du PIB"
+        },
+        {
+          "recto": "197 sièges sur 255",
+          "verso": "RHDP aux législatives ivoiriennes"
+        },
+        {
+          "recto": "86,72 %",
+          "verso": "Score de Mamadi Doumbouya en Guinée"
+        },
+        {
+          "recto": "3,50 %-3,75 %",
+          "verso": "Fourchette des taux de la Fed après la baisse de décembre"
+        }
+      ]
     },
     {
-     "recto": "37,37 milliards FCFA",
-     "verso": "Première phase de l'Académie technologique du Faso à Pabré"
-    },
-    {
-     "recto": "500 lits",
-     "verso": "Capacité du CHU de Pala à Bobo-Dioulasso"
-    },
-    {
-     "recto": "3 431,5 milliards FCFA",
-     "verso": "Recettes prévues du budget 2026 du Burkina Faso"
-    },
-    {
-     "recto": "486,8 milliards FCFA",
-     "verso": "Déficit prévu du budget 2026, 2,6 % du PIB"
-    },
-    {
-     "recto": "197 sièges sur 255",
-     "verso": "RHDP aux législatives ivoiriennes"
-    },
-    {
-     "recto": "86,72 %",
-     "verso": "Score de Mamadi Doumbouya en Guinée"
-    },
-    {
-     "recto": "3,50 %-3,75 %",
-     "verso": "Fourchette des taux de la Fed après la baisse de décembre"
+      "type": "Pièges et confusions",
+      "cartes": [
+        {
+          "recto": "11 décembre ou 5 août ?",
+          "verso": "Fête nationale le 11 décembre, indépendance proclamée le 5 août 1960"
+        },
+        {
+          "recto": "Lancement ou production de masse ?",
+          "verso": "CIB-AES lancée le 1er décembre 2025, production de masse annoncée en janvier 2026"
+        },
+        {
+          "recto": "Décision ou effet du FSP ?",
+          "verso": "Renouvelé le 17 décembre 2025, effet au 1er janvier 2026"
+        },
+        {
+          "recto": "Recettes ou dépenses ?",
+          "verso": "Budget 2026 : recettes 3 431,5 milliards, dépenses 3 918,3 milliards"
+        },
+        {
+          "recto": "Résultats provisoires ou définitifs ?",
+          "verso": "Législatives ivoiriennes et présidentielle guinéenne : provisoires en décembre"
+        },
+        {
+          "recto": "Annonce ou cérémonie du Nobel ?",
+          "verso": "Prix annoncé le 10 octobre, remis le 10 décembre à la fille de Machado"
+        },
+        {
+          "recto": "Élu ou en fonction ?",
+          "verso": "Kast élu le 14 décembre 2025, en fonction en mars 2026"
+        },
+        {
+          "recto": "Saisie ou blocus ?",
+          "verso": "Pétrolier Skipper saisi le 10 décembre, blocus annoncé ensuite"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "type": "Pièges et confusions",
-   "cartes": [
+  ],
+  "qcm": [
     {
-     "recto": "11 décembre ou 5 août ?",
-     "verso": "Fête nationale le 11 décembre, indépendance proclamée le 5 août 1960"
+      "id": "2025-12-q01",
+      "zone": "burkina",
+      "question": "Combien coûte la Carte d'identité biométrique AES lancée au Burkina Faso le 1er décembre 2025 ?",
+      "propositions": [
+        "2 500 FCFA",
+        "5 000 FCFA",
+        "10 000 FCFA",
+        "3 500 FCFA"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "La CIB-AES coûte 3 500 FCFA. Ce ne sont pas les prix annoncés au lancement."
     },
     {
-     "recto": "Lancement ou production de masse ?",
-     "verso": "CIB-AES lancée le 1er décembre 2025, production de masse annoncée en janvier 2026"
+      "id": "2025-12-q02",
+      "zone": "burkina",
+      "question": "À propos de la CIB-AES, quelles affirmations sont justes ?",
+      "propositions": [
+        "Elle est valable 10 ans",
+        "Elle devient obligatoire à partir de 13 ans",
+        "Elle est gratuite",
+        "La production de masse a commencé le 1er décembre 2025"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B : validité de 10 ans, obligatoire dès 13 ans. C : elle coûte 3 500 FCFA. D : la production de masse était annoncée pour janvier 2026."
     },
     {
-     "recto": "Décision ou effet du FSP ?",
-     "verso": "Renouvelé le 17 décembre 2025, effet au 1er janvier 2026"
+      "id": "2025-12-q03",
+      "zone": "burkina",
+      "question": "Dans quelle ville Ka Cora a-t-elle remporté le Prix SICA des Arts et de la Culture en 2025 ?",
+      "propositions": [
+        "Cotonou",
+        "Malabo",
+        "Dakar",
+        "Abidjan"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Le festival SICA 2025 s'est tenu à Malabo, en Guinée équatoriale."
     },
     {
-     "recto": "Recettes ou dépenses ?",
-     "verso": "Budget 2026 : recettes 3 431,5 milliards, dépenses 3 918,3 milliards"
+      "id": "2025-12-q04",
+      "zone": "burkina",
+      "question": "À propos du 11-Décembre 2025 au Burkina Faso, quelles affirmations sont justes ?",
+      "propositions": [
+        "C'était le 65e anniversaire de l'accession à l'indépendance",
+        "Le thème parlait de souveraineté totale et assumée",
+        "Des décorations ont été remises dans les régions",
+        "L'indépendance du Burkina Faso date du 11 décembre 1960"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "D : l'indépendance a été proclamée le 5 août 1960 ; le 11 décembre est la fête nationale, le 65e anniversaire se comptant depuis 1960."
     },
     {
-     "recto": "Résultats provisoires ou définitifs ?",
-     "verso": "Législatives ivoiriennes et présidentielle guinéenne : provisoires en décembre"
+      "id": "2025-12-q05",
+      "zone": "burkina",
+      "question": "Quelle production céréalière provisoire la campagne 2025/2026 a-t-elle atteinte au Burkina Faso ?",
+      "propositions": [
+        "5 142 484 tonnes",
+        "6 142 484 tonnes",
+        "8 142 484 tonnes",
+        "9 142 484 tonnes"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : la production provisoire annoncée est de 7 142 484 tonnes. A, B, C et D donnent toutes un autre chiffre."
     },
     {
-     "recto": "Annonce ou cérémonie du Nobel ?",
-     "verso": "Prix annoncé le 10 octobre, remis le 10 décembre à la fille de Machado"
+      "id": "2025-12-q06",
+      "zone": "burkina",
+      "question": "Quel taux de couverture des besoins céréaliers le Burkina Faso a-t-il atteint en 2025/2026 ?",
+      "propositions": [
+        "96,6 %",
+        "111,5 %",
+        "126,6 %",
+        "137,2 %"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "126,6 %. C'était le taux de la campagne précédente."
     },
     {
-     "recto": "Élu ou en fonction ?",
-     "verso": "Kast élu le 14 décembre 2025, en fonction en mars 2026"
+      "id": "2025-12-q07",
+      "zone": "burkina",
+      "question": "À partir de quelle date le Fonds de soutien patriotique renouvelé en décembre 2025 prend-il effet ?",
+      "propositions": [
+        "17 décembre 2025",
+        "1er janvier 2026",
+        "23 janvier 2026",
+        "1er janvier 2027"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Effet au 1er janvier 2026, pour un an. C'est la date de la décision en Conseil des ministres."
     },
     {
-     "recto": "Saisie ou blocus ?",
-     "verso": "Pétrolier Skipper saisi le 10 décembre, blocus annoncé ensuite"
+      "id": "2025-12-q08",
+      "zone": "burkina",
+      "question": "À propos de l'Académie technologique du Faso actée en décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Elle sera bâtie à Pabré",
+        "Elle a ouvert ses portes en décembre 2025",
+        "Sa première phase coûte environ 37,37 milliards FCFA",
+        "Elle est financée par un prêt étranger"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "A et C : Pabré, environ 60 hectares, première phase de 37,37 milliards FCFA. B : décembre 2025 acte la construction. D : le financement vient du budget de l'État."
+    },
+    {
+      "id": "2025-12-q09",
+      "zone": "burkina",
+      "question": "Combien de lits compte le CHU de Pala inauguré à Bobo-Dioulasso ?",
+      "propositions": [
+        "250 lits",
+        "400 lits",
+        "500 lits",
+        "1 000 lits"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "500 lits."
+    },
+    {
+      "id": "2025-12-q10",
+      "zone": "burkina",
+      "question": "Avec quel pays le Burkina Faso a-t-il réalisé le CHU de Pala ?",
+      "propositions": [
+        "La Turquie",
+        "La Russie",
+        "L'Inde",
+        "La Chine"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "Le CHU de Pala est le fruit du partenariat avec la Chine."
+    },
+    {
+      "id": "2025-12-q11",
+      "zone": "burkina",
+      "question": "Qui a marqué le but victorieux des Étalons contre la Guinée équatoriale à la CAN 2025 ?",
+      "propositions": [
+        "Bertrand Traoré",
+        "Dango Ouattara",
+        "Lassina Traoré",
+        "Marvin Anieboh"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : le but victorieux est d'Edmond Tapsoba, de la tête, dans le temps additionnel. D : Anieboh avait ouvert le score pour la Guinée équatoriale. A, B et C n'ont pas marqué ce but."
+    },
+    {
+      "id": "2025-12-q12",
+      "zone": "burkina",
+      "question": "Quelles recettes le budget 2026 du Burkina Faso prévoit-il ?",
+      "propositions": [
+        "3 431,5 milliards FCFA",
+        "3 918,3 milliards FCFA",
+        "486,8 milliards FCFA",
+        "2 546,8 milliards FCFA"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "3 431,5 milliards de recettes prévues. Ce sont les dépenses. C'est le déficit."
+    },
+    {
+      "id": "2025-12-q13",
+      "zone": "burkina",
+      "question": "À propos du budget 2026 du Burkina Faso, quelles affirmations sont justes ?",
+      "propositions": [
+        "Le budget est en excédent",
+        "Les dépenses prévues dépassent les recettes",
+        "Il a été adopté en janvier 2026",
+        "Le déficit prévu est de 486,8 milliards FCFA"
+      ],
+      "bonnesReponses": [
+        1,
+        3
+      ],
+      "explication": "B et D : 3 918,3 milliards de dépenses contre 3 431,5 de recettes, déficit de 486,8 milliards. A : il y a déficit, pas excédent. C : adoption le 27 décembre 2025."
+    },
+    {
+      "id": "2025-12-q14",
+      "zone": "burkina",
+      "question": "Dans quelle ville le projet Deenmousso Kalan Yiriwa a-t-il été lancé le 29 décembre 2025 ?",
+      "propositions": [
+        "Ouahigouya",
+        "Koudougou",
+        "Bobo-Dioulasso",
+        "Fada N'Gourma"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Lancement à Ouahigouya."
+    },
+    {
+      "id": "2025-12-q15",
+      "zone": "region",
+      "question": "À propos de la tentative de coup d'État au Bénin le 7 décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Le président visé était Patrice Talon",
+        "Le Nigeria a appuyé les forces loyalistes à la demande du Bénin",
+        "Les putschistes ont pris le pouvoir durablement",
+        "La CEDEAO a ordonné le déploiement de troupes pour préserver l'ordre constitutionnel"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        3
+      ],
+      "explication": "C : le putsch a été déjoué le jour même et Talon est resté au pouvoir."
+    },
+    {
+      "id": "2025-12-q16",
+      "zone": "region",
+      "question": "Qui présidait la CEDEAO lors de son 68e sommet à Abuja en décembre 2025 ?",
+      "propositions": [
+        "Bola Tinubu",
+        "Julius Maada Bio",
+        "Alassane Ouattara",
+        "Omar Alieu Touray"
+      ],
+      "bonnesReponses": [
+        1
+      ],
+      "explication": "Julius Maada Bio, président de la Sierra Leone, était président en exercice. Tinubu dirige le pays hôte. Touray préside la Commission."
+    },
+    {
+      "id": "2025-12-q17",
+      "zone": "region",
+      "question": "Combien de protocoles additionnels le sommet AES de Bamako a-t-il adoptés le 23 décembre 2025 ?",
+      "propositions": [
+        "Deux",
+        "Trois",
+        "Cinq",
+        "Six"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : quatre protocoles additionnels ont été adoptés, défense et sécurité, diplomatie, développement et sessions confédérales des parlements."
+    },
+    {
+      "id": "2025-12-q18",
+      "zone": "region",
+      "question": "À propos du sommet AES de Bamako du 23 décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Ibrahim Traoré devient président tournant pour un an",
+        "Abdourahamane Tiani prend la présidence tournante",
+        "Le sommet s'est tenu à Niamey",
+        "Il succède à Assimi Goïta à cette présidence"
+      ],
+      "bonnesReponses": [
+        0,
+        3
+      ],
+      "explication": "A et D : Traoré devient président tournant pour un an, en succession d'Assimi Goïta. B : ce n'est pas Tiani qui est désigné. C : le sommet s'est tenu à Bamako."
+    },
+    {
+      "id": "2025-12-q19",
+      "zone": "region",
+      "question": "Combien de sièges le RHDP a-t-il remportés aux législatives ivoiriennes du 27 décembre 2025 ?",
+      "propositions": [
+        "137 sièges",
+        "163 sièges",
+        "197 sièges",
+        "255 sièges"
+      ],
+      "bonnesReponses": [
+        2
+      ],
+      "explication": "197 sièges sur 255, selon les résultats provisoires de la CEI. 255 est le total de l'Assemblée."
+    },
+    {
+      "id": "2025-12-q20",
+      "zone": "region",
+      "question": "À propos des législatives ivoiriennes du 27 décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Le RHDP arrive largement en tête",
+        "Le PDCI obtient 32 sièges",
+        "La participation est de 35,04 %",
+        "Les résultats proclamés le 29 décembre sont provisoires"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "A, B, C et D sont toutes justes : RHDP 197 sièges, PDCI 32, participation de 35,04 %, et résultats provisoires en attente de validation définitive."
+    },
+    {
+      "id": "2025-12-q21",
+      "zone": "region",
+      "question": "Avec quel score Mamadi Doumbouya a-t-il remporté la présidentielle guinéenne du 28 décembre 2025 ?",
+      "propositions": [
+        "56,72 %",
+        "66,72 %",
+        "76,72 %",
+        "86,72 %"
+      ],
+      "bonnesReponses": [
+        3
+      ],
+      "explication": "86,72 % dès le premier tour, selon les résultats provisoires."
+    },
+    {
+      "id": "2025-12-q22",
+      "zone": "international",
+      "question": "Qui a reçu le prix Nobel de la paix 2025 à Oslo le 10 décembre ?",
+      "propositions": [
+        "Narges Mohammadi",
+        "Ales Bialiatski",
+        "Navi Pillay",
+        "Denis Mukwege"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : la lauréate 2025 est Maria Corina Machado, et c'est sa fille Ana Corina Sosa qui a reçu le prix en son absence. A, B, C et D sont d'autres noms, pas la lauréate 2025."
+    },
+    {
+      "id": "2025-12-q23",
+      "zone": "international",
+      "question": "À propos de la décision de la Fed du 10 décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "C'est une hausse des taux",
+        "C'est une baisse d'un quart de point",
+        "C'est la troisième baisse consécutive",
+        "La fourchette passe à 5,50 %-5,75 %"
+      ],
+      "bonnesReponses": [
+        1,
+        2
+      ],
+      "explication": "B et C : baisse d'un quart de point, troisième baisse consécutive. A : les taux baissent. D : la fourchette devient 3,50 %-3,75 %."
+    },
+    {
+      "id": "2025-12-q24",
+      "zone": "international",
+      "question": "À propos de la présidentielle chilienne de décembre 2025, quelles affirmations sont justes ?",
+      "propositions": [
+        "Gabriel Boric était candidat à sa succession",
+        "José Antonio Kast remporte le second tour",
+        "Jeannette Jara obtient environ 42 %",
+        "Kast prendra ses fonctions en mars 2026"
+      ],
+      "bonnesReponses": [
+        1,
+        2,
+        3
+      ],
+      "explication": "B, C et D : Kast environ 58 %, Jara environ 42 %, prise de fonctions en mars 2026. A : Boric est le président sortant, pas candidat à sa succession."
+    },
+    {
+      "id": "2025-12-q25",
+      "zone": "international",
+      "question": "Quel pétrolier les États-Unis ont-ils saisi au large du Venezuela le 10 décembre 2025 ?",
+      "propositions": [
+        "Le Skipper",
+        "Le Bella 1",
+        "Le Centuries",
+        "Le Marinera"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Le Skipper, chargé de pétrole vénézuélien."
+    },
+    {
+      "id": "2025-12-q26",
+      "zone": "burkina",
+      "question": "À propos de la carte d'identité biométrique AES, quelles affirmations sont justes ?",
+      "propositions": [
+        "Elle remplace immédiatement toutes les CNIB le 1er décembre 2025",
+        "Elle est gratuite pour les élèves",
+        "La première a été remise à Ibrahim Traoré",
+        "Elle peut être délivrée dès l'âge de 5 ans"
+      ],
+      "bonnesReponses": [
+        2,
+        3
+      ],
+      "explication": "C et D : première carte remise à Ibrahim Traoré, délivrable dès 5 ans. A : la production de masse était annoncée pour janvier 2026 et la CNIB reste valable pendant la transition. B : elle coûte 3 500 FCFA."
+    },
+    {
+      "id": "2025-12-q27",
+      "zone": "region",
+      "question": "Dans quelle ville s'est tenu le 68e sommet ordinaire de la CEDEAO en décembre 2025 ?",
+      "propositions": [
+        "Accra",
+        "Dakar",
+        "Lomé",
+        "Abidjan"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est juste : le 68e sommet s'est tenu à Abuja, au Nigeria, le 14 décembre 2025. A, B, C et D sont d'autres capitales."
+    },
+    {
+      "id": "2025-12-q28",
+      "zone": "burkina",
+      "question": "Quel est le thème du 65e anniversaire de l'indépendance du Burkina Faso en 2025 ?",
+      "propositions": [
+        "Sacrifice de nos martyrs, flamme de notre résistance : ensemble pour une souveraineté totale et assumée",
+        "Unité, travail, progrès",
+        "La patrie ou la mort, nous vaincrons",
+        "Paix et développement pour tous"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "C'est le thème officiel de la commémoration. B, C et D sont fausses comme thèmes de 2025."
     }
-   ]
-  }
- ],
- "qcm": [
-  {
-   "id": "2025-12-q01",
-   "zone": "burkina",
-   "question": "Combien coûte la Carte d'identité biométrique AES lancée au Burkina Faso le 1er décembre 2025 ?",
-   "propositions": [
-    "2 500 FCFA",
-    "5 000 FCFA",
-    "10 000 FCFA",
-    "3 500 FCFA"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : la CIB-AES coûte 3 500 FCFA. A, B et C sont fausses, ce ne sont pas les prix annoncés au lancement."
-  },
-  {
-   "id": "2025-12-q02",
-   "zone": "burkina",
-   "question": "À propos de la CIB-AES, quelles affirmations sont justes ?",
-   "propositions": [
-    "Elle est valable 10 ans",
-    "Elle devient obligatoire à partir de 13 ans",
-    "Elle est gratuite",
-    "La production de masse a commencé le 1er décembre 2025"
-   ],
-   "bonnesReponses": [
-    0,
-    1
-   ],
-   "explication": "A et B sont justes : validité de 10 ans, obligatoire dès 13 ans. C est fausse, elle coûte 3 500 FCFA. D est fausse, la production de masse était annoncée pour janvier 2026."
-  },
-  {
-   "id": "2025-12-q03",
-   "zone": "burkina",
-   "question": "Dans quelle ville Ka Cora a-t-elle remporté le Prix SICA des Arts et de la Culture en 2025 ?",
-   "propositions": [
-    "Cotonou",
-    "Malabo",
-    "Dakar",
-    "Abidjan"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : le festival SICA 2025 s'est tenu à Malabo, en Guinée équatoriale. A, C et D sont fausses."
-  },
-  {
-   "id": "2025-12-q04",
-   "zone": "burkina",
-   "question": "À propos du 11-Décembre 2025 au Burkina Faso, quelles affirmations sont justes ?",
-   "propositions": [
-    "C'était le 65e anniversaire de l'accession à l'indépendance",
-    "Le thème parlait de souveraineté totale et assumée",
-    "Des décorations ont été remises dans les régions",
-    "L'indépendance du Burkina Faso date du 11 décembre 1960"
-   ],
-   "bonnesReponses": [
-    0,
-    1,
-    2
-   ],
-   "explication": "A, B et C sont justes. D est fausse : l'indépendance a été proclamée le 5 août 1960 ; le 11 décembre est la fête nationale, le 65e anniversaire se comptant depuis 1960."
-  },
-  {
-   "id": "2025-12-q05",
-   "zone": "burkina",
-   "question": "Quelle production céréalière provisoire la campagne 2025/2026 a-t-elle atteinte au Burkina Faso ?",
-   "propositions": [
-    "5 142 484 tonnes",
-    "6 142 484 tonnes",
-    "8 142 484 tonnes",
-    "9 142 484 tonnes"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune proposition n'est juste : la production provisoire annoncée est de 7 142 484 tonnes. A, B, C et D donnent toutes un autre chiffre."
-  },
-  {
-   "id": "2025-12-q06",
-   "zone": "burkina",
-   "question": "Quel taux de couverture des besoins céréaliers le Burkina Faso a-t-il atteint en 2025/2026 ?",
-   "propositions": [
-    "96,6 %",
-    "111,5 %",
-    "126,6 %",
-    "137,2 %"
-   ],
-   "bonnesReponses": [
-    2
-   ],
-   "explication": "C est juste : 126,6 %. B est fausse, c'était le taux de la campagne précédente. A et D sont fausses."
-  },
-  {
-   "id": "2025-12-q07",
-   "zone": "burkina",
-   "question": "À partir de quelle date le Fonds de soutien patriotique renouvelé en décembre 2025 prend-il effet ?",
-   "propositions": [
-    "17 décembre 2025",
-    "1er janvier 2026",
-    "23 janvier 2026",
-    "1er janvier 2027"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : effet au 1er janvier 2026, pour un an. A est fausse, c'est la date de la décision en Conseil des ministres. C et D sont fausses."
-  },
-  {
-   "id": "2025-12-q08",
-   "zone": "burkina",
-   "question": "À propos de l'Académie technologique du Faso actée en décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Elle sera bâtie à Pabré",
-    "Elle a ouvert ses portes en décembre 2025",
-    "Sa première phase coûte environ 37,37 milliards FCFA",
-    "Elle est financée par un prêt étranger"
-   ],
-   "bonnesReponses": [
-    0,
-    2
-   ],
-   "explication": "A et C sont justes : Pabré, environ 60 hectares, première phase de 37,37 milliards FCFA. B est fausse, décembre 2025 acte la construction. D est fausse, le financement vient du budget de l'État."
-  },
-  {
-   "id": "2025-12-q09",
-   "zone": "burkina",
-   "question": "Combien de lits compte le CHU de Pala inauguré à Bobo-Dioulasso ?",
-   "propositions": [
-    "250 lits",
-    "400 lits",
-    "500 lits",
-    "1 000 lits"
-   ],
-   "bonnesReponses": [
-    2
-   ],
-   "explication": "C est juste : 500 lits. A, B et D sont fausses."
-  },
-  {
-   "id": "2025-12-q10",
-   "zone": "burkina",
-   "question": "Avec quel pays le Burkina Faso a-t-il réalisé le CHU de Pala ?",
-   "propositions": [
-    "La Turquie",
-    "La Russie",
-    "L'Inde",
-    "La Chine"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : le CHU de Pala est le fruit du partenariat avec la Chine. A, B et C sont fausses."
-  },
-  {
-   "id": "2025-12-q11",
-   "zone": "burkina",
-   "question": "Qui a marqué le but victorieux des Étalons contre la Guinée équatoriale à la CAN 2025 ?",
-   "propositions": [
-    "Bertrand Traoré",
-    "Dango Ouattara",
-    "Lassina Traoré",
-    "Marvin Anieboh"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune proposition n'est juste : le but victorieux est d'Edmond Tapsoba, de la tête, dans le temps additionnel. D est fausse, Anieboh avait ouvert le score pour la Guinée équatoriale. A, B et C n'ont pas marqué ce but."
-  },
-  {
-   "id": "2025-12-q12",
-   "zone": "burkina",
-   "question": "Quelles recettes le budget 2026 du Burkina Faso prévoit-il ?",
-   "propositions": [
-    "3 431,5 milliards FCFA",
-    "3 918,3 milliards FCFA",
-    "486,8 milliards FCFA",
-    "2 546,8 milliards FCFA"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : 3 431,5 milliards de recettes prévues. B est fausse, ce sont les dépenses. C est fausse, c'est le déficit. D est fausse."
-  },
-  {
-   "id": "2025-12-q13",
-   "zone": "burkina",
-   "question": "À propos du budget 2026 du Burkina Faso, quelles affirmations sont justes ?",
-   "propositions": [
-    "Le budget est en excédent",
-    "Les dépenses prévues dépassent les recettes",
-    "Il a été adopté en janvier 2026",
-    "Le déficit prévu est de 486,8 milliards FCFA"
-   ],
-   "bonnesReponses": [
-    1,
-    3
-   ],
-   "explication": "B et D sont justes : 3 918,3 milliards de dépenses contre 3 431,5 de recettes, déficit de 486,8 milliards. A est fausse, il y a déficit, pas excédent. C est fausse, adoption le 27 décembre 2025."
-  },
-  {
-   "id": "2025-12-q14",
-   "zone": "burkina",
-   "question": "Dans quelle ville le projet Deenmousso Kalan Yiriwa a-t-il été lancé le 29 décembre 2025 ?",
-   "propositions": [
-    "Ouahigouya",
-    "Koudougou",
-    "Bobo-Dioulasso",
-    "Fada N'Gourma"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : lancement à Ouahigouya. B, C et D sont fausses."
-  },
-  {
-   "id": "2025-12-q15",
-   "zone": "region",
-   "question": "À propos de la tentative de coup d'État au Bénin le 7 décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Le président visé était Patrice Talon",
-    "Le Nigeria a appuyé les forces loyalistes à la demande du Bénin",
-    "Les putschistes ont pris le pouvoir durablement",
-    "La CEDEAO a ordonné le déploiement de troupes pour préserver l'ordre constitutionnel"
-   ],
-   "bonnesReponses": [
-    0,
-    1,
-    3
-   ],
-   "explication": "A, B et D sont justes. C est fausse : le putsch a été déjoué le jour même et Talon est resté au pouvoir."
-  },
-  {
-   "id": "2025-12-q16",
-   "zone": "region",
-   "question": "Qui présidait la CEDEAO lors de son 68e sommet à Abuja en décembre 2025 ?",
-   "propositions": [
-    "Bola Tinubu",
-    "Julius Maada Bio",
-    "Alassane Ouattara",
-    "Omar Alieu Touray"
-   ],
-   "bonnesReponses": [
-    1
-   ],
-   "explication": "B est juste : Julius Maada Bio, président de la Sierra Leone, était président en exercice. A est fausse, Tinubu dirige le pays hôte. D est fausse, Touray préside la Commission. C est fausse."
-  },
-  {
-   "id": "2025-12-q17",
-   "zone": "region",
-   "question": "Combien de protocoles additionnels le sommet AES de Bamako a-t-il adoptés le 23 décembre 2025 ?",
-   "propositions": [
-    "Deux",
-    "Trois",
-    "Cinq",
-    "Six"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune proposition n'est juste : quatre protocoles additionnels ont été adoptés, défense et sécurité, diplomatie, développement et sessions confédérales des parlements."
-  },
-  {
-   "id": "2025-12-q18",
-   "zone": "region",
-   "question": "À propos du sommet AES de Bamako du 23 décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Ibrahim Traoré devient président tournant pour un an",
-    "Abdourahamane Tiani prend la présidence tournante",
-    "Le sommet s'est tenu à Niamey",
-    "Il succède à Assimi Goïta à cette présidence"
-   ],
-   "bonnesReponses": [
-    0,
-    3
-   ],
-   "explication": "A et D sont justes : Traoré devient président tournant pour un an, en succession d'Assimi Goïta. B est fausse, ce n'est pas Tiani qui est désigné. C est fausse, le sommet s'est tenu à Bamako."
-  },
-  {
-   "id": "2025-12-q19",
-   "zone": "region",
-   "question": "Combien de sièges le RHDP a-t-il remportés aux législatives ivoiriennes du 27 décembre 2025 ?",
-   "propositions": [
-    "137 sièges",
-    "163 sièges",
-    "197 sièges",
-    "255 sièges"
-   ],
-   "bonnesReponses": [
-    2
-   ],
-   "explication": "C est juste : 197 sièges sur 255, selon les résultats provisoires de la CEI. D est fausse, 255 est le total de l'Assemblée. A et B sont fausses."
-  },
-  {
-   "id": "2025-12-q20",
-   "zone": "region",
-   "question": "À propos des législatives ivoiriennes du 27 décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Le RHDP arrive largement en tête",
-    "Le PDCI obtient 32 sièges",
-    "La participation est de 35,04 %",
-    "Les résultats proclamés le 29 décembre sont provisoires"
-   ],
-   "bonnesReponses": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "explication": "A, B, C et D sont toutes justes : RHDP 197 sièges, PDCI 32, participation de 35,04 %, et résultats provisoires en attente de validation définitive."
-  },
-  {
-   "id": "2025-12-q21",
-   "zone": "region",
-   "question": "Avec quel score Mamadi Doumbouya a-t-il remporté la présidentielle guinéenne du 28 décembre 2025 ?",
-   "propositions": [
-    "56,72 %",
-    "66,72 %",
-    "76,72 %",
-    "86,72 %"
-   ],
-   "bonnesReponses": [
-    3
-   ],
-   "explication": "D est juste : 86,72 % dès le premier tour, selon les résultats provisoires. A, B et C sont fausses."
-  },
-  {
-   "id": "2025-12-q22",
-   "zone": "international",
-   "question": "Qui a reçu le prix Nobel de la paix 2025 à Oslo le 10 décembre ?",
-   "propositions": [
-    "Narges Mohammadi",
-    "Ales Bialiatski",
-    "Navi Pillay",
-    "Denis Mukwege"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune proposition n'est juste : la lauréate 2025 est Maria Corina Machado, et c'est sa fille Ana Corina Sosa qui a reçu le prix en son absence. A, B, C et D sont d'autres noms, pas la lauréate 2025."
-  },
-  {
-   "id": "2025-12-q23",
-   "zone": "international",
-   "question": "À propos de la décision de la Fed du 10 décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "C'est une hausse des taux",
-    "C'est une baisse d'un quart de point",
-    "C'est la troisième baisse consécutive",
-    "La fourchette passe à 5,50 %-5,75 %"
-   ],
-   "bonnesReponses": [
-    1,
-    2
-   ],
-   "explication": "B et C sont justes : baisse d'un quart de point, troisième baisse consécutive. A est fausse, les taux baissent. D est fausse, la fourchette devient 3,50 %-3,75 %."
-  },
-  {
-   "id": "2025-12-q24",
-   "zone": "international",
-   "question": "À propos de la présidentielle chilienne de décembre 2025, quelles affirmations sont justes ?",
-   "propositions": [
-    "Gabriel Boric était candidat à sa succession",
-    "José Antonio Kast remporte le second tour",
-    "Jeannette Jara obtient environ 42 %",
-    "Kast prendra ses fonctions en mars 2026"
-   ],
-   "bonnesReponses": [
-    1,
-    2,
-    3
-   ],
-   "explication": "B, C et D sont justes : Kast environ 58 %, Jara environ 42 %, prise de fonctions en mars 2026. A est fausse, Boric est le président sortant, pas candidat à sa succession."
-  },
-  {
-   "id": "2025-12-q25",
-   "zone": "international",
-   "question": "Quel pétrolier les États-Unis ont-ils saisi au large du Venezuela le 10 décembre 2025 ?",
-   "propositions": [
-    "Le Skipper",
-    "Le Bella 1",
-    "Le Centuries",
-    "Le Marinera"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste : le Skipper, chargé de pétrole vénézuélien. B, C et D sont fausses."
-  },
-  {
-   "id": "2025-12-q26",
-   "zone": "burkina",
-   "question": "À propos de la carte d'identité biométrique AES, quelles affirmations sont justes ?",
-   "propositions": [
-    "Elle remplace immédiatement toutes les CNIB le 1er décembre 2025",
-    "Elle est gratuite pour les élèves",
-    "La première a été remise à Ibrahim Traoré",
-    "Elle peut être délivrée dès l'âge de 5 ans"
-   ],
-   "bonnesReponses": [
-    2,
-    3
-   ],
-   "explication": "C et D sont justes : première carte remise à Ibrahim Traoré, délivrable dès 5 ans. A est fausse, la production de masse était annoncée pour janvier 2026 et la CNIB reste valable pendant la transition. B est fausse, elle coûte 3 500 FCFA."
-  },
-  {
-   "id": "2025-12-q27",
-   "zone": "region",
-   "question": "Dans quelle ville s'est tenu le 68e sommet ordinaire de la CEDEAO en décembre 2025 ?",
-   "propositions": [
-    "Accra",
-    "Dakar",
-    "Lomé",
-    "Abidjan"
-   ],
-   "bonnesReponses": [],
-   "explication": "Aucune proposition n'est juste : le 68e sommet s'est tenu à Abuja, au Nigeria, le 14 décembre 2025. A, B, C et D sont d'autres capitales."
-  },
-  {
-   "id": "2025-12-q28",
-   "zone": "burkina",
-   "question": "Quel est le thème du 65e anniversaire de l'indépendance du Burkina Faso en 2025 ?",
-   "propositions": [
-    "Sacrifice de nos martyrs, flamme de notre résistance : ensemble pour une souveraineté totale et assumée",
-    "Unité, travail, progrès",
-    "La patrie ou la mort, nous vaincrons",
-    "Paix et développement pour tous"
-   ],
-   "bonnesReponses": [
-    0
-   ],
-   "explication": "A est juste, c'est le thème officiel de la commémoration. B, C et D sont fausses comme thèmes de 2025."
-  }
- ]
+  ]
 }

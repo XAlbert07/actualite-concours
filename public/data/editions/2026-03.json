@@ -547,7 +547,7 @@
         0,
         2
       ],
-      "explication": "A et C sont justes : l'ALT devient l'ALP et le gouvernement perd le mot « transition ». B est fausse, le Burkina reste dans l'AES. D est fausse, l'Assemblée compte 71 députés.",
+      "explication": "A et C : l'ALT devient l'ALP et le gouvernement perd le mot « transition ». B : le Burkina reste dans l'AES. D : l'Assemblée compte 71 députés.",
       "id": "2026-03-q01",
       "propositions": [
         "L'ALT devient l'Assemblée législative du peuple (ALP)",
@@ -576,7 +576,7 @@
         1,
         3
       ],
-      "explication": "B et D sont justes : 15 512 agents, dont 12 995 par concours directs. A est fausse, 2 517 est le nombre de postes professionnels. C est fausse, 175 est le nombre de concours directs, contre 110 professionnels.",
+      "explication": "B et D : 15 512 agents, dont 12 995 par concours directs. A : 2 517 est le nombre de postes professionnels. C : 175 est le nombre de concours directs, contre 110 professionnels.",
       "id": "2026-03-q03",
       "propositions": [
         "2 517 postes par concours directs",
@@ -591,7 +591,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : 285 concours programmés, 175 directs et 110 professionnels. A et B ne donnent qu'une partie. D est le nombre d'agents à recruter, pas de concours.",
+      "explication": "285 concours programmés, 175 directs et 110 professionnels. A et B ne donnent qu'une partie. D est le nombre d'agents à recruter, pas de concours.",
       "id": "2026-03-q04",
       "propositions": [
         "110",
@@ -606,7 +606,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : le Plan d'urbanisme de détail, le PUD, remplace le plan d'occupation des sols. A est une autre nouveauté du code, pour les bâtiments inachevés. B et C ne sont pas les remplaçants annoncés.",
+      "explication": "Le Plan d'urbanisme de détail, le PUD, remplace le plan d'occupation des sols. A est une autre nouveauté du code, pour les bâtiments inachevés. B et C ne sont pas les remplaçants annoncés.",
       "id": "2026-03-q05",
       "propositions": [
         "Le permis d'occuper",
@@ -623,7 +623,7 @@
         2,
         3
       ],
-      "explication": "A, C et D sont justes : les trois exceptions sont les établissements de santé, les casernes et les prisons. B est fausse, l'interdiction dans les services publics est justement la règle posée par le texte.",
+      "explication": "A, C et D : les trois exceptions sont les établissements de santé, les casernes et les prisons. B : l'interdiction dans les services publics est justement la règle posée par le texte.",
       "id": "2026-03-q06",
       "propositions": [
         "Dans les établissements de santé",
@@ -638,7 +638,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : « Mon assiette, ma fierté ! », autour de la souveraineté alimentaire. A, C et D ne sont pas le slogan de cette édition.",
+      "explication": "« Mon assiette, ma fierté !. », autour de la souveraineté alimentaire. A, C et D ne sont pas le slogan de cette édition.",
       "id": "2026-03-q07",
       "propositions": [
         "« Un Burkinabè, un arbre »",
@@ -667,7 +667,7 @@
         0,
         3
       ],
-      "explication": "A et D sont justes : 10 maladies prioritaires contre 7 avant, et les poissons vaccinés pour la première fois. B est fausse, 15 512 concerne les recrutements par concours. C est fausse, plus de 19 millions de volailles ont été vaccinées contre la maladie de Newcastle.",
+      "explication": "A et D : 10 maladies prioritaires contre 7 avant, et les poissons vaccinés pour la première fois. B : 15 512 concerne les recrutements par concours. C : plus de 19 millions de volailles ont été vaccinées contre la maladie de Newcastle.",
       "id": "2026-03-q09",
       "propositions": [
         "Le passage de 7 à 10 maladies animales prioritaires",
@@ -682,7 +682,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : plus de 2,8 milliards FCFA mobilisés, avec une subvention de l'État d'environ 70 %. B et C déplacent la virgule. D ne correspond pas à ce bilan.",
+      "explication": "Plus de 2,8 milliards FCFA mobilisés, avec une subvention de l'État d'environ 70 %. B et C déplacent la virgule. D ne correspond pas à ce bilan.",
       "id": "2026-03-q10",
       "propositions": [
         "Plus de 2,8 milliards FCFA",
@@ -697,7 +697,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : l'Agence burkinabè des investissements et l'Agence de promotion des exportations fusionnent dans l'ABIPEX. A, B et D nomment d'autres institutions, pas les deux agences de cette fusion.",
+      "explication": "L'Agence burkinabè des investissements et l'Agence de promotion des exportations fusionnent dans l'ABIPEX. A, B et D nomment d'autres institutions, pas les deux agences de cette fusion.",
       "id": "2026-03-q11",
       "propositions": [
         "La SONABEL et Faso Vêenem",
@@ -713,7 +713,7 @@
         1,
         2
       ],
-      "explication": "B et C sont justes : victoire 5-0 avec triplé d'Elohim Moïse Kaboré. A est le résultat du 31 mars, contre la même Guinée-Bissau. D a eu lieu le 5 mars, au siège de la Fédération.",
+      "explication": "B et C : victoire 5-0 avec triplé d'Elohim Moïse Kaboré. A est le résultat du 31 mars, contre la même Guinée-Bissau. D a eu lieu le 5 mars, au siège de la Fédération.",
       "id": "2026-03-q12",
       "propositions": [
         "Les Étalons ont fait match nul 1-1",
@@ -728,7 +728,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : contrat de deux ans, du 1er mars 2026 au 28 février 2028. A, B et C ne correspondent pas au contrat annoncé.",
+      "explication": "Contrat de deux ans, du 1er mars 2026 au 28 février 2028. A, B et C ne correspondent pas au contrat annoncé.",
       "id": "2026-03-q13",
       "propositions": [
         "Un an",
@@ -743,7 +743,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : Lansana Kouyaté, ancien Premier ministre de Guinée. A préside la Commission de la CEDEAO, C préside la Conférence des chefs d'État, D est le représentant spécial de l'Union africaine pour le Mali et le Sahel : aucun des trois n'est le négociateur en chef nommé.",
+      "explication": "Lansana Kouyaté, ancien Premier ministre de Guinée. A préside la Commission de la CEDEAO, C préside la Conférence des chefs d'État, D est le représentant spécial de l'Union africaine pour le Mali et le Sahel : aucun des trois n'est le négociateur en chef nommé.",
       "id": "2026-03-q14",
       "propositions": [
         "Omar Alieu Touray",
@@ -772,7 +772,7 @@
         2,
         3
       ],
-      "explication": "C et D sont justes : taux principal à 3,00 %, effet au 16 mars. A est fausse, c'est une baisse. B est fausse, les réserves obligatoires restent à 3,0 % ; 5,00 % est le taux du guichet de prêt marginal.",
+      "explication": "C et D : taux principal à 3,00 %, effet au 16 mars. A : c'est une baisse. B : les réserves obligatoires restent à 3,0 % ; 5,00 % est le taux du guichet de prêt marginal.",
       "id": "2026-03-q16",
       "propositions": [
         "Les taux directeurs augmentent de 25 points de base",
@@ -787,7 +787,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : baisse de 25 points de base, le taux principal passant de 3,25 % à 3,00 %. B, C et D ne correspondent pas à la décision.",
+      "explication": "Baisse de 25 points de base, le taux principal passant de 3,25 % à 3,00 %. B, C et D ne correspondent pas à la décision.",
       "id": "2026-03-q17",
       "propositions": [
         "25 points de base",
@@ -804,7 +804,7 @@
         2,
         3
       ],
-      "explication": "B, C et D sont justes : résolution européenne le 12 mars, réponse de l'AES le 19 mars, détention depuis le 26 juillet 2023. A est fausse, Bazoum n'a pas été libéré.",
+      "explication": "B, C et D : résolution européenne le 12 mars, réponse de l'AES le 19 mars, détention depuis le 26 juillet 2023. A : Bazoum n'a pas été libéré.",
       "id": "2026-03-q18",
       "propositions": [
         "Mohamed Bazoum a été libéré fin mars 2026",
@@ -819,7 +819,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : des volontaires auxiliaires des Forces de défense et de sécurité, pour la sensibilisation, le renseignement et l'autodéfense de leurs terroirs. A, B et C ne correspondent pas à cette création.",
+      "explication": "Des volontaires auxiliaires des Forces de défense et de sécurité, pour la sensibilisation, le renseignement et l'autodéfense de leurs terroirs. A, B et C ne correspondent pas à cette création.",
       "id": "2026-03-q19",
       "propositions": [
         "Une nouvelle monnaie de l'AES",
@@ -835,7 +835,7 @@
         0,
         1
       ],
-      "explication": "A et B sont justes : 4 500 FCFA et 5 ans de validité. C est fausse, elle est accessible dès 15 ans. D est fausse, carte d'identité et passeport restent deux documents distincts.",
+      "explication": "A et B : 4 500 FCFA et 5 ans de validité. C : elle est accessible dès 15 ans. D : carte d'identité et passeport restent deux documents distincts.",
       "id": "2026-03-q20",
       "propositions": [
         "Elle coûte 4 500 FCFA",
@@ -850,7 +850,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : Mojtaba Khamenei, fils d'Ali Khamenei tué le 28 février. A est son père décédé, B est le premier Guide, D confond Guide suprême et président.",
+      "explication": "Mojtaba Khamenei, fils d'Ali Khamenei tué le 28 février. A est son père décédé, B est le premier Guide, D confond Guide suprême et président.",
       "id": "2026-03-q21",
       "propositions": [
         "Ali Khamenei",
@@ -878,7 +878,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : 400 millions de barils, la plus importante libération de l'histoire de l'agence. A est le chiffre de 2022. B et D ne correspondent pas à la décision.",
+      "explication": "400 millions de barils, la plus importante libération de l'histoire de l'agence. A est le chiffre de 2022. B et D ne correspondent pas à la décision.",
       "id": "2026-03-q23",
       "propositions": [
         "182 millions",
@@ -896,7 +896,7 @@
         2,
         3
       ],
-      "explication": "Toutes sont justes : 32 pays membres, décision unanime, Fatih Birol directeur exécutif, et 182 millions de barils libérés en 2022 contre 400 millions en mars 2026.",
+      "explication": "32 pays membres, décision unanime, Fatih Birol directeur exécutif, et 182 millions de barils libérés en 2022 contre 400 millions en mars 2026.",
       "id": "2026-03-q24",
       "propositions": [
         "L'AIE compte 32 pays membres",
@@ -911,7 +911,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : 123 pour, 3 contre (Argentine, Israël, États-Unis), 52 abstentions. A et C inversent les chiffres, B est fausse puisqu'il y a eu des voix contre et des abstentions.",
+      "explication": "123 pour, 3 contre (Argentine, Israël, États-Unis), 52 abstentions. A et C inversent les chiffres, B est fausse puisqu'il y a eu des voix contre et des abstentions.",
       "id": "2026-03-q25",
       "propositions": [
         "52 voix pour, 3 contre, 123 abstentions",
@@ -926,7 +926,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : 52 ans, depuis sa seule participation de 1974, quand le pays s'appelait le Zaïre. B, C et D sous-estiment l'écart.",
+      "explication": "52 ans, depuis sa seule participation de 1974, quand le pays s'appelait le Zaïre. B, C et D sous-estiment l'écart.",
       "id": "2026-03-q26",
       "propositions": [
         "52 ans",

@@ -582,7 +582,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : Paul Daumont gagne la 36e édition. A est fausse, El Kouraji avait gagné en 2024. B est fausse, El Alouani termine deuxième à 41 secondes. C est fausse, Smet est troisième."
+      "explication": "Paul Daumont gagne la 36e édition. El Kouraji avait gagné en 2024. El Alouani termine deuxième à 41 secondes. Smet est troisième."
     },
     {
       "id": "2025-11-q02",
@@ -598,7 +598,7 @@
         1,
         3
       ],
-      "explication": "B et D sont justes : 2e maillot jaune de Daumont après 2023, et 5 victoires d'étapes burkinabè. A est fausse, c'est la 36e édition, la 37e date de 2026. C est fausse, El Kouraji est le vainqueur de 2024."
+      "explication": "B et D : 2e maillot jaune de Daumont après 2023, et 5 victoires d'étapes burkinabè. A : c'est la 36e édition, la 37e date de 2026. C : El Kouraji est le vainqueur de 2024."
     },
     {
       "id": "2025-11-q03",
@@ -626,7 +626,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : GEOCOTON détenait environ 53 %. C et D sont fausses, la Sofitex (environ 34 %) et les investisseurs nationaux (environ 13 %) étaient des actionnaires minoritaires. B est fausse, l'État reprend le contrôle total par la nationalisation du 20 novembre."
+      "explication": "GEOCOTON détenait environ 53 %. La Sofitex (environ 34 %) et les investisseurs nationaux (environ 13 %) étaient des actionnaires minoritaires. L'État reprend le contrôle total par la nationalisation du 20 novembre."
     },
     {
       "id": "2025-11-q05",
@@ -642,7 +642,7 @@
         0,
         3
       ],
-      "explication": "A et D sont justes : oléagineux et nationalisation le 20 pour la CITEC, brasserie de Komsilga inaugurée le 25 pour la BRAFASO. B et C inversent les deux entreprises et leurs dates."
+      "explication": "A et D : oléagineux et nationalisation le 20 pour la CITEC, brasserie de Komsilga inaugurée le 25 pour la BRAFASO. B et C inversent les deux entreprises et leurs dates."
     },
     {
       "id": "2025-11-q06",
@@ -657,7 +657,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : autorisation de ratification, unanimité des 71 votants. D est fausse, la centrale reste un projet. B est fausse, l'accord a été signé le 19 juin 2025 à Saint-Pétersbourg. A est fausse, le vote est unanime en faveur."
+      "explication": "Autorisation de ratification, unanimité des 71 votants. La centrale reste un projet. L'accord a été signé le 19 juin 2025 à Saint-Pétersbourg. Le vote est unanime en faveur."
     },
     {
       "id": "2025-11-q07",
@@ -686,7 +686,7 @@
         1,
         2
       ],
-      "explication": "B et C sont justes : démarrage annoncé le 1er février 2026 en pilote Kadiogo-Guiriko, cotisation salariée de 5 %. A est fausse, rien ne commence en novembre ni partout. D est fausse, l'informel cotise 4 000 FCFA, les 15 000 concernent les indépendants du formel."
+      "explication": "B et C : démarrage annoncé le 1er février 2026 en pilote Kadiogo-Guiriko, cotisation salariée de 5 %. A : rien ne commence en novembre ni partout. D : l'informel cotise 4 000 FCFA, les 15 000 concernent les indépendants du formel."
     },
     {
       "id": "2025-11-q09",
@@ -701,7 +701,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : 4 000 FCFA par mois pour l'informel. A est fausse, 15 000 FCFA concerne les indépendants du formel. C et D ne correspondent à aucun taux annoncé."
+      "explication": "4 000 FCFA par mois pour l'informel. 15 000 FCFA concerne les indépendants du formel. C et D ne correspondent à aucun taux annoncé."
     },
     {
       "id": "2025-11-q10",
@@ -716,7 +716,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : vente réservée aux transformateurs locaux agréés. A, B et C sont fausses, ce n'est ni une exportation ni une vente libre au plus offrant."
+      "explication": "Vente réservée aux transformateurs locaux agréés. Ce n'est ni une exportation ni une vente libre au plus offrant."
     },
     {
       "id": "2025-11-q11",
@@ -733,7 +733,7 @@
         2,
         3
       ],
-      "explication": "B, C et D sont justes : 310 FCFA annoncés à Ouagadougou, 300 à Bobo-Dioulasso, recettes annoncées au Fonds de soutien patriotique. A est fausse, la période d'exportation prévue le 1er décembre est reportée sine die."
+      "explication": "B, C et D : 310 FCFA annoncés à Ouagadougou, 300 à Bobo-Dioulasso, recettes annoncées au Fonds de soutien patriotique. A : la période d'exportation prévue le 1er décembre est reportée sine die."
     },
     {
       "id": "2025-11-q12",
@@ -748,7 +748,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : arrêt depuis 2008. A est fausse, 1995 est l'année de privatisation de la SN-CITEC. C et D ne correspondent pas à la fermeture de la brasserie."
+      "explication": "Arrêt depuis 2008. 1995 est l'année de privatisation de la SN-CITEC. C et D ne correspondent pas à la fermeture de la brasserie."
     },
     {
       "id": "2025-11-q13",
@@ -764,7 +764,7 @@
         0,
         2
       ],
-      "explication": "A et C sont justes : 600 000 hectolitres par an annoncés, 70 % pour l'État. B est fausse, la réhabilitation dépasse 17 milliards, pas 17 millions. D est fausse, les emplois indirects sont des projections annoncées, pas un bilan ; les 200 emplois annoncés sont les emplois permanents."
+      "explication": "A et C : 600 000 hectolitres par an annoncés, 70 % pour l'État. B : la réhabilitation dépasse 17 milliards, pas 17 millions. D : les emplois indirects sont des projections annoncées, pas un bilan ; les 200 emplois annoncés sont les emplois permanents."
     },
     {
       "id": "2025-11-q14",
@@ -779,7 +779,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : l'Iran est le pays invité d'honneur de la 18e FILO. B, C et D sont fausses, aucun de ces pays n'est l'invité d'honneur de cette édition."
+      "explication": "L'Iran est le pays invité d'honneur de la 18e FILO. Aucun de ces pays n'est l'invité d'honneur de cette édition."
     },
     {
       "id": "2025-11-q15",
@@ -807,7 +807,7 @@
       "bonnesReponses": [
         1
       ],
-      "explication": "B est juste : siège à Ouagadougou, relais à Bamako et Niamey. A est fausse, Bamako est le siège annoncé de la télévision confédérale. C et D sont fausses."
+      "explication": "Siège à Ouagadougou, relais à Bamako et Niamey. Bamako est le siège annoncé de la télévision confédérale."
     },
     {
       "id": "2025-11-q17",
@@ -824,7 +824,7 @@
         1,
         3
       ],
-      "explication": "A, B et D sont justes : ce sont trois mesures du projet. C est fausse, en novembre c'est un projet adopté en Conseil des ministres, pas une loi promulguée."
+      "explication": "A, B et D : ce sont trois mesures du projet. C : en novembre c'est un projet adopté en Conseil des ministres, pas une loi promulguée."
     },
     {
       "id": "2025-11-q18",
@@ -839,7 +839,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : 89,77 % des suffrages exprimés. A est fausse, 50,10 % est le taux de participation. B et D ne correspondent à aucun chiffre officiel du scrutin."
+      "explication": "89,77 % des suffrages exprimés. 50,10 % est le taux de participation. B et D ne correspondent à aucun chiffre officiel du scrutin."
     },
     {
       "id": "2025-11-q19",
@@ -855,7 +855,7 @@
         2,
         3
       ],
-      "explication": "C et D sont justes : scrutin le 25 octobre, proclamation définitive le 4 novembre. A est fausse, les résultats provisoires datent du 27 octobre. B est fausse, 89,77 % est le score d'Ouattara, la participation est de 50,10 %."
+      "explication": "C et D : scrutin le 25 octobre, proclamation définitive le 4 novembre. A : les résultats provisoires datent du 27 octobre. B : 89,77 % est le score d'Ouattara, la participation est de 50,10 %."
     },
     {
       "id": "2025-11-q20",
@@ -870,7 +870,7 @@
       "bonnesReponses": [
         3
       ],
-      "explication": "D est juste : poste de commandement à la Base 101 de Niamey. A, B et C sont fausses, la réunion des ministres de la Défense se tient à Niamey."
+      "explication": "Poste de commandement à la Base 101 de Niamey. La réunion des ministres de la Défense se tient à Niamey."
     },
     {
       "id": "2025-11-q21",
@@ -899,7 +899,7 @@
         0,
         1
       ],
-      "explication": "A et B sont justes : 7e sommet à Luanda, 25 ans depuis Le Caire 2000. C est fausse, les 100 millions sont un objectif pour 2030. D est fausse, le 6e sommet a eu lieu à Bruxelles en 2022."
+      "explication": "A et B : 7e sommet à Luanda, 25 ans depuis Le Caire 2000. C : les 100 millions sont un objectif pour 2030. D : le 6e sommet a eu lieu à Bruxelles en 2022."
     },
     {
       "id": "2025-11-q23",
@@ -914,7 +914,7 @@
       "bonnesReponses": [
         0
       ],
-      "explication": "A est juste : Kossi Tenou, jusqu'au 30 avril 2027. B est fausse, Patoki est le prédécesseur démissionnaire. C est fausse, Nacanabo préside le Conseil des ministres qui nomme. D donne une mauvaise année."
+      "explication": "Kossi Tenou, jusqu'au 30 avril 2027. Patoki est le prédécesseur démissionnaire. Nacanabo préside le Conseil des ministres qui nomme. D donne une mauvaise année."
     },
     {
       "id": "2025-11-q24",
@@ -931,7 +931,7 @@
         2,
         3
       ],
-      "explication": "A, C et D sont justes : coup le 26, CEDEAO le 27, UA le 28. B est fausse, le coup d'État a lieu avant la publication des résultats officiels des élections du 23 novembre."
+      "explication": "A, C et D : coup le 26, CEDEAO le 27, UA le 28. B : le coup d'État a lieu avant la publication des résultats officiels des élections du 23 novembre."
     },
     {
       "id": "2025-11-q25",
@@ -946,7 +946,7 @@
       "bonnesReponses": [
         2
       ],
-      "explication": "C est juste : maire élu le 4 novembre, prise de fonction le 1er janvier 2026. A est fausse pour novembre. B est fausse, Cuomo était indépendant. D est fausse, 89,77 % est le score d'Ouattara en Côte d'Ivoire."
+      "explication": "Maire élu le 4 novembre, prise de fonction le 1er janvier 2026. A est fausse pour novembre. Cuomo était indépendant. 89,77 % est le score d'Ouattara en Côte d'Ivoire."
     },
     {
       "id": "2025-11-q26",
@@ -962,7 +962,7 @@
         1,
         3
       ],
-      "explication": "B et D sont justes : vote 13-0-2, abstentions chinoise et russe. A est fausse, abstention ne veut pas dire veto. C est fausse, le vote n'est pas unanime."
+      "explication": "B et D : vote 13-0-2, abstentions chinoise et russe. A : abstention ne veut pas dire veto. C : le vote n'est pas unanime."
     },
     {
       "id": "2025-11-q27",
