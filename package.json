@@ -10,6 +10,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "data": "node tools/build-index.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
     "icons": "node tools/generate-icons.mjs"
   },
   "dependencies": {
