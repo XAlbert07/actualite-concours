@@ -309,6 +309,7 @@ le plan du jour du coach n'est pas coché par une consultation.
 
 ```sh
 npm run data       # valider les éditions + régénérer l'index
+npm run validate:data # valider les données seules (totaux, thèmes, QCM), sans rien régénérer
 npm test           # tests unitaires logique QCM / rappel / filtres
 npm run build      # build de production (index + types + Vite + SW)
 npm run test:e2e   # parcours mobile complet avec captures
