@@ -11,6 +11,10 @@
     {
       "texte": "ONU : le Conseil de sécurité officialise Catherine Pollard pour l'intérim du 1er janvier au 28 février 2027, faute d'accord sur le successeur de Guterres.",
       "probabilite": 5
+    },
+    {
+      "texte": "AES : le 23 décembre 2026 à Ouagadougou, Abdourahamane Tiani (Niger) est désigné président en exercice de la Confédération pour un an, succédant à Ibrahim Traoré.",
+      "probabilite": 5
     }
   ],
   "faits": [
@@ -33,6 +37,26 @@
         "mention": "Sources recoupées : Le Figaro et Le Soleil de Dakar, 21/12/2026."
       },
       "majeur": true
+    },
+    {
+      "id": "2026-12-21_27-f02",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Décisions du communiqué final de la 3e session ordinaire du Collège des chefs d'État",
+      "titre": "AES : Abdourahamane Tiani désigné président en exercice de la Confédération",
+      "date": "2026-12-23",
+      "lieu": "Ouagadougou (Ouaga 2000), Burkina Faso",
+      "quoi": "Retiens d'abord le changement de tête : le **23 décembre 2026**, à **Ouagadougou**, la **3e session ordinaire du Collège des chefs d'État de la Confédération des États du Sahel (AES)** a désigné le **Général d'Armée Abdourahamane Tiani**, président du **Niger**, comme **président en exercice de la Confédération pour un mandat d'un an**. Il succède au **Capitaine Ibrahim Traoré**, président du Faso, qui présidait la session. Le thème était : « **Consolider la Confédération des États du Sahel pour une souveraineté assumée et un développement solidaire** ». Les trois chefs d'État ont fait le bilan de la **feuille de route de l'An II** et adopté celle de l'**An III**, que Tiani aura à mettre en œuvre. Le communiqué final annonce aussi trois protocoles additionnels (coopération transfrontalière, sécurité intérieure, Banque confédérale pour l'investissement et le développement, BCID-AES) et trois décisions, dont celle **instituant un cadre de négociations entre l'AES et la CEDEAO**. Avant la séance à huis clos, Ibrahim Traoré a élevé **Assimi Goïta** (Mali) et **Abdourahamane Tiani** (Niger) à la dignité de **Grand-Croix de l'Ordre de l'Étalon**, la plus haute distinction honorifique du Burkina Faso.",
+      "pourquoi": "C'est le fait AES le plus questionnable de la semaine : nom du nouveau président en exercice, pays, durée du mandat, lieu, date, thème et décisions du communiqué peuvent tomber tels quels. La rotation à la tête de la Confédération montre aussi comment l'AES fonctionne : la présidence tourne entre les trois États membres, Burkina Faso, Mali et Niger.",
+      "aRetenir": "23/12/2026, Ouagadougou (Ouaga 2000) : 3e session ordinaire du Collège des chefs d'État de l'AES ; Abdourahamane Tiani (Niger) président en exercice pour un an, succède à Ibrahim Traoré ; bilan An II, feuille de route An III ; cadre de négociations AES-CEDEAO institué ; Goïta et Tiani Grand-Croix de l'Ordre de l'Étalon.",
+      "piege": "Ne confonds pas les rôles : Tiani devient président en exercice de la Confédération AES, pas président de la CEDEAO, et son mandat est d'un an, pas de cinq ans. La session de Ouagadougou est la 3e ; la 2e avait eu lieu à Bamako le 23 décembre 2025. Le cadre de négociations avec la CEDEAO est institué, ce qui ne veut pas dire que les négociations sont terminées.",
+      "source": {
+        "nom": "Communiqué final de la 3e session du Collège des chefs d'État de l'AES (Fasso Actu)",
+        "url": "https://fassoactu.com/2026/12/23/confederation-aes-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/",
+        "mention": "Sources recoupées : communiqué final AES, ANP, Sidwaya et Anadolu, 23/12/2026."
+      },
+      "majeur": true
     }
   ],
   "revision": [
@@ -46,6 +70,10 @@
         {
           "recto": "01/01 au 28/02/2027",
           "verso": "Période d'intérim de Catherine Pollard à la tête de l'ONU."
+        },
+        {
+          "recto": "23 déc. 2026",
+          "verso": "3e session ordinaire du Collège des chefs d'État de l'AES à Ouagadougou : Abdourahamane Tiani désigné président en exercice."
         }
       ]
     },
@@ -55,6 +83,10 @@
         {
           "recto": "Catherine Pollard",
           "verso": "Guyana, secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité, choisie pour l'intérim ONU."
+        },
+        {
+          "recto": "Abdourahamane Tiani",
+          "verso": "Président du Niger, désigné président en exercice de la Confédération AES pour un an le 23/12/2026, succède à Ibrahim Traoré."
         }
       ]
     },
@@ -64,6 +96,10 @@
         {
           "recto": "11",
           "verso": "Scrutins informels du Conseil de sécurité sans consensus sur le successeur de Guterres."
+        },
+        {
+          "recto": "1 an",
+          "verso": "Durée du mandat d'Abdourahamane Tiani à la présidence en exercice de la Confédération AES."
         }
       ]
     },
@@ -73,6 +109,10 @@
         {
           "recto": "Pollard, secrétaire générale en titre ?",
           "verso": "Non : intérim de deux mois seulement, projet de texte l'excluant du poste en titre, formalisation par l'Assemblée générale à confirmer."
+        },
+        {
+          "recto": "Tiani, président de la CEDEAO ?",
+          "verso": "Non : président en exercice de la Confédération AES pour un an. La session a seulement institué un cadre de négociations AES-CEDEAO."
         }
       ]
     }
@@ -151,6 +191,100 @@
       ],
       "bonnesReponses": [],
       "explication": "Aucune proposition n'est correcte : le choix de l'intérim a été officialisé par le Conseil de sécurité, mais la formalisation par l'Assemblée générale restait à confirmer, et il s'agit d'un intérim de deux mois, pas du poste en titre."
+    },
+    {
+      "id": "2026-12-21_27-q06",
+      "zone": "region",
+      "question": "Qui a été désigné président en exercice de la Confédération AES le 23 décembre 2026 à Ouagadougou ?",
+      "propositions": [
+        "Abdourahamane Tiani, président du Niger",
+        "Assimi Goïta, président de la Transition du Mali",
+        "Ibrahim Traoré, pour un nouveau mandat d'un an",
+        "Le président de la Commission de la CEDEAO"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Abdourahamane Tiani, président du Niger, a été désigné par ses pairs à l'issue de la 3e session ordinaire du Collège des chefs d'État de l'AES. Il succède à Ibrahim Traoré ; Assimi Goïta n'a pas été désigné à cette fonction."
+    },
+    {
+      "id": "2026-12-21_27-q07",
+      "zone": "region",
+      "question": "Quelles affirmations sur la désignation d'Abdourahamane Tiani à la tête de l'AES sont justes ?",
+      "propositions": [
+        "Son mandat de président en exercice dure un an",
+        "Il succède à Ibrahim Traoré",
+        "Il aura à mettre en œuvre la feuille de route de l'An III",
+        "Il devient président en exercice de la CEDEAO"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "Le communiqué final fixe un mandat d'un an, après celui d'Ibrahim Traoré, avec la feuille de route de l'An III à mettre en œuvre. La présidence concernée est celle de la Confédération AES, pas celle de la CEDEAO."
+    },
+    {
+      "id": "2026-12-21_27-q08",
+      "zone": "region",
+      "question": "Quel était le thème de la 3e session ordinaire du Collège des chefs d'État de l'AES, le 23 décembre 2026 ?",
+      "propositions": [
+        "« Consolider la Confédération des États du Sahel pour une souveraineté assumée et un développement solidaire »",
+        "« Retour des trois États dans la CEDEAO »",
+        "« Création d'une monnaie unique immédiate »",
+        "« Dissolution de la Confédération des États du Sahel »"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Le thème officiel de la session de Ouagadougou portait sur la consolidation de la Confédération, la souveraineté assumée et le développement solidaire. Ni retour dans la CEDEAO, ni monnaie unique immédiate, ni dissolution n'ont été annoncés."
+    },
+    {
+      "id": "2026-12-21_27-q09",
+      "zone": "region",
+      "question": "Quelles décisions ou adoptions figurent dans le communiqué final de la session AES du 23 décembre 2026 ?",
+      "propositions": [
+        "Un cadre de négociations entre l'AES et la CEDEAO est institué",
+        "La feuille de route de l'An III est adoptée",
+        "Des protocoles additionnels sur la coopération transfrontalière et la sécurité intérieure sont adoptés",
+        "Des distinctions honorifiques de la Confédération AES sont instituées"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "Le communiqué final contient ces quatre éléments : cadre de négociations AES-CEDEAO, feuille de route de l'An III, protocoles additionnels (coopération transfrontalière, sécurité intérieure et BCID-AES) et distinctions honorifiques de la Confédération."
+    },
+    {
+      "id": "2026-12-21_27-q10",
+      "zone": "region",
+      "question": "Quelles affirmations sur les distinctions remises le 23 décembre 2026 à Ouaga 2000 sont justes ?",
+      "propositions": [
+        "Assimi Goïta a été élevé Grand-Croix de l'Ordre de l'Étalon",
+        "Abdourahamane Tiani a été élevé Grand-Croix de l'Ordre de l'Étalon",
+        "Ibrahim Traoré a été élevé Grand-Croix de l'Ordre de l'Étalon par Assimi Goïta",
+        "L'Ordre de l'Étalon est la plus haute distinction honorifique du Mali"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "Ibrahim Traoré a élevé ses deux pairs, Assimi Goïta et Abdourahamane Tiani, à la dignité de Grand-Croix de l'Ordre de l'Étalon, la plus haute distinction honorifique du Burkina Faso, avant la séance à huis clos."
+    },
+    {
+      "id": "2026-12-21_27-q11",
+      "zone": "region",
+      "question": "Que peut-on affirmer sur la session AES du 23 décembre 2026 ?",
+      "propositions": [
+        "Elle s'est tenue à Bamako",
+        "Abdourahamane Tiani y a été désigné président de la CEDEAO pour cinq ans",
+        "Les négociations AES-CEDEAO y ont été déclarées terminées",
+        "La Confédération AES y a été dissoute"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : la 3e session s'est tenue à Ouagadougou, Tiani devient président en exercice de l'AES pour un an, un cadre de négociations avec la CEDEAO est institué sans que les négociations soient terminées, et la Confédération poursuit sa consolidation."
     }
   ]
 }
