@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T18:09:03.848Z",
+  "maj": "2026-12-24T07:32:17.026Z",
   "editions": [
     {
       "id": "2026-12-21_27",
@@ -9,8 +9,8 @@
       "fin": "2026-12-27",
       "numero": 2,
       "prototype": false,
-      "faits": 2,
-      "qcm": 11,
+      "faits": 3,
+      "qcm": 14,
       "fichier": "/data/editions/2026-12-21_27.json"
     },
     {
@@ -305,7 +305,7 @@
   "totaux": {
     "editions": 24,
     "faitsMajeurs": 1,
-    "faits": 475,
-    "qcm": 692
+    "faits": 476,
+    "qcm": 695
   }
 }

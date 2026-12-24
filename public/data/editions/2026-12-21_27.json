@@ -15,6 +15,10 @@
     {
       "texte": "AES : le 23 décembre 2026 à Ouagadougou, Abdourahamane Tiani (Niger) est désigné président en exercice de la Confédération pour un an, succédant à Ibrahim Traoré.",
       "probabilite": 5
+    },
+    {
+      "texte": "ONU : le 23 décembre 2026, l'Assemblée générale nomme Catherine Pollard secrétaire générale par intérim du 1er janvier au 28 février 2027 ; première femme à diriger l'ONU.",
+      "probabilite": 5
     }
   ],
   "faits": [
@@ -23,14 +27,14 @@
       "zone": "international",
       "categorie": "Diplomatie",
       "probabilite": 5,
-      "statut": "Choix officialisé par le Conseil de sécurité, formalisation par l'Assemblée générale à confirmer",
+      "statut": "Recommandation du Conseil de sécurité le 21/12/2026, nomination par l'Assemblée générale le 23/12/2026 (voir fait suivant)",
       "titre": "ONU : Catherine Pollard choisie pour l'intérim après Guterres",
       "date": "2026-12-21",
       "lieu": "New York, États-Unis",
       "quoi": "Retiens d'abord ceci : le mandat d'António Guterres se termine le **31 décembre 2026**, et les membres du Conseil de sécurité n'ont pas réussi à s'entendre sur son successeur, après **11 scrutins informels** sans consensus. Le **21 décembre 2026**, les quinze membres du Conseil ont donc officialisé le choix de **Catherine Pollard**, du **Guyana**, secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité, pour assurer l'intérim à la tête de l'ONU du **1er janvier au 28 février 2027**. Ce n'est pas encore le poste en titre : le projet de texte prévoit même que l'intérimaire ne pourra pas être candidate au poste de secrétaire générale en titre, et la formalisation par l'Assemblée générale restait à confirmer.",
       "pourquoi": "C'est une nomination internationale directement questionnable : nom, pays, dates et procédure peuvent tomber tels quels. Le mécanisme à retenir est simple : le Conseil de sécurité recommande, l'Assemblée générale nomme.",
       "aRetenir": "Catherine Pollard (Guyana), intérim ONU du 01/01 au 28/02/2027 ; Guterres finit le 31/12/2026 ; 11 scrutins informels sans consensus ; Conseil de sécurité recommande, Assemblée générale nomme.",
-      "piege": "Ne présente pas Catherine Pollard comme secrétaire générale en titre : c'est un intérim de deux mois, et le projet de texte l'exclut du poste en titre. Ne dis pas non plus que l'Assemblée générale l'a déjà nommée : sa formalisation restait à confirmer.",
+      "piege": "Ne présente pas Catherine Pollard comme secrétaire générale en titre : c'est un intérim de deux mois, et elle ne pourra pas être candidate au poste en titre. Le Conseil de sécurité a recommandé le 21 décembre, puis l'Assemblée générale l'a nommée le 23 décembre.",
       "source": {
         "nom": "Le Figaro",
         "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
@@ -57,6 +61,26 @@
         "mention": "Sources recoupées : communiqué final AES, ANP, Sidwaya et Anadolu, 23/12/2026."
       },
       "majeur": true
+    },
+    {
+      "id": "2026-12-21_27-f03",
+      "zone": "international",
+      "categorie": "Diplomatie",
+      "probabilite": 5,
+      "statut": "Confirmé : nomination par l'Assemblée générale le 23/12/2026, serment prêté, intérim du 01/01 au 28/02/2027",
+      "titre": "ONU : l'Assemblée générale nomme Catherine Pollard secrétaire générale par intérim",
+      "date": "2026-12-23",
+      "lieu": "New York, États-Unis",
+      "quoi": "Retiens le changement d'état : le **21 décembre 2026**, le Conseil de sécurité avait seulement **recommandé** Catherine Pollard. Le **mercredi 23 décembre 2026**, l'**Assemblée générale** de l'ONU, où siègent les **193 États membres**, a suivi cette recommandation et l'a **nommée secrétaire générale par intérim**, par acclamation. Elle a prêté serment devant les États membres. Son intérim court du **1er janvier au 28 février 2027**, après la fin du mandat d'**António Guterres** le **31 décembre 2026**. Catherine Pollard, du **Guyana**, devient ainsi la **première femme** à diriger les Nations Unies. Le président de l'Assemblée générale, **Khalilur Rahman**, a rappelé qu'une dirigeante par intérim est une première depuis **1961**.",
+      "pourquoi": "C'est la procédure complète à retenir pour le concours : le Conseil de sécurité recommande, l'Assemblée générale nomme. Avant le 23 décembre, la bonne réponse était « recommandée, nomination à confirmer » ; depuis, elle est « nommée par l'Assemblée générale, intérim confirmé ».",
+      "aRetenir": "23/12/2026, New York : l'Assemblée générale nomme Catherine Pollard (Guyana) secrétaire générale par intérim, 01/01-28/02/2027, première femme à diriger l'ONU ; Guterres finit le 31/12/2026.",
+      "piege": "Ne dis plus que la nomination reste à confirmer : elle est faite depuis le 23 décembre. Mais ne la présente pas comme secrétaire générale en titre pour cinq ans : c'est un intérim de deux mois, et sa candidature au poste en titre ne pourra pas être retenue.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/12/1160062",
+        "mention": "Source officielle ONU, 23/12/2026 ; recoupée par Reuters et Al Jazeera, 23/12/2026."
+      },
+      "majeur": true
     }
   ],
   "revision": [
@@ -74,6 +98,10 @@
         {
           "recto": "23 déc. 2026",
           "verso": "3e session ordinaire du Collège des chefs d'État de l'AES à Ouagadougou : Abdourahamane Tiani désigné président en exercice."
+        },
+        {
+          "recto": "23 déc. 2026",
+          "verso": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim ; elle prête serment."
         }
       ]
     },
@@ -82,7 +110,7 @@
       "cartes": [
         {
           "recto": "Catherine Pollard",
-          "verso": "Guyana, secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité, choisie pour l'intérim ONU."
+          "verso": "Guyana, nommée secrétaire générale par intérim de l'ONU le 23/12/2026 par l'Assemblée générale, du 01/01 au 28/02/2027 ; première femme à diriger l'ONU."
         },
         {
           "recto": "Abdourahamane Tiani",
@@ -108,7 +136,7 @@
       "cartes": [
         {
           "recto": "Pollard, secrétaire générale en titre ?",
-          "verso": "Non : intérim de deux mois seulement, projet de texte l'excluant du poste en titre, formalisation par l'Assemblée générale à confirmer."
+          "verso": "Non : intérim de deux mois seulement, exclue du poste en titre. Recommandée le 21/12, nommée par l'Assemblée générale le 23/12/2026."
         },
         {
           "recto": "Tiani, président de la CEDEAO ?",
@@ -190,7 +218,7 @@
         "Elle a été élue par les 193 États membres au premier tour"
       ],
       "bonnesReponses": [],
-      "explication": "Aucune proposition n'est correcte : le choix de l'intérim a été officialisé par le Conseil de sécurité, mais la formalisation par l'Assemblée générale restait à confirmer, et il s'agit d'un intérim de deux mois, pas du poste en titre."
+      "explication": "Aucune proposition n'est correcte au 21 décembre : le Conseil de sécurité avait recommandé l'intérim, mais l'Assemblée générale ne l'avait pas encore nommée ; elle l'a fait le 23 décembre, toujours pour un intérim de deux mois, pas pour le poste en titre."
     },
     {
       "id": "2026-12-21_27-q06",
@@ -285,6 +313,50 @@
       ],
       "bonnesReponses": [],
       "explication": "Aucune proposition n'est correcte : la 3e session s'est tenue à Ouagadougou, Tiani devient président en exercice de l'AES pour un an, un cadre de négociations avec la CEDEAO est institué sans que les négociations soient terminées, et la Confédération poursuit sa consolidation."
+    },
+    {
+      "id": "2026-12-21_27-q12",
+      "zone": "international",
+      "question": "ONU : qu'a fait l'Assemblée générale le 23 décembre 2026 au sujet de Catherine Pollard ?",
+      "propositions": [
+        "Elle l'a nommée secrétaire générale par intérim, du 1er janvier au 28 février 2027",
+        "Elle l'a élue secrétaire générale en titre pour cinq ans",
+        "Elle a rejeté la recommandation du Conseil de sécurité",
+        "Elle a prolongé le mandat d'António Guterres jusqu'en 2031"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "L'Assemblée générale a suivi la recommandation du Conseil de sécurité et nommé Catherine Pollard par intérim pour deux mois ; elle a prêté serment. Ce n'est ni le poste en titre pour cinq ans, ni un rejet, ni une prolongation de Guterres, dont le mandat finit le 31 décembre 2026."
+    },
+    {
+      "id": "2026-12-21_27-q13",
+      "zone": "international",
+      "question": "Quelles affirmations sur la nomination de Catherine Pollard à l'ONU sont justes ?",
+      "propositions": [
+        "Elle est la première femme à diriger les Nations Unies",
+        "Elle pourra ensuite être candidate au poste de secrétaire générale en titre",
+        "Le Conseil de sécurité avait recommandé sa nomination le 21 décembre 2026",
+        "Son intérim commence dès le 23 décembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        2
+      ],
+      "explication": "Première femme à diriger l'ONU, recommandée par le Conseil de sécurité le 21 décembre puis nommée par l'Assemblée générale le 23. Sa candidature au poste en titre ne pourra pas être retenue, et l'intérim commence le 1er janvier 2027, pas le 23 décembre."
+    },
+    {
+      "id": "2026-12-21_27-q14",
+      "zone": "international",
+      "question": "Après le 23 décembre 2026, que peut-on affirmer sur Catherine Pollard à l'ONU ?",
+      "propositions": [
+        "Sa nomination reste à confirmer par l'Assemblée générale",
+        "Elle succède définitivement à Guterres pour un mandat de cinq ans",
+        "Elle a été nommée par le Conseil de sécurité seul, sans l'Assemblée générale",
+        "Elle prend ses fonctions d'intérimaire le 23 décembre 2026"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : l'Assemblée générale l'a nommée le 23 décembre, sur recommandation du Conseil de sécurité, pour un intérim du 1er janvier au 28 février 2027 seulement."
     }
   ]
 }
