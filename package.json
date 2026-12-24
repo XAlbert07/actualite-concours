@@ -10,10 +10,10 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "data": "node tools/build-index.mjs",
-    "validate:data": "node scripts/validate-data.mjs",
     "icons": "node tools/generate-icons.mjs"
   },
   "dependencies": {
+    "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "three": "^0.188.0"
@@ -21,6 +21,7 @@
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",

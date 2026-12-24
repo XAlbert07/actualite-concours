@@ -19,11 +19,17 @@ import {
 } from '../pwa';
 import type { HumeurCoach } from '../components/Coach3D';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from '../domain/coach';
+import Protection from '../sync/Protection';
+import {
+  installSyncListeners, onProtectionChange, protectionStatus,
+  scheduleSync, syncNow,
+} from '../sync/client';
+import { jourOuaga } from '../sync/merge';
 
 // Le coach 3D (Three.js + modèle) ne se charge que lorsqu'il apparaît.
 const Coach3D = lazy(() => import('../components/Coach3D'));
 
-type View = 'home' | 'actus' | 'majeurs' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix';
+type View = 'home' | 'actus' | 'majeurs' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix' | 'protection';
 const NAV: [View, string, string][] = [
   ['home', 'Accueil', 'home'],
   ['actus', 'Actualités', 'newspaper'],
@@ -79,7 +85,8 @@ function ongletDe(r: Route): View {
   return r.view === 'fait' ? (r.faitBack === 'majeurs' ? 'actus' : r.faitBack)
     : r.view === 'majeurs' ? 'actus'
     : r.view === 'test' || r.view === 'bilan' ? 'qcm'
-    : r.view === 'coach-choix' ? r.choixRetour : r.view;
+    : r.view === 'coach-choix' ? r.choixRetour
+    : r.view === 'protection' ? 'home' : r.view;
 }
 function routeSauvee(): Route | null {
   try {
@@ -149,13 +156,31 @@ export default function App() {
       .catch((e) => setError(e instanceof Error ? e.message : String(e)));
   }, []);
 
+  const etatRef = useRef(etat);
+  etatRef.current = etat;
+  const [, setProtectionTick] = useState(0);
+  useEffect(() => onProtectionChange(() => setProtectionTick((t) => t + 1)), []);
+  const applyMerged = useCallback((next: Etat) => {
+    saveEtat(next);
+    setEtat(next);
+  }, []);
   const update = useCallback((mutate: (s: Etat) => void) => {
     setEtat((prev) => {
       const next = structuredClone(prev);
       mutate(next);
+      const jour = jourOuaga();
+      next.joursActivite = [...new Set([...(next.joursActivite ?? []), jour])].sort();
       saveEtat(next);
+      scheduleSync(next, applyMerged);
       return next;
     });
+  }, [applyMerged]);
+  // Copie de secours : lecture-fusion au démarrage et au retour du
+  // réseau, seulement si elle a été activée. Hors ligne, l'app vit.
+  useEffect(() => {
+    void syncNow(etatRef.current, applyMerged, true);
+    installSyncListeners(() => etatRef.current, applyMerged);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const appliquerRoute = useCallback((r: Route) => {
@@ -457,7 +482,8 @@ export default function App() {
             pos={essentielPos} setPos={(n) => naviguer({ essentielPos: n }, { remplacer: true, garderScroll: true })}
             go={go} openFait={openFait} startTest={startTest}
             demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
-            ouvrirChoixCoach={() => ouvrirChoixCoach('home')} />
+            ouvrirChoixCoach={() => ouvrirChoixCoach('home')}
+            ouvrirProtection={() => go('protection')} />
         )}
         {editions && edition && view === 'actus' && (
           <Actus editions={editionsPeriodes(editions)} majeurs={majeurs}
@@ -511,6 +537,19 @@ export default function App() {
             permissionNotif={permissionNotif}
             demanderNotif={() => { void demanderNotifications().then(setPermissionNotif); }}
             goBack={() => retour({ view: choixRetour })} />
+        )}
+        {view === 'protection' && (
+          <Protection state={etat} applyState={applyMerged}
+            onExport={() => {
+              const blob = new Blob([JSON.stringify(etat, null, 2)],
+                { type: 'application/json' });
+              const a = document.createElement('a');
+              a.href = URL.createObjectURL(blob);
+              a.download = 'actualite-ma-progression.json';
+              a.click();
+              URL.revokeObjectURL(a.href);
+            }}
+            goBack={() => retour({ view: 'home' })} />
         )}
         {editions && view === 'bilan' && etat.session && (
           <Bilan editions={editions} etat={etat} go={go} startTest={startTest} startTestTheme={startTestTheme} />
@@ -612,7 +651,7 @@ function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
+function Home({ editions, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach, ouvrirProtection }: {
   editions: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   pos: number; setPos: (n: number) => void;
@@ -621,6 +660,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
   demarrerCartes: (mode: ModeCartes) => void;
   ouvrirPeriode: (id: string) => void;
   ouvrirChoixCoach: () => void;
+  ouvrirProtection: () => void;
 }) {
   const prog = progressionLecture(edition, etat);
   const session = etat.session;
@@ -710,6 +750,15 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
         openFait={openFait} startTest={startTest}
         demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
         ouvrirChoixCoach={ouvrirChoixCoach} />
+
+      <div className="section-label">Protéger ma série</div>
+      <section className="card">
+        <ActionRow icon="lock" titre="Protéger ma série"
+          sub={protectionStatus().kind === 'off'
+            ? 'Copie de secours non activée · même clé que Nebila'
+            : 'Copie de secours activée'}
+          onClick={ouvrirProtection} />
+      </section>
 
       {marques.length > 0 && (
         <div className="home-marques">

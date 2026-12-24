@@ -892,6 +892,8 @@ export function migrerEtat(brut: unknown): Etat {
     actuelle: entierPositif(serieBrute.actuelle),
     record: Math.max(entierPositif(serieBrute.record), entierPositif(serieBrute.actuelle)),
   };
+  if (!Array.isArray(etat.joursActivite)) etat.joursActivite = [];
+  etat.joursActivite = [...new Set(etat.joursActivite.filter((j) => typeof j === 'string'))].sort();
   if (!COACHS.some((c) => c.id === etat.coachId)) etat.coachId = COACH_DEFAUT;
   etat.nomUtilisateur = nettoyerNom(etat.nomUtilisateur);
   if (etat.session?.reponses) {

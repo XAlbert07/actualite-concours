@@ -227,6 +227,8 @@ export interface Etat {
       pour ne jamais notifier deux fois le même fait. */
   notificationsTelephone: string[];
   coachId: string;
+  /** Jours d'activité AAAA-MM-JJ (Ouagadougou), pour la série de jours. */
+  joursActivite?: string[];
   /** Nom que le coach utilise pour appeler l'utilisateur. Vide = neutre. */
   nomUtilisateur: string;
 }
@@ -236,5 +238,5 @@ export const ETAT_VIDE: Etat = {
   serieQcm: { actuelle: 0, record: 0 },
   sessionCartes: null, planJour: null, testsTermines: 0, derniereEditionVue: null,
   notificationsVues: [], notificationsTelephone: [],
-  coachId: 'robo', nomUtilisateur: '',
+  coachId: 'robo', nomUtilisateur: '', joursActivite: [],
 };
