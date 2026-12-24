@@ -751,6 +751,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
         demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
         ouvrirChoixCoach={ouvrirChoixCoach} />
 
+      <div className="home-protection">
       <div className="section-label">Protéger ma série</div>
       <section className="card">
         <ActionRow icon="lock" titre="Protéger ma série"
@@ -759,6 +760,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
             : 'Copie de secours activée'}
           onClick={ouvrirProtection} />
       </section>
+      </div>
 
       {marques.length > 0 && (
         <div className="home-marques">

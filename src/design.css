@@ -1027,7 +1027,7 @@ main { padding: 16px 16px 24px; }
   /* accueil : coach et plan à gauche, essentiel à droite */
   main.view-home {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-areas: "notif notif" "coach essentiel" "marques essentiel";
+    grid-template-areas: "notif notif" "coach essentiel" "marques essentiel" "protection essentiel";
     column-gap: 44px; align-items: start;
   }
   main.view-home > .notice, main.view-home > .notif-majeur,
@@ -1035,6 +1035,7 @@ main { padding: 16px 16px 24px; }
   .home-col-essentiel { display: block; grid-area: essentiel; min-width: 0; }
   main.view-home .coach { grid-area: coach; min-width: 0; }
   .home-marques { display: block; grid-area: marques; min-width: 0; }
+  .home-protection { display: block; grid-area: protection; min-width: 0; }
   .semaine-title { font-size: 30px; }
   .essentiel-card { min-height: 248px; padding: 26px; }
   .essentiel-title { font-size: 23px; }
