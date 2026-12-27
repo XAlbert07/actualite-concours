@@ -1,8 +1,16 @@
 import type { DataIndex, Edition, Etat } from '../domain/types';
 import { ETAT_VIDE } from '../domain/types';
 import { migrerEtat } from '../domain/logic';
+import { loadPublication } from './publication';
 
 export async function loadEditions(): Promise<{ index: DataIndex; editions: Edition[] }> {
+  const publiee = await loadPublication('admin_contenu');
+  const indexPublie = publiee?.fichiers['data/index.json'] as DataIndex | undefined;
+  if (publiee && indexPublie?.editions) {
+    const editions = indexPublie.editions.map((e) =>
+      publiee.fichiers[e.fichier.replace(/^\//, '')] as Edition);
+    if (editions.every(Boolean)) return {index: indexPublie, editions};
+  }
   const res = await fetch('/data/index.json');
   if (!res.ok) throw new Error('Index des éditions introuvable.');
   const index = (await res.json()) as DataIndex;
