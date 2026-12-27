@@ -230,13 +230,16 @@ export function correctionComplete(session: SessionQcm, editions: Edition[]): Li
 
 export interface NotificationFait { fait: Fait; edition: Edition }
 
-/** Notifications dans l'app : faits majeurs pas encore ouverts.
+/** Notifications dans l'app : faits majeurs pas encore ouverts, seulement
+    depuis l'espace « Faits majeurs » de la semaine en cours ; une fois
+    l'édition complète du dimanche publiée, ils n'y notifient plus.
     Un fait déjà lu ne notifie plus, même sans passage par le bandeau.
     Plus récent d'abord. */
 export function notificationsNonLues(editions: Edition[], etat: Etat): NotificationFait[] {
   const vues = new Set(etat.notificationsVues ?? []);
   const lus = new Set(etat.lus);
   return editions
+    .filter((edition) => (edition.type ?? 'semaine') === 'majeurs')
     .flatMap((edition) => edition.faits
       .filter((fait) => fait.majeur === true && !vues.has(fait.id) && !lus.has(fait.id))
       .map((fait) => ({ fait, edition })))

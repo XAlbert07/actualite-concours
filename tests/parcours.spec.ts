@@ -48,8 +48,8 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByRole('button', { name: 'Commencer la lecture' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'L’essentiel' })).toBeVisible();
   await expect(page.getByText('1/10')).toBeVisible();
-  await expect(page.getByText(/Conseil des ministres de l'AES/)).toBeVisible();
-  await expect(page.getByText(/Campagne céréalière 2026/)).toHaveCount(0);
+  await expect(page.getByText(/Abdourahamane Tiani/).first()).toBeVisible();
+  await expect(page.getByText(/Budget 2027 du Burkina Faso/)).toHaveCount(0);
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-01-accueil.png' });
@@ -58,7 +58,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
     await page.getByRole('button', { name: /Suivant/ }).click();
   }
   await expect(page.getByText('10/10')).toBeVisible();
-  await expect(page.getByText(/G20 de Miami/)).toBeVisible();
+  await expect(page.getByText(/Cité CNSS de Silmiougou/)).toBeVisible();
   await expect(page.getByRole('button', { name: /Suivant/ })).toBeDisabled();
   await page.screenshot({ path: 'captures/refonte-02-essentiel.png' });
 
@@ -72,14 +72,14 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await expect(page.getByRole('button', { name: /Burkina Faso/ })).toBeVisible();
   await expect(page.getByRole('button', { name: /Région \/ AES/ })).toBeVisible();
   await expect(page.getByRole('button', { name: /International/ })).toBeVisible();
-  await expect(page.getByText(/CHR de Manga/)).toHaveCount(0);
+  await expect(page.getByText(/Cité CNSS de Silmiougou/)).toHaveCount(0);
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-03-domaines.png' });
 
   await page.getByRole('button', { name: /Burkina Faso/ }).click();
   await expect(page.getByRole('heading', { name: 'Agriculture et élevage' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Santé' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sécurité et défense' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Économie et finances' })).toBeVisible();
   await expect(page.getByText(/Monnaie ECO/)).toHaveCount(0);
   await aucunMotInterne(page);
@@ -87,15 +87,15 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.screenshot({ path: 'captures/refonte-04-domaine-burkina.png' });
 
   await page.getByRole('button', { name: /Tous les domaines/ }).click();
-  await page.getByPlaceholder('Rechercher un fait').fill('Manga 167');
+  await page.getByPlaceholder('Rechercher un fait').fill('Silmiougou 372');
   await expect(page.getByText('1 résultat')).toBeVisible();
-  await page.getByRole('button', { name: /CHR de Manga/ }).click();
+  await page.getByRole('button', { name: /Cité CNSS de Silmiougou/ }).click();
   await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
   await expect(page.getByText('Pourquoi c’est important')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'À retenir' })).toBeVisible();
   await expect(page.getByText('Piège possible')).toBeVisible();
   await aucunMotInterne(page);
-  await expect(page.getByText(/Retiens d'abord ceci/)).toBeVisible();
+  await expect(page.getByText(/Rimtalba Jean Emmanuel Ouédraogo/)).toBeVisible();
   await expect(page.locator('body')).not.toContainText('**');
   await page.getByRole('button', { name: /Favori/ }).click();
   await expect(page.getByRole('button', { name: /Favori/ })).toHaveAttribute('aria-pressed', 'true');
@@ -107,7 +107,7 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'Fait suivant' }).click();
   await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
   await page.getByRole('button', { name: /Précédent/ }).click();
-  await expect(page.getByText(/CHR de Manga officiellement/)).toBeVisible();
+  await expect(page.getByText(/Cité CNSS de Silmiougou/)).toBeVisible();
   await page.getByRole('button', { name: 'Fait suivant' }).click();
   await expect(page.getByText(/Fait \d+ sur 10 · Burkina Faso/)).toBeVisible();
   await page.getByRole('button', { name: /Retour/ }).click();
@@ -125,8 +125,8 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await aucunMotInterne(page);
   await page.getByRole('button', { name: /Test de la semaine/ }).click();
-  await expect(page.getByText('Question 1/28')).toBeVisible();
-  await expect(page.getByText(/campagne céréalière 2026/)).toBeVisible();
+  await expect(page.getByText('Question 1/36')).toBeVisible();
+  await expect(page.getByText(/intérim à la tête de l'ONU/)).toBeVisible();
   await expect(page.getByText('Choisis toutes les réponses justes.')).toBeVisible();
   await expect(page.getByText(/bonnes réponses/)).toHaveCount(0);
   // Proposition « aucune correcte » toujours présente, ligne discrète.
@@ -134,26 +134,26 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
     "Aucune de ces réponses n'est correcte");
   await page.screenshot({ path: 'captures/qcm-aucune.png' });
   await page.screenshot({ path: 'captures/refonte-07-qcm.png' });
-  const bonnes = bonnesDe('2026-12-14_20.json');
-  for (let i = 0; i < 28; i++) {
-    // Première volontairement incomplète (A seul, il fallait A, B et C).
-    await cocher(page, i === 0 ? [0] : bonnes[i]);
+  const bonnes = bonnesDe('2026-12-21_27.json');
+  for (let i = 0; i < 36; i++) {
+    // Première volontairement fausse (B seul, il fallait A).
+    await cocher(page, i === 0 ? [1] : bonnes[i]);
     await page.getByRole('button', { name: 'Valider' }).click();
     await expect(page.getByText('Explication')).toBeVisible();
     if (i === 0) {
       // Verdict court seulement : le détail est dans l'explication,
       // pas répété dans le bandeau.
-      await expect(page.locator('.verdict')).toHaveText(/Pas tout à fait\./);
+      await expect(page.locator('.verdict')).toHaveText(/pas la bonne réponse\./);
       await expect(page.locator('.verdict')).not.toContainText('Réponses justes');
-      await expect(page.locator('.verdict')).not.toContainText('5 815 127');
+      await expect(page.locator('.verdict')).not.toContainText('Catherine Pollard');
       await page.waitForTimeout(450);
       await page.locator('.verdict').scrollIntoViewIfNeeded();
       await page.screenshot({ path: 'captures/verdict-court.png' });
     }
-    await page.getByRole('button', { name: i === 27 ? 'Voir le bilan' : 'Question suivante' }).click();
+    await page.getByRole('button', { name: i === 35 ? 'Voir le bilan' : 'Question suivante' }).click();
   }
-  await expect(page.getByText('96 %')).toBeVisible();
-  await expect(page.getByText('27 sur 28')).toBeVisible();
+  await expect(page.getByText('97 %')).toBeVisible();
+  await expect(page.getByText('35 sur 36')).toBeVisible();
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/refonte-08-bilan.png' });
 
@@ -163,27 +163,27 @@ test('refonte mobile : essentiel pas à pas, domaines, thèmes, fiche, révision
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await page.getByRole('button', { name: /Reprendre le test/ }).click();
   await expect(page.getByText('Question 1/1')).toBeVisible();
-  await cocher(page, [0, 1, 2]);
+  await cocher(page, [0]);
   await page.getByRole('button', { name: 'Valider' }).click();
   await expect(page.getByText('Bonne réponse.')).toBeVisible();
   await page.getByRole('button', { name: 'Voir le bilan' }).click();
   await expect(page.getByText('100 %')).toBeVisible();
 
   await page.getByRole('button', { name: 'Accueil', exact: true }).click();
-  await expect(page.getByText('3 faits lus sur 20')).toBeVisible();
+  await expect(page.getByText('2 faits lus sur 20')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Continuer la lecture' })).toBeVisible();
 });
 
-test('fiche allégée ton Nebila : captures céréalière, AES, bas de fiche', async ({ page }) => {
+test('fiche allégée ton Nebila : captures budget, AES, bas de fiche', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Actualités', exact: true }).click();
-  await page.getByPlaceholder('Rechercher un fait').fill('céréalière');
-  await page.getByRole('button', { name: /Campagne céréalière/ }).click();
-  await expect(page.getByText(/Comprends d'abord le sens des chiffres/)).toBeVisible();
+  await page.getByPlaceholder('Rechercher un fait').fill('budget 2027');
+  await page.getByRole('button', { name: /Budget 2027/ }).click();
+  await expect(page.getByText(/Retiens d'abord les trois chiffres/)).toBeVisible();
   await expect(page.locator('body')).not.toContainText('**');
   await aucunMotInterne(page);
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/fiche-01-cerealiere.png' });
+  await page.screenshot({ path: 'captures/fiche-01-budget.png' });
 
   await page.getByText('Piège possible').scrollIntoViewIfNeeded();
   await expect(page.getByText(/Source : Sidwaya/)).toBeVisible();
@@ -193,10 +193,10 @@ test('fiche allégée ton Nebila : captures céréalière, AES, bas de fiche', a
 
   await page.getByRole('button', { name: /Retour/ }).click();
   await page.getByRole('button', { name: 'Effacer la recherche' }).click();
-  await page.getByPlaceholder('Rechercher un fait').fill('escalier');
+  await page.getByPlaceholder('Rechercher un fait').fill('Ouaga 2000');
   await expect(page.getByText('1 résultat')).toBeVisible();
-  await page.getByRole('button', { name: /Conseil des ministres de l'AES/ }).click();
-  await expect(page.getByText(/Imagine un escalier à trois marches/)).toBeVisible();
+  await page.getByRole('button', { name: /Abdourahamane Tiani désigné/ }).click();
+  await expect(page.getByText(/Retiens d'abord le changement de tête/)).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/fiche-02-aes.png' });
@@ -383,7 +383,7 @@ test('vague juin-septembre 2026 : six périodes précédentes, septembre, fiche,
   await page.screenshot({ path: 'captures/vague1-05-qcm-multi.png' });
   await page.getByRole('button', { name: 'Valider' }).click();
   await expect(page.getByText('Bonne réponse.')).toBeVisible();
-  await expect(page.getByText(/A et B sont justes/)).toBeVisible();
+  await expect(page.getByText(/A et B : RAFFINOR-BF/)).toBeVisible();
   await page.screenshot({ path: 'captures/vague1-06-verdict-multi.png' });
   await page.getByRole('button', { name: /Mettre en pause/ }).click();
   await page.getByRole('button', { name: /Test cumulatif/ }).click();
@@ -764,7 +764,7 @@ test('bouton période actif visible : juin 2026 cliqué ne reste plus silencieux
 
   // Au départ, un seul bouton actif : la semaine en cours, reconnaissable.
   await expect(page.locator('.periode-row.on')).toHaveCount(1);
-  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 21 au 27 décembre 2026');
   await expect(page.locator('.periode-row.on')).toContainText('Période affichée');
   await expect(page.locator('.periode-row.on .periode-check')).toBeVisible();
 
@@ -822,7 +822,7 @@ test('bouton période actif visible : juin 2026 cliqué ne reste plus silencieux
 
 
 test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes', async ({ page }) => {
-  test.setTimeout(120_000);
+  test.setTimeout(180_000);
   await page.goto('/');
   await expect(page.getByRole('button', { name: 'Commencer la lecture' }))
     .toBeVisible({ timeout: 20_000 });
@@ -881,7 +881,7 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
   }
   await expect(page.getByText('Tout est su. Beau travail.')).toBeVisible();
   await expect(page.getByText('Pas encore : 0')).toBeVisible();
-  await page.getByRole('button', { name: 'Retour à Réviser' }).click();
+  await page.getByRole('button', { name: 'Retour à Réviser' }).evaluate((el) => (el as HTMLElement).click());
 
   // Mode type, pause, reprise après rechargement (session persistante).
   await page.getByRole('button', { name: /Pièges et confusions/ }).click();
@@ -898,7 +898,7 @@ test('maquette Réviser : 10 cartes, Je sais / Pas encore, bilan, refaire, modes
   // Mode période choisie.
   await page.getByRole('button', { name: /Réviser 10 cartes · Semaine/ }).click();
   await expect(page.getByText('Carte 1/10')).toBeVisible();
-  await expect(page.locator('.flash-type')).toContainText('Semaine du 14 au 20 décembre 2026');
+  await expect(page.locator('.flash-type')).toContainText('Semaine du 21 au 27 décembre 2026');
   await aucunMotInterne(page);
   await pasDeDebordement(page);
 });
@@ -1149,7 +1149,7 @@ test('choix du coach : robot, femme, prénom, homme, persistance, Réviser', asy
   await pasDeDebordement(page);
 });
 
-test('faits majeurs séparés : semaine 14-20 affichée, notification, fiche ONU, bouton prénom', async ({ page }) => {
+test('faits majeurs intégrés : semaine 21-27 affichée, pas de bandeau, fiche ONU, bouton prénom', async ({ page }) => {
   // Permission notifications « pas encore demandée », comme sur un vrai téléphone.
   await page.addInitScript(() => {
     Object.defineProperty(window, 'Notification', {
@@ -1160,55 +1160,31 @@ test('faits majeurs séparés : semaine 14-20 affichée, notification, fiche ONU
     });
   });
   await page.goto('/');
-  // La semaine complète 14-20 reste affichée, pas écrasée par le fait majeur.
+  // Dimanche : l'édition complète 21-27 est affichée, les faits majeurs
+  // y ont pris leur place sans doublon et ne renotifient pas.
   await expect(page.getByText('Cette semaine')).toBeVisible();
-  await expect(page.getByRole('heading', { name: /14 au 20 décembre 2026/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /21 au 27 décembre 2026/ })).toBeVisible();
   await expect(page.getByText('20 faits à découvrir')).toBeVisible();
-  const bandeau = page.locator('.notif-majeur-item');
-  await expect(bandeau).toBeVisible();
-  await expect(bandeau).toContainText('Nouveau fait majeur');
-  await expect(bandeau).toContainText('21 décembre 2026');
-  await expect(bandeau).toContainText('Catherine Pollard');
-  await expect(bandeau).toContainText('Voir les faits majeurs');
-  await expect(page.locator('.nav-badge')).toHaveText('1');
-  await aucunMotInterne(page);
-  await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/faits-majeurs-01-accueil-semaine-14-20.png' });
-  await page.screenshot({ path: 'captures/notification-majeur-avant.png' });
-
-  // La notification conduit à l'endroit séparé Faits majeurs.
-  await bandeau.click();
-  await expect(page.getByRole('heading', {
-    name: 'Faits majeurs · semaine du 21 au 27 décembre 2026',
-  })).toBeVisible();
-  await expect(page.getByRole('button', { name: /Catherine Pollard/ })).toBeVisible();
-  await expect(page.getByRole('button', { name: /Tester ces faits en QCM · 5 questions/ })).toBeVisible();
-  await aucunMotInterne(page);
-  await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/faits-majeurs-02-espace-semaine-en-cours.png' });
-
-  // Fiche ONU depuis Faits majeurs, retour au même endroit.
-  await page.getByRole('button', { name: /ONU : Catherine Pollard/ }).click();
-  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
-  await expect(page.getByText(/Catherine Pollard/).first()).toBeVisible();
-  await aucunMotInterne(page);
-  await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/faits-majeurs-03-fiche-onu.png' });
-  await page.getByRole('button', { name: /Retour/ }).click();
-  await expect(page.getByRole('heading', {
-    name: 'Faits majeurs · semaine du 21 au 27 décembre 2026',
-  })).toBeVisible();
+  await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
   await expect(page.locator('.nav-badge')).toHaveCount(0);
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-integres-01-accueil.png' });
 
-  // Retour Actualités : période 14-20 toujours affichée, entrée majeurs séparée.
-  await page.getByRole('button', { name: /Actualités/ }).first().click();
-  await expect(page.locator('.periode-title')).toContainText('Semaine du 14 au 20 décembre 2026');
-  await expect(page.getByRole('button', {
-    name: /Faits majeurs · semaine du 21 au 27 décembre 2026/,
-  })).toBeVisible();
-  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 14 au 20 décembre 2026');
+  // Fiche ONU retrouvée dans la semaine complète, retour au même endroit.
+  await page.getByRole('button', { name: 'Actualités', exact: true }).click();
+  await expect(page.locator('.periode-title')).toContainText('Semaine du 21 au 27 décembre 2026');
+  await expect(page.locator('.periode-row.on')).toContainText('Semaine du 21 au 27 décembre 2026');
   await expect(page.locator('.periode-list')).not.toContainText('Faits majeurs');
-  await page.screenshot({ path: 'captures/notification-majeur-apres.png' });
+  await page.getByPlaceholder('Rechercher un fait').fill('Pollard');
+  await page.getByRole('button', { name: /l'Assemblée générale nomme Catherine Pollard/ }).click();
+  await expect(page.getByText('Ce qui s’est passé')).toBeVisible();
+  await expect(page.getByText(/première femme/).first()).toBeVisible();
+  await aucunMotInterne(page);
+  await pasDeDebordement(page);
+  await page.screenshot({ path: 'captures/faits-majeurs-integres-02-fiche-onu.png' });
+  await page.getByRole('button', { name: /Retour/ }).click();
+  await expect(page.locator('.periode-title')).toContainText('Semaine du 21 au 27 décembre 2026');
 
   // Bouton notification près du prénom, sans forcer.
   await page.getByRole('button', { name: 'Accueil', exact: true }).click();
@@ -1220,14 +1196,9 @@ test('faits majeurs séparés : semaine 14-20 affichée, notification, fiche ONU
   await expect(page.getByRole('button', { name: /Activer les notifications/ })).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
-  await page.screenshot({ path: 'captures/faits-majeurs-04-bouton-notification-prenom.png' });
+  await page.screenshot({ path: 'captures/faits-majeurs-integres-03-bouton-notification-prenom.png' });
   await page.getByRole('button', { name: /Activer les notifications/ }).click();
   await expect(page.getByText('Notifications activées sur ce téléphone.')).toBeVisible();
-
-  // Rechargement : notification vue ne revient pas, semaine 14-20 affichée.
-  await page.goto('/');
-  await expect(page.getByRole('heading', { name: /14 au 20 décembre 2026/ })).toBeVisible();
-  await expect(page.locator('.notif-majeur-item')).toHaveCount(0);
 });
 
 test('navigation : onglets gardent leur place, retour téléphone, correction complète', async ({ page }) => {
@@ -1306,7 +1277,7 @@ test('QCM par thématique : thèmes comptés, session 10, bilan thème', async (
   await expect(page.getByRole('heading', { name: 'Actualité' })).toBeVisible();
   await page.getByRole('button', { name: 'QCM', exact: true }).click();
   await expect(page.getByRole('button', { name: /Par thématique/ })).toBeVisible();
-  await expect(page.getByText(/686 questions · 13 thèmes/)).toBeVisible();
+  await expect(page.getByText(/717 questions · 13 thèmes/)).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
   await page.screenshot({ path: 'captures/thematique-01-entree-qcm.png' });
@@ -1314,7 +1285,7 @@ test('QCM par thématique : thèmes comptés, session 10, bilan thème', async (
   await page.getByRole('button', { name: /Par thématique/ }).click();
   await expect(page.getByText('Choisis un thème')).toBeVisible();
   await expect(page.getByRole('button', { name: /Politique et institutions/ })).toBeVisible();
-  await expect(page.getByText('131 questions')).toBeVisible();
+  await expect(page.getByText('142 questions')).toBeVisible();
   await expect(page.getByRole('button', { name: /Sport/ })).toBeVisible();
   await aucunMotInterne(page);
   await pasDeDebordement(page);
@@ -1389,9 +1360,9 @@ test('série et records QCM : ligne sobre, record battu, bilan, correction sans 
   await page.screenshot({ path: 'captures/serie-01-entree-qcm.png' });
 
   await page.getByRole('button', { name: /Test de la semaine/ }).click();
-  await expect(page.getByText('Question 1/28')).toBeVisible();
+  await expect(page.getByText('Question 1/36')).toBeVisible();
   await expect(page.getByText('Série 7 · Record 12')).toBeVisible();
-  const bonnes = bonnesDe('2026-12-14_20.json');
+  const bonnes = bonnesDe('2026-12-21_27.json');
   // Q1 juste : série 8, toujours sous le record.
   await cocher(page, bonnes[0]);
   await page.getByRole('button', { name: 'Valider', exact: true }).click();

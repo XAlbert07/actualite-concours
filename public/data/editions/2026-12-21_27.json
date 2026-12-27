@@ -1,24 +1,52 @@
 {
   "id": "2026-12-21_27",
-  "type": "majeurs",
-  "titre": "Faits majeurs · semaine du 21 au 27 décembre 2026",
+  "type": "semaine",
+  "titre": "Semaine du 21 au 27 décembre 2026",
   "debut": "2026-12-21",
   "fin": "2026-12-27",
   "numero": 2,
   "prototype": false,
-  "note": "Faits majeurs de la semaine en cours, en attendant l’édition complète du dimanche.",
+  "note": "Édition arrêtée au samedi 26 décembre 2026 au soir. Les faits majeurs de la semaine (AES, ONU) y prennent leur place sans doublon.",
   "essentiel": [
-    {
-      "texte": "ONU : le Conseil de sécurité officialise Catherine Pollard pour l'intérim du 1er janvier au 28 février 2027, faute d'accord sur le successeur de Guterres.",
-      "probabilite": 5
-    },
     {
       "texte": "AES : le 23 décembre 2026 à Ouagadougou, Abdourahamane Tiani (Niger) est désigné président en exercice de la Confédération pour un an, succédant à Ibrahim Traoré.",
       "probabilite": 5
     },
     {
-      "texte": "ONU : le 23 décembre 2026, l'Assemblée générale nomme Catherine Pollard secrétaire générale par intérim du 1er janvier au 28 février 2027 ; première femme à diriger l'ONU.",
+      "texte": "ONU : le 23 décembre 2026, l'Assemblée générale nomme Catherine Pollard (Guyana) secrétaire générale par intérim du 1er janvier au 28 février 2027 ; première femme à diriger l'ONU.",
       "probabilite": 5
+    },
+    {
+      "texte": "Budget 2027 du Burkina Faso adopté le 22 décembre : recettes 4 133,5 milliards FCFA, dépenses 4 752,5 milliards, déficit 619 milliards ; promulgation non vérifiée au 26 décembre.",
+      "probabilite": 5
+    },
+    {
+      "texte": "France : la présidentielle 2027 est avancée aux dimanches 11 et 25 avril 2027 (annonce de l'Élysée le 23 décembre).",
+      "probabilite": 5
+    },
+    {
+      "texte": "Bureau de l'Assemblée législative du peuple renouvelé le 24 décembre : 10 postes, président Ousmane Bougouma inchangé, commissions générales réduites de 5 à 4.",
+      "probabilite": 4
+    },
+    {
+      "texte": "Frontière Burkina Faso-Ghana : 246 bornes retrouvées et répertoriées sur environ 95 km entre le Nazinon et la Sissili, bilan publié le 23 décembre.",
+      "probabilite": 4
+    },
+    {
+      "texte": "OMVS : Mamadi Doumbouya (Guinée) prend la présidence en exercice le 21 décembre à Conakry, succédant au Mauritanien Mohamed Ould Cheikh El Ghazouani.",
+      "probabilite": 4
+    },
+    {
+      "texte": "Sénégal : le FMI approuve le 21 décembre un programme de 36 mois d'environ 2 milliards de dollars, décaissement immédiat de 365,6 millions.",
+      "probabilite": 4
+    },
+    {
+      "texte": "Guinée : résultats provisoires des premières sénatoriales de son histoire, 38 sièges sur 54 élus pour le mouvement soutenant Mamadi Doumbouya (Sénat de 81 membres).",
+      "probabilite": 4
+    },
+    {
+      "texte": "Cité CNSS de Silmiougou lancée le 22 décembre à Ouagadougou : 372 logements en location-vente, plus de 20 milliards FCFA sur fonds propres de la CNSS.",
+      "probabilite": 4
     }
   ],
   "faits": [
@@ -81,6 +109,329 @@
         "mention": "Source officielle ONU, 23/12/2026 ; recoupée par Reuters et Al Jazeera, 23/12/2026."
       },
       "majeur": true
+    },
+    {
+      "id": "2026-12-21_27-f04",
+      "zone": "burkina",
+      "categorie": "Économie et finances",
+      "probabilite": 5,
+      "statut": "Adopté le 22/12/2026, promulgation non vérifiée au 26/12 au soir",
+      "titre": "Budget 2027 : la loi de finances adoptée à l'unanimité des 71 votants",
+      "date": "2026-12-22",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord les trois chiffres qui se répondent : l'Assemblée législative du peuple a adopté la loi de finances 2027 avec **4 133,5 milliards FCFA de recettes** et **4 752,5 milliards de dépenses**, ce qui laisse un **déficit prévisionnel de 619 milliards** (4 752,5 moins 4 133,5, tu peux le vérifier de tête). Le vote, le **22 décembre 2026**, a réuni l'**unanimité des 71 votants**. Les investissements atteignent **1 821,8 milliards**, financés à près de **77 % sur ressources propres**. Côté priorités, l'**éducation (875,2 milliards)** passe devant la **défense-sécurité (782,7 milliards)**. Le ministre des Finances est **Aboubakar Nacanabo**, et le cadre affiché est le **Plan RELANCE 2026-2030**, avec une croissance prévue de **5,6 %**.",
+      "pourquoi": "Le budget de l'État est un classique des concours : montants, ordre des priorités et nom du ministre peuvent tomber tels quels. Savoir que l'éducation dépasse la défense-sécurité dans les allocations est le genre de comparaison qu'un QCM aime tester.",
+      "aRetenir": "22/12/2026 : budget 2027 adopté à l'unanimité des 71 votants ; recettes 4 133,5 Mds, dépenses 4 752,5 Mds, déficit 619 Mds FCFA ; éducation 875,2 Mds devant défense-sécurité 782,7 Mds ; ministre Aboubakar Nacanabo.",
+      "piege": "Ne présente pas le budget comme déjà en vigueur : au 26 décembre au soir, aucune promulgation n'était vérifiée. Et ne confonds pas recettes (4 133,5) et dépenses (4 752,5) : les dépenses sont les plus grandes, d'où le déficit.",
+      "source": {
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/12/23/budget-2027-de-letat-4-1335-milliards-f-cfa-en-recettes/",
+        "mention": "Sources recoupées : Sidwaya, APAnews et NetAfrique, 22-23/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f05",
+      "zone": "burkina",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé : séance plénière du 24/12/2026",
+      "titre": "Assemblée législative du peuple : bureau renouvelé et commissions réduites de 5 à 4",
+      "date": "2026-12-24",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens le mécanisme : chaque année, l'Assemblée législative du peuple renouvelle **10 postes** de son bureau — **4 vice-présidents, 4 secrétaires parlementaires et 2 questeurs**. Le **24 décembre 2026**, les **71 députés** ont voté à scrutin secret ; **5 nouveaux entrants** et 5 reconduits. Le président **Ousmane Bougouma** n'était pas concerné par le vote et reste président. Les vice-présidents sont, dans l'ordre : **Dafidi David Lompo**, **Wendpouiré Patrice Laurent Guiguimdé**, **Sié François d'Assise Coulibaly** et **Daouda Diallo**. Le même jour, les commissions générales passent de **5 à 4** : la fusion de deux anciennes commissions donne la **Commission du développement endogène (CDE)**, présidée par **Yentéma Onadja**.",
+      "pourquoi": "C'est le fonctionnement concret d'une institution burkinabè : nombre de postes, rythme annuel, nom du président et nombre de commissions sont des questions toutes prêtes.",
+      "aRetenir": "24/12/2026 : bureau de l'ALP renouvelé (10 postes : 4 vice-présidents, 4 secrétaires, 2 questeurs), président Ousmane Bougouma inchangé ; commissions générales de 5 à 4, nouvelle Commission du développement endogène (CDE).",
+      "piege": "Ne dis pas que le président de l'ALP a été réélu ce jour-là : son poste n'était pas au vote. Et le chiffre à retenir pour les commissions est 4, plus 5.",
+      "source": {
+        "nom": "Libre Info (service communication de l'ALP)",
+        "url": "https://libreinfo.net/assemblee-legislative-du-peuple-le-nombre-des-commissions-generales-reduit-de-cinq-a-quatre/",
+        "mention": "Source : compte rendu de la séance plénière du 24/12/2026 ; renouvellement recoupé par FilInfos le 24/12."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f06",
+      "zone": "burkina",
+      "categorie": "Sécurité et défense",
+      "probabilite": 3,
+      "statut": "Rapporté par AFP et RFI, aucun bilan ni communiqué officiel au 26/12 au soir",
+      "titre": "Madéni et Bayégo : une attaque rapportée près de Fada N'Gourma, bilan non confirmé",
+      "date": "2026-12-21",
+      "lieu": "Madéni et Bayégo, près de Fada N'Gourma (Est)",
+      "quoi": "Ici, retiens surtout ce qui n'est **pas** établi. Le **21 décembre 2026** au matin, des hommes armés à moto, certains en tenue militaire, auraient tué des civils — femmes et enfants parmi eux — dans les villages de **Madéni** et **Bayégo**, à une vingtaine de kilomètres de **Fada N'Gourma**. Les bilans rapportés divergent : **au moins 30 morts** selon des sources locales citées par l'AFP, **environ 50** selon RFI. Les auteurs ne sont pas établis non plus : des rescapés accusent l'armée et les VDP, d'autres parlent de jihadistes déguisés en soldats. Au **26 décembre au soir**, aucun bilan officiel ni communiqué des autorités n'avait été retrouvé.",
+      "pourquoi": "Pour le concours, l'intérêt n'est pas un chiffre à mémoriser, mais la prudence : savoir distinguer un fait confirmé d'un fait rapporté, et ne jamais présenter un bilan divergent comme officiel.",
+      "aRetenir": "21/12/2026 : attaque rapportée à Madéni et Bayégo près de Fada N'Gourma ; bilan non officiel (au moins 30 selon l'AFP, environ 50 selon RFI) ; auteurs contestés ; aucun communiqué officiel au 26/12.",
+      "piege": "Ne cite ni 30 ni 50 comme bilan officiel, et n'attribue l'attaque à aucun auteur comme si c'était prouvé. La bonne réponse, si on te questionne, est : rapporté, non confirmé officiellement.",
+      "source": {
+        "nom": "AFP via Madar",
+        "url": "https://eng.madar.mr/sahel/burkina-faso-at-least-30-civilians-killed-armed-men-madeni-fada-ngourma-east-20261224",
+        "mention": "Sources : AFP (24/12) et RFI (25/12), bilans divergents et auteurs contestés ; aucun communiqué officiel retrouvé au 26/12."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f07",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 4,
+      "statut": "Confirmé : première pierre posée le 22/12/2026, chantier lancé, pas livré",
+      "titre": "Cité CNSS de Silmiougou : 372 logements lancés à Ouagadougou",
+      "date": "2026-12-22",
+      "lieu": "Silmiougou, arrondissement n°8 de Ouagadougou",
+      "quoi": "Le Premier ministre **Rimtalba Jean Emmanuel Ouédraogo** a posé la première pierre d'une cité portée et financée **sur fonds propres par la CNSS**, la Caisse nationale de sécurité sociale. Le montant dépasse **20 milliards FCFA** (20 348 299 404 FCFA TTC) pour **372 appartements en location-vente** — 104 F2, 204 F3 et 64 F4 — plus **32 boutiques**, sur **7,2 hectares**, avec un délai de chantier de **18 mois**. Le directeur général de la CNSS est le **Dr Herman Yacouba Nacambo** ; le ministre de la Construction de la Patrie, **Mikaïlou Sidibé**.",
+      "pourquoi": "Logement social, institution (CNSS), chiffres ronds et noms de fonctions : c'est exactement le type de fait local qu'un QCM d'actualité peut reprendre.",
+      "aRetenir": "22/12/2026, Silmiougou (Ouagadougou) : cité CNSS de 372 logements en location-vente, plus de 20 milliards FCFA sur fonds propres, délai 18 mois ; DG CNSS Herman Yacouba Nacambo.",
+      "piege": "Le chantier est lancé, pas livré : ne parle pas de logements déjà habités. Et c'est de la location-vente, pas un don de logements.",
+      "source": {
+        "nom": "Actualité.bf (DCRP/Primature)",
+        "url": "https://www.actualite.bf/arrondissement-8-de-ouaga-le-pm-a-lance-la-construction-dune-cite-cnss-de-372-logements/",
+        "mention": "Source : compte rendu officiel de la cérémonie du 22/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f08",
+      "zone": "burkina",
+      "categorie": "Science et technologie",
+      "probabilite": 4,
+      "statut": "Confirmé : lancement officiel le 22/12/2026",
+      "titre": "Mines : six nouvelles procédures dématérialisées, 17 au total au ministère",
+      "date": "2026-12-22",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de l'Énergie, des Mines et des Carrières, **Yacouba Zabré Gouba**, a lancé **6 nouvelles procédures numériques**, ce qui porte le total du ministère à **17**. Le portail **Sɛbɛndisira** s'étend à quatre procédures (ouvrages en métaux précieux, traitement des résidus miniers, affinage de l'or, stations de recharge pour véhicules électriques), et deux plateformes s'ajoutent : la gestion des listes minières et **Sãnem tuum raaga**, dédiée au contenu local. La marraine du lancement était **Aminata Zerbo/Sabané**, ministre de la Transition digitale. L'objectif affiché : une administration **zéro papier**.",
+      "pourquoi": "Les noms de plateformes en langues nationales, les deux ministres et le couple de chiffres 6 et 17 sont très mémorisables, donc très questionnables.",
+      "aRetenir": "22/12/2026 : 6 nouvelles procédures numériques aux Mines, 17 au total ; portail Sɛbɛndisira, plateforme de contenu local Sãnem tuum raaga ; ministres Yacouba Zabré Gouba et Aminata Zerbo/Sabané.",
+      "piege": "Six procédures, pas six plateformes : il y a trois plateformes au total. Et 17 est le total du ministère, pas le nombre de nouveautés.",
+      "source": {
+        "nom": "Service d'information du gouvernement (SIG)",
+        "url": "https://gouvernement.gov.bf/actualites/dematerialisation-des-services-publics-le-memc-lance-six-nouvelles-procedures-numeriques/",
+        "mention": "Source officielle : SIG, 22/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f09",
+      "zone": "burkina",
+      "categorie": "Diplomatie",
+      "probabilite": 4,
+      "statut": "Confirmé : bilan officiel publié le 23/12/2026 après travaux du 6 au 23/12",
+      "titre": "Frontière Burkina Faso-Ghana : 246 bornes retrouvées entre le Nazinon et la Sissili",
+      "date": "2026-12-23",
+      "lieu": "Pô (Burkina Faso) et Navrongo (Ghana)",
+      "quoi": "Imagine deux équipes, burkinabè et ghanéenne, qui marchent le long de la frontière pour retrouver les anciennes bornes. Sur environ **95 kilomètres**, entre le fleuve **Nazinon** et la rivière **Sissili**, elles ont localisé et répertorié **246 bornes** des campagnes de **1976-1977** — **63 principales et 183 secondaires** — plus **68 bornes** plus anciennes, de **1924-1925**. **5 bornes** restent introuvables. Côté burkinabè, les travaux étaient conduits par **Fidèle Gouem**, secrétaire permanent de la Commission nationale des frontières. Le cadre : un protocole d'accord signé le **20 février 2026 à Ouagadougou** créant la Commission mixte paritaire de **réaffirmation** de la frontière.",
+      "pourquoi": "Géographie des voisins, fleuves repères et vocabulaire des frontières : réaffirmer un tracé existant n'est pas tracer une nouvelle frontière, et c'est une distinction d'examen classique.",
+      "aRetenir": "6-23/12/2026, section Nazinon-Sissili (~95 km) : 246 bornes retrouvées (63 principales + 183 secondaires), 68 bornes de 1924-1925, 5 introuvables ; protocole du 20/02/2026 ; Fidèle Gouem côté burkinabè.",
+      "piege": "Réaffirmation ne veut pas dire nouvelle délimitation : on retrouve et on consigne le tracé existant. Et 246 + 68 ne font pas un total officiel unique : les 68 sont les bornes anciennes, comptées à part.",
+      "source": {
+        "nom": "AIB (DCRP/MATM)",
+        "url": "https://aib.bf/frontiere-burkina-ghana-246-bornes-retrouvees-et-repertoriees/",
+        "mention": "Sources recoupées : AIB et Service d'information du gouvernement, 23/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f10",
+      "zone": "burkina",
+      "categorie": "Social, emploi et jeunesse",
+      "probabilite": 3,
+      "statut": "Confirmé : lancement le 21/12/2026, formation en cours jusqu'au 20/04/2027",
+      "titre": "2 100 jeunes en formation gratuite aux métiers du BTP",
+      "date": "2026-12-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Le ministre de l'Enseignement secondaire et de la Formation professionnelle et technique, **Moumouni Zoungrana**, a lancé la formation gratuite de **2 100 jeunes** aux métiers du bâtiment et des travaux publics, sous l'intitulé « **Ouvriers qualifiés pour la Renaissance** ». La formation court du **21 décembre 2026 au 20 avril 2027** — quatre mois — et elle est mise en œuvre par un opérateur privé, **Begreen Business Services International**, avec une école polytechnique du Tchad.",
+      "pourquoi": "Emploi des jeunes et formation professionnelle reviennent souvent dans les sujets d'actualité : le chiffre, les dates et le nom du ministre suffisent à faire une question.",
+      "aRetenir": "21/12/2026-20/04/2027 : 2 100 jeunes formés gratuitement aux métiers du BTP (« Ouvriers qualifiés pour la Renaissance ») ; ministre Moumouni Zoungrana.",
+      "piege": "Formation lancée, pas achevée ; et ce n'est pas un recrutement de fonctionnaires : l'opérateur est privé, les jeunes sont formés, pas embauchés par l'État.",
+      "source": {
+        "nom": "Laborpresse (SIG)",
+        "url": "https://www.laborpresse.net/burkina-faso-lancement-le-21-decembre-2026-par-le-gouvernement-de-la-formation-de-2100-jeunes-aux-metiers-du-batiment-et-des-travaux-publics-btp-a-ouagadougou/",
+        "mention": "Source : communiqué officiel repris par la presse, 21/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f11",
+      "zone": "burkina",
+      "categorie": "Agriculture et élevage",
+      "probabilite": 3,
+      "statut": "Confirmé : premier forum national, 21-22/12/2026",
+      "titre": "Premier forum national de la filière biodigesteur",
+      "date": "2026-12-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Un biodigesteur, c'est simple : les déchets organiques et les déjections animales fermentent et produisent du **biogaz** pour cuisiner, plus un **fertilisant organique** pour les champs. Le **premier forum national** de la filière s'est tenu les **21 et 22 décembre 2026** à Ouagadougou, ouvert sous la présidence du ministre délégué chargé de l'Élevage, **Amadou Dicko**, avec environ 200 acteurs. Le parc présenté compte environ **17 000 biodigesteurs installés**, pour un potentiel estimé à plus de **1,8 million** de demandeurs. Le forum s'inscrit dans l'**Offensive agro-pastorale, hydraulique et halieutique 2026-2028**.",
+      "pourquoi": "« Premier forum », deux chiffres qui se répondent (17 000 installés, 1,8 million de potentiel) et un lien direct avec la souveraineté alimentaire et énergétique : matière propre pour un QCM.",
+      "aRetenir": "21-22/12/2026, Ouagadougou : premier forum national du biodigesteur ; ~17 000 installations, potentiel >1,8 million ; ministre délégué Amadou Dicko ; Offensive agro-pastorale 2026-2028.",
+      "piege": "1,8 million, c'est le potentiel estimé, pas le nombre d'installations : celles-ci sont environ 17 000.",
+      "source": {
+        "nom": "Faso7",
+        "url": "https://faso7.com/2026/12/21/burkina-faso-ouverture-du-premier-forum-national-pour-structurer-la-filiere-du-biodigesteur/",
+        "mention": "Sources recoupées : Faso7 et WebactuBurkina, 21/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f12",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 3,
+      "statut": "Confirmé : logo dévoilé le 21/12/2026 ; institution créée par la loi d'août 2026",
+      "titre": "ARCOD : logo officiel dévoilé pour la nouvelle autorité de régulation",
+      "date": "2026-12-21",
+      "lieu": "Ouagadougou",
+      "quoi": "Retiens d'abord la fusion : l'**ARCOD**, Autorité de régulation de la communication et du traitement des données à caractère personnel, est née de la fusion du **CSC** (Conseil supérieur de la communication) et de la **CIL** (Commission de l'informatique et des libertés). Le **21 décembre 2026**, elle a dévoilé son **logo officiel** et décoré **42 agents et partenaires**. Son président est **Wendingoudi Louis Modeste Ouédraogo** ; ses **11 membres** ont prêté serment le **4 décembre 2026**, sur la base de la loi organique du **3 août 2026**.",
+      "pourquoi": "Une nouvelle institution née d'une fusion, avec le nom de son président : c'est une question d'institutions toute prête, surtout après l'adoption du Code de la presse la semaine précédente.",
+      "aRetenir": "ARCOD = fusion CSC + CIL ; président Wendingoudi Louis Modeste Ouédraogo, 11 membres, serment le 04/12/2026 ; logo dévoilé le 21/12/2026, 42 décorés.",
+      "piege": "L'ARCOD n'a pas été créée le 21 décembre : la loi date d'août 2026 et le serment du 4 décembre. Le 21, c'est le logo et les décorations. Et le Code de la presse, adopté le 18 décembre, attendait toujours sa promulgation au 26 décembre.",
+      "source": {
+        "nom": "LeFaso.net",
+        "url": "https://lefaso.net/Burkina-Faso-21-membres-du-CSM-et-de-l-ARCOD-pretent-serment",
+        "mention": "Contexte institutionnel LeFaso.net ; cérémonie du 21/12/2026 rapportée par la presse."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f13",
+      "zone": "burkina",
+      "categorie": "Médias, droit et justice",
+      "probabilite": 3,
+      "statut": "Décision de compétence le 24/12/2026, fond non jugé, reprise le 08/01/2027",
+      "titre": "Procès Nathalie Somé : le Pôle ECOFI se déclare compétent",
+      "date": "2026-12-24",
+      "lieu": "Tribunal de grande instance Ouaga I, Ouagadougou",
+      "quoi": "Le **Pôle économique et financier (ECOFI)** s'est déclaré **compétent** pour juger **Nathalie Somé**, ancienne présidente du CSC, et ses quatre coprévenus. La défense contestait cette compétence et plaidait pour la juridiction criminelle ; le tribunal a tranché le **24 décembre 2026** en faveur de l'ECOFI. La reprise du procès est fixée au **8 janvier 2027**. Attention : le fond de l'affaire n'a pas été jugé, il n'y a ni condamnation ni acquittement.",
+      "pourquoi": "Le nom d'une juridiction spécialisée (ECOFI), une ancienne présidente du CSC et une date de reprise : de quoi tester si tu distingues une décision de compétence d'un verdict.",
+      "aRetenir": "24/12/2026 : le Pôle ECOFI se déclare compétent pour juger Nathalie Somé, ancienne présidente du CSC, et 4 coprévenus ; reprise le 08/01/2027.",
+      "piege": "Décision de compétence seulement : ne présente jamais cela comme une condamnation. Le procès sur le fond reste à venir.",
+      "source": {
+        "nom": "AES News (Lefaso.net)",
+        "url": "https://aesnews.com/burkina-proces-nathalie-some-competence-ecofi-8-janvier/",
+        "mention": "Source : compte rendu d'audience repris par la presse, 24/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f14",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Confirmé : XXe session ordinaire de l'OMVS, 21/12/2026",
+      "titre": "OMVS : Mamadi Doumbouya prend la présidence en exercice à Conakry",
+      "date": "2026-12-21",
+      "lieu": "Conakry, Guinée",
+      "quoi": "L'**OMVS**, Organisation pour la mise en valeur du fleuve Sénégal, regroupe **quatre États** : la **Guinée, le Mali, la Mauritanie et le Sénégal**. Le **21 décembre 2026** à **Conakry**, lors de sa **XXe session ordinaire**, le président guinéen **Mamadi Doumbouya** a pris la **présidence en exercice**, succédant au Mauritanien **Mohamed Ould Cheikh El Ghazouani**. Le Sénégalais **Bassirou Diomaye Faye** était présent ; le Mali était représenté par son Premier ministre, le général de division **Abdoulaye Maïga**. Le Mauritanien **Mohamed Abdel Vetah** devient, lui, président du **Conseil des ministres**. Les trois vocations rappelées : l'**accès à l'eau, la navigation et l'énergie**.",
+      "pourquoi": "Les organisations sous-régionales sont un grand classique : membres, présidence tournante et distinction entre Conférence des chefs d'État et Conseil des ministres.",
+      "aRetenir": "21/12/2026, Conakry : Mamadi Doumbouya président en exercice de l'OMVS (Guinée, Mali, Mauritanie, Sénégal), succède à Mohamed Ould Cheikh El Ghazouani ; Mohamed Abdel Vetah préside le Conseil des ministres.",
+      "piege": "Ne confonds pas les deux présidences : Doumbouya préside la Conférence des chefs d'État, Mohamed Abdel Vetah le Conseil des ministres. Et le Mali était représenté par son Premier ministre, pas par Assimi Goïta.",
+      "source": {
+        "nom": "Gouvernement du Mali",
+        "url": "https://gouvernement.ml/20eme-sommet-de-lomvs-a-conakry-le-president-mamadi-doumbouya-prend-la-presidence-de-lorganisation/",
+        "mention": "Sources officielles : Gouvernement du Mali et Présidence de Guinée, 21/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f15",
+      "zone": "region",
+      "categorie": "Économie et finances",
+      "probabilite": 4,
+      "statut": "Confirmé : approbation du conseil d'administration du FMI le 21/12/2026",
+      "titre": "Sénégal : le FMI approuve un programme de 36 mois d'environ 2 milliards de dollars",
+      "date": "2026-12-21",
+      "lieu": "Washington (conseil d'administration du FMI)",
+      "quoi": "Le **21 décembre 2026**, le conseil d'administration du **FMI** a approuvé un programme de **36 mois** pour le Sénégal, d'environ **2 milliards de dollars** au total, avec un **décaissement immédiat de 365,6 millions de dollars**. Le point délicat : le conseil a accordé des dérogations pour les **fausses déclarations passées** sur la dette et les données budgétaires, si bien que le Sénégal n'aura pas à rembourser par anticipation environ **882 millions de dollars** décaissés sur la base de données inexactes. Deux jours plus tard à Abidjan, **Bassirou Diomaye Faye** a remercié **Alassane Ouattara** pour le soutien ivoirien ; Ouattara a déclaré que l'UEMOA dispose de près de **huit mois de réserves de change**.",
+      "pourquoi": "Le Sénégal préside la CEDEAO et pèse dans l'UEMOA : durée, enveloppe, décaissement immédiat et histoire de dette mal déclarée sont des chiffres et un récit très questionnables.",
+      "aRetenir": "21/12/2026 : programme FMI-Sénégal de 36 mois, ~2 milliards de dollars, 365,6 millions immédiats ; dérogations sur ~882 millions liés aux fausses déclarations de dette.",
+      "piege": "2 milliards, c'est l'enveloppe sur trois ans, pas un versement unique : seul 365,6 millions part tout de suite. Et l'approbation du conseil (21 décembre) n'est pas l'accord au niveau des services, qui datait du 1er septembre.",
+      "source": {
+        "nom": "Reuters",
+        "url": "https://wtbx.com/2026/12/21/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/",
+        "mention": "Sources recoupées : Reuters et Al Jazeera, 21-23/12/2026 ; rencontre d'Abidjan via APAnews."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f16",
+      "zone": "region",
+      "categorie": "Politique et institutions",
+      "probabilite": 4,
+      "statut": "Résultats provisoires proclamés les 21-22/12/2026, validation définitive en attente",
+      "titre": "Guinée : résultats provisoires des premières sénatoriales de son histoire",
+      "date": "2026-12-21",
+      "lieu": "Conakry, Guinée",
+      "quoi": "La Guinée n'avait jamais eu de Sénat : les élections du **20 décembre 2026** sont les **premières sénatoriales de son histoire**, au **suffrage indirect** (conseillers communaux et régionaux). Le Sénat compte **81 membres : 54 élus** et **27 nommés** par le président. Selon les résultats **provisoires** proclamés les **21 et 22 décembre** par la Direction générale des élections, le **GMD**, mouvement soutenant **Mamadi Doumbouya**, obtiendrait **38 sièges sur les 54 élus**. Le Sénat a été créé par la Constitution approuvée par référendum le **21 septembre 2025** ; la validation définitive reste en attente.",
+      "pourquoi": "« Première fois », chiffres 81, 54 et 27, suffrage indirect : c'est une fiche d'institutions complète en trois nombres.",
+      "aRetenir": "Guinée : premières sénatoriales (vote 20/12/2026, suffrage indirect) ; Sénat de 81 membres = 54 élus + 27 nommés ; résultats provisoires : 38 sièges sur 54 pour le GMD de Mamadi Doumbouya.",
+      "piege": "Résultats provisoires, pas définitifs ; et seuls 54 des 81 sénateurs sont élus, les 27 autres sont nommés. Le vote était indirect, pas au suffrage universel direct.",
+      "source": {
+        "nom": "APAnews",
+        "url": "https://fr.apanews.net/governance/guinee-les-premieres-senatoriales-achevent-le-cycle-electoral-de-la-transition/",
+        "mention": "Sources : APAnews et résultats provisoires de la Direction générale des élections, 21-22/12/2026."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f17",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 4,
+      "statut": "Bilan officiel tchadien annoncé le 25/12/2026 ; bilan des assaillants non vérifié indépendamment",
+      "titre": "Tchad : 56 soldats tués dans une attaque attribuée à Boko Haram, l'Union africaine condamne",
+      "date": "2026-12-24",
+      "lieu": "Ligui 3, province du Lac, Tchad",
+      "quoi": "Le **24 décembre 2026**, une patrouille tchadienne a été attaquée à **Ligui 3**, dans la province du **Lac**, près de la frontière avec le Niger. Le porte-parole de l'armée tchadienne a annoncé **56 militaires tués et 145 blessés**, et affirmé que plus de **200 combattants de Boko Haram** avaient été tués — ce second bilan est celui de la seule armée tchadienne, non vérifié indépendamment. Le **26 décembre**, le président de la Commission de l'Union africaine, **Mahmoud Ali Youssouf**, a fermement condamné l'attaque et appelé à une réponse régionale renforcée.",
+      "pourquoi": "Bassin du lac Tchad, Boko Haram, nom du président de la Commission de l'UA : un fait de sécurité régionale daté et chiffré, avec la prudence d'attribution à garder.",
+      "aRetenir": "24/12/2026, Ligui 3 (province du Lac) : 56 soldats tchadiens tués et 145 blessés selon l'armée ; attaque attribuée à Boko Haram ; condamnation de l'UA le 26/12 par Mahmoud Ali Youssouf.",
+      "piege": "Le bilan de plus de 200 assaillants tués vient de la seule armée tchadienne : cite-le comme tel, jamais comme un fait vérifié. L'attribution à Boko Haram est aussi celle de l'armée, sans revendication rapportée.",
+      "source": {
+        "nom": "RTS (AFP/ats)",
+        "url": "https://www.rts.ch/info/monde/2026/article/tchad-56-soldats-tues-dans-une-attaque-de-boko-haram-29459395.html",
+        "mention": "Sources recoupées : AFP via RTS et Le Temps, 25-26/12/2026 ; condamnation UA rapportée le 26/12."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f18",
+      "zone": "region",
+      "categorie": "Sécurité et défense",
+      "probabilite": 3,
+      "statut": "Confirmé : visite officielle le 25/12/2026, aucun nouvel accord signé ce jour-là",
+      "titre": "Niger-Algérie : première visite du chef d'état-major algérien à Niamey",
+      "date": "2026-12-25",
+      "lieu": "Niamey, Niger",
+      "quoi": "Le général d'armée **Saïd Chanegriha**, chef d'état-major de l'Armée nationale populaire algérienne, a effectué le **25 décembre 2026** sa **première visite au Niger**, accompagné du ministre des Hydrocarbures **Mohamed Arkab**. Il a été reçu par **Abdourahamane Tiani** — deux jours après sa prise de présidence de l'AES — et a travaillé avec le ministre nigérien de la Défense, le général d'armée **Salifou Mody**. L'objet affiché : mettre en œuvre le protocole d'accord militaire signé en **octobre 2026** et renforcer la coordination aux frontières. Aucun nouvel accord n'a été signé le 25 décembre.",
+      "pourquoi": "L'axe Niger-Algérie est un dossier de voisinage direct pour l'AES, et les noms et fonctions (Chanegriha, Mody, Arkab) sont exactement ce qu'un QCM demande.",
+      "aRetenir": "25/12/2026, Niamey : première visite de Saïd Chanegriha (chef d'état-major algérien), reçu par Abdourahamane Tiani ; mise en œuvre du protocole militaire d'octobre 2026 avec Salifou Mody.",
+      "piege": "Visite de mise en œuvre, pas signature nouvelle : le protocole date d'octobre 2026, pas du 25 décembre.",
+      "source": {
+        "nom": "Agence Nigérienne de Presse",
+        "url": "https://anp.ne/cooperation-militaire-niger-algerie-vers-un-renforcement-de-la-coordination-et-des-dispositifs-securitaires-aux-frontieres/",
+        "mention": "Source officielle : Agence Nigérienne de Presse, 25/12/2026, recoupée par TSA Algérie."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f19",
+      "zone": "international",
+      "categorie": "Politique et institutions",
+      "probabilite": 5,
+      "statut": "Dates annoncées par l'Élysée le 23/12/2026, décret de convocation attendu fin janvier 2027",
+      "titre": "France : la présidentielle 2027 avancée aux 11 et 25 avril",
+      "date": "2026-12-23",
+      "lieu": "Paris, France",
+      "quoi": "Retiens le changement : l'élection présidentielle française de 2027 n'aura pas lieu aux dates d'abord annoncées (18 avril et 2 mai), mais une semaine plus tôt, les **dimanches 11 et 25 avril 2027**. L'Élysée l'a annoncé le **23 décembre 2026**, après une nouvelle consultation des forces politiques. Dans plusieurs outre-mer (Guadeloupe, Martinique, Guyane, Polynésie française, entre autres), on votera les **samedis 10 et 24 avril** à cause du décalage horaire. Le décret de convocation des électeurs, qui ouvre la période de parrainage, est attendu **fin janvier 2027** : au 23 décembre, les dates sont annoncées, pas encore formalisées par décret.",
+      "pourquoi": "Les dates d'une présidentielle française sont une question classique de culture générale et d'institutions ; le fait qu'elles aient été avancées est lui-même le piège à retenir.",
+      "aRetenir": "Présidentielle française 2027 : 1er tour le dimanche 11 avril, 2e tour le dimanche 25 avril 2027 (avancés d'une semaine, annonce du 23/12/2026) ; outre-mer les 10 et 24 avril.",
+      "piege": "Ne retiens pas les anciennes dates des 18 avril et 2 mai. Et au 23 décembre, le décret de convocation n'était pas encore publié : dates annoncées, formalisation attendue fin janvier 2027.",
+      "source": {
+        "nom": "Service-Public.fr",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
+        "mention": "Source officielle Service-Public.fr mise à jour le 23/12/2026, recoupée par Reuters."
+      }
+    },
+    {
+      "id": "2026-12-21_27-f20",
+      "zone": "international",
+      "categorie": "Santé",
+      "probabilite": 4,
+      "statut": "Confirmé : déclaration officielle du 23/12/2026 après 42 jours sans nouveau cas",
+      "titre": "Kenya : fin officielle de l'épidémie d'Ebola après 42 jours sans nouveau cas",
+      "date": "2026-12-23",
+      "lieu": "Nairobi, Kenya",
+      "quoi": "La règle est simple : on déclare la fin d'une épidémie d'Ebola après **42 jours** sans nouveau cas, soit deux fois la durée maximale d'incubation. Le Kenya a atteint ce cap le **23 décembre 2026**, le compte ayant commencé le **12 novembre** à la sortie du dernier malade. Au total : **9 cas, dont 2 décès** et 7 guérisons, pour la souche **Bundibugyo**, avec un premier cas le **6 octobre 2026** — le premier de l'histoire du pays. L'annonce a été faite par le ministre de la Santé, **Aden Duale**, et saluée par l'OMS, qui maintient une surveillance renforcée pendant 90 jours. Contraste fort : en RDC, l'épidémie restait active avec plus de **13 500 cas et 6 800 décès** au 18 décembre.",
+      "pourquoi": "Règle des 42 jours, souche Bundibugyo, chiffres 9 cas et 2 décès, contraste Kenya-RDC : une fiche santé très propre pour les QCM.",
+      "aRetenir": "23/12/2026 : fin de l'épidémie d'Ebola au Kenya (souche Bundibugyo, 9 cas, 2 décès) après 42 jours sans nouveau cas ; ministre Aden Duale ; RDC toujours touchée.",
+      "piege": "Fin de l'épidémie au Kenya ne veut pas dire fin d'Ebola dans la région : la RDC comptait encore plus de 13 500 cas. Et les 42 jours partent de la sortie du dernier malade, pas du dernier cas confirmé.",
+      "source": {
+        "nom": "ONU Info",
+        "url": "https://news.un.org/fr/story/2026/12/1160058",
+        "mention": "Source officielle ONU Info, 23/12/2026, recoupée par Al Jazeera."
+      }
     }
   ],
   "revision": [
@@ -102,6 +453,26 @@
         {
           "recto": "23 déc. 2026",
           "verso": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim ; elle prête serment."
+        },
+        {
+          "recto": "22 déc. 2026",
+          "verso": "Budget 2027 du Burkina Faso adopté à l'unanimité des 71 votants (recettes 4 133,5 Mds, dépenses 4 752,5 Mds FCFA)."
+        },
+        {
+          "recto": "21 déc. 2026",
+          "verso": "Mamadi Doumbouya prend la présidence en exercice de l'OMVS à Conakry ; le FMI approuve le programme du Sénégal (36 mois)."
+        },
+        {
+          "recto": "24 déc. 2026",
+          "verso": "Bureau de l'ALP renouvelé (10 postes), commissions générales réduites de 5 à 4 ; Pôle ECOFI compétent pour le procès Nathalie Somé."
+        },
+        {
+          "recto": "11 et 25 avril 2027",
+          "verso": "Premier et second tours de l'élection présidentielle française, avancés d'une semaine (annonce du 23/12/2026)."
+        },
+        {
+          "recto": "23 déc. 2026",
+          "verso": "Fin officielle de l'épidémie d'Ebola au Kenya après 42 jours sans nouveau cas."
         }
       ]
     },
@@ -115,6 +486,26 @@
         {
           "recto": "Abdourahamane Tiani",
           "verso": "Président du Niger, désigné président en exercice de la Confédération AES pour un an le 23/12/2026, succède à Ibrahim Traoré."
+        },
+        {
+          "recto": "Aboubakar Nacanabo",
+          "verso": "Ministre des Finances du Burkina Faso, budget 2027 adopté le 22/12/2026."
+        },
+        {
+          "recto": "Ousmane Bougouma",
+          "verso": "Président de l'Assemblée législative du peuple, inchangé après le renouvellement du bureau le 24/12/2026."
+        },
+        {
+          "recto": "Wendingoudi Louis Modeste Ouédraogo",
+          "verso": "Président de l'ARCOD, autorité née de la fusion du CSC et de la CIL."
+        },
+        {
+          "recto": "Mahmoud Ali Youssouf",
+          "verso": "Président de la Commission de l'Union africaine ; a condamné l'attaque de Ligui 3 (Tchad) le 26/12/2026."
+        },
+        {
+          "recto": "Aden Duale",
+          "verso": "Ministre de la Santé du Kenya ; a déclaré la fin de l'épidémie d'Ebola le 23/12/2026."
         }
       ]
     },
@@ -128,6 +519,26 @@
         {
           "recto": "1 an",
           "verso": "Durée du mandat d'Abdourahamane Tiani à la présidence en exercice de la Confédération AES."
+        },
+        {
+          "recto": "619 milliards FCFA",
+          "verso": "Déficit prévisionnel du budget 2027 du Burkina Faso (dépenses 4 752,5 moins recettes 4 133,5 milliards)."
+        },
+        {
+          "recto": "246",
+          "verso": "Bornes frontalières Burkina Faso-Ghana retrouvées entre le Nazinon et la Sissili (63 principales + 183 secondaires)."
+        },
+        {
+          "recto": "372",
+          "verso": "Logements en location-vente de la cité CNSS de Silmiougou lancée le 22/12/2026 à Ouagadougou."
+        },
+        {
+          "recto": "81 = 54 + 27",
+          "verso": "Composition du Sénat guinéen : 54 élus au suffrage indirect, 27 nommés par le président."
+        },
+        {
+          "recto": "42 jours",
+          "verso": "Délai sans nouveau cas pour déclarer la fin d'une épidémie d'Ebola (deux fois l'incubation maximale) ; cap atteint au Kenya le 23/12/2026."
         }
       ]
     },
@@ -141,6 +552,22 @@
         {
           "recto": "Tiani, président de la CEDEAO ?",
           "verso": "Non : président en exercice de la Confédération AES pour un an. La session a seulement institué un cadre de négociations AES-CEDEAO."
+        },
+        {
+          "recto": "Budget 2027 déjà en vigueur ?",
+          "verso": "Non : adopté le 22/12/2026, promulgation non vérifiée au 26/12. Recettes 4 133,5 Mds, dépenses 4 752,5 Mds."
+        },
+        {
+          "recto": "Madéni/Bayégo, bilan officiel ?",
+          "verso": "Non : au moins 30 morts selon l'AFP, environ 50 selon RFI, auteurs contestés, aucun communiqué officiel au 26/12."
+        },
+        {
+          "recto": "Réaffirmer une frontière = la retracer ?",
+          "verso": "Non : réaffirmation du tracé existant (246 bornes retrouvées Burkina-Ghana), pas de nouvelle délimitation."
+        },
+        {
+          "recto": "Présidentielle française les 18 avril et 2 mai 2027 ?",
+          "verso": "Non : avancées aux dimanches 11 et 25 avril 2027 (annonce du 23/12/2026)."
         }
       ]
     }
@@ -357,6 +784,339 @@
       ],
       "bonnesReponses": [],
       "explication": "Aucune proposition n'est correcte : l'Assemblée générale l'a nommée le 23 décembre, sur recommandation du Conseil de sécurité, pour un intérim du 1er janvier au 28 février 2027 seulement."
+    },
+    {
+      "id": "2026-12-21_27-q15",
+      "zone": "burkina",
+      "question": "Budget 2027 du Burkina Faso, adopté le 22 décembre 2026 : quel est le déficit prévisionnel ?",
+      "propositions": [
+        "619 milliards FCFA",
+        "4 133,5 milliards FCFA",
+        "4 752,5 milliards FCFA",
+        "1 821,8 milliards FCFA"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Le déficit prévisionnel du budget 2027 est de 619 milliards FCFA : c'est la différence entre les dépenses (4 752,5 milliards) et les recettes (4 133,5 milliards). 1 821,8 milliards, ce sont les investissements."
+    },
+    {
+      "id": "2026-12-21_27-q16",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur le budget 2027 du Burkina Faso sont justes ?",
+      "propositions": [
+        "Il a été adopté à l'unanimité des 71 votants le 22 décembre 2026",
+        "L'éducation (875,2 milliards) passe devant la défense-sécurité (782,7 milliards)",
+        "Les recettes (4 752,5 milliards) dépassent les dépenses (4 133,5 milliards)",
+        "Il était déjà promulgué et en vigueur au 26 décembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : adoption à l'unanimité des 71 votants le 22 décembre, éducation devant défense-sécurité. C inverse recettes et dépenses : les dépenses sont les plus grandes, d'où le déficit de 619 milliards. D est fausse : au 26 décembre, la promulgation n'était pas vérifiée."
+    },
+    {
+      "id": "2026-12-21_27-q17",
+      "zone": "burkina",
+      "question": "Au 26 décembre 2026, que peut-on affirmer sur le budget 2027 du Burkina Faso ?",
+      "propositions": [
+        "Il est entré en vigueur le 22 décembre 2026",
+        "Il a été rejeté par l'Assemblée législative du peuple",
+        "Ses recettes dépassent ses dépenses de 619 milliards FCFA",
+        "Le ministre des Finances Aboubakar Nacanabo a été remplacé le jour du vote"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le budget 2027 a été adopté le 22 décembre à l'unanimité des 71 votants, mais sa promulgation n'était pas vérifiée au 26 décembre ; les dépenses dépassent les recettes de 619 milliards, et Aboubakar Nacanabo reste le ministre des Finances."
+    },
+    {
+      "id": "2026-12-21_27-q18",
+      "zone": "burkina",
+      "question": "Le 24 décembre 2026, combien de postes du bureau de l'Assemblée législative du peuple ont été renouvelés ?",
+      "propositions": [
+        "10 postes : 4 vice-présidents, 4 secrétaires parlementaires et 2 questeurs",
+        "71 postes, un par député",
+        "5 postes, un par commission générale",
+        "Le seul poste de président, Ousmane Bougouma"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "10 postes renouvelés chaque année : 4 vice-présidents, 4 secrétaires parlementaires et 2 questeurs. Le président Ousmane Bougouma n'était pas concerné par le vote du 24 décembre et reste président."
+    },
+    {
+      "id": "2026-12-21_27-q19",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'Assemblée législative du peuple fin décembre 2026 sont justes ?",
+      "propositions": [
+        "Ses commissions générales passent de 5 à 4",
+        "Une Commission du développement endogène (CDE) est créée par fusion",
+        "Ousmane Bougouma a perdu la présidence le 24 décembre 2026",
+        "Le bureau renouvelé compte désormais 71 membres"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : les commissions générales de l'ALP passent de 5 à 4, avec la nouvelle Commission du développement endogène (CDE). C est fausse : Ousmane Bougouma reste président, son poste n'était pas au vote. D confond les 71 députés avec les 10 postes du bureau."
+    },
+    {
+      "id": "2026-12-21_27-q20",
+      "zone": "burkina",
+      "question": "Que peut-on affirmer sur l'attaque rapportée le 21 décembre 2026 à Madéni et Bayégo, près de Fada N'Gourma ?",
+      "propositions": [
+        "Le bilan et les auteurs n'étaient pas confirmés officiellement au 26 décembre 2026",
+        "Le gouvernement a publié un bilan officiel de 50 morts",
+        "Le JNIM a officiellement revendiqué l'attaque le 21 décembre",
+        "L'attaque a eu lieu à Ouagadougou"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Au 26 décembre, aucun bilan officiel ni communiqué des autorités n'avait été retrouvé pour Madéni et Bayégo : au moins 30 morts selon l'AFP, environ 50 selon RFI, auteurs contestés. Ni bilan officiel, ni revendication établie."
+    },
+    {
+      "id": "2026-12-21_27-q21",
+      "zone": "burkina",
+      "question": "La cité CNSS de Silmiougou, lancée le 22 décembre 2026 à Ouagadougou, compte combien de logements ?",
+      "propositions": [
+        "372 appartements en location-vente",
+        "32 appartements",
+        "104 appartements",
+        "2 100 appartements"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "372 appartements en location-vente (104 F2, 204 F3, 64 F4) pour la cité CNSS de Silmiougou, financée sur fonds propres de la CNSS pour plus de 20 milliards FCFA. 32, ce sont les boutiques ; 104, les seuls F2."
+    },
+    {
+      "id": "2026-12-21_27-q22",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la cité CNSS de Silmiougou sont justes ?",
+      "propositions": [
+        "Elle est financée sur fonds propres par la CNSS",
+        "Le délai de chantier annoncé est de 18 mois",
+        "Le directeur général de la CNSS est Herman Yacouba Nacambo",
+        "Les 372 logements étaient déjà habités le 22 décembre 2026"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : financement sur fonds propres de la CNSS, délai de 18 mois, directeur général Herman Yacouba Nacambo. D est fausse : le 22 décembre, c'est la première pierre, le chantier est lancé, pas livré."
+    },
+    {
+      "id": "2026-12-21_27-q23",
+      "zone": "burkina",
+      "question": "Le 22 décembre 2026, combien de nouvelles procédures numériques le ministère des Mines a-t-il lancées ?",
+      "propositions": [
+        "6 nouvelles procédures, 17 au total au ministère",
+        "17 nouvelles procédures, 6 au total",
+        "6 nouvelles plateformes, 17 plateformes au total",
+        "Aucune, le lancement a été reporté"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "6 nouvelles procédures numériques aux Mines le 22 décembre, portant le total du ministère à 17 : portail Sɛbɛndisira étendu et plateforme de contenu local Sãnem tuum raaga. Six procédures, pas six plateformes."
+    },
+    {
+      "id": "2026-12-21_27-q24",
+      "zone": "burkina",
+      "question": "Que peut-on affirmer sur la dématérialisation au ministère des Mines fin décembre 2026 ?",
+      "propositions": [
+        "Le portail Sɛbɛndisira a été fermé le 22 décembre 2026",
+        "Aminata Zerbo/Sabané est ministre de l'Énergie, des Mines et des Carrières",
+        "17 nouvelles procédures ont été lancées en un seul jour",
+        "La plateforme Sãnem tuum raaga gère les listes électorales"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le portail Sɛbɛndisira a été étendu, pas fermé ; le ministre des Mines est Yacouba Zabré Gouba, Aminata Zerbo/Sabané est ministre de la Transition digitale ; 6 procédures nouvelles pour 17 au total ; Sãnem tuum raaga concerne le contenu local minier."
+    },
+    {
+      "id": "2026-12-21_27-q25",
+      "zone": "burkina",
+      "question": "Entre le Nazinon et la Sissili, combien de bornes frontalières Burkina Faso-Ghana ont été retrouvées et répertoriées en décembre 2026 ?",
+      "propositions": [
+        "246 bornes (63 principales et 183 secondaires)",
+        "68 bornes au total",
+        "5 bornes seulement",
+        "95 bornes, une par kilomètre"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "246 bornes retrouvées entre le Nazinon et la Sissili : 63 principales et 183 secondaires, sur environ 95 km. 68, ce sont les bornes anciennes de 1924-1925 comptées à part ; 5 bornes restent introuvables."
+    },
+    {
+      "id": "2026-12-21_27-q26",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur la frontière Burkina Faso-Ghana sont justes ?",
+      "propositions": [
+        "Le protocole créant la Commission mixte de réaffirmation date du 20 février 2026",
+        "Fidèle Gouem conduisait les travaux côté burkinabè",
+        "Une nouvelle frontière a été tracée en décembre 2026",
+        "Les 246 bornes datent toutes de 1924-1925"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : protocole du 20 février 2026 à Ouagadougou, travaux conduits côté burkinabè par Fidèle Gouem. C est fausse : réaffirmation du tracé existant, pas nouvelle frontière. D inverse les dates : les 246 bornes datent de 1976-1977, celles de 1924-1925 sont les 68 anciennes."
+    },
+    {
+      "id": "2026-12-21_27-q27",
+      "zone": "burkina",
+      "question": "Combien de jeunes la formation gratuite aux métiers du BTP lancée le 21 décembre 2026 concerne-t-elle ?",
+      "propositions": [
+        "2 100 jeunes, jusqu'au 20 avril 2027",
+        "372 jeunes, jusqu'au 22 décembre 2026",
+        "17 000 jeunes, jusqu'en 2028",
+        "71 jeunes, jusqu'au 8 janvier 2027"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "2 100 jeunes formés gratuitement aux métiers du BTP du 21 décembre 2026 au 20 avril 2027, « Ouvriers qualifiés pour la Renaissance », lancement par le ministre Moumouni Zoungrana. Formation lancée, pas recrutement de fonctionnaires."
+    },
+    {
+      "id": "2026-12-21_27-q28",
+      "zone": "burkina",
+      "question": "Au premier forum national du biodigesteur (21-22 décembre 2026), quel parc d'installations a été présenté ?",
+      "propositions": [
+        "Environ 17 000 biodigesteurs installés, pour un potentiel de plus de 1,8 million",
+        "1,8 million de biodigesteurs déjà installés",
+        "372 biodigesteurs installés à Silmiougou",
+        "Aucun biodigesteur installé au Burkina Faso"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Environ 17 000 biodigesteurs installés au Burkina Faso, pour un potentiel estimé à plus de 1,8 million de demandeurs : le premier forum national du biodigesteur s'est tenu les 21 et 22 décembre 2026 sous la présidence d'Amadou Dicko."
+    },
+    {
+      "id": "2026-12-21_27-q29",
+      "zone": "burkina",
+      "question": "Quelles affirmations sur l'ARCOD sont justes ?",
+      "propositions": [
+        "Elle est née de la fusion du CSC et de la CIL",
+        "Son président est Wendingoudi Louis Modeste Ouédraogo",
+        "Elle a été créée le 21 décembre 2026, jour du dévoilement de son logo",
+        "Elle remplace l'Assemblée législative du peuple"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : l'ARCOD fusionne le CSC et la CIL, présidée par Wendingoudi Louis Modeste Ouédraogo. C est fausse : la loi date d'août 2026, le serment du 4 décembre ; le 21 décembre, c'est le logo et 42 décorations."
+    },
+    {
+      "id": "2026-12-21_27-q30",
+      "zone": "burkina",
+      "question": "Que peut-on affirmer sur le procès de Nathalie Somé après le 24 décembre 2026 ?",
+      "propositions": [
+        "Elle a été condamnée par le Pôle ECOFI le 24 décembre 2026",
+        "Elle a été acquittée faute de juridiction compétente",
+        "Le Pôle ECOFI s'est déclaré incompétent",
+        "Le procès est définitivement terminé"
+      ],
+      "bonnesReponses": [],
+      "explication": "Aucune proposition n'est correcte : le 24 décembre 2026, le Pôle ECOFI s'est déclaré compétent pour juger Nathalie Somé, ancienne présidente du CSC, et ses quatre coprévenus ; le fond n'est pas jugé, reprise fixée au 8 janvier 2027."
+    },
+    {
+      "id": "2026-12-21_27-q31",
+      "zone": "region",
+      "question": "Qui a pris la présidence en exercice de l'OMVS le 21 décembre 2026 à Conakry ?",
+      "propositions": [
+        "Mamadi Doumbouya, président de la Guinée",
+        "Mohamed Ould Cheikh El Ghazouani, président de la Mauritanie",
+        "Bassirou Diomaye Faye, président du Sénégal",
+        "Assimi Goïta, président de la Transition du Mali"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Mamadi Doumbouya a pris la présidence en exercice de l'OMVS le 21 décembre 2026 à Conakry, succédant au Mauritanien Mohamed Ould Cheikh El Ghazouani. L'OMVS regroupe la Guinée, le Mali, la Mauritanie et le Sénégal ; le Mali était représenté par son Premier ministre Abdoulaye Maïga."
+    },
+    {
+      "id": "2026-12-21_27-q32",
+      "zone": "region",
+      "question": "Quelles affirmations sur le programme du FMI pour le Sénégal approuvé le 21 décembre 2026 sont justes ?",
+      "propositions": [
+        "Il dure 36 mois, pour environ 2 milliards de dollars au total",
+        "Le décaissement immédiat est de 365,6 millions de dollars",
+        "Les 2 milliards de dollars sont versés en une seule fois",
+        "Le Sénégal doit rembourser immédiatement 882 millions de dollars"
+      ],
+      "bonnesReponses": [
+        0,
+        1
+      ],
+      "explication": "A et B sont justes : programme FMI-Sénégal de 36 mois, environ 2 milliards de dollars, 365,6 millions immédiats. C est fausse : l'enveloppe est étalée sur trois ans. D est l'inverse : les dérogations évitent au Sénégal le remboursement anticipé d'environ 882 millions liés aux fausses déclarations de dette."
+    },
+    {
+      "id": "2026-12-21_27-q33",
+      "zone": "region",
+      "question": "Le Sénat guinéen créé par la Constitution de 2025 compte combien de membres ?",
+      "propositions": [
+        "81 membres : 54 élus et 27 nommés par le président",
+        "54 membres, tous élus au suffrage universel direct",
+        "81 membres, tous nommés par le président",
+        "27 membres : 54 élus et 81 nommés"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "81 membres au Sénat guinéen : 54 élus au suffrage indirect et 27 nommés par le président. Les premières sénatoriales de l'histoire du pays ont eu lieu le 20 décembre 2026 ; résultats provisoires : 38 sièges sur 54 pour le GMD soutenant Mamadi Doumbouya."
+    },
+    {
+      "id": "2026-12-21_27-q34",
+      "zone": "region",
+      "question": "Quelles affirmations sur l'attaque du 24 décembre 2026 à Ligui 3, au Tchad, sont justes ?",
+      "propositions": [
+        "L'armée tchadienne annonce 56 militaires tués et 145 blessés",
+        "L'attaque est attribuée à Boko Haram par l'armée tchadienne",
+        "Le président de la Commission de l'UA, Mahmoud Ali Youssouf, l'a condamnée le 26 décembre",
+        "Le bilan de plus de 200 assaillants tués a été vérifié par l'ONU"
+      ],
+      "bonnesReponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "A, B et C sont justes : 56 soldats tchadiens tués et 145 blessés selon l'armée, attaque attribuée à Boko Haram, condamnation de l'Union africaine le 26 décembre par Mahmoud Ali Youssouf. D est fausse : le bilan de plus de 200 assaillants tués vient de la seule armée tchadienne, non vérifié indépendamment."
+    },
+    {
+      "id": "2026-12-21_27-q35",
+      "zone": "international",
+      "question": "À quelles dates aura lieu l'élection présidentielle française de 2027, selon l'annonce du 23 décembre 2026 ?",
+      "propositions": [
+        "Les dimanches 11 et 25 avril 2027",
+        "Les dimanches 18 avril et 2 mai 2027",
+        "Les dimanches 11 et 25 avril 2026",
+        "Le dimanche 23 décembre 2027, en un seul tour"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "Présidentielle française 2027 avancée d'une semaine : premier tour le dimanche 11 avril, second tour le dimanche 25 avril 2027, annonce de l'Élysée le 23 décembre 2026. Les 18 avril et 2 mai étaient les anciennes dates ; le décret de convocation est attendu fin janvier 2027."
+    },
+    {
+      "id": "2026-12-21_27-q36",
+      "zone": "international",
+      "question": "Pourquoi le Kenya a-t-il déclaré la fin de son épidémie d'Ebola le 23 décembre 2026 ?",
+      "propositions": [
+        "42 jours s'étaient écoulés sans nouveau cas confirmé",
+        "Un vaccin a été administré à toute la population",
+        "L'épidémie d'Ebola est terminée dans toute la région, RDC comprise",
+        "Aucun cas n'avait jamais été enregistré au Kenya"
+      ],
+      "bonnesReponses": [
+        0
+      ],
+      "explication": "42 jours sans nouveau cas au Kenya, soit deux fois l'incubation maximale : fin de l'épidémie d'Ebola (souche Bundibugyo, 9 cas, 2 décès) déclarée le 23 décembre 2026 par le ministre Aden Duale. En RDC, l'épidémie restait active avec plus de 13 500 cas."
     }
   ]
 }
