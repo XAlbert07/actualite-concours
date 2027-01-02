@@ -21,6 +21,7 @@ import {
 import type { HumeurCoach } from '../components/Coach3D';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from '../domain/coach';
 import Protection from '../sync/Protection';
+import Statistiques from './Statistiques';
 import {
   installSyncListeners, onProtectionChange, protectionStatus,
   scheduleSync, syncNow,
@@ -30,12 +31,13 @@ import { jourOuaga } from '../sync/merge';
 // Le coach 3D (Three.js + modèle) ne se charge que lorsqu'il apparaît.
 const Coach3D = lazy(() => import('../components/Coach3D'));
 
-type View = 'home' | 'actus' | 'majeurs' | 'reviser' | 'qcm' | 'fait' | 'test' | 'bilan' | 'coach-choix' | 'protection';
+type View = 'home' | 'actus' | 'majeurs' | 'reviser' | 'qcm' | 'stats' | 'fait' | 'test' | 'bilan' | 'coach-choix' | 'protection';
 const NAV: [View, string, string][] = [
   ['home', 'Accueil', 'home'],
   ['actus', 'Actualités', 'newspaper'],
   ['reviser', 'Réviser', 'zap'],
   ['qcm', 'QCM', 'layers'],
+  ['stats', 'Statistiques', 'chart'],
 ];
 const ZONES: Zone[] = ['burkina', 'region', 'international'];
 const ZONE_ICON: Record<Zone, string> = {
@@ -555,6 +557,12 @@ export default function App() {
               URL.revokeObjectURL(a.href);
             }}
             goBack={() => retour({ view: 'home' })} />
+        )}
+        {editions && indexCartes && view === 'stats' && (
+          <Statistiques editions={editions} indexCartes={indexCartes} etat={etat}
+            demarrerCartes={demarrerCartes} startTest={startTest}
+            startTestTheme={startTestTheme}
+            openFait={(id) => openFait(id, 'stats')} />
         )}
         {editions && indexCartes && view === 'bilan' && etat.session && (
           <Bilan editions={editions} indexCartes={indexCartes} etat={etat} go={go} startTest={startTest} startTestTheme={startTestTheme} />
@@ -2191,3 +2199,4 @@ function Bilan({ editions, indexCartes, etat, go, startTest, startTestTheme }: {
     </>
   );
 }
+

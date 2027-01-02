@@ -4,6 +4,7 @@ import type {
 } from './types';
 import { ETAT_VIDE, ZONE_LABEL, selectionJuste } from './types';
 import { COACHS, COACH_DEFAUT, nettoyerNom } from './coach';
+import { avancerFsrs } from './fsrs';
 
 export function fmtDate(iso: string): string {
   const d = new Date(iso + 'T12:00:00');
@@ -674,6 +675,9 @@ export function appliquerResultatCarte(
   if (su) { s.su += 1; s.serie += 1; s.dernierResultat = 'su'; }
   else { s.pasEncore += 1; s.serie = 0; s.dernierResultat = 'pas-encore'; }
   s.derniereVue = maintenant.toISOString();
+  // État FSRS en parallèle, pour le risque d'oubli des statistiques.
+  // L'échéance affichée et les sessions gardent les délais ci-dessous.
+  s.fsrs = avancerFsrs(s.fsrs, su, maintenant);
   // Pas encore : revient demain. Su : s'espace, 2, 4, 7, 14 puis 30 jours.
   const delais = [2, 4, 7, 14, 30];
   const jours = su ? delais[Math.min(Math.max(s.serie - 1, 0), delais.length - 1)] : 1;
