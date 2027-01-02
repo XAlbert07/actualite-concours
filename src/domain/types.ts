@@ -182,6 +182,10 @@ export interface SessionQcm {
 }
 
 export interface CarteStat {
+  /** État FSRS (ts-fsrs) pour le risque d'oubli, enregistré à chaque
+      résultat depuis la page statistiques. Absent sur les anciennes
+      progressions : ces cartes ne comptent pas dans le risque mesuré. */
+  fsrs?: import('./fsrs').EtatFsrs;
   vues: number;
   su: number;
   pasEncore: number;
