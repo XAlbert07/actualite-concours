@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, construireSessionTheme, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
+  construireSession, construireSessionCartes, construireSessionDimanche, construireSessionTheme, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
   notificationsNonLues, planDuJour, preparerIndexCartes, progressionLecture, qcmParTheme, questionsDues, questionsRatees, themeFait, themeQcm, toutesCartes,
 } from './logic';
@@ -603,7 +603,7 @@ describe('Coach local : plan du jour et faiblesses', () => {
   }
   const sem = editionCoach('sem', '2026-12-14', 'semaine');
   const mois = editionCoach('mois', '2026-11-01', 'mois');
-  const t = new Date('2026-12-21T10:00:00');
+  const t = new Date('2026-12-22T10:00:00'); // mardi : plan ordinaire
 
   it('sans données : démarrage honnête, essentiel puis 10 cartes', () => {
     const plan = planDuJour([sem, mois], structuredClone(ETAT_VIDE), t);
@@ -631,6 +631,26 @@ describe('Coach local : plan du jour et faiblesses', () => {
     expect(plan).toHaveLength(1);
     expect(plan[0]).toMatchObject({ type: 'periode', editionId: 'mois' });
     expect(plan[0].detail).toContain('0/1 faits lus');
+  });
+
+  it('rendez-vous dimanche intégré, reprise lundi, 5 QCM faits lus', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    etat.lus = ['sem-f1'];
+    const dimanche = new Date('2026-12-20T10:00:00');
+    const lundi = new Date('2026-12-21T10:00:00');
+    for (const quand of [dimanche, lundi]) {
+      const plan = planDuJour([sem, mois], etat, quand);
+      expect(plan.map((e) => e.type)).toEqual(
+        ['dimanche-faits', 'dimanche-cartes', 'dimanche-qcm']);
+      expect(plan[2].detail).toContain('sans pénalité');
+    }
+    const session = construireSessionDimanche([sem, mois], etat)!;
+    expect(session.ids).toEqual(['sem-q0']);
+    expect(session.titre).toContain('5 QCM');
+    const migre = migrerEtat({ rendezVousDimanche: {
+      editionId: 'sem', faites: ['dimanche-faits'], commenceLe: dimanche.toISOString(),
+    } });
+    expect(migre.rendezVousDimanche?.faites).toEqual(['dimanche-faits']);
   });
 
   it('faiblesses : seuils prudents, pas de diagnostic sur 1 erreur', () => {

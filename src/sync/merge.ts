@@ -184,6 +184,8 @@ export function mergeDocs(base: SyncDoc, local: SyncDoc, distant: SyncDoc): Sync
   state.session = troisVoies(b.session, l.session, d.session, localRecent);
   state.sessionCartes = troisVoies(b.sessionCartes, l.sessionCartes, d.sessionCartes, localRecent);
   state.planJour = troisVoies(b.planJour, l.planJour, d.planJour, localRecent);
+  state.rendezVousDimanche = troisVoies(
+    b.rendezVousDimanche, l.rendezVousDimanche, d.rendezVousDimanche, localRecent);
   const historique = new Map<string, Etat['historique'][number]>();
   for (const e of [...(l.historique ?? []), ...(d.historique ?? [])]) historique.set(e.id, e);
   state.historique = [...historique.values()]

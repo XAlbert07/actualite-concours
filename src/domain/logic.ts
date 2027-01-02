@@ -850,7 +850,7 @@ export function dateJour(maintenant = new Date()): string {
   return `${maintenant.getFullYear()}-${m}-${j}`;
 }
 
-export type TypeEtape = 'cartes' | 'qcm' | 'essentiel' | 'periode';
+export type TypeEtape = 'cartes' | 'qcm' | 'essentiel' | 'periode' | 'dimanche-faits' | 'dimanche-cartes' | 'dimanche-qcm';
 
 export interface EtapePlan {
   id: string;
@@ -867,6 +867,41 @@ export function aDesDonnees(etat: Etat): boolean {
     || Object.keys(etat.qcm).length > 0 || Object.keys(etat.cartes).length > 0;
 }
 
+export function estRendezVousDimanche(maintenant = new Date()): boolean {
+  const jour = maintenant.getDay();
+  return jour === 0 || jour === 1; // dimanche, reprise lundi
+}
+
+/** 5 QCM de l'édition, faits lus d'abord, sans doublon. */
+export function qcmRendezVousDimanche(
+  editions: Edition[], etat: Etat, index?: IndexCartes,
+): Qcm[] {
+  const semaine = editionSemaine(editions);
+  if (!semaine) return [];
+  const lus = new Set(etat.lus);
+  const liesLus = semaine.qcm.filter((q) => {
+    const faitId = index?.faitParQcm.get(`${semaine.id}|${q.id}`);
+    return faitId != null && lus.has(faitId);
+  });
+  const reste = semaine.qcm.filter((q) => !liesLus.includes(q));
+  return [...liesLus, ...reste].slice(0, 5);
+}
+
+export function construireSessionDimanche(
+  editions: Edition[], etat: Etat, index?: IndexCartes,
+): SessionQcm | null {
+  const semaine = editionSemaine(editions);
+  const ids = qcmRendezVousDimanche(editions, etat, index).map((q) => q.id);
+  if (!semaine || ids.length === 0) return null;
+  return {
+    mode: 'semaine', editionId: semaine.id,
+    titre: 'Rendez-vous du dimanche · 5 QCM sur les faits lus',
+    ids, index: 0, reponses: {}, validees: [],
+    demarreeLe: new Date().toISOString(), terminee: false,
+    ...serieSession(etat),
+  };
+}
+
 /**
  * Plan du jour, 3 étapes maximum, dans cet ordre de priorité :
  * cartes dues ou pas encore, QCM ratées ou dues, essentiel de la
@@ -877,6 +912,35 @@ export function planDuJour(
   editions: Edition[], etat: Etat, maintenant = new Date(), index?: IndexCartes,
 ): EtapePlan[] {
   const semaine = editionSemaine(editions);
+  if (semaine && estRendezVousDimanche(maintenant)) {
+    const nouveaux = semaine.faits.filter((f) => !etat.lus.includes(f.id));
+    const duesDimanche = cartesDues(editions, etat, maintenant, index).length;
+    const qcm = qcmRendezVousDimanche(editions, etat, index);
+    return [
+      {
+        id: 'dimanche-faits', type: 'dimanche-faits',
+        titre: 'Rendez-vous du dimanche · nouveaux faits',
+        detail: nouveaux.length > 0
+          ? `${nouveaux.length} fait${nouveaux.length > 1 ? 's' : ''} de la semaine à découvrir · proposé, pas obligatoire`
+          : 'Tous les faits de la semaine sont lus',
+        editionId: semaine.id, faitId: nouveaux[0]?.id ?? null,
+      },
+      {
+        id: 'dimanche-cartes', type: 'dimanche-cartes',
+        titre: 'Cartes dues',
+        detail: duesDimanche > 0
+          ? `${duesDimanche} carte${duesDimanche > 1 ? 's' : ''} due${duesDimanche > 1 ? 's' : ''} aujourd’hui`
+          : 'Aucune carte due : 10 cartes pour garder la mémoire chaude',
+        editionId: semaine.id, faitId: null,
+      },
+      {
+        id: 'dimanche-qcm', type: 'dimanche-qcm',
+        titre: '5 QCM sur les faits lus',
+        detail: `${qcm.length} question${qcm.length > 1 ? 's' : ''} de la semaine · reprise lundi sans pénalité, série intacte`,
+        editionId: semaine.id, faitId: null,
+      },
+    ];
+  }
   const essentielNonLus = semaine
     ? semaine.essentiel
       .map((e) => faitEssentiel(e.texte, semaine.faits))
@@ -1062,6 +1126,12 @@ export function migrerEtat(brut: unknown): Etat {
   if (!etat.planJour || typeof etat.planJour !== 'object'
     || typeof etat.planJour.date !== 'string'
     || !Array.isArray(etat.planJour.faites)) etat.planJour = null;
+  if (!etat.rendezVousDimanche || typeof etat.rendezVousDimanche !== 'object'
+    || typeof etat.rendezVousDimanche.editionId !== 'string'
+    || !Array.isArray(etat.rendezVousDimanche.faites)
+    || typeof etat.rendezVousDimanche.commenceLe !== 'string') {
+    etat.rendezVousDimanche = null;
+  }
   if (!Array.isArray(etat.notificationsVues)) etat.notificationsVues = [];
   if (!Array.isArray(etat.notificationsTelephone)) etat.notificationsTelephone = [];
   // Série QCM : absente des anciennes progressions, elle démarre à

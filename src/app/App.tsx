@@ -3,7 +3,7 @@ import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQcm } from '../domain/types';
 import {
   ajouterHistorique, appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
-  construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
+  construireSession, construireSessionCartes, construireSessionDimanche, correctionComplete, dateJour, editionSemaine,
   faiblesses, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
   planDuJour, progressionLecture, questionsDues,
@@ -362,6 +362,13 @@ export default function App() {
     naviguer({ view: 'test' });
   }, [editions, etat, indexCartes, update, naviguer]);
 
+  const startDimancheQcm = useCallback(() => {
+    if (!editions) return;
+    const session = construireSessionDimanche(editions, etat, indexCartes ?? undefined);
+    if (!session) return;
+    update((s) => { s.session = session; });
+    naviguer({ view: 'test' });
+  }, [editions, etat, indexCartes, update, naviguer]);
   const demarrerCartes = useCallback((
     mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string },
   ) => {
@@ -487,7 +494,7 @@ export default function App() {
         {editions && semaine && indexCartes && view === 'home' && (
           <Home editions={editions} indexCartes={indexCartes} edition={semaine} etat={etat} update={update}
             pos={essentielPos} setPos={(n) => naviguer({ essentielPos: n }, { remplacer: true, garderScroll: true })}
-            go={go} openFait={openFait} startTest={startTest}
+            go={go} openFait={openFait} startTest={startTest} startDimancheQcm={startDimancheQcm}
             demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
             ouvrirChoixCoach={() => ouvrirChoixCoach('home')}
             ouvrirProtection={() => go('protection')} />
@@ -664,12 +671,13 @@ function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, indexCartes, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach, ouvrirProtection }: {
+function Home({ editions, indexCartes, edition, etat, update, pos, setPos, go, openFait, startTest, startDimancheQcm, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach, ouvrirProtection }: {
   editions: Edition[]; indexCartes: IndexCartes; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   pos: number; setPos: (n: number) => void;
   go: (v: View) => void;
   openFait: (id: string, back: View) => void; startTest: (m: ModeTest) => void;
+  startDimancheQcm: () => void;
   demarrerCartes: (mode: ModeCartes) => void;
   ouvrirPeriode: (id: string) => void;
   ouvrirChoixCoach: () => void;
@@ -760,7 +768,7 @@ function Home({ editions, indexCartes, edition, etat, update, pos, setPos, go, o
       </div>
 
       <Coach editions={editions} indexCartes={indexCartes} etat={etat} update={update}
-        openFait={openFait} startTest={startTest}
+        openFait={openFait} startTest={startTest} startDimancheQcm={startDimancheQcm}
         demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
         ouvrirChoixCoach={ouvrirChoixCoach} />
 
@@ -798,11 +806,11 @@ function Home({ editions, indexCartes, edition, etat, update, pos, setPos, go, o
    navigation basse. Les faiblesses vivent dans Réviser, là où la
    session ciblée se lance. */
 
-function Coach({ editions, indexCartes, etat, update, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
+function Coach({ editions, indexCartes, etat, update, openFait, startTest, startDimancheQcm, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
   editions: Edition[]; indexCartes: IndexCartes; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   openFait: (id: string, back: View) => void;
-  startTest: (m: ModeTest) => void;
+  startTest: (m: ModeTest) => void; startDimancheQcm: () => void;
   demarrerCartes: (mode: ModeCartes) => void;
   ouvrirPeriode: (id: string) => void;
   ouvrirChoixCoach: () => void;
@@ -814,7 +822,12 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
     [editions, etat, indexCartes],
   );
   const jour = dateJour();
-  const faites = etat.planJour?.date === jour ? etat.planJour.faites : [];
+  const dimanche = etapes.some((e) => e.id.startsWith('dimanche-'));
+  const editionDimanche = etapes.find((e) => e.id.startsWith('dimanche-'))?.editionId;
+  const faites = dimanche
+    ? (etat.rendezVousDimanche?.editionId === editionDimanche
+      ? etat.rendezVousDimanche!.faites : [])
+    : (etat.planJour?.date === jour ? etat.planJour.faites : []);
 
   // Plan du jour persisté : nouvelle date = nouveau plan, coches du jour
   // conservées ; une étape se coche seule quand son travail est fait
@@ -825,9 +838,31 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
     if (etat.sessionCartes?.terminee && memeJour(etat.sessionCartes.demarreeLe)) auto.add('cartes');
     if (etat.session?.terminee && !etat.session.consultation && memeJour(etat.session.demarreeLe)) auto.add('qcm');
     if (!etapes.some((e) => e.id === 'essentiel')) auto.add('essentiel');
+    if (dimanche) {
+      const semaine = editions.find((e) => e.id === editionDimanche);
+      if (semaine && semaine.faits.every((f) => etat.lus.includes(f.id))) auto.add('dimanche-faits');
+      if (etat.sessionCartes?.terminee) auto.add('dimanche-cartes');
+      if (etat.session?.terminee && !etat.session.consultation
+        && etat.session.titre.startsWith('Rendez-vous du dimanche')) auto.add('dimanche-qcm');
+    }
     const voulues = [...new Set([...faites, ...auto])]
       .filter((id) => etapes.some((e) => e.id === id) || id === 'essentiel');
-    if (etat.planJour?.date !== jour
+    if (dimanche && editionDimanche) {
+      const actuel = etat.rendezVousDimanche?.editionId === editionDimanche
+        ? etat.rendezVousDimanche.faites : [];
+      const retenues = voulues.filter((id) => id.startsWith('dimanche-'));
+      if (etat.rendezVousDimanche?.editionId !== editionDimanche
+        || retenues.length !== actuel.length
+        || retenues.some((id) => !actuel.includes(id))) {
+        update((s) => {
+          s.rendezVousDimanche = {
+            editionId: editionDimanche, faites: retenues,
+            commenceLe: s.rendezVousDimanche?.editionId === editionDimanche
+              ? s.rendezVousDimanche.commenceLe : new Date().toISOString(),
+          };
+        });
+      }
+    } else if (etat.planJour?.date !== jour
       || voulues.length !== faites.length
       || voulues.some((id) => !faites.includes(id))) {
       update((s) => { s.planJour = { date: jour, faites: voulues }; });
@@ -837,7 +872,10 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
     etat.session?.terminee]);
 
   const lancer = (etape: EtapePlan) => {
-    if (etape.type === 'cartes') demarrerCartes('jour');
+    if (etape.type === 'dimanche-faits' && etape.faitId) openFait(etape.faitId, 'home');
+    else if (etape.type === 'dimanche-cartes') demarrerCartes('jour');
+    else if (etape.type === 'dimanche-qcm') startDimancheQcm();
+    else if (etape.type === 'cartes') demarrerCartes('jour');
     else if (etape.type === 'qcm') {
       startTest(questionsRatees(editions, etat, indexCartes).length > 0 ? 'ratees' : 'rappel');
     } else if (etape.type === 'essentiel' && etape.faitId) {
@@ -847,6 +885,17 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
     }
   };
   const basculer = (id: string) => update((s) => {
+    if (dimanche && editionDimanche) {
+      const actuel = s.rendezVousDimanche?.editionId === editionDimanche
+        ? s.rendezVousDimanche.faites : [];
+      s.rendezVousDimanche = {
+        editionId: editionDimanche,
+        faites: actuel.includes(id) ? actuel.filter((x) => x !== id) : [...actuel, id],
+        commenceLe: s.rendezVousDimanche?.editionId === editionDimanche
+          ? s.rendezVousDimanche.commenceLe : new Date().toISOString(),
+      };
+      return;
+    }
     const actuel = s.planJour?.date === jour ? s.planJour.faites : [];
     s.planJour = {
       date: jour,
@@ -876,7 +925,7 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
           }} />
       </Suspense>
       <div className="coach-head">
-        <h3>Aujourd’hui avec {perso.nom}</h3>
+        <h3>{dimanche ? 'Rendez-vous du dimanche' : 'Aujourd’hui'} avec {perso.nom}</h3>
         <span className="coach-count">
           {etapes.filter((e) => faites.includes(e.id)).length}/{etapes.length}
         </span>
@@ -903,10 +952,10 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
       </div>
       {prochaine ? (
         <button className="btn primary coach-action" onClick={() => lancer(prochaine)}>
-          Commencer le plan
+          {dimanche ? 'Commencer le rendez-vous' : 'Commencer le plan'}
         </button>
       ) : (
-        <p className="coach-termine">Plan du jour terminé. Beau travail{appel(nom)}.</p>
+        <p className="coach-termine">{dimanche ? 'Rendez-vous terminé. Beau travail' : 'Plan du jour terminé. Beau travail'}{appel(nom)}.</p>
       )}
       <div className="coach-choix-liens">
         <button className="coach-choix-lien" onClick={ouvrirChoixCoach}>
