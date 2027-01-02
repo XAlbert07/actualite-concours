@@ -123,13 +123,15 @@ export function estDue(stat: QcmStat | undefined, maintenant = new Date()): bool
   return new Date(stat.prochaineRevision).getTime() <= maintenant.getTime();
 }
 
-export function questionsRatees(editions: Edition[], etat: Etat): Qcm[] {
-  return editions.flatMap((e) => e.qcm)
+export function questionsRatees(editions: Edition[], etat: Etat, index?: IndexCartes): Qcm[] {
+  return (index?.toutesQcm ?? editions.flatMap((e) => e.qcm))
     .filter((q) => etat.qcm[q.id]?.dernierResultat === 'ko');
 }
 
-export function questionsDues(editions: Edition[], etat: Etat, maintenant = new Date()): Qcm[] {
-  return editions.flatMap((e) => e.qcm)
+export function questionsDues(
+  editions: Edition[], etat: Etat, maintenant = new Date(), index?: IndexCartes,
+): Qcm[] {
+  return (index?.toutesQcm ?? editions.flatMap((e) => e.qcm))
     .filter((q) => estDue(etat.qcm[q.id], maintenant));
 }
 
@@ -142,7 +144,7 @@ export function questionsDues(editions: Edition[], etat: Etat, maintenant = new 
  */
 export function construireSession(
   mode: ModeTest, editions: Edition[], etat: Etat,
-  editionId: string | null, rnd: () => number = Math.random,
+  editionId: string | null, rnd: () => number = Math.random, index?: IndexCartes,
 ): SessionQcm | null {
   let ids: string[] = [];
   let titre = '';
@@ -154,10 +156,11 @@ export function construireSession(
       ? `Test de la semaine · ${ed.titre}` : `Test · ${ed.titre}`;
     editionId = ed.id;
   } else if (mode === 'cumulatif') {
-    const toutes = editions.flatMap((e) => e.qcm);
+    const toutes = index?.toutesQcm ?? editions.flatMap((e) => e.qcm);
     const prioritaires = toutes.filter((q) =>
       etat.qcm[q.id]?.dernierResultat === 'ko' || estDue(etat.qcm[q.id]));
-    const reste = toutes.filter((q) => !prioritaires.includes(q));
+    const prioritairesSet = new Set(prioritaires);
+    const reste = toutes.filter((q) => !prioritairesSet.has(q));
     const jamaisVues = reste.filter((q) => !etat.qcm[q.id]);
     const dejaVues = reste.filter((q) => etat.qcm[q.id]);
     ids = [
@@ -167,10 +170,10 @@ export function construireSession(
     ].slice(0, 20).map((q) => q.id);
     titre = 'Test cumulatif · semaine et périodes précédentes';
   } else if (mode === 'ratees') {
-    ids = melanger(questionsRatees(editions, etat), rnd).map((q) => q.id);
+    ids = melanger(questionsRatees(editions, etat, index), rnd).map((q) => q.id);
     titre = 'Retravailler les ratées';
   } else {
-    ids = melanger(questionsDues(editions, etat), rnd).map((q) => q.id);
+    ids = melanger(questionsDues(editions, etat, new Date(), index), rnd).map((q) => q.id);
     titre = 'Rappel espacé · questions dues';
   }
   ids = [...new Set(ids)];
@@ -187,12 +190,13 @@ export interface Bilan {
   mention: string; suite: string; tone: string; ratees: Qcm[];
 }
 
-export function bilanSession(session: SessionQcm, editions: Edition[]): Bilan {
-  const parId = new Map(editions.flatMap((e) => e.qcm).map((q) => [q.id, q]));
+export function bilanSession(session: SessionQcm, editions: Edition[], index?: IndexCartes): Bilan {
+  const parId = index?.qcmParId
+    ?? new Map(editions.flatMap((e) => e.qcm.map((q) => [q.id, { q, edition: e }] as const)));
   let ok = 0;
   const ratees: Qcm[] = [];
   for (const id of session.ids) {
-    const q = parId.get(id);
+    const q = parId.get(id)?.q;
     if (!q) continue;
     if (selectionJuste(session.reponses[id], q)) ok += 1;
     else ratees.push(q);
@@ -218,10 +222,13 @@ export interface LigneCorrection {
 /** Correction complète d'une session : toutes les questions, dans
     l'ordre, avec leur état réel. Une question consultée sans réponse
     n'est ni juste ni ratée. */
-export function correctionComplete(session: SessionQcm, editions: Edition[]): LigneCorrection[] {
-  const parId = new Map(editions.flatMap((e) => e.qcm).map((q) => [q.id, q]));
+export function correctionComplete(
+  session: SessionQcm, editions: Edition[], index?: IndexCartes,
+): LigneCorrection[] {
+  const parId = index?.qcmParId
+    ?? new Map(editions.flatMap((e) => e.qcm.map((q) => [q.id, { q, edition: e }] as const)));
   return session.ids.flatMap((id) => {
-    const q = parId.get(id);
+    const q = parId.get(id)?.q;
     if (!q) return [];
     const repondue = session.validees.includes(id);
     return [{ q, repondue, juste: repondue && selectionJuste(session.reponses[id], q) }];
@@ -340,13 +347,15 @@ export function grouperParTheme(faits: Fait[]): GroupeTheme[] {
    fait. Sur les 686 QCM actuels, chacune obtient ainsi un thème de la
    taxonomie, et la somme des thèmes égale le total. */
 
-export function themeQcm(q: Qcm, edition: Edition): string | null {
+/* Même appariement que l'origine, mais sur les mots des faits préparés
+   une fois par édition : ordre de parcours, poids titre/corps et seuil
+   inchangés, donc en cas d'égalité le premier fait rencontré garde
+   l'avantage, exactement comme avant. */
+function themeQcmPrepare(q: Qcm, faits: FaitPrepare[]): string | null {
   const mots = motsUtiles(`${q.question} ${q.explication}`);
   let meilleur: Fait | null = null;
   let meilleurScore = 0;
-  for (const f of edition.faits) {
-    const titre = motsUtiles(f.titre);
-    const corps = motsUtiles(`${f.aRetenir} ${f.quoi} ${f.piege}`);
+  for (const { fait: f, titre, corps } of faits) {
     let score = 0;
     for (const m of mots) {
       if (titre.has(m)) score += 3;
@@ -357,18 +366,59 @@ export function themeQcm(q: Qcm, edition: Edition): string | null {
   return meilleur && meilleurScore >= 3 ? themeFait(meilleur.categorie) : null;
 }
 
+export function themeQcm(q: Qcm, edition: Edition): string | null {
+  return themeQcmPrepare(q, preparerFaits(edition.faits));
+}
+
+/* Fait lié et thème d'une QCM en un seul parcours : les deux règles
+   d'origine partagent le même score (titre 3, corps 1, premier fait
+   gardé en cas d'égalité) ; seuls les seuils diffèrent, fait net si
+   score >= 9 avec avance >= 4, thème si score >= 3. */
+function apparierQcmPrepare(
+  q: Qcm, faits: FaitPrepare[],
+): { faitId: string | null; theme: string | null } {
+  const mots = motsUtiles(`${q.question} ${q.explication}`);
+  let meilleur: Fait | null = null;
+  let meilleurScore = 0;
+  let deuxiemeScore = 0;
+  for (const { fait: f, titre, corps } of faits) {
+    let score = 0;
+    for (const m of mots) {
+      if (titre.has(m)) score += 3;
+      else if (corps.has(m)) score += 1;
+    }
+    if (score > meilleurScore) {
+      deuxiemeScore = meilleurScore;
+      meilleurScore = score;
+      meilleur = f;
+    } else if (score > deuxiemeScore) {
+      deuxiemeScore = score;
+    }
+  }
+  return {
+    faitId: meilleur && meilleurScore >= 9 && meilleurScore - deuxiemeScore >= 4
+      ? meilleur.id : null,
+    theme: meilleur && meilleurScore >= 3 ? themeFait(meilleur.categorie) : null,
+  };
+}
+
 export interface GroupeQcmTheme { theme: string; questions: Qcm[] }
 
 /** QCM regroupés par thème, ordre fixe de la taxonomie, seuls les
     thèmes présents. Toutes les éditions mélangées, mois récents et
-    anciens ensemble. */
-export function qcmParTheme(editions: Edition[]): GroupeQcmTheme[] {
+    anciens ensemble. Avec le catalogue préparé au chargement, aucun
+    recalcul au clic sur l'onglet QCM : on rend les groupes partagés. */
+export function qcmParTheme(editions: Edition[], index?: IndexCartes): GroupeQcmTheme[] {
+  if (index) return index.qcmParTheme;
   const groupes = new Map<string, Qcm[]>();
   for (const e of editions) {
+    const faits = preparerFaits(e.faits);
     for (const q of e.qcm) {
-      const t = themeQcm(q, e);
+      const t = themeQcmPrepare(q, faits);
       if (!t) continue;
-      groupes.set(t, [...(groupes.get(t) ?? []), q]);
+      const groupe = groupes.get(t);
+      if (groupe) groupe.push(q);
+      else groupes.set(t, [q]);
     }
   }
   return THEMES
@@ -381,9 +431,9 @@ export function qcmParTheme(editions: Edition[]): GroupeQcmTheme[] {
     demandée (10, 20, ou tout le thème si taille absente). */
 export function construireSessionTheme(
   theme: string, editions: Edition[], etat: Etat,
-  taille?: number, rnd: () => number = Math.random,
+  taille?: number, rnd: () => number = Math.random, index?: IndexCartes,
 ): SessionQcm | null {
-  const groupe = qcmParTheme(editions).find((g) => g.theme === theme);
+  const groupe = qcmParTheme(editions, index).find((g) => g.theme === theme);
   if (!groupe || groupe.questions.length === 0) return null;
   const prioritaires = groupe.questions.filter((q) =>
     etat.qcm[q.id]?.dernierResultat === 'ko' || estDue(etat.qcm[q.id]));
@@ -535,23 +585,41 @@ export function faitCarte(recto: string, verso: string, faits: Fait[]): Fait | n
   return faitCartePrepare(recto, verso, preparerFaits(faits));
 }
 
-/** Catalogue des cartes préparé une fois pour une version des éditions,
-    puis partagé par Réviser, les cartes dues, les faiblesses, le plan
-    du jour et la construction de session. Le reconstruire quand le
-    tableau `editions` change suffit à invalider l'ancien catalogue. */
+/** Catalogue préparé une fois pour une version des éditions, puis
+    partagé par Réviser, l'onglet QCM (groupes par thème), les cartes
+    dues, les faiblesses, le plan du jour et les constructions de
+    session. Le reconstruire quand le tableau `editions` change suffit
+    à invalider l'ancien catalogue. */
 export interface IndexCartes {
   cartes: CarteRef[];
   parId: Map<string, CarteRef>;
   /** Fait lié à chaque QCM, clé `édition|qcm`, calculé avec la même
       règle d'appariement que les cartes. */
   faitParQcm: Map<string, string | null>;
+  /** Thème de chaque QCM, clé `édition|qcm`, même règle et même seuil
+      que themeQcm d'origine. */
+  themeParQcm: Map<string, string | null>;
+  /** Groupes QCM par thème prêts à afficher, ordre fixe de la
+      taxonomie, questions dans l'ordre des éditions. */
+  qcmParTheme: GroupeQcmTheme[];
+  /** Toutes les QCM dans l'ordre des éditions, partagées par les
+      compteurs ratées/dues et les sessions. */
+  toutesQcm: Qcm[];
+  qcmParId: Map<string, { q: Qcm; edition: Edition }>;
+  faitParId: Map<string, { fait: Fait; edition: Edition }>;
 }
 
 export function preparerIndexCartes(editions: Edition[]): IndexCartes {
   const cartes: CarteRef[] = [];
   const faitParQcm = new Map<string, string | null>();
+  const themeParQcm = new Map<string, string | null>();
+  const groupes = new Map<string, Qcm[]>();
+  const toutesQcm: Qcm[] = [];
+  const qcmParId = new Map<string, { q: Qcm; edition: Edition }>();
+  const faitParId = new Map<string, { fait: Fait; edition: Edition }>();
   for (const e of editions) {
     const faits = preparerFaits(e.faits);
+    for (const f of e.faits) faitParId.set(f.id, { fait: f, edition: e });
     for (const b of e.revision) {
       for (const c of b.cartes) {
         cartes.push({
@@ -566,16 +634,29 @@ export function preparerIndexCartes(editions: Edition[]): IndexCartes {
       }
     }
     for (const q of e.qcm) {
-      faitParQcm.set(
-        `${e.id}|${q.id}`,
-        faitCartePrepare(q.question, q.explication, faits)?.id ?? null,
-      );
+      toutesQcm.push(q);
+      qcmParId.set(q.id, { q, edition: e });
+      const { faitId, theme } = apparierQcmPrepare(q, faits);
+      faitParQcm.set(`${e.id}|${q.id}`, faitId);
+      themeParQcm.set(`${e.id}|${q.id}`, theme);
+      if (theme) {
+        const groupe = groupes.get(theme);
+        if (groupe) groupe.push(q);
+        else groupes.set(theme, [q]);
+      }
     }
   }
   return {
     cartes,
     parId: new Map(cartes.map((c) => [c.id, c])),
     faitParQcm,
+    themeParQcm,
+    qcmParTheme: THEMES
+      .filter((t) => groupes.has(t))
+      .map((t) => ({ theme: t, questions: groupes.get(t)! })),
+    toutesQcm,
+    qcmParId,
+    faitParId,
   };
 }
 
@@ -811,8 +892,8 @@ export function planDuJour(
       editionId: null, faitId: null,
     });
   }
-  const ratees = questionsRatees(editions, etat).length;
-  const qDues = questionsDues(editions, etat, maintenant).length;
+  const ratees = questionsRatees(editions, etat, index).length;
+  const qDues = questionsDues(editions, etat, maintenant, index).length;
   if (ratees > 0 || qDues > 0) {
     etapes.push({
       id: 'qcm', type: 'qcm',

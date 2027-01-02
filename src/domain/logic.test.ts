@@ -109,6 +109,54 @@ describe('QCM par thématique', () => {
     expect(s.ids[0]).toBe('et-q7');
     expect(construireSessionTheme('Sport', [ed], etat, 10)).toBeNull();
   });
+  it('catalogue partagé : groupes, thèmes, sessions, bilan et correction identiques', () => {
+    const ed = edition('et', '2026-12-14', 20);
+    for (const q of ed.qcm) {
+      q.question = 'Combien de lits opérationnels à l’hôpital de Manga ?';
+      q.explication = '167 lits opérationnels à Manga.';
+    }
+    const etat = structuredClone(ETAT_VIDE);
+    etat.qcm['et-q7'] = appliquerReponse(undefined, false, new Date('2026-12-20T10:00:00Z'));
+    etat.serieQcm = { actuelle: 2, record: 5 };
+    const index = preparerIndexCartes([ed]);
+    expect(index.qcmParTheme).toEqual(qcmParTheme([ed]));
+    expect(qcmParTheme([ed], index)).toBe(index.qcmParTheme);
+    expect(index.themeParQcm.get('et|et-q0')).toBe(themeQcm(ed.qcm[0], ed));
+    expect(index.toutesQcm).toEqual(ed.qcm);
+    expect(index.qcmParId.get('et-q0')).toEqual({ q: ed.qcm[0], edition: ed });
+    expect(questionsRatees([ed], etat, index)).toEqual(questionsRatees([ed], etat));
+    expect(questionsDues([ed], etat, new Date('2026-12-22T10:00:00Z'), index))
+      .toEqual(questionsDues([ed], etat, new Date('2026-12-22T10:00:00Z')));
+    const sansDate = (s: ReturnType<typeof construireSession>) => {
+      if (!s) return null;
+      const { demarreeLe: _ignore, ...reste } = s;
+      return reste;
+    };
+    for (const mode of ['semaine', 'periode', 'cumulatif', 'ratees', 'rappel'] as const) {
+      expect(sansDate(construireSession(mode, [ed], structuredClone(etat), 'et', () => 0.42, index)))
+        .toEqual(sansDate(construireSession(mode, [ed], structuredClone(etat), 'et', () => 0.42)));
+    }
+    expect(sansDate(construireSessionTheme('Santé', [ed], structuredClone(etat), 10, () => 0.42, index)))
+      .toEqual(sansDate(construireSessionTheme('Santé', [ed], structuredClone(etat), 10, () => 0.42)));
+    const session = construireSession('cumulatif', [ed], structuredClone(etat), null, () => 0.42, index)!;
+    session.reponses[session.ids[0]] = [...ed.qcm.find((q) => q.id === session.ids[0])!.bonnesReponses];
+    session.validees = [session.ids[0]];
+    expect(bilanSession(session, [ed], index)).toEqual(bilanSession(session, [ed]));
+    expect(correctionComplete(session, [ed], index)).toEqual(correctionComplete(session, [ed]));
+  });
+  it('catalogue partagé : égalité de thème, premier fait gardé', () => {
+    const ed = edition('egalite-theme', '2026-12-14', 1);
+    ed.faits = [
+      { ...ed.faits[0], id: 'premier', categorie: 'Santé', titre: 'Hôpital Manga 167 lits' },
+      { ...ed.faits[0], id: 'second', categorie: 'Sport', titre: 'Hôpital Manga 167 lits' },
+    ];
+    ed.qcm[0].question = 'Hôpital Manga 167 lits ?';
+    ed.qcm[0].explication = 'Hôpital Manga 167 lits opérationnels.';
+    const index = preparerIndexCartes([ed]);
+    expect(themeQcm(ed.qcm[0], ed)).toBe('Santé');
+    expect(index.themeParQcm.get('egalite-theme|egalite-theme-q0')).toBe('Santé');
+    expect(index.qcmParTheme.map((g) => g.theme)).toEqual(['Santé']);
+  });
 });
 
 describe('bilanSession', () => {
@@ -487,6 +535,14 @@ describe('Réviser : cartes, sélection, espacement, migration', () => {
     expect(indexVide.cartes).toEqual([]);
     expect(indexVide.parId.size).toBe(0);
     expect(indexVide.faitParQcm.size).toBe(0);
+    expect(indexVide.themeParQcm.size).toBe(0);
+    expect(indexVide.qcmParTheme).toEqual([]);
+    expect(indexVide.toutesQcm).toEqual([]);
+    expect(indexVide.qcmParId.size).toBe(0);
+    expect(indexVide.faitParId.size).toBe(0);
+    expect(qcmParTheme([vide], indexVide)).toEqual([]);
+    expect(construireSessionTheme('Santé', [vide], structuredClone(ETAT_VIDE), 10, Math.random, indexVide))
+      .toBeNull();
     expect(cartesDues([vide], structuredClone(ETAT_VIDE), t, indexVide)).toEqual([]);
     expect(faiblesses([vide], structuredClone(ETAT_VIDE), indexVide)).toEqual([]);
     expect(construireSessionCartes([vide], structuredClone(ETAT_VIDE), {

@@ -4,9 +4,9 @@ import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQ
 import {
   appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
   construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
-  faiblesses, faitCarte, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
+  faiblesses, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
-  planDuJour, progressionLecture, qcmParTheme, questionsDues,
+  planDuJour, progressionLecture, questionsDues,
   construireSessionTheme,
   questionsRatees, themeFait,
   type EtapePlan, type IndexCartes, type ModeCartes,
@@ -345,19 +345,20 @@ export default function App() {
   const startTest = useCallback((mode: ModeTest, cibleId?: string) => {
     if (!editions) return;
     const session = construireSession(mode, editions, etat,
-      cibleId ?? edition?.id ?? null);
+      cibleId ?? edition?.id ?? null, Math.random, indexCartes ?? undefined);
     if (!session) return;
     update((s) => { s.session = session; });
     naviguer({ view: 'test' });
-  }, [editions, etat, edition, update, naviguer]);
+  }, [editions, etat, edition, indexCartes, update, naviguer]);
 
   const startTestTheme = useCallback((theme: string, taille?: number) => {
     if (!editions) return;
-    const session = construireSessionTheme(theme, editions, etat, taille);
+    const session = construireSessionTheme(
+      theme, editions, etat, taille, Math.random, indexCartes ?? undefined);
     if (!session) return;
     update((s) => { s.session = session; });
     naviguer({ view: 'test' });
-  }, [editions, etat, update, naviguer]);
+  }, [editions, etat, indexCartes, update, naviguer]);
 
   const demarrerCartes = useCallback((
     mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string },
@@ -517,8 +518,8 @@ export default function App() {
             setRevele={(b) => naviguer({ carteRevelee: b }, { remplacer: true, garderScroll: true })}
             ouvrirChoixCoach={() => ouvrirChoixCoach('reviser')} />
         )}
-        {editions && edition && view === 'qcm' && (
-          <QcmHome editions={editions} periodes={editionsPeriodes(editions)}
+        {editions && edition && indexCartes && view === 'qcm' && (
+          <QcmHome editions={editions} indexCartes={indexCartes} periodes={editionsPeriodes(editions)}
             edition={edition} etat={etat}
             changerEdition={changerEdition} startTest={startTest}
             startTestTheme={startTestTheme}
@@ -529,8 +530,8 @@ export default function App() {
             retourAccueil={() => retour({ view: 'qcm', qcmEcran: 'accueil' })}
             reprendre={() => naviguer({ view: etat.session?.terminee ? 'bilan' : 'test' })} />
         )}
-        {editions && view === 'test' && etat.session && (
-          <Test editions={editions} etat={etat} update={update}
+        {editions && indexCartes && view === 'test' && etat.session && (
+          <Test indexCartes={indexCartes} etat={etat} update={update}
             onFinish={() => naviguer({ view: 'bilan' })}
             goQcm={() => retour({ view: 'qcm' })} />
         )}
@@ -555,8 +556,8 @@ export default function App() {
             }}
             goBack={() => retour({ view: 'home' })} />
         )}
-        {editions && view === 'bilan' && etat.session && (
-          <Bilan editions={editions} etat={etat} go={go} startTest={startTest} startTestTheme={startTestTheme} />
+        {editions && indexCartes && view === 'bilan' && etat.session && (
+          <Bilan editions={editions} indexCartes={indexCartes} etat={etat} go={go} startTest={startTest} startTestTheme={startTestTheme} />
         )}
       </main>
 
@@ -830,7 +831,7 @@ function Coach({ editions, indexCartes, etat, update, openFait, startTest, demar
   const lancer = (etape: EtapePlan) => {
     if (etape.type === 'cartes') demarrerCartes('jour');
     else if (etape.type === 'qcm') {
-      startTest(questionsRatees(editions, etat).length > 0 ? 'ratees' : 'rappel');
+      startTest(questionsRatees(editions, etat, indexCartes).length > 0 ? 'ratees' : 'rappel');
     } else if (etape.type === 'essentiel' && etape.faitId) {
       openFait(etape.faitId, 'home');
     } else if (etape.type === 'periode' && etape.editionId) {
@@ -1789,8 +1790,8 @@ function BilanSerie({ etat }: { etat: Etat }) {
   );
 }
 
-function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest, startTestTheme, ecran, themeChoisi, ouvrirThemes, ouvrirTheme, retourThemes, retourAccueil, reprendre }: {
-  editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
+function QcmHome({ editions, indexCartes, periodes, edition, etat, changerEdition, startTest, startTestTheme, ecran, themeChoisi, ouvrirThemes, ouvrirTheme, retourThemes, retourAccueil, reprendre }: {
+  editions: Edition[]; indexCartes: IndexCartes; periodes: Edition[]; edition: Edition; etat: Etat;
   changerEdition: (id: string) => void; startTest: (m: ModeTest) => void;
   startTestTheme: (theme: string, taille?: number) => void;
   ecran: EcranQcm; themeChoisi: string | null;
@@ -1798,10 +1799,12 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
   retourThemes: () => void; retourAccueil: () => void;
   reprendre: () => void;
 }) {
-  const dues = questionsDues(editions, etat).length;
-  const ratees = questionsRatees(editions, etat).length;
+  const dues = questionsDues(editions, etat, new Date(), indexCartes).length;
+  const ratees = questionsRatees(editions, etat, indexCartes).length;
   const session = etat.session;
-  const groupes = useMemo(() => qcmParTheme(editions), [editions]);
+  // Groupes préparés au chargement des données : aucun appariement
+  // QCM/fait recalculé au clic sur l'onglet.
+  const groupes = indexCartes.qcmParTheme;
   const totalThemes = groupes.reduce((n, g) => n + g.questions.length, 0);
 
   if (ecran === 'themes') {
@@ -1912,18 +1915,14 @@ function QcmHome({ editions, periodes, edition, etat, changerEdition, startTest,
   );
 }
 
-function Test({ editions, etat, update, onFinish, goQcm }: {
-  editions: Edition[]; etat: Etat;
+function Test({ indexCartes, etat, update, onFinish, goQcm }: {
+  indexCartes: IndexCartes; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   onFinish: () => void; goQcm: () => void;
 }) {
   const session = etat.session!;
-  const parId = useMemo(
-    () => new Map(editions.flatMap((e) => e.qcm.map((q) => [q.id, { q, edition: e }] as const))),
-    [editions],
-  );
   const id = session.ids[session.index];
-  const entree = parId.get(id);
+  const entree = indexCartes.qcmParId.get(id);
   if (!entree) {
     return (
       <section className="card">
@@ -2022,9 +2021,10 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
               {q.explication}
             </div>
             {(() => {
-              const faitLie = faitCarte(q.question, q.explication, entree.edition.faits);
+              const faitId = indexCartes.faitParQcm.get(`${entree.edition.id}|${q.id}`);
+              const faitLie = faitId ? indexCartes.faitParId.get(faitId) : undefined;
               return faitLie
-                ? <AideFait fait={faitLie} edition={entree.edition} />
+                ? <AideFait fait={faitLie.fait} edition={faitLie.edition} />
                 : null;
             })()}
           </>
@@ -2072,14 +2072,14 @@ function Test({ editions, etat, update, onFinish, goQcm }: {
   );
 }
 
-function Bilan({ editions, etat, go, startTest, startTestTheme }: {
-  editions: Edition[]; etat: Etat; go: (v: View) => void;
+function Bilan({ editions, indexCartes, etat, go, startTest, startTestTheme }: {
+  editions: Edition[]; indexCartes: IndexCartes; etat: Etat; go: (v: View) => void;
   startTest: (m: ModeTest) => void;
   startTestTheme: (theme: string, taille?: number) => void;
 }) {
   const session = etat.session!;
-  const b = bilanSession(session, editions);
-  const ratees = questionsRatees(editions, etat).length;
+  const b = bilanSession(session, editions, indexCartes);
+  const ratees = questionsRatees(editions, etat, indexCartes).length;
   const [toutVoir, setToutVoir] = useState(false);
   const perso = personnageCoach(etat.coachId);
   // Réaction du coach réservée au record battu : sobre, une fois,
@@ -2091,7 +2091,7 @@ function Bilan({ editions, etat, go, startTest, startTestTheme }: {
     </Suspense>
   ) : null;
   if (session.consultation || toutVoir) {
-    const lignes = correctionComplete(session, editions);
+    const lignes = correctionComplete(session, editions, indexCartes);
     const repondues = lignes.filter((l) => l.repondue).length;
     return (
       <>
