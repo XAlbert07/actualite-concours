@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import type { Edition, Etat, Fait, ModeTest, Qcm, Zone } from '../domain/types';
 import { AUCUNE_INDEX, ZONE_LABEL, libelleBonneReponse, selectionJuste, verdictQcm } from '../domain/types';
 import {
-  appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
+  ajouterHistorique, appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
   construireSession, construireSessionCartes, correctionComplete, dateJour, editionSemaine,
   faiblesses, faitEssentiel, filtrerFaits, fmtDate, fmtDateCourt,
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
@@ -1497,6 +1497,7 @@ function Reviser({ editions, indexCartes, periodes, edition, etat, update, chang
       setReaction(null);
       update((s) => {
         s.cartes[carte.id] = appliquerResultatCarte(s.cartes[carte.id], su);
+        ajouterHistorique(s, 'carte', carte.id, su);
         if (s.sessionCartes) {
           s.sessionCartes.resultats[carte.id] = su;
           if (derniere) s.sessionCartes.terminee = true;
@@ -1965,6 +1966,7 @@ function Test({ indexCartes, etat, update, onFinish, goQcm }: {
     s.session.validees.push(id);
     const bonneReponse = selectionJuste(s.session.reponses[id], q);
     s.qcm[id] = appliquerReponse(s.qcm[id], bonneReponse);
+    ajouterHistorique(s, 'qcm', id, bonneReponse);
     // Série personnelle : toutes les sessions QCM passent ici.
     // La correction complète ne valide rien, elle ne touche donc
     // ni la série ni le record pour les questions consultées.

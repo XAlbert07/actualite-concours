@@ -77,6 +77,19 @@ describe('fusion copie de secours Actualité', () => {
     expect(docIsEmpty(mergeDocs(emptyDoc(0), reset, pleine))).toBe(true);
   });
 
+  it('historique daté : union des deux appareils, aucun doublon', () => {
+    const commun = { id: 'a', type: 'qcm' as const, refId: 'q1', reussi: true, date: '2027-01-02T10:00:00.000Z' };
+    const base = doc({ historique: [commun] }, 1000);
+    const local = doc({ historique: [commun,
+      { id: 'b', type: 'carte' as const, refId: 'c1', reussi: false, date: '2027-01-02T11:00:00.000Z' }] }, 2000, base);
+    const distant = doc({ historique: [commun,
+      { id: 'c', type: 'qcm' as const, refId: 'q2', reussi: false, date: '2027-01-02T12:00:00.000Z' }] }, 3000, base);
+    const m = mergeDocs(base, local, distant);
+    expect(m.state.historique.map((e) => e.id)).toEqual(['a', 'b', 'c']);
+    expect(mergeDocs(base, distant, local).state.historique.map((e) => e.id))
+      .toEqual(['a', 'b', 'c']);
+  });
+
   it('record monotone par époque', () => {
     const base = doc({ serieQcm: { actuelle: 0, record: 10 } }, 1000);
     const local = doc({ serieQcm: { actuelle: 2, record: 10 } }, 2000, base);

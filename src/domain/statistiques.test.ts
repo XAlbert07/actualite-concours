@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Edition, Etat } from './types';
 import { ETAT_VIDE } from './types';
-import { appliquerResultatCarte, preparerIndexCartes } from './logic';
+import { ajouterHistorique, appliquerResultatCarte, migrerEtat, preparerIndexCartes } from './logic';
 import { avancerFsrs, risqueOubli } from './fsrs';
 import { bandeBkt, bkt, calculerStatistiques } from './statistiques';
 
@@ -99,6 +99,8 @@ describe('statistiques Actualité', () => {
     expect(sport?.justes).toBe(9);
     expect(sport?.bande).not.toBeNull();
     expect(sport?.bande).toBe('solide');
+    expect(sport?.estimation).toBe(true); // anciennes réponses sans date
+    expect(sport?.reponsesDatees).toBe(0);
     expect(s.themeAretravailler).toBeNull(); // solide : rien à retravailler
     expect(s.cartesVues).toBe(2);
     expect(s.cartesDues).toBe(1);
@@ -131,6 +133,40 @@ describe('statistiques Actualité', () => {
     expect(risqueOubli(pasEncore, new Date('2026-12-31T10:00:00'))!)
       .toBeLessThan(risqueOubli(su, new Date('2026-12-31T10:00:00'))!);
     expect(risqueOubli(undefined)).toBeNull();
+  });
+
+  it('historique daté : vrai ordre lu, estimation retirée dès 10 datées', () => {
+    const fabriquer = (sequence: boolean[]) => {
+      const etat = etatVide();
+      sequence.forEach((juste, i) => {
+        const id = `e2-q${i % 12}`;
+        const avant = etat.qcm[id] ?? {
+          vues: 0, ok: 0, ko: 0, serie: 0, dernierResultat: null,
+          derniereVue: null, prochaineRevision: null,
+        };
+        avant.vues += 1;
+        if (juste) avant.ok += 1; else avant.ko += 1;
+        avant.dernierResultat = juste ? 'ok' : 'ko';
+        etat.qcm[id] = avant;
+        ajouterHistorique(etat, 'qcm', id, juste,
+          new Date(Date.UTC(2027, 0, 2, 10, i)));
+      });
+      return calculerStatistiques(editions, etat, index, maintenant)
+        .parTheme.find((g) => g.cle === 'Sport')!;
+    };
+    const tot = fabriquer([true, true, true, true, true, false, false, false, false, false]);
+    const tard = fabriquer([false, false, false, false, false, true, true, true, true, true]);
+    expect(tot.reponses).toBe(10);
+    expect(tard.reponses).toBe(10);
+    expect(tot.justes).toBe(tard.justes);
+    expect(tot.reponsesDatees).toBe(10);
+    expect(tot.estimation).toBe(false);
+    expect(tard.maitrise!).toBeGreaterThan(tot.maitrise!);
+    // Migration : anciennes réponses gardées, aucun événement inventé.
+    const ancien = migrerEtat({ lus: ['e1-f1'], qcm: { 'e2-q0': { vues: 3, ok: 2, ko: 1 } } });
+    expect(ancien.historique).toEqual([]);
+    expect(ancien.qcm['e2-q0'].ok).toBe(2);
+    expect(migrerEtat({ historique: [{ id: 'x', type: 'qcm', refId: 'q', reussi: true, date: 'pas-une-date' }] }).historique).toEqual([]);
   });
 
   it('ne modifie ni progression ni état', () => {

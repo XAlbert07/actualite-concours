@@ -87,7 +87,8 @@ export function docIsEmpty(doc: SyncDoc | null): boolean {
   const s = doc.state;
   return s.lus.length === 0 && Object.keys(s.qcm).length === 0
     && Object.keys(s.cartes).length === 0 && s.testsTermines === 0
-    && s.serieQcm.record === 0 && s.favoris.length === 0;
+    && s.serieQcm.record === 0 && s.favoris.length === 0
+    && (s.historique?.length ?? 0) === 0;
 }
 
 export function docCounts(doc: SyncDoc): {
@@ -183,6 +184,10 @@ export function mergeDocs(base: SyncDoc, local: SyncDoc, distant: SyncDoc): Sync
   state.session = troisVoies(b.session, l.session, d.session, localRecent);
   state.sessionCartes = troisVoies(b.sessionCartes, l.sessionCartes, d.sessionCartes, localRecent);
   state.planJour = troisVoies(b.planJour, l.planJour, d.planJour, localRecent);
+  const historique = new Map<string, Etat['historique'][number]>();
+  for (const e of [...(l.historique ?? []), ...(d.historique ?? [])]) historique.set(e.id, e);
+  state.historique = [...historique.values()]
+    .sort((x, y) => x.date.localeCompare(y.date) || x.id.localeCompare(y.id));
   state.derniereEditionVue = troisVoies(
     b.derniereEditionVue, l.derniereEditionVue, d.derniereEditionVue, localRecent);
   state.coachId = troisVoies(b.coachId, l.coachId, d.coachId, localRecent);

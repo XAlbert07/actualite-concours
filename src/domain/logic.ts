@@ -1,5 +1,5 @@
 import type {
-  CarteStat, Edition, Etat, Fait, ModeTest, Qcm, QcmStat, SessionCartes,
+  CarteStat, Edition, Etat, EvenementHistorique, Fait, ModeTest, Qcm, QcmStat, SessionCartes,
   SessionQcm, Zone,
 } from './types';
 import { ETAT_VIDE, ZONE_LABEL, selectionJuste } from './types';
@@ -117,6 +117,23 @@ export function appliquerSerieQcm(etat: Etat, questionId: string, bonne: boolean
     return true;
   }
   return false;
+}
+
+let compteurHistorique = 0;
+/** Ajoute une réponse réellement datée. Aucun événement n'est créé
+    pour les anciennes réponses déjà comptées. */
+export function ajouterHistorique(
+  etat: Etat, type: EvenementHistorique['type'], refId: string,
+  reussi: boolean, maintenant = new Date(),
+): EvenementHistorique {
+  if (!Array.isArray(etat.historique)) etat.historique = [];
+  compteurHistorique += 1;
+  const date = maintenant.toISOString();
+  const alea = globalThis.crypto?.randomUUID?.()
+    ?? `${Date.now()}-${compteurHistorique}-${Math.random().toString(36).slice(2)}`;
+  const evenement = { id: `${date}-${alea}`, type, refId, reussi, date };
+  etat.historique.push(evenement);
+  return evenement;
 }
 
 export function estDue(stat: QcmStat | undefined, maintenant = new Date()): boolean {
@@ -1058,6 +1075,11 @@ export function migrerEtat(brut: unknown): Etat {
     actuelle: entierPositif(serieBrute.actuelle),
     record: Math.max(entierPositif(serieBrute.record), entierPositif(serieBrute.actuelle)),
   };
+  if (!Array.isArray(etat.historique)) etat.historique = [];
+  etat.historique = etat.historique.filter((e) => e && typeof e === 'object'
+    && typeof e.id === 'string' && (e.type === 'qcm' || e.type === 'carte')
+    && typeof e.refId === 'string' && typeof e.reussi === 'boolean'
+    && typeof e.date === 'string' && !Number.isNaN(new Date(e.date).getTime()));
   if (!Array.isArray(etat.joursActivite)) etat.joursActivite = [];
   etat.joursActivite = [...new Set(etat.joursActivite.filter((j) => typeof j === 'string'))].sort();
   if (!COACHS.some((c) => c.id === etat.coachId)) etat.coachId = COACH_DEFAUT;

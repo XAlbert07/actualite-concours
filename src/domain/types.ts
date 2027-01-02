@@ -204,6 +204,15 @@ export interface SessionCartes {
   terminee: boolean;
 }
 
+export interface EvenementHistorique {
+  id: string;
+  type: 'qcm' | 'carte';
+  refId: string;
+  /** QCM juste (ensemble exact) ou carte sue. */
+  reussi: boolean;
+  date: string;
+}
+
 export interface PlanJour {
   /** Date locale AAAA-MM-JJ du plan. */
   date: string;
@@ -222,6 +231,9 @@ export interface Etat {
   serieQcm: SerieQcm;
   sessionCartes: SessionCartes | null;
   planJour: PlanJour | null;
+  /** Réponses datées depuis cette version. Les anciennes réponses
+      restent dans les compteurs, sans date inventée. */
+  historique: EvenementHistorique[];
   testsTermines: number;
   derniereEditionVue: string | null;
   /** Personnage coach 3D choisi (catalogue domain/coach.ts). */
@@ -240,7 +252,7 @@ export interface Etat {
 export const ETAT_VIDE: Etat = {
   lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
   serieQcm: { actuelle: 0, record: 0 },
-  sessionCartes: null, planJour: null, testsTermines: 0, derniereEditionVue: null,
+  sessionCartes: null, planJour: null, historique: [], testsTermines: 0, derniereEditionVue: null,
   notificationsVues: [], notificationsTelephone: [],
   coachId: 'robo', nomUtilisateur: '', joursActivite: [],
 };

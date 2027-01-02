@@ -29,10 +29,11 @@ export const SEUIL_REPONSES = 10;
    Paramètres publiés usuels : pInit 0,10 (déjà su avant),
    pLearn 0,15 (appris à chaque réponse), pGuess 0,10 (juste au
    hasard : faible, l'ensemble exact est exigé), pSlip 0,10
-   (raté en sachant). L'historique par question n'est pas sauvé :
-   on rejoue les compteurs ok/ko du thème, le dernier résultat
-   connu de chaque question en dernier. La bande n'est affichée
-   qu'à partir de 10 réponses, avec le nombre de réponses. */
+   (raté en sachant). Dès 10 réponses datées dans le groupe, BKT lit
+   leur vrai ordre. Avant cela, si 10 réponses au total existent, la
+   bande est une estimation rejouée depuis les compteurs ok/ko et
+   libellée comme telle ; les anciennes réponses comptent dans les
+   totaux, sans date ni ordre inventés. */
 
 const BKT = { pInit: 0.1, pLearn: 0.15, pGuess: 0.1, pSlip: 0.1 };
 
@@ -69,6 +70,10 @@ export interface GroupeStat {
   bande: Bande | null;
   /** Probabilité BKT interne, jamais affichée en pourcentage nu. */
   maitrise: number | null;
+  /** Réponses QCM datées dans le groupe, vrai ordre connu. */
+  reponsesDatees: number;
+  /** Bande rejouée depuis les compteurs, faute de 10 réponses datées. */
+  estimation: boolean;
 }
 
 export interface Statistiques {
@@ -78,6 +83,8 @@ export interface Statistiques {
   qcmTotal: number;
   reponsesQcm: number;
   justesQcm: number;
+  reponsesQcmDatees: number;
+  resultatsCartesDates: number;
   rateesActuelles: number;
   qcmDues: number;
   serieActuelle: number;
@@ -105,16 +112,23 @@ export interface Statistiques {
   themeAretravailler: GroupeStat | null;
 }
 
+type Compteur = { ok: number; ko: number; dernier: 'ok' | 'ko' | null };
+
 function groupe(
-  cle: string, totalQuestions: number,
-  compteurs: { ok: number; ko: number; dernier: 'ok' | 'ko' | null }[],
+  cle: string, totalQuestions: number, compteurs: Compteur[],
+  sequenceDatee: boolean[] = [],
 ): GroupeStat {
   const reponses = compteurs.reduce((n, c) => n + c.ok + c.ko, 0);
   const justes = compteurs.reduce((n, c) => n + c.ok, 0);
   let maitrise: number | null = null;
-  if (reponses >= SEUIL_REPONSES) {
-    // Rejeu des compteurs : justes puis ratées, dernier résultat de
-    // chaque question replacé à la fin de sa propre séquence.
+  let estimation = false;
+  if (sequenceDatee.length >= SEUIL_REPONSES) {
+    // Vrai ordre des réponses datées seulement.
+    maitrise = bkt(sequenceDatee);
+  } else if (reponses >= SEUIL_REPONSES) {
+    // Estimation explicite : rejeu des compteurs, dernier résultat
+    // de chaque question replacé à la fin de sa propre séquence.
+    estimation = true;
     const sequence: boolean[] = [];
     for (const c of compteurs) {
       const ok = c.ok - (c.dernier === 'ok' ? 1 : 0);
@@ -131,6 +145,8 @@ function groupe(
     reponses, justes,
     bande: maitrise == null ? null : bandeBkt(maitrise),
     maitrise,
+    reponsesDatees: sequenceDatee.length,
+    estimation,
   };
 }
 
@@ -145,26 +161,36 @@ export function calculerStatistiques(
 
   // Compteurs QCM par thème (catalogue), domaine (zone du fait lié,
   // sinon zone de la question) et période (édition).
+  const evenementsQcm = [...(etat.historique ?? [])]
+    .filter((e) => e.type === 'qcm')
+    .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+  const sequenceQuestions = (ids: string[]) => {
+    const ensemble = new Set(ids);
+    return evenementsQcm.filter((e) => ensemble.has(e.refId)).map((e) => e.reussi);
+  };
   const parTheme = index.qcmParTheme.map((g) => groupe(
     g.theme, g.questions.length,
     g.questions.flatMap((q) => {
       const s = etat.qcm[q.id];
       return s && s.vues > 0 ? [{ ok: s.ok, ko: s.ko, dernier: s.dernierResultat }] : [];
     }),
+    sequenceQuestions(g.questions.map((q) => q.id)),
   ));
-  const compteursDomaine = new Map<string, { total: number; c: { ok: number; ko: number; dernier: 'ok' | 'ko' | null }[] }>();
-  const compteursPeriode = new Map<string, { total: number; c: { ok: number; ko: number; dernier: 'ok' | 'ko' | null }[] }>();
+  const compteursDomaine = new Map<string, { total: number; ids: string[]; c: Compteur[] }>();
+  const compteursPeriode = new Map<string, { total: number; ids: string[]; c: Compteur[] }>();
   for (const e of editions) {
-    const periode = compteursPeriode.get(e.titre) ?? { total: 0, c: [] };
+    const periode = compteursPeriode.get(e.titre) ?? { total: 0, ids: [], c: [] };
     compteursPeriode.set(e.titre, periode);
     for (const q of e.qcm) {
       periode.total += 1;
       const faitId = index.faitParQcm.get(`${e.id}|${q.id}`);
       const lie = faitId ? index.faitParId.get(faitId) : undefined;
       const domaine = ZONE_LABEL[lie?.fait.zone ?? q.zone];
-      const dom = compteursDomaine.get(domaine) ?? { total: 0, c: [] };
+      const dom = compteursDomaine.get(domaine) ?? { total: 0, ids: [], c: [] };
       compteursDomaine.set(domaine, dom);
       dom.total += 1;
+      dom.ids.push(q.id);
+      periode.ids.push(q.id);
       const s = etat.qcm[q.id];
       if (s && s.vues > 0) {
         const c = { ok: s.ok, ko: s.ko, dernier: s.dernierResultat };
@@ -174,12 +200,12 @@ export function calculerStatistiques(
     }
   }
   const parDomaine = [...compteursDomaine.entries()]
-    .map(([cle, v]) => groupe(cle, v.total, v.c));
+    .map(([cle, v]) => groupe(cle, v.total, v.c, sequenceQuestions(v.ids)));
   const periodes = editionsPeriodes(editions);
   const parPeriode = periodes
     .map((e) => {
-      const v = compteursPeriode.get(e.titre) ?? { total: 0, c: [] };
-      return groupe(e.titre, v.total, v.c);
+      const v = compteursPeriode.get(e.titre) ?? { total: 0, ids: [], c: [] };
+      return groupe(e.titre, v.total, v.c, sequenceQuestions(v.ids));
     })
     .filter((g) => g.totalQuestions > 0);
 
@@ -239,6 +265,8 @@ export function calculerStatistiques(
     qcmTotal: index.toutesQcm.length,
     reponsesQcm: statsQcm.reduce((n, s) => n + s.ok + s.ko, 0),
     justesQcm: statsQcm.reduce((n, s) => n + s.ok, 0),
+    reponsesQcmDatees: evenementsQcm.length,
+    resultatsCartesDates: (etat.historique ?? []).filter((e) => e.type === 'carte').length,
     rateesActuelles: questionsRatees(editions, etat, index).length,
     qcmDues: questionsDues(editions, etat, maintenant, index).length,
     serieActuelle: etat.serieQcm?.actuelle ?? 0,

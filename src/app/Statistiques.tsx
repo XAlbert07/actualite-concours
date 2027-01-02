@@ -35,13 +35,13 @@ function LigneGroupe({ g }: { g: GroupeStat }) {
       <div className="stats-groupe-head">
         <span className="stats-groupe-nom">{g.cle}</span>
         {g.bande
-          ? <span className={`badge stats-bande ${g.bande === 'solide' ? 'ok' : g.bande === 'fragile' ? 'warn' : ''}`}>{g.bande}</span>
+          ? <span className={`badge stats-bande ${g.bande === 'solide' ? 'ok' : g.bande === 'fragile' ? 'warn' : ''}`}>{g.bande}{g.estimation ? ' · estimation' : ''}</span>
           : <span className="badge">pas assez de réponses</span>}
       </div>
       <div className="bar" aria-hidden="true"><i style={{ width: `${largeur}%` }} /></div>
       <p className="stats-groupe-detail">
         {g.reponses > 0
-          ? `${g.justes} justes sur ${g.reponses} réponses${pct(g.justes, g.reponses)} · ${g.repondues} questions répondues sur ${g.totalQuestions}`
+          ? `${g.justes} justes sur ${g.reponses} réponses${pct(g.justes, g.reponses)} · ${g.repondues} questions répondues sur ${g.totalQuestions} · ${g.reponsesDatees} réponses datées`
           : `Aucune réponse sur ${g.totalQuestions} questions`}
       </p>
     </div>
@@ -78,7 +78,7 @@ export default function Statistiques({ editions, indexCartes, etat, demarrerCart
     phrase = variantes[jour % variantes.length];
     action = { label: `Réviser mes cartes dues · ${s.cartesDues}`, onClick: () => demarrerCartes('jour') };
   } else if (theme && theme.bande === 'fragile') {
-    phrase = `Le thème ${theme.cle} est fragile : ${theme.justes} justes sur ${theme.reponses} réponses. Dix questions ciblées valent mieux qu'un test au hasard.`;
+    phrase = `Le thème ${theme.cle} est fragile${theme.estimation ? ' (estimation)' : ''} : ${theme.justes} justes sur ${theme.reponses} réponses. Dix questions ciblées valent mieux qu'un test au hasard.`;
     action = {
       label: `Retravailler ${theme.cle} · 10 questions`,
       onClick: () => startTestTheme(theme.cle, 10),
@@ -131,6 +131,10 @@ export default function Statistiques({ editions, indexCartes, etat, demarrerCart
           <b>{s.reponsesQcm > 0
             ? `${s.justesQcm} justes sur ${s.reponsesQcm} réponses${pct(s.justesQcm, s.reponsesQcm)}`
             : 'Aucune réponse pour le moment'}</b>
+        </div>
+        <div className="stats-ligne">
+          <span>Réponses datées enregistrées</span>
+          <b>{s.reponsesQcmDatees} QCM · {s.resultatsCartesDates} cartes</b>
         </div>
         <div className="stats-ligne">
           <span>Série de bonnes réponses</span>
@@ -223,7 +227,10 @@ export default function Statistiques({ editions, indexCartes, etat, demarrerCart
       <section className="card">
         <p className="muted stats-note">
           Bande fragile, en cours ou solide seulement à partir de 10 réponses
-          dans le thème. En dessous, on dit « pas assez » plutôt qu'inventer.
+          dans le thème. Tant qu'il n'y a pas 10 réponses datées, elle est
+          marquée « estimation » : tes anciennes réponses comptent dans les
+          totaux, sans date inventée. Dès 10 réponses datées, le calcul lit
+          leur vrai ordre et le mot estimation disparaît.
         </p>
         {s.parTheme.map((g) => <LigneGroupe key={g.cle} g={g} />)}
       </section>
