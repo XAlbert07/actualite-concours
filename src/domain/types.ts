@@ -220,6 +220,12 @@ export interface PlanJour {
   faites: string[];
 }
 
+export interface RendezVousDimanche {
+  editionId: string;
+  faites: string[];
+  commenceLe: string;
+}
+
 export interface Etat {
   lus: string[];
   favoris: string[];
@@ -234,6 +240,7 @@ export interface Etat {
   /** Réponses datées depuis cette version. Les anciennes réponses
       restent dans les compteurs, sans date inventée. */
   historique: EvenementHistorique[];
+  rendezVousDimanche: RendezVousDimanche | null;
   testsTermines: number;
   derniereEditionVue: string | null;
   /** Personnage coach 3D choisi (catalogue domain/coach.ts). */
@@ -252,7 +259,7 @@ export interface Etat {
 export const ETAT_VIDE: Etat = {
   lus: [], favoris: [], aRevoir: [], qcm: {}, cartes: {}, session: null,
   serieQcm: { actuelle: 0, record: 0 },
-  sessionCartes: null, planJour: null, historique: [], testsTermines: 0, derniereEditionVue: null,
+  sessionCartes: null, planJour: null, historique: [], rendezVousDimanche: null, testsTermines: 0, derniereEditionVue: null,
   notificationsVues: [], notificationsTelephone: [],
   coachId: 'robo', nomUtilisateur: '', joursActivite: [],
 };
