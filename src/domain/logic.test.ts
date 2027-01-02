@@ -3,7 +3,7 @@ import {
   appliquerReponse, appliquerResultatCarte, appliquerSerieQcm, bilanSession, cartesDues,
   construireSession, construireSessionCartes, construireSessionTheme, correctionComplete, dateJour, estDue, faiblesses, filtrerFaits,
   editionSemaine, editionsPeriodes, espacesFaitsMajeurs, faitCarte, faitEssentiel, grouperParTheme, migrerEtat,
-  notificationsNonLues, planDuJour, progressionLecture, qcmParTheme, questionsDues, questionsRatees, themeFait, themeQcm, toutesCartes,
+  notificationsNonLues, planDuJour, preparerIndexCartes, progressionLecture, qcmParTheme, questionsDues, questionsRatees, themeFait, themeQcm, toutesCartes,
 } from './logic';
 import { AUCUNE_INDEX, AUCUNE_LABEL, ETAT_VIDE, lettresJustes, libelleBonneReponse, selectionJuste, verdictQcm, type Edition } from './types';
 import { COACHS, appel, nettoyerNom, personnageCoach, salutation } from './coach';
@@ -426,6 +426,72 @@ describe('Réviser : cartes, sélection, espacement, migration', () => {
     expect(faitCarte('Hôpital Manga a, 167 lits', '167 lits opérationnels', edA.faits)?.id)
       .toBe('a-f1');
     expect(faitCarte('Sujet sans rapport', 'Rien ici', edA.faits)).toBeNull();
+  });
+
+  it('index partagé : mêmes cartes, dues, faiblesses et session que le calcul direct', () => {
+    const etat = structuredClone(ETAT_VIDE);
+    const toutes = toutesCartes([edA, edB]);
+    toutes.slice(0, 12).forEach((c, i) => {
+      etat.cartes[c.id] = appliquerResultatCarte(
+        undefined, i >= 8, new Date('2026-12-19T10:00:00Z'));
+    });
+    etat.qcm['a-q0'] = appliquerReponse(undefined, false, t);
+    etat.qcm['b-q0'] = appliquerReponse(undefined, false, t);
+    etat.aRevoir = ['b-f1'];
+    const index = preparerIndexCartes([edA, edB]);
+    expect(index.cartes).toEqual(toutes);
+    expect([...index.parId.values()]).toEqual(toutes);
+    expect(index.faitParQcm.get('a|a-q0')).toBe('a-f1');
+    expect(cartesDues([edA, edB], etat, t, index))
+      .toEqual(cartesDues([edA, edB], etat, t));
+    expect(faiblesses([edA, edB], etat, index))
+      .toEqual(faiblesses([edA, edB], etat));
+    expect(planDuJour([edA, edB], etat, t, index))
+      .toEqual(planDuJour([edA, edB], etat, t));
+    const sessionIndex = construireSessionCartes([edA, edB], etat, {
+      mode: 'jour', maintenant: t, rnd: () => 0.42, index,
+    });
+    const sessionDirecte = construireSessionCartes([edA, edB], etat, {
+      mode: 'jour', maintenant: t, rnd: () => 0.42,
+    });
+    expect(sessionIndex).toEqual(sessionDirecte);
+  });
+
+  it('index partagé : égalité d’appariement, premier fait gardé, édition vide', () => {
+    const fait = (id: string) => ({
+      ...edA.faits[0], id, titre: 'Hôpital Manga 167 lits',
+      quoi: 'Hôpital Manga 167 lits opérationnels',
+      aRetenir: 'Hôpital Manga 167 lits', piege: '300 prévus',
+    });
+    const edEgalite: Edition = {
+      ...edA, id: 'egalite', faits: [fait('premier'), fait('second')],
+      revision: [{
+        type: 'Dates à retenir',
+        cartes: [{ recto: 'Hôpital Manga 167 lits', verso: '167 lits opérationnels' }],
+      }],
+      qcm: [{
+        id: 'egalite-q0', zone: 'burkina', question: 'Hôpital Manga 167 lits ?',
+        propositions: ['167', '300', '100', '50'], bonnesReponses: [0],
+        explication: 'Hôpital Manga 167 lits opérationnels.',
+      }],
+    };
+    // Scores strictement égaux : écart 0 < 4, aucun lien, comme avant.
+    const index = preparerIndexCartes([edEgalite]);
+    expect(index.cartes[0].faitId).toBeNull();
+    expect(index.faitParQcm.get('egalite|egalite-q0')).toBeNull();
+    expect(faitCarte('Hôpital Manga 167 lits', '167 lits opérationnels', edEgalite.faits))
+      .toBeNull();
+
+    const vide: Edition = { ...edA, id: 'vide', faits: [], qcm: [], revision: [] };
+    const indexVide = preparerIndexCartes([vide]);
+    expect(indexVide.cartes).toEqual([]);
+    expect(indexVide.parId.size).toBe(0);
+    expect(indexVide.faitParQcm.size).toBe(0);
+    expect(cartesDues([vide], structuredClone(ETAT_VIDE), t, indexVide)).toEqual([]);
+    expect(faiblesses([vide], structuredClone(ETAT_VIDE), indexVide)).toEqual([]);
+    expect(construireSessionCartes([vide], structuredClone(ETAT_VIDE), {
+      mode: 'jour', maintenant: t, index: indexVide,
+    })).toBeNull();
   });
 
   it('migration : ancien état préservé, cartes ajoutées vides', () => {

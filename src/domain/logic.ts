@@ -488,14 +488,33 @@ function empreinte(texte: string): string {
   return h.toString(36);
 }
 
-export function faitCarte(recto: string, verso: string, faits: Fait[]): Fait | null {
+interface FaitPrepare {
+  fait: Fait;
+  titre: Set<string>;
+  corps: Set<string>;
+}
+
+/* Les mots d'un fait ne changent pas pendant une version des données.
+   Les préparer une fois par édition évite de retokeniser les mêmes
+   titres et corps pour chaque carte et chaque QCM. L'ordre de parcours,
+   les poids et les seuils ci-dessous restent exactement ceux d'origine :
+   en cas d'égalité, le premier fait rencontré garde l'avantage. */
+function preparerFaits(faits: Fait[]): FaitPrepare[] {
+  return faits.map((fait) => ({
+    fait,
+    titre: motsUtiles(fait.titre),
+    corps: motsUtiles(`${fait.aRetenir} ${fait.quoi} ${fait.piege}`),
+  }));
+}
+
+function faitCartePrepare(
+  recto: string, verso: string, faits: FaitPrepare[],
+): Fait | null {
   const mots = motsUtiles(`${recto} ${verso}`);
   let meilleur: Fait | null = null;
   let meilleurScore = 0;
   let deuxiemeScore = 0;
-  for (const f of faits) {
-    const titre = motsUtiles(f.titre);
-    const corps = motsUtiles(`${f.aRetenir} ${f.quoi} ${f.piege}`);
+  for (const { fait: f, titre, corps } of faits) {
     let score = 0;
     for (const m of mots) {
       if (titre.has(m)) score += 3;
@@ -512,16 +531,56 @@ export function faitCarte(recto: string, verso: string, faits: Fait[]): Fait | n
   return meilleurScore >= 9 && meilleurScore - deuxiemeScore >= 4 ? meilleur : null;
 }
 
+export function faitCarte(recto: string, verso: string, faits: Fait[]): Fait | null {
+  return faitCartePrepare(recto, verso, preparerFaits(faits));
+}
+
+/** Catalogue des cartes préparé une fois pour une version des éditions,
+    puis partagé par Réviser, les cartes dues, les faiblesses, le plan
+    du jour et la construction de session. Le reconstruire quand le
+    tableau `editions` change suffit à invalider l'ancien catalogue. */
+export interface IndexCartes {
+  cartes: CarteRef[];
+  parId: Map<string, CarteRef>;
+  /** Fait lié à chaque QCM, clé `édition|qcm`, calculé avec la même
+      règle d'appariement que les cartes. */
+  faitParQcm: Map<string, string | null>;
+}
+
+export function preparerIndexCartes(editions: Edition[]): IndexCartes {
+  const cartes: CarteRef[] = [];
+  const faitParQcm = new Map<string, string | null>();
+  for (const e of editions) {
+    const faits = preparerFaits(e.faits);
+    for (const b of e.revision) {
+      for (const c of b.cartes) {
+        cartes.push({
+          id: `${e.id}|${b.type}|${empreinte(`${c.recto}${c.verso}`)}`,
+          editionId: e.id,
+          editionTitre: e.titre,
+          type: b.type,
+          recto: c.recto,
+          verso: c.verso,
+          faitId: faitCartePrepare(c.recto, c.verso, faits)?.id ?? null,
+        });
+      }
+    }
+    for (const q of e.qcm) {
+      faitParQcm.set(
+        `${e.id}|${q.id}`,
+        faitCartePrepare(q.question, q.explication, faits)?.id ?? null,
+      );
+    }
+  }
+  return {
+    cartes,
+    parId: new Map(cartes.map((c) => [c.id, c])),
+    faitParQcm,
+  };
+}
+
 export function toutesCartes(editions: Edition[]): CarteRef[] {
-  return editions.flatMap((e) => e.revision.flatMap((b) => b.cartes.map((c) => ({
-    id: `${e.id}|${b.type}|${empreinte(`${c.recto}${c.verso}`)}`,
-    editionId: e.id,
-    editionTitre: e.titre,
-    type: b.type,
-    recto: c.recto,
-    verso: c.verso,
-    faitId: faitCarte(c.recto, c.verso, e.faits)?.id ?? null,
-  }))));
+  return preparerIndexCartes(editions).cartes;
 }
 
 export function appliquerResultatCarte(
@@ -541,8 +600,10 @@ export function appliquerResultatCarte(
   return s;
 }
 
-export function cartesDues(editions: Edition[], etat: Etat, maintenant = new Date()): CarteRef[] {
-  return toutesCartes(editions).filter((c) => {
+export function cartesDues(
+  editions: Edition[], etat: Etat, maintenant = new Date(), index?: IndexCartes,
+): CarteRef[] {
+  return (index?.cartes ?? toutesCartes(editions)).filter((c) => {
     const s = etat.cartes[c.id];
     return !!s?.prochaineRevision
       && new Date(s.prochaineRevision).getTime() <= maintenant.getTime();
@@ -551,22 +612,29 @@ export function cartesDues(editions: Edition[], etat: Etat, maintenant = new Dat
 
 export type ModeCartes = 'jour' | 'periode' | 'type' | 'marques' | 'refaire' | 'cible';
 
-function faitsQcmPrioritaires(editions: Edition[], etat: Etat, maintenant: Date): {
-  ratees: Set<string>; dues: Set<string>;
-} {
+function faitsQcmPrioritaires(
+  editions: Edition[], etat: Etat, maintenant: Date, index?: IndexCartes,
+): { ratees: Set<string>; dues: Set<string> } {
   const ratees = new Set<string>();
   const dues = new Set<string>();
   for (const e of editions) {
+    let faits: FaitPrepare[] | null = null;
     for (const q of e.qcm) {
       const stat = etat.qcm[q.id];
       if (!stat) continue;
       const estRatee = stat.dernierResultat === 'ko';
       const estDueQ = estDue(stat, maintenant);
       if (!estRatee && !estDueQ) continue;
-      const fait = faitCarte(q.question, q.explication, e.faits);
-      if (!fait) continue;
-      if (estRatee) ratees.add(fait.id);
-      if (estDueQ) dues.add(fait.id);
+      let faitId: string | null;
+      if (index) {
+        faitId = index.faitParQcm.get(`${e.id}|${q.id}`) ?? null;
+      } else {
+        faits ??= preparerFaits(e.faits);
+        faitId = faitCartePrepare(q.question, q.explication, faits)?.id ?? null;
+      }
+      if (!faitId) continue;
+      if (estRatee) ratees.add(faitId);
+      if (estDueQ) dues.add(faitId);
     }
   }
   return { ratees, dues };
@@ -584,13 +652,15 @@ export function construireSessionCartes(
   options: {
     mode: ModeCartes; editionId?: string | null; type?: string | null;
     ids?: string[]; taille?: number; maintenant?: Date; rnd?: () => number; titre?: string;
+    index?: IndexCartes;
   },
 ): SessionCartes | null {
   const maintenant = options.maintenant ?? new Date();
   const rnd = options.rnd ?? Math.random;
   const taille = options.taille ?? 10;
-  const toutes = toutesCartes(editions);
-  const parId = new Map(toutes.map((c) => [c.id, c]));
+  const index = options.index ?? preparerIndexCartes(editions);
+  const toutes = index.cartes;
+  const parId = index.parId;
 
   if (options.mode === 'refaire' || options.mode === 'cible') {
     const ids = [...new Set(options.ids ?? [])]
@@ -620,7 +690,7 @@ export function construireSessionCartes(
   }
   if (candidates.length === 0) return null;
 
-  const { ratees, dues } = faitsQcmPrioritaires(editions, etat, maintenant);
+  const { ratees, dues } = faitsQcmPrioritaires(editions, etat, maintenant, index);
   const rangEdition = new Map(editions.map((e, i) => [e.id, editions.length - i]));
   const score = (c: CarteRef): number => {
     const s = etat.cartes[c.id];
@@ -702,7 +772,7 @@ export function aDesDonnees(etat: Etat): boolean {
  * essentiel de la semaine puis 10 cartes, aucun faux diagnostic.
  */
 export function planDuJour(
-  editions: Edition[], etat: Etat, maintenant = new Date(),
+  editions: Edition[], etat: Etat, maintenant = new Date(), index?: IndexCartes,
 ): EtapePlan[] {
   const semaine = editionSemaine(editions);
   const essentielNonLus = semaine
@@ -727,7 +797,7 @@ export function planDuJour(
   }
 
   const etapes: EtapePlan[] = [];
-  const dues = cartesDues(editions, etat, maintenant).length;
+  const dues = cartesDues(editions, etat, maintenant, index).length;
   const pasEncore = Object.values(etat.cartes)
     .filter((c) => c.dernierResultat === 'pas-encore').length;
   if (dues > 0 || pasEncore > 0) {
@@ -793,7 +863,7 @@ export interface Faiblesse {
  * ne donne jamais un diagnostic. Sources : dernier résultat des QCM
  * (reliées au fait seulement si l'appariement est net) et des cartes.
  */
-export function faiblesses(editions: Edition[], etat: Etat): Faiblesse[] {
+export function faiblesses(editions: Edition[], etat: Etat, index?: IndexCartes): Faiblesse[] {
   interface Agg { erreurs: number; tentatives: number }
   const groupes = new Map<string, Agg & { dimension: Faiblesse['dimension']; cle: string }>();
   const ajouter = (dimension: Faiblesse['dimension'], cle: string, erreur: boolean) => {
@@ -807,10 +877,18 @@ export function faiblesses(editions: Edition[], etat: Etat): Faiblesse[] {
     editions.flatMap((e) => e.faits.map((f) => [f.id, { fait: f, edition: e }] as const)),
   );
   for (const e of editions) {
+    let faits: FaitPrepare[] | null = null;
     for (const q of e.qcm) {
       const stat = etat.qcm[q.id];
       if (!stat || stat.vues === 0 || !stat.dernierResultat) continue;
-      const fait = faitCarte(q.question, q.explication, e.faits);
+      let fait: Fait | null;
+      if (index) {
+        const faitId = index.faitParQcm.get(`${e.id}|${q.id}`) ?? null;
+        fait = faitId ? faitParId.get(faitId)?.fait ?? null : null;
+      } else {
+        faits ??= preparerFaits(e.faits);
+        fait = faitCartePrepare(q.question, q.explication, faits);
+      }
       if (!fait) continue;
       const erreur = stat.dernierResultat === 'ko';
       ajouter('theme', themeFait(fait.categorie), erreur);
@@ -818,7 +896,7 @@ export function faiblesses(editions: Edition[], etat: Etat): Faiblesse[] {
       ajouter('periode', e.titre, erreur);
     }
   }
-  const cartes = toutesCartes(editions);
+  const cartes = index?.cartes ?? toutesCartes(editions);
   for (const c of cartes) {
     const stat = etat.cartes[c.id];
     if (!stat || stat.vues === 0 || !stat.dernierResultat) continue;

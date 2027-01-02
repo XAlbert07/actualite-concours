@@ -8,7 +8,8 @@ import {
   editionsPeriodes, espacesFaitsMajeurs, grouperParTheme, moisLabel, notificationsNonLues,
   planDuJour, progressionLecture, qcmParTheme, questionsDues,
   construireSessionTheme,
-  questionsRatees, themeFait, toutesCartes, type EtapePlan, type ModeCartes,
+  questionsRatees, themeFait,
+  type EtapePlan, type IndexCartes, type ModeCartes,
 } from '../domain/logic';
 import { loadEditions, loadEtat, saveEtat } from '../data/load';
 import { Chev, Icon } from '../components/icons';
@@ -104,6 +105,7 @@ function routeSauvee(): Route | null {
 
 export default function App() {
   const [editions, setEditions] = useState<Edition[] | null>(null);
+  const [indexCartes, setIndexCartes] = useState<IndexCartes | null>(null);
   const [etat, setEtat] = useState<Etat>(() => loadEtat());
   const [routeInitiale] = useState<Route>(() => routeSauvee() ?? ROUTE_DEFAUT);
   const [view, setView] = useState<View>(routeInitiale.view);
@@ -135,7 +137,8 @@ export default function App() {
       onInstallAvailable: (install) => setInstallApp(() => install),
     });
     loadEditions()
-      .then(({ editions: eds }) => {
+      .then(({ editions: eds, indexCartes: idx }) => {
+        setIndexCartes(idx);
         setEditions(eds);
         // Période affichée par défaut : la dernière semaine complète.
         // L'espace Faits majeurs de la semaine en cours ne l'écrase pas.
@@ -363,11 +366,12 @@ export default function App() {
     const session = construireSessionCartes(editions, etat, {
       mode, editionId: edition?.id ?? null,
       type: opts?.type ?? null, ids: opts?.ids, titre: opts?.titre,
+      index: indexCartes ?? undefined,
     });
     if (!session) return;
     update((s) => { s.sessionCartes = session; });
     naviguer({ view: 'reviser', reviserEcran: 'session', carteRevelee: false });
-  }, [editions, etat, edition, update, naviguer]);
+  }, [editions, etat, edition, indexCartes, update, naviguer]);
   const ouvrirPeriode = useCallback((id: string) => {
     naviguer({ view: 'actus', editionId: id, domaine: null, recherche: '' });
   }, [naviguer]);
@@ -477,8 +481,8 @@ export default function App() {
           </section>
         )}
 
-        {editions && semaine && view === 'home' && (
-          <Home editions={editions} edition={semaine} etat={etat} update={update}
+        {editions && semaine && indexCartes && view === 'home' && (
+          <Home editions={editions} indexCartes={indexCartes} edition={semaine} etat={etat} update={update}
             pos={essentielPos} setPos={(n) => naviguer({ essentielPos: n }, { remplacer: true, garderScroll: true })}
             go={go} openFait={openFait} startTest={startTest}
             demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
@@ -502,8 +506,8 @@ export default function App() {
             goBack={retourFiche}
             openFait={(id) => openFait(id, faitBack)} />
         )}
-        {editions && edition && view === 'reviser' && (
-          <Reviser editions={editions} periodes={editionsPeriodes(editions)}
+        {editions && edition && indexCartes && view === 'reviser' && (
+          <Reviser editions={editions} indexCartes={indexCartes} periodes={editionsPeriodes(editions)}
             edition={edition} etat={etat} update={update}
             changerEdition={changerEdition} openFait={openFait}
             ecran={reviserEcran}
@@ -651,8 +655,8 @@ function PeriodePicker({ editions, edition, changerEdition, collant = false }: {
 
 /* ================= Accueil ================= */
 
-function Home({ editions, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach, ouvrirProtection }: {
-  editions: Edition[]; edition: Edition; etat: Etat;
+function Home({ editions, indexCartes, edition, etat, update, pos, setPos, go, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach, ouvrirProtection }: {
+  editions: Edition[]; indexCartes: IndexCartes; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   pos: number; setPos: (n: number) => void;
   go: (v: View) => void;
@@ -746,7 +750,7 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
 
       </div>
 
-      <Coach editions={editions} etat={etat} update={update}
+      <Coach editions={editions} indexCartes={indexCartes} etat={etat} update={update}
         openFait={openFait} startTest={startTest}
         demarrerCartes={demarrerCartes} ouvrirPeriode={ouvrirPeriode}
         ouvrirChoixCoach={ouvrirChoixCoach} />
@@ -785,8 +789,8 @@ function Home({ editions, edition, etat, update, pos, setPos, go, openFait, star
    navigation basse. Les faiblesses vivent dans Réviser, là où la
    session ciblée se lance. */
 
-function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
-  editions: Edition[]; etat: Etat;
+function Coach({ editions, indexCartes, etat, update, openFait, startTest, demarrerCartes, ouvrirPeriode, ouvrirChoixCoach }: {
+  editions: Edition[]; indexCartes: IndexCartes; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   openFait: (id: string, back: View) => void;
   startTest: (m: ModeTest) => void;
@@ -796,7 +800,10 @@ function Coach({ editions, etat, update, openFait, startTest, demarrerCartes, ou
 }) {
   const perso = personnageCoach(etat.coachId);
   const nom = etat.nomUtilisateur;
-  const etapes = useMemo(() => planDuJour(editions, etat), [editions, etat]);
+  const etapes = useMemo(
+    () => planDuJour(editions, etat, new Date(), indexCartes),
+    [editions, etat, indexCartes],
+  );
   const jour = dateJour();
   const faites = etat.planJour?.date === jour ? etat.planJour.faites : [];
 
@@ -1420,8 +1427,8 @@ const TYPES_CARTES = [
   'Dates à retenir', 'Noms et fonctions', 'Chiffres à retenir', 'Pièges et confusions',
 ];
 
-function Reviser({ editions, periodes, edition, etat, update, changerEdition, openFait, ecran, setEcran, retourAccueil, revele, setRevele, ouvrirChoixCoach }: {
-  editions: Edition[]; periodes: Edition[]; edition: Edition; etat: Etat;
+function Reviser({ editions, indexCartes, periodes, edition, etat, update, changerEdition, openFait, ecran, setEcran, retourAccueil, revele, setRevele, ouvrirChoixCoach }: {
+  editions: Edition[]; indexCartes: IndexCartes; periodes: Edition[]; edition: Edition; etat: Etat;
   update: (m: (s: Etat) => void) => void;
   changerEdition: (id: string) => void;
   openFait: (id: string, back: View) => void;
@@ -1435,14 +1442,17 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
   const [reaction, setReaction] = useState<{ humeur: HumeurCoach; phrase: string; signal: number } | null>(null);
   const session = etat.sessionCartes;
   // Session lancée depuis le plan du jour sur l'accueil : on l'ouvre ici.
-  const toutes = useMemo(() => toutesCartes(editions), [editions]);
-  const pointsFaibles = useMemo(() => faiblesses(editions, etat), [editions, etat]);
-  const vues = Object.keys(etat.qcm).length + Object.keys(etat.cartes).length;
-  const parId = useMemo(
-    () => new Map(toutes.map((c) => [c.id, c])),
-    [toutes],
+  const toutes = indexCartes.cartes;
+  const pointsFaibles = useMemo(
+    () => faiblesses(editions, etat, indexCartes),
+    [editions, etat, indexCartes],
   );
-  const dues = useMemo(() => cartesDues(editions, etat).length, [editions, etat]);
+  const vues = Object.keys(etat.qcm).length + Object.keys(etat.cartes).length;
+  const parId = indexCartes.parId;
+  const dues = useMemo(
+    () => cartesDues(editions, etat, new Date(), indexCartes).length,
+    [editions, etat, indexCartes],
+  );
   const marques = editions.flatMap((e) => e.faits)
     .filter((f) => etat.aRevoir.includes(f.id) || etat.favoris.includes(f.id));
   const cartesMarques = useMemo(() => {
@@ -1454,7 +1464,7 @@ function Reviser({ editions, periodes, edition, etat, update, changerEdition, op
   const demarrer = (mode: ModeCartes, opts?: { type?: string; ids?: string[]; titre?: string }) => {
     const nouvelle = construireSessionCartes(editions, etat, {
       mode, editionId: edition.id, type: opts?.type ?? null, ids: opts?.ids,
-      titre: opts?.titre,
+      titre: opts?.titre, index: indexCartes,
     });
     if (!nouvelle) return;
     update((s) => { s.sessionCartes = nouvelle; });
